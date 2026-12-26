@@ -1,0 +1,58 @@
+{
+  "id": "rcp2-source-evidence",
+  "group": "explain",
+  "nameZh": "来源与证据",
+  "descriptionZh": "开场、圈选聚焦、作者署名、数据对照、来源总结与清单",
+  "tags": [
+    "来源",
+    "证据",
+    "引用"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-source-author"
+        }
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "bar-compare-chart"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-source-line"
+        }
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    }
+  ]
+}

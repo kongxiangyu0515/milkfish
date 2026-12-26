@@ -1,0 +1,64 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Slide a closing banner up from the bottom with a tag pill and verdict.",
+    "steps": [
+      "Place a full-width banner near the bottom with an accent bar.",
+      "Add a tag pill on the left.",
+      "Type the one-line verdict beside the pill.",
+      "Slide the banner up on entrance and down on exit."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the verdict banner at the bottom"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate a verdict banner position and opacity.",
+    "steps": [
+      "Create the banner, tag pill and verdict text layers.",
+      "Animate the banner from below the frame to its rest position.",
+      "Hold fully opaque through the reading time.",
+      "Slide the banner down and fade on exit."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the verdict banner at the bottom"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive banner translateY and opacity from phase progress.",
+    "steps": [
+      "Compute the banner position from entrance and exit progress.",
+      "Render the tag pill and verdict text.",
+      "Animate the vertical lift with ease-out.",
+      "Fade the banner out at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the verdict banner at the bottom"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a verdict banner over the video and sync its slide.",
+    "steps": [
+      "Add the banner, tag pill and verdict text.",
+      "Slide the banner up on entrance and down on exit."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the verdict banner at the bottom"
+    }
+  }
+}

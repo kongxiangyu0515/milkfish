@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A terminal box types the command, prints output lines in order, and stamps a completion mark.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 终端窗口淡入，标题栏先行。",
+      "294 ms (linear) — 命令逐字打出，光标跟随闪烁。",
+      "1693 ms (easeOutCubic) — 输出行按序打印。",
+      "2870 ms (easeOutBack) — 末尾浮出完成标记。",
+      "3386 ms (easeInQuad) — 整窗淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "step the typed length, fade rows in sequence, and blink the caret with a linear cycle."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A terminal box types the command, prints output lines in order, and stamps a completion mark.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 终端窗口淡入，标题栏先行。",
+      "294 ms (linear) — 命令逐字打出，光标跟随闪烁。",
+      "1693 ms (easeOutCubic) — 输出行按序打印。",
+      "2870 ms (easeOutBack) — 末尾浮出完成标记。",
+      "3386 ms (easeInQuad) — 整窗淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "step the typed length, fade rows in sequence, and blink the caret with a linear cycle."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A terminal box types the command, prints output lines in order, and stamps a completion mark.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 终端窗口淡入，标题栏先行。",
+      "294 ms (linear) — 命令逐字打出，光标跟随闪烁。",
+      "1693 ms (easeOutCubic) — 输出行按序打印。",
+      "2870 ms (easeOutBack) — 末尾浮出完成标记。",
+      "3386 ms (easeInQuad) — 整窗淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "step the typed length, fade rows in sequence, and blink the caret with a linear cycle."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A terminal box types the command, prints output lines in order, and stamps a completion mark.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 终端窗口淡入，标题栏先行。",
+      "294 ms (linear) — 命令逐字打出，光标跟随闪烁。",
+      "1693 ms (easeOutCubic) — 输出行按序打印。",
+      "2870 ms (easeOutBack) — 末尾浮出完成标记。",
+      "3386 ms (easeInQuad) — 整窗淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "step the typed length, fade rows in sequence, and blink the caret with a linear cycle."
+    }
+  }
+}

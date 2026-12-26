@@ -1,0 +1,34 @@
+{
+  "id": "ft8-hairline-divider-headline",
+  "nameZh": "极简细线分割大标",
+  "descriptionZh": "细线托底夹住极简大字标题",
+  "tags": [
+    "极简",
+    "细线",
+    "分割",
+    "标题"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "杂志内页、品牌宣言与章节大标",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "标题不超过十字",
+    "color": "取强调色作细线"
+  },
+  "fontRole": "editorial",
+  "sample": "少即是多",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 400,
+    "fontSize": 52,
+    "tracking": 5,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

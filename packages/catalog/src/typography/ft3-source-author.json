@@ -1,0 +1,25 @@
+{
+  "id": "ft3-source-author",
+  "group": "caption",
+  "nameZh": "作者署名",
+  "descriptionZh": "标注本期作者或机构",
+  "tags": [
+    "来源",
+    "署名",
+    "作者"
+  ],
+  "fontRole": "sans",
+  "sample": "本期作者某某某",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 400,
+    "fontSize": 26,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

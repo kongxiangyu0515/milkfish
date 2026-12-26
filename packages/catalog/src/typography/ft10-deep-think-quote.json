@@ -1,0 +1,33 @@
+{
+  "id": "ft10-deep-think-quote",
+  "group": "caption",
+  "nameZh": "深度思考引述",
+  "descriptionZh": "对谈里值得停一下的深度思考引述",
+  "tags": [
+    "思考",
+    "引述",
+    "对谈"
+  ],
+  "family": "emotion",
+  "scenario": "深度对谈停顿镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "引述原句",
+    "color": "取 inkSecondary 或 accent 语义色"
+  },
+  "fontRole": "editorial",
+  "sample": "慢一点想得更远",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "inkSecondary",
+    "weight": 400,
+    "fontSize": 34,
+    "tracking": 0,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

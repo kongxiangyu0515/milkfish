@@ -1,0 +1,92 @@
+{
+  "id": "headline-clip-zoom",
+  "version": "1.0.0",
+  "name": "Headline Clip Zoom",
+  "nameZh": "报刊头条剪切放大",
+  "category": "overlays",
+  "summary": "A newspaper headline clip crops and zooms toward the lead phrase.",
+  "summaryZh": "报纸版面上头条被取景框框选并放大，角标与报头随之显现。",
+  "useCases": [
+    "News headline",
+    "Screenshot emphasis"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-hook",
+    "role-evidence",
+    "新闻与头条",
+    "剪切",
+    "放大",
+    "headline",
+    "zoom"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 2700,
+    "exitMs": 400,
+    "defaultDurationMs": 3550,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Crop and zoom the headline region toward the lead phrase.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 13,
+      "description": "Hold the enlarged headline with the selection frame settled on the phrase.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the clipped headline back toward the full page.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "source",
+      "label": "Source",
+      "labelZh": "报头来源",
+      "type": "string",
+      "description": "Masthead name above the headline",
+      "defaultValue": "Daily Brief"
+    },
+    {
+      "key": "headline",
+      "label": "Headline",
+      "labelZh": "头条标题",
+      "type": "string",
+      "description": "The lead phrase being emphasized",
+      "defaultValue": "Markets hit a record"
+    },
+    {
+      "key": "subhead",
+      "label": "Subhead",
+      "labelZh": "副标题",
+      "type": "string",
+      "description": "Short supporting line",
+      "defaultValue": "Investors pile into growth"
+    }
+  ],
+  "defaultParams": {
+    "source": "Daily Brief",
+    "headline": "Markets hit a record",
+    "subhead": "Investors pile into growth"
+  },
+  "aiDescription": "Draw a newspaper page with a masthead, a headline and body text lines rendered as thin rounded bars. Zoom the headline toward the lead phrase while a selection frame tightens around it with corner handles. Keep entrance and exit fixed and adjust the reading hold."
+}

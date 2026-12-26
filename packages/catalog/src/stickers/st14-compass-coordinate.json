@@ -1,0 +1,27 @@
+{
+  "id": "st14-compass-coordinate",
+  "group": "pointer",
+  "nameZh": "指南针坐标标",
+  "descriptionZh": "指南针样式的箭头指向拍摄坐标",
+  "tags": [
+    "指南针",
+    "坐标",
+    "指向",
+    "旅拍"
+  ],
+  "family": "navigation",
+  "scenario": "地图定位、坐标讲解与路线指向",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "箭头指向坐标点，避开发丝与手部"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "inkPrimary",
+    "highlight": "accent",
+    "thickness": 7,
+    "rotation": -35,
+    "scale": 0.95
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "article-highlight",
+  "version": "1.0.0",
+  "name": "Article Highlight",
+  "nameZh": "原文高亮划线",
+  "category": "overlays",
+  "summary": "Staggered article lines settle before a marker sweep underlines the target sentence.",
+  "summaryZh": "原文逐行落位，停留阶段用荧光笔横扫高亮目标句。",
+  "useCases": [
+    "News excerpt emphasis",
+    "Document key sentence"
+  ],
+  "tags": ["scene-screen", "role-evidence", "文档与新闻", "原文", "高亮", "划线",
+    "highlight",
+    "evidence",
+    "article"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 600,
+    "holdMs": 2600,
+    "exitMs": 500,
+    "defaultDurationMs": 3700,
+    "minDurationMs": 1600,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entry and exit fixed. Allocate the remainder to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Lift the panel 24 units while each line settles in a staggered sequence.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 16,
+      "description": "Sweep a highlight bar behind the target line and draw an underline left to right.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 86,
+      "description": "Slide the panel down 28 units and fade.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "来源标题",
+      "type": "string",
+      "description": "Source label above the excerpt.",
+      "defaultValue": "来源 · 原文节选"
+    },
+    {
+      "key": "lines",
+      "label": "Lines",
+      "labelZh": "原文行",
+      "type": "string-list",
+      "description": "Two to four excerpt lines.",
+      "defaultValue": [
+        "财报显示核心业务稳步增长",
+        "其中订阅收入同比上涨 18%",
+        "管理层预计下季度保持韧性"
+      ]
+    },
+    {
+      "key": "accentIndex",
+      "label": "Highlight index",
+      "labelZh": "高亮行号",
+      "type": "number",
+      "description": "Zero-based line to highlight.",
+      "defaultValue": 1,
+      "min": 0,
+      "max": 3,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "heading": "来源 · 原文节选",
+    "lines": [
+      "财报显示核心业务稳步增长",
+      "其中订阅收入同比上涨 18%",
+      "管理层预计下季度保持韧性"
+    ],
+    "accentIndex": 1
+  },
+  "aiDescription": "Use a surface panel on the palette bg with inkPrimary type. Lift the panel 24 units while each line settles in a staggered sequence. Sweep a highlight bar behind the target line and draw an underline left to right. Slide the panel down 28 units and fade. Keep entry and exit fixed and allocate the remainder to the reading hold."
+}

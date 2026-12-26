@@ -1,0 +1,27 @@
+{
+  "id": "st10-prompt-inspiration-card",
+  "group": "focus",
+  "nameZh": "提示词灵感卡",
+  "descriptionZh": "卡片框住一句可复用的提示词灵感",
+  "tags": [
+    "提示词",
+    "灵感",
+    "卡片"
+  ],
+  "family": "evidence",
+  "scenario": "提示词灵感讲解镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "方框包住整句提示词，留出一行呼吸空间",
+    "shape": "方框卡片"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "stroke",
+    "highlight": "accentSoft",
+    "thickness": 4,
+    "rotation": 0,
+    "scale": 0.92
+  }
+}

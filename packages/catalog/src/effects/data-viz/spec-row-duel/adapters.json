@@ -1,0 +1,79 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Overlay check stickers on the table row by row.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in fixed product headers.",
+      "Keep headers on a separate track and align the check sticker to the better cell. Show two ≈ marks for equal values.",
+      "400 ms (linear) — Sweep rows in order through 80%. During each final 30% check the preferred value on accentSoft or mark both ties ≈. Keep earlier rows.",
+      "4000 ms (easeInQuad) — Hide rows from bottom to top.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger row clip paths over 80% of hold. Fade verdicts in during each final 30%, then reverse the row stagger on exit."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Stagger row precomps with a horizontal reveal.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in fixed product headers.",
+      "Use a track matte per row and switch verdict layers by comparing the two values under the row rule.",
+      "400 ms (linear) — Sweep rows in order through 80%. During each final 30% check the preferred value on accentSoft or mark both ties ≈. Keep earlier rows.",
+      "4000 ms (easeInQuad) — Hide rows from bottom to top.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger row clip paths over 80% of hold. Fade verdicts in during each final 30%, then reverse the row stagger on exit."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compare each pair by min or max and reveal its cells together.",
+    "steps": [
+      "Use frame × 1000 / 30 for milliseconds.",
+      "Compute one local progress per row. Compare numeric values using min or max and suppress both checks on ties.",
+      "0 ms (easeOutCubic) — Fade in fixed product headers.",
+      "400 ms (linear) — Sweep rows in order through 80%. During each final 30% check the preferred value on accentSoft or mark both ties ≈. Keep earlier rows.",
+      "4000 ms (easeInQuad) — Hide rows from bottom to top.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger row clip paths over 80% of hold. Fade verdicts in during each final 30%, then reverse the row stagger on exit."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Match each row to its spoken comparison.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in fixed product headers.",
+      "Keep previous comparisons visible while reading the next metric. End without an overall winner.",
+      "400 ms (linear) — Sweep rows in order through 80%. During each final 30% check the preferred value on accentSoft or mark both ties ≈. Keep earlier rows.",
+      "4000 ms (easeInQuad) — Hide rows from bottom to top.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger row clip paths over 80% of hold. Fade verdicts in during each final 30%, then reverse the row stagger on exit."
+    }
+  }
+}

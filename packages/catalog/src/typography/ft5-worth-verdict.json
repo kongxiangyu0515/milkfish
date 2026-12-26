@@ -1,0 +1,25 @@
+{
+  "id": "ft5-worth-verdict",
+  "group": "headline",
+  "nameZh": "值不值得",
+  "descriptionZh": "值不值得买的结论",
+  "tags": [
+    "消费",
+    "结论",
+    "判断"
+  ],
+  "fontRole": "sans",
+  "sample": "值不值得买看这里",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "count-up",
+  "group": "headline",
+  "nameZh": "计数弹跳",
+  "descriptionZh": "描边数字弹性弹出强调增幅",
+  "tags": [
+    "数字",
+    "计数",
+    "增长",
+    "增幅"
+  ],
+  "family": "numeric",
+  "scenario": "增幅计数弹跳",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "增幅短句",
+    "number": "增幅百分比或倍数",
+    "color": "accent"
+  },
+  "fontRole": "display",
+  "sample": "+128%",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 54,
+    "tracking": 1,
+    "decoration": "outline",
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

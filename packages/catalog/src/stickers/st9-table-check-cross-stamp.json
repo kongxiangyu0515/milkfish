@@ -1,0 +1,27 @@
+{
+  "id": "st9-table-check-cross-stamp",
+  "group": "focus",
+  "nameZh": "表格核对勾叉章",
+  "descriptionZh": "方框盖章核对表格中的勾叉项",
+  "tags": [
+    "表格",
+    "核对",
+    "勾叉",
+    "印章"
+  ],
+  "family": "evidence",
+  "scenario": "条款表格逐项核对勾叉",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "框住表格核对列并突出勾叉结论"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "success",
+    "highlight": "danger",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 1
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ft2-newspaper-masthead",
+  "group": "headline",
+  "nameZh": "报纸报头",
+  "descriptionZh": "报纸报头大字横幅标题",
+  "tags": ["报纸", "报头", "标题"],
+  "fontRole": "editorial",
+  "sample": "今日头条",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "inkPrimary",
+    "weight": 900,
+    "fontSize": 56,
+    "tracking": 3,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

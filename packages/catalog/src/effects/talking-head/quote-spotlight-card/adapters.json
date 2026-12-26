@@ -1,0 +1,90 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Build Quote Spotlight Card with a quote card, individual line masks and an attribution group.",
+    "steps": [
+      "Create a 30 fps sequence and stack the graphics on overlay tracks.",
+      "Float a rounded surface card up 28 units. Set a large accent quotation mark above left-aligned lines. Reveal each line upward through its own crop, distributing starts from 10% to 45% of entry.",
+      "Use one cropped text clip per line and slide text upward inside fixed masks. Fade the byline last.",
+      "Draw the divider from the left after 60% of entry and fade in the author above the source. Hold the complete quotation.",
+      "Shorten the divider and lower the card 28 units into a fade.",
+      "Keep the first 650 ms and final 500 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 650,
+      "holdMs": 2850,
+      "exitMs": 500,
+      "stretchMode": "hold",
+      "lineStart": 0.1,
+      "lastLineStart": 0.45,
+      "dividerStart": 0.6
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Build Quote Spotlight Card with a quote card, individual line masks and an attribution group.",
+    "steps": [
+      "Create a 30 fps composition with shape and text layers linked to palette controls.",
+      "Float a rounded surface card up 28 units. Set a large accent quotation mark above left-aligned lines. Reveal each line upward through its own crop, distributing starts from 10% to 45% of entry.",
+      "Stagger line precomps behind rectangular mattes. Animate the divider with Trim Paths.",
+      "Draw the divider from the left after 60% of entry and fade in the author above the source. Hold the complete quotation.",
+      "Shorten the divider and lower the card 28 units into a fade.",
+      "Keep the first 650 ms and final 500 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 650,
+      "holdMs": 2850,
+      "exitMs": 500,
+      "stretchMode": "hold",
+      "lineStart": 0.1,
+      "lastLineStart": 0.45,
+      "dividerStart": 0.6
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Build Quote Spotlight Card with a quote card, individual line masks and an attribution group.",
+    "steps": [
+      "Read useCurrentFrame and fps, convert local frames to milliseconds and resolve phase progress.",
+      "Float a rounded surface card up 28 units. Set a large accent quotation mark above left-aligned lines. Reveal each line upward through its own crop, distributing starts from 10% to 45% of entry.",
+      "Wrap text before mapping lines to clipped SVG windows. Interpolate the divider width independently.",
+      "Draw the divider from the left after 60% of entry and fade in the author above the source. Hold the complete quotation.",
+      "Shorten the divider and lower the card 28 units into a fade.",
+      "Keep the first 650 ms and final 500 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 650,
+      "holdMs": 2850,
+      "exitMs": 500,
+      "stretchMode": "hold",
+      "lineStart": 0.1,
+      "lastLineStart": 0.45,
+      "dividerStart": 0.6
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Build Quote Spotlight Card with a quote card, individual line masks and an attribution group.",
+    "steps": [
+      "Create a timed overlay group at shot start with separate graphic and caption layers.",
+      "Float a rounded surface card up 28 units. Set a large accent quotation mark above left-aligned lines. Reveal each line upward through its own crop, distributing starts from 10% to 45% of entry.",
+      "Preserve manual line breaks and use one staggered vertical reveal per line. Group author and source.",
+      "Draw the divider from the left after 60% of entry and fade in the author above the source. Hold the complete quotation.",
+      "Shorten the divider and lower the card 28 units into a fade.",
+      "Keep the first 650 ms and final 500 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 650,
+      "holdMs": 2850,
+      "exitMs": 500,
+      "stretchMode": "hold",
+      "lineStart": 0.1,
+      "lastLineStart": 0.45,
+      "dividerStart": 0.6
+    }
+  }
+}

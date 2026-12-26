@@ -1,0 +1,27 @@
+{
+  "id": "st10-time-scale-sticker",
+  "group": "focus",
+  "nameZh": "时间刻度贴纸",
+  "descriptionZh": "刻度线标出片段时间进度",
+  "tags": [
+    "时间",
+    "刻度",
+    "进度"
+  ],
+  "family": "navigation",
+  "scenario": "片段时间进度镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "四角刻度贴住画面边缘，保持等距",
+    "shape": "四角刻度"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "stroke",
+    "highlight": "accent",
+    "thickness": 4,
+    "rotation": 0,
+    "scale": 0.88
+  }
+}

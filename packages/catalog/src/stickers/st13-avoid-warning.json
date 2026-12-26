@@ -1,0 +1,28 @@
+{
+  "id": "st13-avoid-warning",
+  "nameZh": "避坑劝退红章",
+  "descriptionZh": "红章提示需要避开的选项",
+  "tags": [
+    "避坑",
+    "劝退",
+    "警示",
+    "风险"
+  ],
+  "group": "focus",
+  "family": "impact",
+  "scenario": "买房与选购的避坑警示",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "盖在待劝退对象中央",
+    "color": "章体取危险语义色"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 10,
+    "rotation": -6,
+    "scale": 0.9
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ft5-clause-warning",
+  "group": "headline",
+  "nameZh": "条款避坑",
+  "descriptionZh": "合同条款避坑警示",
+  "tags": [
+    "法律",
+    "合同",
+    "避坑"
+  ],
+  "fontRole": "sans",
+  "sample": "签字前先看这三条",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

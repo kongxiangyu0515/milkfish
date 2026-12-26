@@ -1,0 +1,26 @@
+{
+  "id": "st7-danmaku-shield-tag",
+  "nameZh": "弹幕护体标签",
+  "descriptionZh": "弹幕标签护住关键画面避免被吐槽淹没",
+  "tags": [
+    "弹幕",
+    "标签",
+    "护体"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "弹幕护体标签贴附",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "轻挂在画面边缘，避开字幕安全区"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 5,
+    "rotation": 2,
+    "scale": 0.88
+  }
+}

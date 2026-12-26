@@ -1,0 +1,27 @@
+{
+  "id": "st8-gallery-number-plaque",
+  "nameZh": "画廊编号铭牌",
+  "descriptionZh": "画廊展品旁的小巧编号铭牌",
+  "tags": [
+    "画廊",
+    "编号",
+    "铭牌",
+    "展览"
+  ],
+  "group": "focus",
+  "family": "numeric",
+  "scenario": "展品编号、作品序号与画廊导览",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "vector": "置于展品右下角或说明文字旁"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "inkPrimary",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.86
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "fx7-social-metric-counter",
+  "version": "1.0.0",
+  "name": "Social Metric Counter",
+  "nameZh": "互动热度数字跳动卡",
+  "category": "overlays",
+  "summary": "A metric card counts a number up with a label and a unit suffix.",
+  "summaryZh": "互动热度卡片把数字从零跳转到目标值，并标注单位与含义。",
+  "useCases": [
+    "Engagement highlights",
+    "Follower milestones",
+    "View count callouts"
+  ],
+  "tags": ["scene-metrics", "role-metric", "slot-upper-right", "互动", "热度", "数字", "counter", "metric"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Count up across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Pop the card in and settle the frame.",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Count the number from zero to its target with a soft pulse.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "指标含义",
+      "type": "string",
+      "description": "What the number measures",
+      "defaultValue": "播放量"
+    },
+    {
+      "key": "value",
+      "label": "Value",
+      "labelZh": "数值",
+      "type": "number",
+      "description": "Target number to count up to",
+      "defaultValue": 1234,
+      "min": 0,
+      "max": 100000000,
+      "step": 1
+    },
+    {
+      "key": "suffix",
+      "label": "Suffix",
+      "labelZh": "单位后缀",
+      "type": "string",
+      "description": "Unit appended to the number",
+      "defaultValue": "万"
+    }
+  ],
+  "defaultParams": {
+    "label": "播放量",
+    "value": 1234,
+    "suffix": "万"
+  },
+  "aiDescription": "Draw a compact metric card with a label, a large number that counts up, and a unit suffix. Pop the card in and fade it out, pulsing the number gently as it reaches its target."
+}

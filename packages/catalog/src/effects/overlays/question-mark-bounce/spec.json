@@ -1,0 +1,64 @@
+{
+  "id": "question-mark-bounce",
+  "nameZh": "问号弹跳",
+  "name": "Question Mark Bounce",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 280,
+    "holdMs": 2600,
+    "exitMs": 280,
+    "defaultDurationMs": 3160,
+    "minDurationMs": 1400,
+    "maxDurationMs": 8000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 280 ms in and 280 ms out. Map the bounce to the remaining hold."
+  },
+  "summaryZh": "手绘感问号或感叹号弹性弹出，带轻微左右摇摆。",
+  "version": "1.0.0",
+  "summary": "A hand-drawn question or exclamation mark bounces in with a wobble.",
+  "tags": ["scene-screen", "role-emphasis", "slot-center", "贴纸", "问号", "手绘"],
+  "useCases": [
+    "疑问、惊讶与强调情绪的贴纸画面。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "1:1",
+  "paramFields": [
+    {
+      "key": "mark",
+      "label": "Mark",
+      "labelZh": "符号",
+      "type": "enum",
+      "description": "The glyph to bounce.",
+      "defaultValue": "?",
+      "options": [
+        { "value": "?", "label": "Question", "labelZh": "问号" },
+        { "value": "!", "label": "Exclamation", "labelZh": "感叹号" }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "mark": "?"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "符号弹性放大弹出，带轻微摇摆。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8.86,
+      "description": "符号保持悬浮并轻微起伏。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.14,
+      "description": "符号淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "A hand-drawn question or exclamation mark bounces in with a wobble. 符号弹性放大弹出，带轻微摇摆。 符号保持悬浮并轻微起伏。 符号淡出 Keep 280 ms in and 280 ms out. Map the bounce to the remaining hold. CSS/GSAP: scale with easeOutBack and add a decaying wobble rotation."
+}

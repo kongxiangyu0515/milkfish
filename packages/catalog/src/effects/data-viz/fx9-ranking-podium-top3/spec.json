@@ -1,0 +1,85 @@
+{
+  "id": "fx9-ranking-podium-top3",
+  "version": "1.0.0",
+  "name": "Top Three Podium",
+  "nameZh": "前三名领奖台榜单",
+  "category": "data-viz",
+  "summary": "Sort three entries by score and raise the podium blocks from third place to first.",
+  "summaryZh": "按数值排序后，领奖台从第三名依次升到第一名。",
+  "useCases": [
+    "产品榜单、测评排名等前三名揭晓。"
+  ],
+  "tags": ["scene-compare", "role-compare", "排名", "榜单", "前三",
+    "ranking",
+    "podium",
+    "scores"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 350,
+    "defaultDurationMs": 3750,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与地台底线淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "台柱按第三名到第一名依次升起，名称与数值随后浮现，冠军台柱变强调色。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "年度速度榜"
+    },
+    {
+      "key": "entries",
+      "label": "Entries",
+      "labelZh": "候选",
+      "description": "三行，每行「名称,数值」，名称最多 6 个字，数值需为数字。",
+      "type": "string-list",
+      "defaultValue": [
+        "甲款,980",
+        "乙款,940",
+        "丙款,900"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "年度速度榜",
+    "entries": [
+      "甲款,980",
+      "乙款,940",
+      "丙款,900"
+    ]
+  },
+  "aiDescription": "Sort the three entries by score, then raise the podium blocks from third to first with the champion getting the accent fill. Names, values and rank badges land after each block settles. CSS/GSAP: animate block height with easeOutCubic using a stagger ordered from last place to first."
+}

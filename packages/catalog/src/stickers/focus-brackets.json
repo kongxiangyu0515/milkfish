@@ -1,0 +1,25 @@
+{
+  "id": "focus-brackets",
+  "group": "focus",
+  "nameZh": "取景角标",
+  "descriptionZh": "四角短线与中心准星标记焦点",
+  "tags": [
+    "标注",
+    "取景角标"
+  ],
+  "family": "evidence",
+  "scenario": "取景角标标记焦点",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "框定焦点主体"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 0.95
+  }
+}

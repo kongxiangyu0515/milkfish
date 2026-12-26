@@ -1,0 +1,51 @@
+{
+  "id": "talking-head-hook-pack",
+  "name": "Talking Head Hook",
+  "nameZh": "口播开场 · 留存提问",
+  "vertical": "general",
+  "description": "Open on a retention question, show the drop in the graph and give the viewer one edit to try.",
+  "descriptionZh": "用留存问题开场，展示曲线下滑的位置，再给出一个能立刻尝试的剪辑动作。",
+  "recommendedPaletteId": "rose-studio",
+  "recommendedAspectRatio": "9:16",
+  "shots": [
+    {
+      "effectId": "portrait-type-sandwich",
+      "durationMs": 1600,
+      "params": {
+        "title": "留不住人？"
+      },
+      "note": "大字压在人物身后，直视镜头提问。 / Look into the lens and frame the question behind the host."
+    },
+    {
+      "effectId": "phrase-tracker",
+      "durationMs": 2100,
+      "params": {
+        "chunks": [
+          "观众",
+          "第几秒",
+          "划走？"
+        ]
+      },
+      "note": "逐词跟读，停在疑问处。 / Track the spoken words and pause on the question."
+    },
+    {
+      "effectId": "host-evidence-dock",
+      "durationMs": 2600,
+      "params": {
+        "evidenceLabel": "留存曲线"
+      },
+      "note": "让出半边画面，展示留存曲线。 / Make room beside the host for the retention chart."
+    },
+    {
+      "effectId": "keyword-callout",
+      "durationMs": 2400,
+      "params": {
+        "leadText": "试着删掉",
+        "keyword": "自我介绍",
+        "annotation": "第一句直入主题",
+        "badgeText": "剪辑建议"
+      },
+      "note": "落在一个具体动作上。 / End with one edit the viewer can try."
+    }
+  ]
+}

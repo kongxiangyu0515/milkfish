@@ -1,0 +1,33 @@
+{
+  "id": "ft10-prompt-frame-highlight",
+  "group": "headline",
+  "nameZh": "提示词框高亮",
+  "descriptionZh": "提示词输入框整体高亮突出重点句",
+  "tags": [
+    "提示词",
+    "高亮",
+    "输入框"
+  ],
+  "family": "evidence",
+  "scenario": "智能助手提示词讲解镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "提示词关键短句",
+    "color": "取 highlight 或 accent 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "这句话最关键",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

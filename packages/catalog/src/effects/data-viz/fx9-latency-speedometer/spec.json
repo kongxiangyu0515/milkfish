@@ -1,0 +1,95 @@
+{
+  "id": "fx9-latency-speedometer",
+  "version": "1.0.0",
+  "name": "Latency Speedometer",
+  "nameZh": "响应速度对比仪表",
+  "category": "data-viz",
+  "summary": "Sweep two dial needles to compare response times against a shared ceiling.",
+  "summaryZh": "两只仪表同步扫针，把响应耗时放在同一上限上对照快慢。",
+  "useCases": [
+    "软件、硬件的响应速度与延迟对比讲解。"
+  ],
+  "tags": ["scene-compare", "role-metric", "响应速度", "仪表", "对比",
+    "latency",
+    "gauge",
+    "speed"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 350,
+    "defaultDurationMs": 3750,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与两只表盘的底弧淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "指针先左后右依次扫向读数，弧线同步填满并亮出快慢判定。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整卡淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "响应速度实测"
+    },
+    {
+      "key": "ceiling",
+      "label": "Ceiling",
+      "labelZh": "量程上限",
+      "description": "表盘满刻度对应的耗时，单位毫秒。",
+      "type": "number",
+      "defaultValue": 200,
+      "min": 10,
+      "max": 5000,
+      "step": 10
+    },
+    {
+      "key": "dials",
+      "label": "Dials",
+      "labelZh": "仪表读数",
+      "description": "两行，每行「名称,耗时」，耗时单位毫秒且不超过量程。",
+      "type": "string-list",
+      "defaultValue": [
+        "甲款,42",
+        "乙款,96"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "响应速度实测",
+    "ceiling": 200,
+    "dials": [
+      "甲款,42",
+      "乙款,96"
+    ]
+  },
+  "aiDescription": "Draw two half-circle dials with tick marks, then sweep each needle from left to right to its reading while the arc fills in step. Finish with a faster or slower tag under each dial. CSS/GSAP: animate rotation from -90 to 90 degrees with easeOutCubic and drive strokeDasharray against pathLength."
+}

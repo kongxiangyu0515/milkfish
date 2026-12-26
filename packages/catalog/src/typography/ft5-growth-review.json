@@ -1,0 +1,25 @@
+{
+  "id": "ft5-growth-review",
+  "group": "caption",
+  "nameZh": "复盘金句",
+  "descriptionZh": "成长复盘与心得引语",
+  "tags": [
+    "成长",
+    "复盘",
+    "引言"
+  ],
+  "fontRole": "editorial",
+  "sample": "慢一点也算在前进",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 40,
+    "tracking": 3,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

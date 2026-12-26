@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Trace two conditional outcomes through a shared economic driver.",
+    "steps": [
+      "分段线贴纸配擦除",
+      "横右侧树、人物占左 38%。竖人上树下，分支左右排。方左下留人像，分支沿右侧纵排。",
+      "enter 400 ms (easeOutCubic) · 在讲者肩旁放起因圆",
+      "hold 3200 ms (linear) · 0–30% 描出通往中介的 accent 路径，30–65% 同时分叉到两个带方向符号的终点，65% 起亮出条件文字",
+      "exit 300 ms (easeInQuad) · 反向收线。与线性步骤卡的区别在共享中介和同时分流。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "css_gsap": "Animate strokeDashoffset on normalized paths together."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Trace two conditional outcomes through a shared economic driver.",
+    "steps": [
+      "两条 path 的 dashoffset 同步，按帧号 × 1000 ÷ 30 计算毫秒。",
+      "横右侧树、人物占左 38%。竖人上树下，分支左右排。方左下留人像，分支沿右侧纵排。",
+      "enter 400 ms (easeOutCubic) · 在讲者肩旁放起因圆",
+      "hold 3200 ms (linear) · 0–30% 描出通往中介的 accent 路径，30–65% 同时分叉到两个带方向符号的终点，65% 起亮出条件文字",
+      "exit 300 ms (easeInQuad) · 反向收线。与线性步骤卡的区别在共享中介和同时分流。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "css_gsap": "Animate strokeDashoffset on normalized paths together."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Trace two conditional outcomes through a shared economic driver.",
+    "steps": [
+      "Trim Paths 分组",
+      "横右侧树、人物占左 38%。竖人上树下，分支左右排。方左下留人像，分支沿右侧纵排。",
+      "enter 400 ms (easeOutCubic) · 在讲者肩旁放起因圆",
+      "hold 3200 ms (linear) · 0–30% 描出通往中介的 accent 路径，30–65% 同时分叉到两个带方向符号的终点，65% 起亮出条件文字",
+      "exit 300 ms (easeInQuad) · 反向收线。与线性步骤卡的区别在共享中介和同时分流。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "css_gsap": "Animate strokeDashoffset on normalized paths together."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Trace two conditional outcomes through a shared economic driver.",
+    "steps": [
+      "在中介词后并显两路结果。",
+      "横右侧树、人物占左 38%。竖人上树下，分支左右排。方左下留人像，分支沿右侧纵排。",
+      "enter 400 ms (easeOutCubic) · 在讲者肩旁放起因圆",
+      "hold 3200 ms (linear) · 0–30% 描出通往中介的 accent 路径，30–65% 同时分叉到两个带方向符号的终点，65% 起亮出条件文字",
+      "exit 300 ms (easeInQuad) · 反向收线。与线性步骤卡的区别在共享中介和同时分流。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "css_gsap": "Animate strokeDashoffset on normalized paths together."
+    }
+  }
+}

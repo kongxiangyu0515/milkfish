@@ -1,0 +1,26 @@
+{
+  "id": "st16-interview-pass-stamp",
+  "nameZh": "面试通关印章",
+  "descriptionZh": "在录用通知上盖下通关印章",
+  "tags": [
+    "面试",
+    "通关",
+    "印章"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "面试通过结果盖章",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "压在结果文字右上角，保持印章完整"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "success",
+    "highlight": "highlight",
+    "thickness": 8,
+    "rotation": -10,
+    "scale": 1
+  }
+}

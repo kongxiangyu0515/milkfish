@@ -1,0 +1,28 @@
+{
+  "id": "pal2-wallstreet-green-cream",
+  "name": "Wall Street Green Cream",
+  "nameZh": "华尔街墨绿米白",
+  "description": "Deep Wall Street green with cream lettering and gold counters.",
+  "descriptionZh": "墨绿底配米白文字与金色辅色，呈现老钱华尔街质感。",
+  "mode": "dark",
+  "tags": [
+    "finance",
+    "wallstreet",
+    "green"
+  ],
+  "tokens": {
+    "bg": "#0F1A14",
+    "surface": "#16241C",
+    "surfaceAlt": "#22342A",
+    "inkPrimary": "#F5EFE0",
+    "inkSecondary": "#D4CBB4",
+    "inkMuted": "#AEA385",
+    "accent": "#2F9E5F",
+    "accentAlt": "#C9A24B",
+    "accentSoft": "#1E3A2C",
+    "stroke": "#5C7058",
+    "highlight": "#E8D27E",
+    "danger": "#E07A6B",
+    "success": "#54C98A"
+  }
+}

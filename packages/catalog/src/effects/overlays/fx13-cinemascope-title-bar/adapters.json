@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Slide letterbox bars in from above and below and settle a widescreen title between them.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 遮幅自画面上下边缘合拢，压出宽银幕画框。",
+      "616 ms (easeOutCubic) — 主标题由大到小落定，副标语与强调线随后浮现。",
+      "3916 ms (easeInQuad) — 遮幅退回画面外，标题随之淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 600,
+      "holdMs": 3300,
+      "exitMs": 500,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate both bars with translateY from outside the frame, scale the title from 1.08 to 1 while fading in, then extend the accent rule with scaleX."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Slide letterbox bars in from above and below and settle a widescreen title between them.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 遮幅自画面上下边缘合拢，压出宽银幕画框。",
+      "616 ms (easeOutCubic) — 主标题由大到小落定，副标语与强调线随后浮现。",
+      "3916 ms (easeInQuad) — 遮幅退回画面外，标题随之淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 600,
+      "holdMs": 3300,
+      "exitMs": 500,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate both bars with translateY from outside the frame, scale the title from 1.08 to 1 while fading in, then extend the accent rule with scaleX."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Slide letterbox bars in from above and below and settle a widescreen title between them.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 遮幅自画面上下边缘合拢，压出宽银幕画框。",
+      "616 ms (easeOutCubic) — 主标题由大到小落定，副标语与强调线随后浮现。",
+      "3916 ms (easeInQuad) — 遮幅退回画面外，标题随之淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 600,
+      "holdMs": 3300,
+      "exitMs": 500,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate both bars with translateY from outside the frame, scale the title from 1.08 to 1 while fading in, then extend the accent rule with scaleX."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Slide letterbox bars in from above and below and settle a widescreen title between them.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 遮幅自画面上下边缘合拢，压出宽银幕画框。",
+      "616 ms (easeOutCubic) — 主标题由大到小落定，副标语与强调线随后浮现。",
+      "3916 ms (easeInQuad) — 遮幅退回画面外，标题随之淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 600,
+      "holdMs": 3300,
+      "exitMs": 500,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate both bars with translateY from outside the frame, scale the title from 1.08 to 1 while fading in, then extend the accent rule with scaleX."
+    }
+  }
+}

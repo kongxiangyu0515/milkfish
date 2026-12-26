@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeInOutCubic) — Grow a layered warm burn bloom from the lower corner and sweep translucent gate bars across the frame.",
+      "180 ms (linear) — Hold the burn at its peak while the white flash clears and the scene changes on the bright beat.",
+      "320 ms (easeInOutCubic) — Shrink the burn bloom toward the opposite corner and settle the incoming scene.",
+      "Scale all three phases proportionally. Keep the exposure peak at the 50 percent cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 180,
+      "holdMs": 140,
+      "exitMs": 180,
+      "stretchMode": "scale",
+      "intensity": 0.85,
+      "css_gsap": "Stack radial gradient ellipses with screen-like opacity, scale them with the burn progress and fade a highlight overlay at the midpoint cut."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeInOutCubic) — Grow a layered warm burn bloom from the lower corner and sweep translucent gate bars across the frame.",
+      "180 ms (linear) — Hold the burn at its peak while the white flash clears and the scene changes on the bright beat.",
+      "320 ms (easeInOutCubic) — Shrink the burn bloom toward the opposite corner and settle the incoming scene.",
+      "Scale all three phases proportionally. Keep the exposure peak at the 50 percent cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 180,
+      "holdMs": 140,
+      "exitMs": 180,
+      "stretchMode": "scale",
+      "intensity": 0.85,
+      "css_gsap": "Stack radial gradient ellipses with screen-like opacity, scale them with the burn progress and fade a highlight overlay at the midpoint cut."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeInOutCubic) — Grow a layered warm burn bloom from the lower corner and sweep translucent gate bars across the frame.",
+      "180 ms (linear) — Hold the burn at its peak while the white flash clears and the scene changes on the bright beat.",
+      "320 ms (easeInOutCubic) — Shrink the burn bloom toward the opposite corner and settle the incoming scene.",
+      "Scale all three phases proportionally. Keep the exposure peak at the 50 percent cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 180,
+      "holdMs": 140,
+      "exitMs": 180,
+      "stretchMode": "scale",
+      "intensity": 0.85,
+      "css_gsap": "Stack radial gradient ellipses with screen-like opacity, scale them with the burn progress and fade a highlight overlay at the midpoint cut."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeInOutCubic) — Grow a layered warm burn bloom from the lower corner and sweep translucent gate bars across the frame.",
+      "180 ms (linear) — Hold the burn at its peak while the white flash clears and the scene changes on the bright beat.",
+      "320 ms (easeInOutCubic) — Shrink the burn bloom toward the opposite corner and settle the incoming scene.",
+      "Scale all three phases proportionally. Keep the exposure peak at the 50 percent cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 180,
+      "holdMs": 140,
+      "exitMs": 180,
+      "stretchMode": "scale",
+      "intensity": 0.85,
+      "css_gsap": "Stack radial gradient ellipses with screen-like opacity, scale them with the burn progress and fade a highlight overlay at the midpoint cut."
+    }
+  }
+}

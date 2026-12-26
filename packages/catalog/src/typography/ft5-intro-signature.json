@@ -1,0 +1,25 @@
+{
+  "id": "ft5-intro-signature",
+  "group": "headline",
+  "nameZh": "片头署名",
+  "descriptionZh": "片头主题与作者署名大字",
+  "tags": [
+    "片头",
+    "开场",
+    "署名"
+  ],
+  "fontRole": "display",
+  "sample": "这一期讲透一件事",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

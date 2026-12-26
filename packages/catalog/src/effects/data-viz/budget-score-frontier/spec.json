@@ -1,0 +1,151 @@
+{
+  "id": "budget-score-frontier",
+  "version": "1.0.0",
+  "name": "Budget Score Frontier",
+  "nameZh": "预算档位筛选",
+  "category": "data-viz",
+  "summary": "Identify all top scores within a price ceiling.",
+  "summaryZh": "移动预算线，圈出预算内最高分及并列项。",
+  "useCases": [
+    "Plan selection",
+    "Buying guides"
+  ],
+  "tags": ["scene-compare", "role-compare", "评测与对比", "选购", "对照",
+    "budget",
+    "scatter",
+    "scores"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2600,
+    "exitMs": 300,
+    "defaultDurationMs": 3300,
+    "minDurationMs": 1700,
+    "maxDurationMs": 8500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed and resize the hold interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Join by name and plot price against score, grouping identical points.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "Move the threshold from zero through 50%, dim overspend to 35%, then ring all eligible leaders or show an empty state by 70%.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "Withdraw the budget line and fade.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "prices",
+      "label": "Prices",
+      "labelZh": "价格",
+      "description": "2–5 unique tiers priced 0–1000000",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "基础",
+          "value": 99
+        },
+        {
+          "label": "进阶",
+          "value": 199
+        },
+        {
+          "label": "旗舰",
+          "value": 299
+        }
+      ]
+    },
+    {
+      "key": "scores",
+      "label": "Scores",
+      "labelZh": "评分",
+      "description": "Same labels with scores 0–100",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "基础",
+          "value": 72
+        },
+        {
+          "label": "进阶",
+          "value": 89
+        },
+        {
+          "label": "旗舰",
+          "value": 94
+        }
+      ]
+    },
+    {
+      "key": "budget",
+      "label": "Budget",
+      "labelZh": "预算",
+      "description": "Inclusive price limit",
+      "type": "number",
+      "defaultValue": 220,
+      "min": 0,
+      "max": 1000000,
+      "step": 1
+    },
+    {
+      "key": "currency",
+      "label": "Currency",
+      "labelZh": "货币",
+      "description": "Price unit (6 characters)",
+      "type": "string",
+      "defaultValue": "元"
+    }
+  ],
+  "defaultParams": {
+    "prices": [
+      {
+        "label": "基础",
+        "value": 99
+      },
+      {
+        "label": "进阶",
+        "value": 199
+      },
+      {
+        "label": "旗舰",
+        "value": 299
+      }
+    ],
+    "scores": [
+      {
+        "label": "基础",
+        "value": 72
+      },
+      {
+        "label": "进阶",
+        "value": 89
+      },
+      {
+        "label": "旗舰",
+        "value": 94
+      }
+    ],
+    "budget": 220,
+    "currency": "元"
+  },
+  "aiDescription": "Join by name and plot price against score, grouping identical points. Move the threshold from zero through 50%, dim overspend to 35%, then ring all eligible leaders or show an empty state by 70%. Withdraw the budget line and fade. Keep entrance and exit fixed and resize the hold interval."
+}

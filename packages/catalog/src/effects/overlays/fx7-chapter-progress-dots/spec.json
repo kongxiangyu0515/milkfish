@@ -1,0 +1,85 @@
+{
+  "id": "fx7-chapter-progress-dots",
+  "version": "1.0.0",
+  "name": "Chapter Progress Dots",
+  "nameZh": "顶部章节进度圆点条",
+  "category": "overlays",
+  "summary": "A row of chapter dots fills as the clip advances and highlights the active label.",
+  "summaryZh": "顶部一排章节圆点随进度逐颗点亮，并高亮当前章节标签。",
+  "useCases": [
+    "Chapter navigation",
+    "Long-form progress",
+    "Recap structure"
+  ],
+  "tags": ["scene-structure", "role-progress", "slot-top", "章节", "圆点", "进度", "dots", "progress"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 400,
+    "defaultDurationMs": 3800,
+    "minDurationMs": 1500,
+    "maxDurationMs": 30000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale the entrance, dot fill and exit together so the active dot tracks the clip."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide the dot row in from the selected edge and fade up.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Light each dot as the elapsed fraction passes it and highlight the active label.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the row out and slide it back to the edge.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "chapters",
+      "label": "Chapters",
+      "labelZh": "章节",
+      "type": "string-list",
+      "description": "Three to six ordered chapter labels",
+      "defaultValue": [
+        "开场",
+        "要点",
+        "案例",
+        "总结"
+      ]
+    },
+    {
+      "key": "placement",
+      "label": "Placement",
+      "labelZh": "停靠位置",
+      "type": "enum",
+      "description": "Pin the dots near the top or bottom edge",
+      "defaultValue": "top",
+      "options": [
+        { "value": "top", "label": "Top", "labelZh": "顶部" },
+        { "value": "bottom", "label": "Bottom", "labelZh": "底部" }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "chapters": [
+      "开场",
+      "要点",
+      "案例",
+      "总结"
+    ],
+    "placement": "top"
+  },
+  "aiDescription": "Place a row of dots near the selected edge with a chapter label under each. Light completed dots with the accent color, enlarge the active dot and leave future dots hollow. Move the active dot with the elapsed fraction."
+}

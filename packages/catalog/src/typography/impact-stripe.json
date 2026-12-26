@@ -1,0 +1,34 @@
+{
+  "id": "impact-stripe",
+  "group": "headline",
+  "nameZh": "切角重标题",
+  "descriptionZh": "侧边强调条配粗黑体，适合开场断言",
+  "tags": [
+    "标题",
+    "重点",
+    "震惊",
+    "爆点"
+  ],
+  "family": "impact",
+  "scenario": "开场断言、一句话主张",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "主张短句",
+    "color": "accent"
+  },
+  "fontRole": "display",
+  "sample": "数据会说话",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

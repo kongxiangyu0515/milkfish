@@ -1,0 +1,60 @@
+{
+  "id": "cursor-drag-click",
+  "nameZh": "光标拖拽点击",
+  "name": "Cursor Drag Click",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 260,
+    "holdMs": 2800,
+    "exitMs": 260,
+    "defaultDurationMs": 3320,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 260 ms in and 260 ms out. Map the drag and click to the remaining hold."
+  },
+  "summaryZh": "鼠标光标沿轨迹移动，在目标处按下并扩散点击涟漪。",
+  "version": "1.0.0",
+  "summary": "A cursor glides to a target and clicks with a ripple.",
+  "tags": ["scene-screen", "role-focus", "slot-center", "界面交互", "鼠标", "点击"],
+  "useCases": [
+    "桌面操作演示、点击教学与产品引导画面。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "目标标签",
+      "type": "string",
+      "description": "Single line, up to 20 Unicode code points.",
+      "defaultValue": "立即开始"
+    }
+  ],
+  "defaultParams": {
+    "label": "立即开始"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "光标从画面左侧淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 7.83,
+      "description": "光标沿弧线移动到目标按钮，按下时扩散点击涟漪。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92.17,
+      "description": "光标与目标整体淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "A cursor glides to a target and clicks with a ripple. 光标从画面左侧淡入。 光标沿弧线移动到目标按钮，按下时扩散点击涟漪。 光标与目标整体淡出 Keep 260 ms in and 260 ms out. Map the drag and click to the remaining hold. CSS/GSAP: ease cursor position along a bezier path, scale a ripple ring on click."
+}

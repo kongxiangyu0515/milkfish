@@ -1,0 +1,94 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Reveal the stage and expand the spotlight from the chosen point while the vignette darkens around it.",
+      "340 ms (linear) — Hold the spotlight with breathing radius, a slowly rotating dashed ring and drifting dust motes.",
+      "2840 ms (easeInCubic) — Close the spotlight and lift the vignette to reveal the full stage again.",
+      "Keep the 340 ms entrance and 300 ms exit. Stretch only the held spotlight."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2500,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "focusX": 50,
+      "focusY": 48,
+      "radius": 20,
+      "dim": 0.72,
+      "css_gsap": "Overlay an evenodd path covering the stage minus the spotlight circle, pulse its radius with a sine and rotate a dashed ring."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Reveal the stage and expand the spotlight from the chosen point while the vignette darkens around it.",
+      "340 ms (linear) — Hold the spotlight with breathing radius, a slowly rotating dashed ring and drifting dust motes.",
+      "2840 ms (easeInCubic) — Close the spotlight and lift the vignette to reveal the full stage again.",
+      "Keep the 340 ms entrance and 300 ms exit. Stretch only the held spotlight."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2500,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "focusX": 50,
+      "focusY": 48,
+      "radius": 20,
+      "dim": 0.72,
+      "css_gsap": "Overlay an evenodd path covering the stage minus the spotlight circle, pulse its radius with a sine and rotate a dashed ring."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Reveal the stage and expand the spotlight from the chosen point while the vignette darkens around it.",
+      "340 ms (linear) — Hold the spotlight with breathing radius, a slowly rotating dashed ring and drifting dust motes.",
+      "2840 ms (easeInCubic) — Close the spotlight and lift the vignette to reveal the full stage again.",
+      "Keep the 340 ms entrance and 300 ms exit. Stretch only the held spotlight."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2500,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "focusX": 50,
+      "focusY": 48,
+      "radius": 20,
+      "dim": 0.72,
+      "css_gsap": "Overlay an evenodd path covering the stage minus the spotlight circle, pulse its radius with a sine and rotate a dashed ring."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Reveal the stage and expand the spotlight from the chosen point while the vignette darkens around it.",
+      "340 ms (linear) — Hold the spotlight with breathing radius, a slowly rotating dashed ring and drifting dust motes.",
+      "2840 ms (easeInCubic) — Close the spotlight and lift the vignette to reveal the full stage again.",
+      "Keep the 340 ms entrance and 300 ms exit. Stretch only the held spotlight."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2500,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "focusX": 50,
+      "focusY": 48,
+      "radius": 20,
+      "dim": 0.72,
+      "css_gsap": "Overlay an evenodd path covering the stage minus the spotlight circle, pulse its radius with a sine and rotate a dashed ring."
+    }
+  }
+}

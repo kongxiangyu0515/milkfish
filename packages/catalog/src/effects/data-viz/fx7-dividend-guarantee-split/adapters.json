@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Reveal a guaranteed layer then a dashed non-guaranteed layer, separating them with a gap.",
+    "steps": [
+      "Place a rounded card with a title.",
+      "Reveal the guaranteed layer first, filled in a solid signal color.",
+      "Reveal the non-guaranteed demonstration layer above with a dashed border.",
+      "Separate the two layers with a small vertical gap.",
+      "Print each share and a disclosure that the non-guaranteed part is an assumption."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two split layers at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate two layer scales with a dashed stroke on the demonstration layer.",
+    "steps": [
+      "Create guaranteed and demonstration shape layers.",
+      "Animate their scale from zero with staggered timing.",
+      "Apply a dashed stroke to the demonstration layer.",
+      "Offset the layers vertically to create the split.",
+      "Add share labels and the disclosure caption."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two split layers at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render two stacked rects with staggered widths and a dashed border.",
+    "steps": [
+      "Compute the two layer widths from the share percentages.",
+      "Animate widths with staggered reveal functions.",
+      "Draw the demonstration layer with a dashed stroke.",
+      "Add share labels and the disclosure line."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two split layers at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer the guaranteed and dashed demonstration bars over a card.",
+    "steps": [
+      "Add the card and title.",
+      "Reveal the guaranteed bar, then the dashed demonstration bar.",
+      "Print the shares and the disclosure that the non-guaranteed part is an assumption."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two split layers at the center"
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "fx9-pro-con-verdict-split",
+  "version": "1.0.0",
+  "name": "Pros Cons Verdict Split",
+  "nameZh": "优缺点总结与建议卡",
+  "category": "overlays",
+  "summary": "Set pros and cons in opposing columns, then settle the debate with a verdict bar.",
+  "summaryZh": "左列优点右列缺点，最后落下一条总结建议。",
+  "useCases": [
+    "选购建议、方案取舍等结论讲解。"
+  ],
+  "tags": ["scene-structure", "role-summary", "优缺点", "总结", "建议",
+    "pros",
+    "cons",
+    "verdict"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3950,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与左右两块面板淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "优点行与缺点行分别从上往下浮现，最后建议条从底部升起。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "要不要换新机"
+    },
+    {
+      "key": "pros",
+      "label": "Pros",
+      "labelZh": "优点",
+      "description": "2 至 3 条，每条最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "续航实测更久",
+        "夜景成片更稳"
+      ]
+    },
+    {
+      "key": "cons",
+      "label": "Cons",
+      "labelZh": "缺点",
+      "description": "2 至 3 条，每条最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "重量明显增加",
+        "价格贵出一截"
+      ]
+    },
+    {
+      "key": "verdict",
+      "label": "Verdict",
+      "labelZh": "建议",
+      "description": "单行，最多 22 个字。",
+      "type": "string",
+      "defaultValue": "预算够就换，别等降价"
+    }
+  ],
+  "defaultParams": {
+    "title": "要不要换新机",
+    "pros": [
+      "续航实测更久",
+      "夜景成片更稳"
+    ],
+    "cons": [
+      "重量明显增加",
+      "价格贵出一截"
+    ],
+    "verdict": "预算够就换，别等降价"
+  },
+  "aiDescription": "Fade in two opposing panels, stagger the pros and cons rows from the top, then raise a verdict bar from the bottom edge with its label chip. CSS/GSAP: stagger row opacity per panel, then animate the verdict bar with translateY and easeOutCubic."
+}

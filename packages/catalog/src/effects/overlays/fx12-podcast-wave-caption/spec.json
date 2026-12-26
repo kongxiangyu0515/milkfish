@@ -1,0 +1,100 @@
+{
+  "id": "fx12-podcast-wave-caption",
+  "version": "1.0.0",
+  "name": "Podcast Wave Caption",
+  "nameZh": "播客实时声波字幕条",
+  "category": "overlays",
+  "summary": "A lower-third caption bar carries looping wave bars on both sides and the current spoken line in the middle.",
+  "summaryZh": "字幕条两侧声波随播放循环起伏，中段滚动显示当前口播内容。",
+  "useCases": [
+    "播客、访谈等口播字幕讲解。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-subtitle",
+    "slot-lower-third",
+    "口播",
+    "字幕",
+    "podcast",
+    "wave",
+    "caption"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 3200,
+    "exitMs": 300,
+    "defaultDurationMs": 3800,
+    "minDurationMs": 1600,
+    "maxDurationMs": 10000,
+    "stretchMode": "loop",
+    "stretchNote": "Keep 300 ms in and 300 ms out. Repeat 3200 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "字幕条从底部升起，两侧声波先出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "声波按循环节奏起伏，字幕逐字浮现。",
+      "easing": "linear"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 70,
+      "description": "进度细线推到当前播放位置。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "字幕条下沉淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "speaker",
+      "label": "Speaker",
+      "labelZh": "发言人",
+      "description": "单行，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "主持人"
+    },
+    {
+      "key": "line",
+      "label": "Caption line",
+      "labelZh": "字幕内容",
+      "description": "单行，最多 28 个字。",
+      "type": "string",
+      "defaultValue": "这一期聊聊智能工作流的真实效率"
+    },
+    {
+      "key": "progress",
+      "label": "Playback percent",
+      "labelZh": "播放进度",
+      "description": "当前播放百分比。",
+      "type": "number",
+      "defaultValue": 42,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "speaker": "主持人",
+    "line": "这一期聊聊智能工作流的真实效率",
+    "progress": 42
+  },
+  "aiDescription": "Build a rounded caption bar at the bottom. Mirror wave columns on both sides of the text, drive them from a looping sine of the hold phase, and reveal the line with a type-on wipe. CSS/GSAP: animate each bar's scaleY on a loop and widen the underline with the progress value."
+}

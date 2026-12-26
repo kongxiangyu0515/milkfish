@@ -1,0 +1,62 @@
+{
+  "id": "rcp4-founder-biography",
+  "group": "explain",
+  "nameZh": "商业人物传记",
+  "descriptionZh": "人物开场、口述引用、成长时间线、关键节点证据、转折金句与传记总结。",
+  "tags": [
+    "人物",
+    "传记",
+    "商业"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft5-interview-hook"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "fx7-quote-portrait-strip",
+        "overlay": {
+          "typographyId": "ft5-workplace-quote"
+        }
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "timeline-milestone-track"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx7-key-date-stamp-card",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft5-turnaround-punch"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "fx6-paper-tear-wipe",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

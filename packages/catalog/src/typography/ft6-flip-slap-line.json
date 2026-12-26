@@ -1,0 +1,25 @@
+{
+  "id": "ft6-flip-slap-line",
+  "nameZh": "反转打脸句",
+  "descriptionZh": "反转台词配重字冲击",
+  "tags": [
+    "弹幕",
+    "反转",
+    "打脸"
+  ],
+  "group": "headline",
+  "fontRole": "display",
+  "sample": "你以为的全错了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

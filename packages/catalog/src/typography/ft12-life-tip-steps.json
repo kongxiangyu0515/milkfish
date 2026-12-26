@@ -1,0 +1,34 @@
+{
+  "id": "ft12-life-tip-steps",
+  "group": "headline",
+  "nameZh": "生活妙招步骤字",
+  "descriptionZh": "三步标题把生活小妙招讲清楚",
+  "tags": [
+    "妙招",
+    "步骤",
+    "生活",
+    "干货"
+  ],
+  "family": "infographic",
+  "scenario": "生活妙招步骤、居家小技巧",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "步骤标题 ≤ 12 字，每步另起行",
+    "color": "序号取 accentAlt，文字取 inkPrimary"
+  },
+  "fontRole": "sans",
+  "sample": "三步就能收拾干净",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

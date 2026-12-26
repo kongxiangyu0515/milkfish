@@ -1,0 +1,25 @@
+{
+  "id": "ft4-next-episode",
+  "group": "headline",
+  "nameZh": "片尾预告",
+  "descriptionZh": "片尾预告花字，为下一期内容留钩子",
+  "tags": [
+    "片尾",
+    "预告",
+    "引导"
+  ],
+  "fontRole": "display",
+  "sample": "下期更精彩",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

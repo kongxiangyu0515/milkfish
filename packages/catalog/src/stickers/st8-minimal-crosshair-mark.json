@@ -1,0 +1,27 @@
+{
+  "id": "st8-minimal-crosshair-mark",
+  "nameZh": "极简十字准星标",
+  "descriptionZh": "四角细线与中心十字组成的准星标",
+  "tags": [
+    "准星",
+    "极简",
+    "聚焦",
+    "标记"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "细节特写、数据定位与画面聚焦",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1600,
+  "slots": {
+    "vector": "对准画面细节中心，保持细线清晰"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "inkPrimary",
+    "highlight": "accent",
+    "thickness": 4,
+    "rotation": 0,
+    "scale": 0.95
+  }
+}

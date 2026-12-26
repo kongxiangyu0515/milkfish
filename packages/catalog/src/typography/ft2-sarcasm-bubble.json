@@ -1,0 +1,21 @@
+{
+  "id": "ft2-sarcasm-bubble",
+  "group": "headline",
+  "nameZh": "吐槽气泡",
+  "descriptionZh": "吐槽语气气泡花字",
+  "tags": ["吐槽", "气泡", "情绪"],
+  "fontRole": "sans",
+  "sample": "就这？",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "accentSoft",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 40,
+    "tracking": 0,
+    "decoration": "quote",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

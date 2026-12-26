@@ -1,0 +1,69 @@
+{
+  "id": "viewpoint-label-duel",
+  "version": "1.0.0",
+  "name": "Viewpoint Label Duel",
+  "nameZh": "正反观点标签",
+  "category": "overlays",
+  "summary": "Opposing red and blue stance labels slam in from both sides around a versus badge.",
+  "summaryZh": "红蓝正反观点标签从两侧撞入，中间夹着对决徽标。",
+  "useCases": [
+    "正反观点对比、争议话题与投票分歧画面。"
+  ],
+  "tags": ["scene-compare", "role-compare", "slot-center", "贴纸", "观点", "对比"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 2600,
+    "exitMs": 320,
+    "defaultDurationMs": 3280,
+    "minDurationMs": 1500,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 360 ms in and 320 ms out. Map the versus hold to the remaining time."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "红蓝标签从左右两侧撞入，轻微回弹定格。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.98,
+      "description": "标签保持静止，中间的对决徽标浮现。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.24,
+      "description": "标签分别向两侧退场并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "againstLabel",
+      "label": "Against label",
+      "labelZh": "反对标签",
+      "type": "string",
+      "description": "Left stance, up to 8 Unicode code points.",
+      "defaultValue": "反对"
+    },
+    {
+      "key": "forLabel",
+      "label": "For label",
+      "labelZh": "支持标签",
+      "type": "string",
+      "description": "Right stance, up to 8 Unicode code points.",
+      "defaultValue": "支持"
+    }
+  ],
+  "defaultParams": {
+    "againstLabel": "反对",
+    "forLabel": "支持"
+  },
+  "aiDescription": "Opposing red and blue stance labels slam in from both sides around a versus badge. 红蓝标签从左右两侧撞入，轻微回弹定格。 标签保持静止，中间的对决徽标浮现。 标签分别向两侧退场并淡出 Keep 360 ms in and 320 ms out. Map the versus hold to the remaining time. CSS/GSAP: translate both pills toward center with easeOutBack, color the left with danger and the right with accent."
+}

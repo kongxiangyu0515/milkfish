@@ -1,0 +1,35 @@
+{
+  "id": "ft11-book-original-excerpt",
+  "group": "caption",
+  "nameZh": "书中原句引用字",
+  "descriptionZh": "标出书中原句出处的引用花字",
+  "tags": [
+    "书中",
+    "原句",
+    "引用",
+    "出处"
+  ],
+  "family": "evidence",
+  "scenario": "拆书引用书中原句、原文出处标注",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "书中原句，最多十八字",
+    "source": "书名与页码，最多十二字",
+    "color": "取主文字色与高亮色"
+  },
+  "fontRole": "editorial",
+  "sample": "人是为了活着本身而活",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 500,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

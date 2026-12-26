@@ -1,0 +1,111 @@
+{
+  "id": "fx12-aperture-zoom-depth",
+  "version": "1.0.0",
+  "name": "Aperture Zoom Depth",
+  "nameZh": "光圈缩放景深转场",
+  "category": "transitions",
+  "summary": "A bladed aperture closes then opens and pulls focus from soft to sharp on the next shot.",
+  "summaryZh": "多叶光圈收拢再张开，焦点由虚到实落到下一镜。",
+  "useCases": [
+    "电影感切镜、焦点转移等过场。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "遮罩转场",
+    "景深",
+    "aperture",
+    "zoom",
+    "focus"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 140,
+    "exitMs": 420,
+    "defaultDurationMs": 980,
+    "minDurationMs": 600,
+    "maxDurationMs": 2400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "上一镜压暗，光圈叶片从边缘收拢。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "光圈合拢成小孔。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 40,
+      "description": "叶片张开，下一镜从焦点向外清晰。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 74,
+      "description": "焦点环收束，景深虚边消失。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "光圈淡出交棒。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "blades",
+      "label": "Blades",
+      "labelZh": "叶片数量",
+      "description": "6 至 8 片。",
+      "type": "number",
+      "defaultValue": 6,
+      "min": 6,
+      "max": 8,
+      "step": 1
+    },
+    {
+      "key": "focusX",
+      "label": "Focus X percent",
+      "labelZh": "焦点横向位置",
+      "description": "焦点横向百分比。",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "focusY",
+      "label": "Focus Y percent",
+      "labelZh": "焦点纵向位置",
+      "description": "焦点纵向百分比。",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "blades": 6,
+    "focusX": 50,
+    "focusY": 50
+  },
+  "aiDescription": "Place a bladed aperture over the outgoing shot, close it to a small opening, then open it to reveal the next shot with a soft-to-sharp edge. CSS/GSAP: tween the aperture radius with easeInOutCubic and animate a focus ring fading outward."
+}

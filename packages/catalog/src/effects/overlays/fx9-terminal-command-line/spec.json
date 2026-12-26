@@ -1,0 +1,94 @@
+{
+  "id": "fx9-terminal-command-line",
+  "version": "1.0.0",
+  "name": "Terminal Command Line",
+  "nameZh": "终端命令回显卡",
+  "category": "overlays",
+  "summary": "Type a command into a terminal and stream its result lines below.",
+  "summaryZh": "终端里逐字敲入命令，随后逐行回显运行结果。",
+  "useCases": [
+    "命令行操作、安装步骤等软件演示讲解。"
+  ],
+  "tags": ["scene-screen", "role-explain", "录屏与标注", "教程", "聚焦",
+    "terminal",
+    "command",
+    "console"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 4000,
+    "exitMs": 300,
+    "defaultDurationMs": 4600,
+    "minDurationMs": 2600,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "终端窗口淡入并微微上浮。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 6,
+      "description": "逐字敲入命令，随后逐行回显结果，光标持续闪烁。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93,
+      "description": "窗口下沉淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 20 个字。",
+      "type": "string",
+      "defaultValue": "部署命令"
+    },
+    {
+      "key": "command",
+      "label": "Command",
+      "labelZh": "命令",
+      "description": "单行，最多 30 个字。",
+      "type": "string",
+      "defaultValue": "npm run build"
+    },
+    {
+      "key": "output",
+      "label": "Output",
+      "labelZh": "结果行",
+      "description": "2–4 行运行结果。",
+      "type": "string-list",
+      "defaultValue": [
+        "构建完成",
+        "产物已生成",
+        "耗时 12 秒"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "部署命令",
+    "command": "npm run build",
+    "output": [
+      "构建完成",
+      "产物已生成",
+      "耗时 12 秒"
+    ]
+  },
+  "aiDescription": "Type a command into a terminal and stream its result lines below. 终端窗口淡入并微微上浮。 逐字敲入命令，随后逐行回显结果，光标持续闪烁。 窗口下沉淡出。 Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration. CSS/GSAP: reveal the command by character over the first 40% of hold, then stagger the result lines over the rest."
+}

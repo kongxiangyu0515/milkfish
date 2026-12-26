@@ -1,0 +1,34 @@
+{
+  "id": "ft12-parent-child-dialogue",
+  "group": "caption",
+  "nameZh": "亲子对话引语字",
+  "descriptionZh": "引语标出一句真实的亲子对话",
+  "tags": [
+    "亲子",
+    "对话",
+    "引语",
+    "育儿"
+  ],
+  "family": "emotion",
+  "scenario": "亲子对话还原、孩子原话引用",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "对话短句 ≤ 18 字",
+    "color": "引号取 accentSoft，文字取 inkSecondary"
+  },
+  "fontRole": "editorial",
+  "sample": "妈妈我想再玩一会",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

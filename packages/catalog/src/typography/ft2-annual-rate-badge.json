@@ -1,0 +1,21 @@
+{
+  "id": "ft2-annual-rate-badge",
+  "group": "headline",
+  "nameZh": "年化角标",
+  "descriptionZh": "角标式展示年化收益",
+  "tags": ["数字", "年化", "角标"],
+  "fontRole": "display",
+  "sample": "年化收益",
+  "textStyle": {
+    "fill": "surface",
+    "background": "accent",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 2,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

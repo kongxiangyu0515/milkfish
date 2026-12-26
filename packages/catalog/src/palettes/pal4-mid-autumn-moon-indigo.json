@@ -1,0 +1,28 @@
+{
+  "id": "pal4-mid-autumn-moon-indigo",
+  "name": "Mid Autumn Moon Indigo",
+  "nameZh": "中秋月影靛蓝",
+  "description": "Deep night indigo with moon gold lettering for reunion themes.",
+  "descriptionZh": "深靛夜空托起月色鎏金文字，适合团圆主题的夜色画面。",
+  "mode": "dark",
+  "tags": [
+    "autumn",
+    "indigo",
+    "moon"
+  ],
+  "tokens": {
+    "bg": "#101528",
+    "surface": "#171E36",
+    "surfaceAlt": "#222C4A",
+    "inkPrimary": "#F1EEE2",
+    "inkSecondary": "#D7D3C3",
+    "inkMuted": "#B0AC9C",
+    "accent": "#E8C36A",
+    "accentAlt": "#9FB6E8",
+    "accentSoft": "#2A3452",
+    "stroke": "#7C87A8",
+    "highlight": "#F6DE9C",
+    "danger": "#E0766A",
+    "success": "#8FC4A2"
+  }
+}

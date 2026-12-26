@@ -1,0 +1,34 @@
+{
+  "id": "ft8-runway-look-number",
+  "nameZh": "秀场造型编号字",
+  "descriptionZh": "纤细大字标注秀场造型编号",
+  "tags": [
+    "秀场",
+    "造型",
+    "编号",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "时装秀场、造型盘点与单品编号",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "text": "造型编号不超过八字",
+    "color": "取高亮色作编号"
+  },
+  "fontRole": "display",
+  "sample": "造型 零七",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 300,
+    "fontSize": 56,
+    "tracking": 3,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

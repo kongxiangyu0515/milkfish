@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeInOutCubic) — Fold the horizontal slats closed from top to bottom in a staggered cascade, each slat compressing about its center line.",
+      "360 ms (linear) — Hold all slats closed with a faint edge highlight along each blade.",
+      "520 ms (easeInOutCubic) — Flip the slats open in the same staggered order, each one revealing a compressed strip of the incoming scene.",
+      "Scale all three phases proportionally. Keep the slats closed across hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 160,
+      "exitMs": 360,
+      "stretchMode": "scale",
+      "slatCount": 10,
+      "css_gsap": "Clip the scene into equal horizontal bands and animate each band scaleY from one to zero on exit and back to one on entry with stagger."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeInOutCubic) — Fold the horizontal slats closed from top to bottom in a staggered cascade, each slat compressing about its center line.",
+      "360 ms (linear) — Hold all slats closed with a faint edge highlight along each blade.",
+      "520 ms (easeInOutCubic) — Flip the slats open in the same staggered order, each one revealing a compressed strip of the incoming scene.",
+      "Scale all three phases proportionally. Keep the slats closed across hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 160,
+      "exitMs": 360,
+      "stretchMode": "scale",
+      "slatCount": 10,
+      "css_gsap": "Clip the scene into equal horizontal bands and animate each band scaleY from one to zero on exit and back to one on entry with stagger."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeInOutCubic) — Fold the horizontal slats closed from top to bottom in a staggered cascade, each slat compressing about its center line.",
+      "360 ms (linear) — Hold all slats closed with a faint edge highlight along each blade.",
+      "520 ms (easeInOutCubic) — Flip the slats open in the same staggered order, each one revealing a compressed strip of the incoming scene.",
+      "Scale all three phases proportionally. Keep the slats closed across hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 160,
+      "exitMs": 360,
+      "stretchMode": "scale",
+      "slatCount": 10,
+      "css_gsap": "Clip the scene into equal horizontal bands and animate each band scaleY from one to zero on exit and back to one on entry with stagger."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeInOutCubic) — Fold the horizontal slats closed from top to bottom in a staggered cascade, each slat compressing about its center line.",
+      "360 ms (linear) — Hold all slats closed with a faint edge highlight along each blade.",
+      "520 ms (easeInOutCubic) — Flip the slats open in the same staggered order, each one revealing a compressed strip of the incoming scene.",
+      "Scale all three phases proportionally. Keep the slats closed across hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 160,
+      "exitMs": 360,
+      "stretchMode": "scale",
+      "slatCount": 10,
+      "css_gsap": "Clip the scene into equal horizontal bands and animate each band scaleY from one to zero on exit and back to one on entry with stagger."
+    }
+  }
+}

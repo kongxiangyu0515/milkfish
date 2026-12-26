@@ -1,0 +1,104 @@
+{
+  "id": "fx7-risk-reward-meter",
+  "version": "1.0.0",
+  "name": "Risk Reward Meter",
+  "nameZh": "风险收益双刻度表",
+  "category": "data-viz",
+  "summary": "Two horizontal gauges place risk and expected return on the same scale.",
+  "summaryZh": "用两条同刻度横表分别标出风险与预期收益的位置。",
+  "useCases": [
+    "Risk profile briefings",
+    "Product risk disclosure",
+    "Return expectation setting"
+  ],
+  "tags": ["scene-finance", "role-evidence", "风险", "收益", "刻度", "风险等级", "risk", "reward", "gauge"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4050,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Sweep both needles across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the two tracks.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Sweep the risk needle and the expected-return needle to their marks.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the gauges",
+      "defaultValue": "风险收益刻度"
+    },
+    {
+      "key": "riskLabel",
+      "label": "Risk label",
+      "labelZh": "风险标签",
+      "type": "string",
+      "description": "Label for the risk gauge",
+      "defaultValue": "风险"
+    },
+    {
+      "key": "rewardLabel",
+      "label": "Reward label",
+      "labelZh": "收益标签",
+      "type": "string",
+      "description": "Label for the expected-return gauge",
+      "defaultValue": "预期收益"
+    },
+    {
+      "key": "riskLevel",
+      "label": "Risk level",
+      "labelZh": "风险值",
+      "type": "number",
+      "description": "Risk mark from 0 to 100",
+      "defaultValue": 70,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "rewardLevel",
+      "label": "Reward level",
+      "labelZh": "收益值",
+      "type": "number",
+      "description": "Expected-return mark from 0 to 100",
+      "defaultValue": 45,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "风险收益刻度",
+    "riskLabel": "风险",
+    "rewardLabel": "预期收益",
+    "riskLevel": 70,
+    "rewardLevel": 45
+  },
+  "aiDescription": "Draw two horizontal gauge tracks on the same zero-to-one-hundred scale. Sweep a danger needle to the risk mark and an accent needle to the expected-return mark. Label the low and high ends and caption the scale as an illustrative indicator, not a promise."
+}

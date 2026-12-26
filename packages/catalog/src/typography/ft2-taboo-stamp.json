@@ -1,0 +1,21 @@
+{
+  "id": "ft2-taboo-stamp",
+  "group": "headline",
+  "nameZh": "禁忌印章",
+  "descriptionZh": "印章式红框警示禁忌话题",
+  "tags": ["禁忌", "警示", "印章"],
+  "fontRole": "display",
+  "sample": "千万别踩坑",
+  "textStyle": {
+    "fill": "danger",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 4,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

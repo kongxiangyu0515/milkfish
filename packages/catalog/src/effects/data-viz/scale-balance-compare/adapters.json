@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A balance scale tips toward the heavier weighted side as pans fill.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Tilt the beam toward the heavier side while filling each pan with weight blocks.",
+      "[0 ms] Lower the beam into view and settle the pans.",
+      "[450 ms] Fill each pan with weight blocks and tip the beam toward the heavier side.",
+      "[3250 ms] Fade the scale while keeping the final tilt angle.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the tilted scale and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A balance scale tips toward the heavier weighted side as pans fill.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Tilt the beam toward the heavier side while filling each pan with weight blocks.",
+      "[0 ms] Lower the beam into view and settle the pans.",
+      "[450 ms] Fill each pan with weight blocks and tip the beam toward the heavier side.",
+      "[3250 ms] Fade the scale while keeping the final tilt angle.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the tilted scale and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A balance scale tips toward the heavier weighted side as pans fill.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Tilt the beam toward the heavier side while filling each pan with weight blocks.",
+      "[0 ms] Lower the beam into view and settle the pans.",
+      "[450 ms] Fill each pan with weight blocks and tip the beam toward the heavier side.",
+      "[3250 ms] Fade the scale while keeping the final tilt angle.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the tilted scale and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A balance scale tips toward the heavier weighted side as pans fill.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Tilt the beam toward the heavier side while filling each pan with weight blocks.",
+      "[0 ms] Lower the beam into view and settle the pans.",
+      "[450 ms] Fill each pan with weight blocks and tip the beam toward the heavier side.",
+      "[3250 ms] Fade the scale while keeping the final tilt angle.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the tilted scale and fade out as one group"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft15-usage-scene-switch-tag",
+  "nameZh": "使用场景切换标",
+  "descriptionZh": "用场景标签串起通勤居家旅行等段落，切换自然不跳戏",
+  "tags": [
+    "使用场景",
+    "切换",
+    "标签",
+    "引导"
+  ],
+  "group": "caption",
+  "family": "navigation",
+  "scenario": "多场景演示之间的切换镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "text": "场景名不超过十字",
+    "order": "场景序号写在角标",
+    "color": "两色交替区分相邻场景"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 34,
+    "tracking": 3,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "tag"
+  },
+  "sample": "通勤场景实测"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ft10-lifestyle-morning-line",
+  "group": "caption",
+  "nameZh": "晨间生活字幕",
+  "descriptionZh": "清晨空镜配一行轻柔字幕",
+  "tags": [
+    "生活",
+    "清晨",
+    "字幕"
+  ],
+  "family": "emotion",
+  "scenario": "清晨空镜开场镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "清晨短句",
+    "color": "取 inkSecondary 或 highlight 语义色"
+  },
+  "fontRole": "editorial",
+  "sample": "清晨六点的光",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 400,
+    "fontSize": 30,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

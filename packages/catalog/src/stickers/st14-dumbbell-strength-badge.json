@@ -1,0 +1,27 @@
+{
+  "id": "st14-dumbbell-strength-badge",
+  "group": "focus",
+  "nameZh": "哑铃力量徽章",
+  "descriptionZh": "圆环徽章圈出力量训练的高光",
+  "tags": [
+    "哑铃",
+    "力量",
+    "徽章",
+    "训练"
+  ],
+  "family": "impact",
+  "scenario": "力量训练、负重动作与训练成绩",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "圈住器械或发力部位，避开面部"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 8,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

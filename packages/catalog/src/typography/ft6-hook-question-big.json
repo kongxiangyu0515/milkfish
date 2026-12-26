@@ -1,0 +1,25 @@
+{
+  "id": "ft6-hook-question-big",
+  "nameZh": "片头提问大字",
+  "descriptionZh": "片头用提问制造好奇",
+  "tags": [
+    "片头",
+    "提问",
+    "悬念"
+  ],
+  "group": "headline",
+  "fontRole": "display",
+  "sample": "为什么他敢这么说",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": -1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

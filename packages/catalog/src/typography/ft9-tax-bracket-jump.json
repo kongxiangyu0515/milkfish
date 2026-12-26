@@ -1,0 +1,35 @@
+{
+  "id": "ft9-tax-bracket-jump",
+  "group": "headline",
+  "nameZh": "税率档位跳字",
+  "descriptionZh": "提示税率跨档跳升的关键节点",
+  "tags": [
+    "数字",
+    "税率",
+    "档位",
+    "跳档"
+  ],
+  "family": "numeric",
+  "scenario": "个税税率档位跳档讲解",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "跳档短语不超过十二字",
+    "number": "跳档前后税率与临界值",
+    "color": "取高亮色标注跳档"
+  },
+  "fontRole": "display",
+  "sample": "跨档多缴多少税",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "highlight"
+  }
+}

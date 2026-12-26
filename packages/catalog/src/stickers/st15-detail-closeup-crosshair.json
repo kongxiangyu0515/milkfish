@@ -1,0 +1,27 @@
+{
+  "id": "st15-detail-closeup-crosshair",
+  "nameZh": "细节特写准星",
+  "descriptionZh": "准星对准做工细节，特写镜头有了明确的视觉落点",
+  "tags": [
+    "细节",
+    "特写",
+    "准星",
+    "做工"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "做工细节特写镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1600,
+  "slots": {
+    "vector": "准星对准细节中心，缩放不超过一成"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "inkSecondary",
+    "highlight": "danger",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.85
+  }
+}

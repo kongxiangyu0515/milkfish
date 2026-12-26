@@ -1,0 +1,46 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Place a quote mark, cited text and a masked underline on a card.",
+    "steps": [
+      "Place a surface card with an oversized quote mark and cited text.",
+      "Fade in the quote mark then rise the cited line.",
+      "[500 ms] Draw a marker underline beneath the quote and settle the attribution.",
+      "[3100 ms] Fade the quote while sliding down."
+    ],
+    "keyParameters": { "enterMs": 500, "holdMs": 2600, "exitMs": 450 }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate a Trim Paths underline and a matte for the highlight bar.",
+    "steps": [
+      "Place a surface card with an oversized quote mark and cited text.",
+      "Fade in the quote mark then rise the cited line.",
+      "[500 ms] Draw a marker underline beneath the quote and settle the attribution.",
+      "[3100 ms] Fade the quote while sliding down."
+    ],
+    "keyParameters": { "enterMs": 500, "holdMs": 2600, "exitMs": 450 }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive underline width and highlight bar scale from frame and fps.",
+    "steps": [
+      "Place a surface card with an oversized quote mark and cited text.",
+      "Fade in the quote mark then rise the cited line.",
+      "[500 ms] Draw a marker underline beneath the quote and settle the attribution.",
+      "[3100 ms] Fade the quote while sliding down."
+    ],
+    "keyParameters": { "enterMs": 500, "holdMs": 2600, "exitMs": 450 }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Composite the quote text and clip the marker underline by keyframed width.",
+    "steps": [
+      "Place a surface card with an oversized quote mark and cited text.",
+      "Fade in the quote mark then rise the cited line.",
+      "[500 ms] Draw a marker underline beneath the quote and settle the attribution.",
+      "[3100 ms] Fade the quote while sliding down."
+    ],
+    "keyParameters": { "enterMs": 500, "holdMs": 2600, "exitMs": 450 }
+  }
+}

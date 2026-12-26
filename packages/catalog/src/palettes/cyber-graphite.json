@@ -1,0 +1,27 @@
+{
+  "id": "cyber-graphite",
+  "name": "Cyber Graphite",
+  "nameZh": "赛博石墨",
+  "description": "Electric cyan lines and coral highlights stand out against graphite panels.",
+  "descriptionZh": "石墨灰面板衬托亮青色线条与珊瑚色高光。",
+  "mode": "dark",
+  "tags": [
+    "cyber",
+    "technical"
+  ],
+  "tokens": {
+    "bg": "#0E1116",
+    "surface": "#161B22",
+    "surfaceAlt": "#21262D",
+    "inkPrimary": "#F0F6FC",
+    "inkSecondary": "#C9D4E0",
+    "inkMuted": "#9BAABC",
+    "accent": "#22D3EE",
+    "accentAlt": "#B8A1FF",
+    "accentSoft": "#123E49",
+    "stroke": "#65778B",
+    "highlight": "#FB7185",
+    "danger": "#FF876D",
+    "success": "#48E3A4"
+  }
+}

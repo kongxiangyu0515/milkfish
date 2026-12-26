@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Make space beside the speaker for a screenshot without losing eye contact.",
+    "steps": [
+      "Use rectangular masks on two overlay tracks. Keyframe the screenshot mask from 250 to 500 ms and group the source badge with it.",
+      "0–500 ms, cubic out. Reduce the host pane from 100% to 56% of the safe span. From 250 ms reveal the adjoining evidence pane from zero to 40%.",
+      "Keep a 4% gutter and an accent corner label. In portrait use the vertical axis with the speaker first.",
+      "Final 300 ms, quadratic in. Collapse the evidence during the first half of exit. Restore the host to the full span in the second half.",
+      "Keep entrance at 500 ms and exit at 300 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 500,
+      "holdMs": 2200,
+      "exitMs": 300,
+      "hostShare": 0.56,
+      "evidenceShare": 0.4,
+      "gutter": 0.04,
+      "css_gsap": "Use overflow:hidden wrappers. Tween host flex-basis to 56% over 0.5 s and evidence to 40% from 0.25 s. Set column flow in portrait."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Make space beside the speaker for a screenshot without losing eye contact.",
+    "steps": [
+      "Precompose each track. Link host and evidence masks to separate sliders, pinning the host to the opposite edge.",
+      "0–500 ms, cubic out. Reduce the host pane from 100% to 56% of the safe span. From 250 ms reveal the adjoining evidence pane from zero to 40%.",
+      "Keep a 4% gutter and an accent corner label. In portrait use the vertical axis with the speaker first.",
+      "Final 300 ms, quadratic in. Collapse the evidence during the first half of exit. Restore the host to the full span in the second half.",
+      "Keep entrance at 500 ms and exit at 300 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 500,
+      "holdMs": 2200,
+      "exitMs": 300,
+      "hostShare": 0.56,
+      "evidenceShare": 0.4,
+      "gutter": 0.04,
+      "css_gsap": "Use overflow:hidden wrappers. Tween host flex-basis to 56% over 0.5 s and evidence to 40% from 0.25 s. Set column flow in portrait."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Make space beside the speaker for a screenshot without losing eye contact.",
+    "steps": [
+      "Interpolate the two clip extents from phase progress. Switch from width to height for portrait without rotating the footage.",
+      "0–500 ms, cubic out. Reduce the host pane from 100% to 56% of the safe span. From 250 ms reveal the adjoining evidence pane from zero to 40%.",
+      "Keep a 4% gutter and an accent corner label. In portrait use the vertical axis with the speaker first.",
+      "Final 300 ms, quadratic in. Collapse the evidence during the first half of exit. Restore the host to the full span in the second half.",
+      "Keep entrance at 500 ms and exit at 300 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 500,
+      "holdMs": 2200,
+      "exitMs": 300,
+      "hostShare": 0.56,
+      "evidenceShare": 0.4,
+      "gutter": 0.04,
+      "css_gsap": "Use overflow:hidden wrappers. Tween host flex-basis to 56% over 0.5 s and evidence to 40% from 0.25 s. Set column flow in portrait."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Make space beside the speaker for a screenshot without losing eye contact.",
+    "steps": [
+      "Reserve 56% for speech and reveal the citation on the chosen side. Keep source and speaker centers stable through hold.",
+      "0–500 ms, cubic out. Reduce the host pane from 100% to 56% of the safe span. From 250 ms reveal the adjoining evidence pane from zero to 40%.",
+      "Keep a 4% gutter and an accent corner label. In portrait use the vertical axis with the speaker first.",
+      "Final 300 ms, quadratic in. Collapse the evidence during the first half of exit. Restore the host to the full span in the second half.",
+      "Keep entrance at 500 ms and exit at 300 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 500,
+      "holdMs": 2200,
+      "exitMs": 300,
+      "hostShare": 0.56,
+      "evidenceShare": 0.4,
+      "gutter": 0.04,
+      "css_gsap": "Use overflow:hidden wrappers. Tween host flex-basis to 56% over 0.5 s and evidence to 40% from 0.25 s. Set column flow in portrait."
+    }
+  }
+}

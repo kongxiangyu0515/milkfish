@@ -1,0 +1,27 @@
+{
+  "id": "st9-disclaimer-mini-badge",
+  "group": "focus",
+  "nameZh": "免责声明小徽章",
+  "descriptionZh": "小徽章提示查看免责声明全文",
+  "tags": [
+    "免责",
+    "声明",
+    "徽章",
+    "合规"
+  ],
+  "family": "evidence",
+  "scenario": "视频角落免责声明提示",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "vector": "缩小放在画面角落提示免责声明"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "inkMuted",
+    "highlight": "danger",
+    "thickness": 4,
+    "rotation": 0,
+    "scale": 0.75
+  }
+}

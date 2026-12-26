@@ -1,0 +1,28 @@
+{
+  "id": "st13-value-pick",
+  "nameZh": "性价比优选签",
+  "descriptionZh": "价格签标注性价比优选结论",
+  "tags": [
+    "性价比",
+    "优选",
+    "价格",
+    "选购"
+  ],
+  "group": "focus",
+  "family": "numeric",
+  "scenario": "横评里的性价比推荐",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "挂在产品图右下角",
+    "color": "签面取强调色"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": 6,
+    "scale": 0.9
+  }
+}

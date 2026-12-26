@@ -1,0 +1,61 @@
+{
+  "id": "rcp4-home-buying-pitfalls",
+  "group": "explain",
+  "nameZh": "房产避坑清单",
+  "descriptionZh": "避坑开场、清单逐项、流程讲解、成本拆解、红旗聚焦与要点总结。",
+  "tags": [
+    "房产",
+    "避坑",
+    "清单"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft4-dont-buy"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft2-checklist-tick"
+        }
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "step-flow-cards"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "waterfall-step-cascade",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st5-red-flag"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    }
+  ]
+}

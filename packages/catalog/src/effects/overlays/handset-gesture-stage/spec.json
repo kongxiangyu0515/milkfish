@@ -1,0 +1,116 @@
+{
+  "id": "handset-gesture-stage",
+  "nameZh": "手机手势聚焦",
+  "name": "Handset Gesture Stage",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 400,
+    "defaultDurationMs": 3800,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 400 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "App 教程展示点按、滚动、定位，机身始终固定。",
+  "version": "1.0.0",
+  "summary": "Tap, scroll and zoom inside a stationary phone shell.",
+  "tags": ["scene-screen", "role-focus", "录屏与标注", "教程", "聚焦",
+    "mobile",
+    "tutorial",
+    "gesture"
+  ],
+  "useCases": [
+    "App 教程展示点按、滚动、定位，机身始终固定"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "paramFields": [
+    {
+      "key": "screen",
+      "label": "Screen",
+      "labelZh": "页面",
+      "type": "string",
+      "description": "Screen, up to 12 Unicode code points.",
+      "defaultValue": "项目列表"
+    },
+    {
+      "key": "x",
+      "label": "X",
+      "labelZh": "触点横坐标",
+      "type": "number",
+      "description": "X (0.2–0.8).",
+      "defaultValue": 0.6,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.01
+    },
+    {
+      "key": "y",
+      "label": "Y",
+      "labelZh": "触点纵坐标",
+      "type": "number",
+      "description": "Y (0.4–0.8).",
+      "defaultValue": 0.7,
+      "min": 0.4,
+      "max": 0.8,
+      "step": 0.01
+    },
+    {
+      "key": "scroll",
+      "label": "Scroll",
+      "labelZh": "上滚比例",
+      "type": "number",
+      "description": "Scroll (0–0.3).",
+      "defaultValue": 0.25,
+      "min": 0,
+      "max": 0.3,
+      "step": 0.01
+    },
+    {
+      "key": "zoom",
+      "label": "Zoom",
+      "labelZh": "放大倍率",
+      "type": "number",
+      "description": "Zoom (1–2.5).",
+      "defaultValue": 1.6,
+      "min": 1,
+      "max": 2.5,
+      "step": 0.1
+    }
+  ],
+  "defaultParams": {
+    "screen": "项目列表",
+    "x": 0.6,
+    "y": 0.7,
+    "scroll": 0.25,
+    "zoom": 1.6
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "圆角机身、听筒和内部裁切区上移 40",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.53,
+      "description": "0–15% 在 (x,y) 扩散 accent 触环，15–50% 内容上移 scroll，50–75% 围绕 (x,y−scroll) 缩放内层，偶奇遮片留宽 34%、高 16% 的圆角孔",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89.47,
+      "description": "恢复比例并撤罩。无圆形副本。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Tap, scroll and zoom inside a stationary phone shell. Use 1000 units per short edge and 6% margins. 横机身居右，左侧操作词。竖机身居中占高 84%。方机身占高 78%，标题置顶。 圆角机身、听筒和内部裁切区上移 40 0–15% 在 (x,y) 扩散 accent 触环，15–50% 内容上移 scroll，50–75% 围绕 (x,y−scroll) 缩放内层，偶奇遮片留宽 34%、高 16% 的圆角孔 恢复比例并撤罩。无圆形副本。 Keep 400 ms in and 400 ms out. Map hold cues to the remaining duration. CSS/GSAP: Clip overflow and transform the content around the scrolled tap point."
+}

@@ -1,0 +1,100 @@
+{
+  "id": "fx6-loupe-track-zoom",
+  "version": "1.0.0",
+  "name": "Loupe Track Zoom",
+  "nameZh": "放大镜追踪特写",
+  "category": "overlays",
+  "summary": "Track a handheld magnifier across a document and enlarge the detail beneath it.",
+  "summaryZh": "放大镜沿文档行滑行，镜片内实时放大细节。",
+  "useCases": [
+    "Report walkthroughs",
+    "Data table close reads"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-focus",
+    "聚焦强调",
+    "放大镜",
+    "特写",
+    "追踪",
+    "细节"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 2600,
+    "exitMs": 300,
+    "defaultDurationMs": 3240,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 340 ms entrance and 300 ms exit. Stretch only the held tracking move."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Drop the magnifier into frame with a handle bounce and unwind its accent rim around the starting detail.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.49,
+      "description": "Hold the lens while it glides across the target row, enlarging the clipped copy beneath it.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.74,
+      "description": "Lift the lens away toward the corner and settle the highlighted row.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "zoom",
+      "label": "Magnification",
+      "labelZh": "放大倍率",
+      "description": "Magnification factor applied inside the lens.",
+      "type": "number",
+      "defaultValue": 2.4,
+      "min": 1.5,
+      "max": 4,
+      "step": 0.1
+    },
+    {
+      "key": "row",
+      "label": "Target row",
+      "labelZh": "目标行序",
+      "description": "Document row index from one to six that the lens tracks.",
+      "type": "number",
+      "defaultValue": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "key": "travel",
+      "label": "Tracking span",
+      "labelZh": "滑行幅度",
+      "description": "Horizontal travel of the lens as a percentage of the stage width.",
+      "type": "number",
+      "defaultValue": 42,
+      "min": 20,
+      "max": 60,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "zoom": 2.4,
+    "row": 3,
+    "travel": 42
+  },
+  "aiDescription": "Drop the magnifier into frame with a handle bounce and unwind its accent rim around the starting detail. Hold the lens while it glides across the target row, enlarging the clipped copy beneath it. Lift the lens away toward the corner and settle the highlighted row. Keep the 340 ms entrance and 300 ms exit. Stretch only the held tracking move. CSS/GSAP: Duplicate the document inside a circular overflow hidden lens, offset by scaled target coordinates, and tween the lens translate across the row."
+}

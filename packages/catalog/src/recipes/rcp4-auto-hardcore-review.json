@@ -1,0 +1,65 @@
+{
+  "id": "rcp4-auto-hardcore-review",
+  "group": "demo",
+  "nameZh": "汽车硬核横评",
+  "descriptionZh": "结论开场、规格对决、跑分证据、参数讲解、细节聚焦与购买建议。",
+  "tags": [
+    "汽车",
+    "横评",
+    "评测"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-tech-verdict"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "spec-row-duel",
+        "overlay": {
+          "stickerId": "swoop-arrow"
+        },
+        "sfxHint": "whoosh"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx9-benchmark-bar-race",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "model-benchmark-card"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "fx6-depth-focus-frame",
+        "overlay": {
+          "stickerId": "focus-brackets"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-case-takeaway"
+        }
+      }
+    }
+  ]
+}

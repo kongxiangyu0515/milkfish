@@ -1,0 +1,33 @@
+{
+  "id": "ft10-lifestyle-weekend-caption",
+  "group": "caption",
+  "nameZh": "周末生活旁白",
+  "descriptionZh": "周末片段用旁白小字收住情绪",
+  "tags": [
+    "生活",
+    "周末",
+    "旁白"
+  ],
+  "family": "emotion",
+  "scenario": "周末生活片段镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "周末旁白短句",
+    "color": "取 accentSoft 或 accent 语义色"
+  },
+  "fontRole": "editorial",
+  "sample": "周末留给自己",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 400,
+    "fontSize": 28,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

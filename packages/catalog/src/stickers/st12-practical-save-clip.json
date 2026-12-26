@@ -1,0 +1,27 @@
+{
+  "id": "st12-practical-save-clip",
+  "group": "focus",
+  "nameZh": "实用收藏夹贴纸",
+  "descriptionZh": "收藏旗标邀请观众先收藏再实操",
+  "tags": [
+    "收藏",
+    "贴纸",
+    "干货",
+    "引导"
+  ],
+  "family": "navigation",
+  "scenario": "收藏引导、干货留存提示",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "放在画面右上，避开字幕"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "highlight",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": 6,
+    "scale": 0.8
+  }
+}

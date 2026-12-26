@@ -1,0 +1,33 @@
+{
+  "id": "ft7-next-episode-teaser",
+  "nameZh": "下集预告悬念字",
+  "descriptionZh": "下集预告字幕留下悬念引导观众追更",
+  "tags": [
+    "预告",
+    "下一集",
+    "悬念"
+  ],
+  "group": "headline",
+  "family": "navigation",
+  "scenario": "下集预告追更引导",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "下集预告短句，最多十四字",
+    "color": "选用荧光高亮令牌"
+  },
+  "fontRole": "sans",
+  "sample": "下一集更精彩，别走开",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

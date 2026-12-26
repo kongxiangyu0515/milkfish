@@ -1,0 +1,27 @@
+{
+  "id": "st12-study-note-clip",
+  "group": "focus",
+  "nameZh": "学霸笔记回形针",
+  "descriptionZh": "回形针角标把笔记重点夹在页边",
+  "tags": [
+    "笔记",
+    "回形针",
+    "学霸",
+    "重点"
+  ],
+  "family": "evidence",
+  "scenario": "笔记重点夹标、资料页脚",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "夹在笔记页角，避开正文"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "stroke",
+    "thickness": 4,
+    "rotation": -12,
+    "scale": 0.8
+  }
+}

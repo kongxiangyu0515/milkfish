@@ -1,0 +1,97 @@
+{
+  "id": "fx13-live-pulse-line",
+  "version": "1.0.0",
+  "name": "Live Pulse Waveform",
+  "nameZh": "实时脉搏波动折线",
+  "category": "data-viz",
+  "summary": "Trace a repeating pulse waveform with a sweeping playhead and a live dot.",
+  "summaryZh": "脉搏折线按节拍重复描出，扫描线带着亮点一路向前。",
+  "useCases": [
+    "健康数据演示。",
+    "实时指标监测画面。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-metric",
+    "slot-center",
+    "脉搏",
+    "折线",
+    "实时",
+    "监测",
+    "pulse",
+    "waveform",
+    "monitor"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 4400,
+    "exitMs": 400,
+    "defaultDurationMs": 5200,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "loop",
+    "stretchNote": "Loop the waveform sweep inside the hold when the clip gets longer."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "网格与基线先铺好，折线起点亮起。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8,
+      "description": "折线按节拍重复描出，扫描线持续前进。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "折线与网格淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "最多十个字的标题。",
+      "type": "string",
+      "defaultValue": "实时脉搏"
+    },
+    {
+      "key": "cycles",
+      "label": "Cycles",
+      "labelZh": "每屏节拍数",
+      "description": "每屏重复的脉搏跳数。",
+      "type": "number",
+      "defaultValue": 4,
+      "min": 2,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "key": "caption",
+      "label": "Caption",
+      "labelZh": "状态标注",
+      "description": "最多十个字的状态标注。",
+      "type": "string",
+      "defaultValue": "静息状态"
+    }
+  ],
+  "defaultParams": {
+    "title": "实时脉搏",
+    "cycles": 4,
+    "caption": "静息状态"
+  },
+  "aiDescription": "Trace a repeating pulse waveform with a sweeping playhead and a live dot. CSS/GSAP: sample a pulse function of sine peaks across the width, reveal it with a clipPath rect that follows the looped hold progress, and place the dot at the leading edge."
+}

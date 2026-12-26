@@ -1,0 +1,28 @@
+{
+  "id": "pal3-fresh-education-mint",
+  "name": "Fresh Education Mint",
+  "nameZh": "清新教育薄荷",
+  "description": "Airy mint paper with deep teal type and sunny yellow markers for friendly lessons.",
+  "descriptionZh": "轻盈薄荷纸面配深青文字与明亮黄标，适合清新友好的教育科普内容。",
+  "mode": "light",
+  "tags": [
+    "education",
+    "mint",
+    "fresh"
+  ],
+  "tokens": {
+    "bg": "#EDF8F1",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#D8EFE1",
+    "inkPrimary": "#15332B",
+    "inkSecondary": "#31584D",
+    "inkMuted": "#4F7468",
+    "accent": "#147D64",
+    "accentAlt": "#2E6BB5",
+    "accentSoft": "#C9EFD9",
+    "stroke": "#84AD9F",
+    "highlight": "#FFE066",
+    "danger": "#B93A45",
+    "success": "#1C7A52"
+  }
+}

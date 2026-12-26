@@ -1,0 +1,19 @@
+{
+  "id": "st6-hand-arrow-turn",
+  "nameZh": "手绘转折箭头",
+  "descriptionZh": "手绘箭头指向转折信息",
+  "tags": [
+    "手绘",
+    "箭头",
+    "转折"
+  ],
+  "group": "pointer",
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accentAlt",
+    "highlight": "inkPrimary",
+    "thickness": 8,
+    "rotation": 28,
+    "scale": 1
+  }
+}

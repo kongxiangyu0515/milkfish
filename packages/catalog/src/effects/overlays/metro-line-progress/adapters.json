@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A metro track fills station by station as a train dot rides the line.",
+    "steps": [
+      "将轨道、填充线与站点圆点分层，设置描边进度与列车位置关键帧",
+      "enter 360 ms (easeOutCubic) · 轨道与站点整体淡入",
+      "hold 3400 ms (linear) · 线路逐站填充，列车圆点匀速驶过并点亮到站",
+      "exit 320 ms (easeInCubic) · 整条线路淡出",
+      "Keep 360 ms in and 320 ms out. Map the station fill and train ride to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 3400, "exitMs": 320, "css_gsap": "Stroke-dashoffset the accent track and translate the train dot with linear timing." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A metro track fills station by station as a train dot rides the line.",
+    "steps": [
+      "用路径描边进度与圆点位置关键帧表现列车，站点逐个点亮",
+      "enter 360 ms (easeOutCubic) · 轨道与站点整体淡入",
+      "hold 3400 ms (linear) · 线路逐站填充，列车圆点匀速驶过并点亮到站",
+      "exit 320 ms (easeInCubic) · 整条线路淡出",
+      "Keep 360 ms in and 320 ms out. Map the station fill and train ride to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 3400, "exitMs": 320, "css_gsap": "Stroke-dashoffset the accent track and translate the train dot with linear timing." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A metro track fills station by station as a train dot rides the line.",
+    "steps": [
+      "Interpolate the track dash and train position from frame time and toggle station states",
+      "enter 360 ms (easeOutCubic) · 轨道与站点整体淡入",
+      "hold 3400 ms (linear) · 线路逐站填充，列车圆点匀速驶过并点亮到站",
+      "exit 320 ms (easeInCubic) · 整条线路淡出",
+      "Keep 360 ms in and 320 ms out. Map the station fill and train ride to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 3400, "exitMs": 320, "css_gsap": "Stroke-dashoffset the accent track and translate the train dot with linear timing." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A metro track fills station by station as a train dot rides the line.",
+    "steps": [
+      "对齐进度与口播节奏，设置轨道描边进度和列车位移轨道",
+      "enter 360 ms (easeOutCubic) · 轨道与站点整体淡入",
+      "hold 3400 ms (linear) · 线路逐站填充，列车圆点匀速驶过并点亮到站",
+      "exit 320 ms (easeInCubic) · 整条线路淡出",
+      "Keep 360 ms in and 320 ms out. Map the station fill and train ride to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 3400, "exitMs": 320, "css_gsap": "Stroke-dashoffset the accent track and translate the train dot with linear timing." }
+  }
+}

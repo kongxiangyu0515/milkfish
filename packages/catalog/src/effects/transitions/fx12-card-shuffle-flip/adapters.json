@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Stacked cards flip and shuffle in sequence, and the last flip reveals the next shot.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 卡片堆从上一镜上方浮出。",
+      "100 ms (easeInOutCubic) — 卡片依次翻面错位。",
+      "480 ms (easeInOutCubic) — 洗牌完成，最后一张翻面。",
+      "700 ms (easeOutCubic) — 下一镜在卡片内完全露出。",
+      "900 ms (easeInQuad) — 卡片向两侧抽离淡出。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate scaleX with the cosine of the flip angle, offset each card's phase, then slide the stack away."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Stacked cards flip and shuffle in sequence, and the last flip reveals the next shot.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 卡片堆从上一镜上方浮出。",
+      "100 ms (easeInOutCubic) — 卡片依次翻面错位。",
+      "480 ms (easeInOutCubic) — 洗牌完成，最后一张翻面。",
+      "700 ms (easeOutCubic) — 下一镜在卡片内完全露出。",
+      "900 ms (easeInQuad) — 卡片向两侧抽离淡出。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate scaleX with the cosine of the flip angle, offset each card's phase, then slide the stack away."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Stacked cards flip and shuffle in sequence, and the last flip reveals the next shot.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 卡片堆从上一镜上方浮出。",
+      "100 ms (easeInOutCubic) — 卡片依次翻面错位。",
+      "480 ms (easeInOutCubic) — 洗牌完成，最后一张翻面。",
+      "700 ms (easeOutCubic) — 下一镜在卡片内完全露出。",
+      "900 ms (easeInQuad) — 卡片向两侧抽离淡出。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate scaleX with the cosine of the flip angle, offset each card's phase, then slide the stack away."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Stacked cards flip and shuffle in sequence, and the last flip reveals the next shot.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 卡片堆从上一镜上方浮出。",
+      "100 ms (easeInOutCubic) — 卡片依次翻面错位。",
+      "480 ms (easeInOutCubic) — 洗牌完成，最后一张翻面。",
+      "700 ms (easeOutCubic) — 下一镜在卡片内完全露出。",
+      "900 ms (easeInQuad) — 卡片向两侧抽离淡出。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate scaleX with the cosine of the flip angle, offset each card's phase, then slide the stack away."
+    }
+  }
+}

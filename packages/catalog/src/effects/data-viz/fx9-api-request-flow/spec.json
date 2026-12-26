@@ -1,0 +1,103 @@
+{
+  "id": "fx9-api-request-flow",
+  "version": "1.0.0",
+  "name": "Request Flow Diagram",
+  "nameZh": "数据请求流转图",
+  "category": "data-viz",
+  "summary": "Show a request pulse travel between two nodes and its reply returning.",
+  "summaryZh": "请求脉冲从客户端发往服务端，随后响应沿原路返回。",
+  "useCases": [
+    "前后端交互、调用链路等数据流转讲解。"
+  ],
+  "tags": ["scene-structure", "role-explain", "章节与总结", "结构", "清单",
+    "request",
+    "flow",
+    "nodes"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3400,
+    "exitMs": 350,
+    "defaultDurationMs": 4150,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "双节点与连线淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "请求脉冲发往服务端，随后响应脉冲折返，步骤标签依次点亮。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整卡淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "client",
+      "label": "Client",
+      "labelZh": "客户端",
+      "description": "最多 10 个字。",
+      "type": "string",
+      "defaultValue": "客户端"
+    },
+    {
+      "key": "server",
+      "label": "Server",
+      "labelZh": "服务端",
+      "description": "最多 10 个字。",
+      "type": "string",
+      "defaultValue": "服务端"
+    },
+    {
+      "key": "steps",
+      "label": "Steps",
+      "labelZh": "请求步骤",
+      "description": "2–4 个请求步骤。",
+      "type": "string-list",
+      "defaultValue": [
+        "发起请求",
+        "校验参数",
+        "返回数据"
+      ]
+    },
+    {
+      "key": "reply",
+      "label": "Reply",
+      "labelZh": "响应",
+      "description": "最多 10 个字。",
+      "type": "string",
+      "defaultValue": "响应数据"
+    }
+  ],
+  "defaultParams": {
+    "client": "客户端",
+    "server": "服务端",
+    "steps": [
+      "发起请求",
+      "校验参数",
+      "返回数据"
+    ],
+    "reply": "响应数据"
+  },
+  "aiDescription": "Show a request pulse travel between two nodes and its reply returning. 双节点与连线淡入。 请求脉冲发往服务端，随后响应脉冲折返，步骤标签依次点亮。 整卡淡出。 Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: move a pulse dot from the client to the server over the first half of hold and back over the second half."
+}

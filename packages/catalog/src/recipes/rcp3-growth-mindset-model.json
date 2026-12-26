@@ -1,0 +1,86 @@
+{
+  "id": "rcp3-growth-mindset-model",
+  "group": "explain",
+  "nameZh": "个人成长思维模型",
+  "descriptionZh": "认知开场、思维导图拆解、步骤清单、循环证据、方案对比、关键词聚焦、金句引用与模型总结",
+  "tags": [
+    "成长",
+    "思维",
+    "模型"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-step-title"
+        },
+        "sfxHint": "pop",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "mindmap-branch-expand"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft6-dry-points-title"
+        }
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "cycle-loop",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "pros-cons-pk"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st6-keyword-box"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft4-quote-slow"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-case-takeaway"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "iris-focus-wipe",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

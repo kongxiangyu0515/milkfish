@@ -1,0 +1,33 @@
+{
+  "id": "ft16-quick-note-takeaway",
+  "nameZh": "干货笔记速记条",
+  "descriptionZh": "三句话收住整段干货要点",
+  "tags": [
+    "干货",
+    "笔记",
+    "速记"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "干货笔记要点速记",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "速记短句，最多十八字",
+    "color": "取 highlight 划出要点"
+  },
+  "fontRole": "editorial",
+  "sample": "三句话记住全部",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "torn"
+  }
+}

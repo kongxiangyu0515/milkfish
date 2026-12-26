@@ -1,0 +1,34 @@
+{
+  "id": "ft8-gold-foil-anniversary",
+  "nameZh": "烫金周年纪念标",
+  "descriptionZh": "烫金质感纪念周年与里程碑数字",
+  "tags": [
+    "周年",
+    "纪念",
+    "烫金",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "周年企划、品牌里程碑与纪念特辑",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "周年纪念不超过八字",
+    "year": "年份数字"
+  },
+  "fontRole": "display",
+  "sample": "拾年 如初",
+  "textStyle": {
+    "fill": "highlight",
+    "background": "inkPrimary",
+    "accent": "accentSoft",
+    "weight": 700,
+    "fontSize": 52,
+    "tracking": 4,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stamp"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ft8-lecture-hall-quote",
+  "nameZh": "讲堂引文投影字",
+  "descriptionZh": "阶梯讲堂投影幕布式引文",
+  "tags": [
+    "讲堂",
+    "引文",
+    "投影",
+    "学术"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "大师课、公开演讲与知识分享",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "引文不超过十八字",
+    "source": "讲者与课程出处"
+  },
+  "fontRole": "editorial",
+  "sample": "知识因分享而生长",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 36,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

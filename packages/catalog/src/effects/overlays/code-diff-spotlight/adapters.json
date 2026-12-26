@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Sweep a focus bar from a removed line to its replacement in a numbered editor.",
+    "steps": [
+      "线性位置关键帧移动焦点条",
+      "窗口居中，横屏加宽，等宽字体与行号分栏",
+      "enter 350 ms (easeOutCubic) · 文件栏和四行代码上浮",
+      "hold 3200 ms (linear) · 20–55% 焦点条从 danger 减号行移到 success 加号行，随后停留",
+      "exit 350 ms (easeInQuad) · 整个窗口下沉淡出",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "css_gsap": "Translate the focus bar by one row."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Sweep a focus bar from a removed line to its replacement in a numbered editor.",
+    "steps": [
+      "将焦点条位置绑定到行高",
+      "窗口居中，横屏加宽，等宽字体与行号分栏",
+      "enter 350 ms (easeOutCubic) · 文件栏和四行代码上浮",
+      "hold 3200 ms (linear) · 20–55% 焦点条从 danger 减号行移到 success 加号行，随后停留",
+      "exit 350 ms (easeInQuad) · 整个窗口下沉淡出",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "css_gsap": "Translate the focus bar by one row."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Sweep a focus bar from a removed line to its replacement in a numbered editor.",
+    "steps": [
+      "Interpolate focus Y between row centers",
+      "窗口居中，横屏加宽，等宽字体与行号分栏",
+      "enter 350 ms (easeOutCubic) · 文件栏和四行代码上浮",
+      "hold 3200 ms (linear) · 20–55% 焦点条从 danger 减号行移到 success 加号行，随后停留",
+      "exit 350 ms (easeInQuad) · 整个窗口下沉淡出",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "css_gsap": "Translate the focus bar by one row."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Sweep a focus bar from a removed line to its replacement in a numbered editor.",
+    "steps": [
+      "Time the sweep to the narrated edit",
+      "窗口居中，横屏加宽，等宽字体与行号分栏",
+      "enter 350 ms (easeOutCubic) · 文件栏和四行代码上浮",
+      "hold 3200 ms (linear) · 20–55% 焦点条从 danger 减号行移到 success 加号行，随后停留",
+      "exit 350 ms (easeInQuad) · 整个窗口下沉淡出",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "css_gsap": "Translate the focus bar by one row."
+    }
+  }
+}

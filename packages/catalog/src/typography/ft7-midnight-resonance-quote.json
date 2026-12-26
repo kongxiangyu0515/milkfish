@@ -1,0 +1,33 @@
+{
+  "id": "ft7-midnight-resonance-quote",
+  "nameZh": "深夜共鸣金句",
+  "descriptionZh": "深夜情绪金句轻轻击中内心柔软处",
+  "tags": [
+    "金句",
+    "共鸣",
+    "深夜"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "深夜情感共鸣金句",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "深夜金句，最多十六字",
+    "color": "选用低饱和柔光令牌"
+  },
+  "fontRole": "editorial",
+  "sample": "成年人的崩溃都很安静",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 500,
+    "fontSize": 32,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

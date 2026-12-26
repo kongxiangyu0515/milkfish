@@ -1,0 +1,110 @@
+{
+  "id": "fx12-command-line-output-box",
+  "version": "1.0.0",
+  "name": "Command Line Output Box",
+  "nameZh": "命令行输出框",
+  "category": "overlays",
+  "summary": "A terminal box types the command, prints output lines in order, and stamps a completion mark.",
+  "summaryZh": "终端窗口逐字打出命令，输出行按序打印并在末尾给出完成标记。",
+  "useCases": [
+    "命令行操作、脚本运行等讲解。"
+  ],
+  "tags": [
+    "scene-ai",
+    "role-demo",
+    "编程",
+    "终端",
+    "terminal",
+    "console",
+    "output"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 3000,
+    "exitMs": 340,
+    "defaultDurationMs": 3680,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "终端窗口淡入，标题栏先行。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8,
+      "description": "命令逐字打出，光标跟随闪烁。",
+      "easing": "linear"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 46,
+      "description": "输出行按序打印。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 78,
+      "description": "末尾浮出完成标记。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整窗淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "运行输出"
+    },
+    {
+      "key": "command",
+      "label": "Command",
+      "labelZh": "命令",
+      "description": "单行，最多 30 个字。",
+      "type": "string",
+      "defaultValue": "启动构建任务"
+    },
+    {
+      "key": "lines",
+      "label": "Output lines",
+      "labelZh": "输出行",
+      "description": "2 至 5 行，每行最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "读取清单",
+        "生成产物",
+        "校验通过"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "运行输出",
+    "command": "启动构建任务",
+    "lines": [
+      "读取清单",
+      "生成产物",
+      "校验通过"
+    ]
+  },
+  "aiDescription": "Draw a terminal panel with a title bar. Type the command character by character with a blinking cursor, print output rows in order, then stamp a completion badge. CSS/GSAP: step the typed length, fade rows in sequence, and blink the caret with a linear cycle."
+}

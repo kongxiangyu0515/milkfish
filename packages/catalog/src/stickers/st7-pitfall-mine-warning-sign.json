@@ -1,0 +1,26 @@
+{
+  "id": "st7-pitfall-mine-warning-sign",
+  "nameZh": "避坑雷区警告牌",
+  "descriptionZh": "警告牌标出避坑雷区防止观众踩坑",
+  "tags": [
+    "警告",
+    "避坑",
+    "雷区"
+  ],
+  "group": "focus",
+  "family": "impact",
+  "scenario": "避坑雷区高亮警告",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "框住风险区域，四角留出安全距离"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "danger",
+    "highlight": "danger",
+    "thickness": 12,
+    "rotation": 0,
+    "scale": 0.92
+  }
+}

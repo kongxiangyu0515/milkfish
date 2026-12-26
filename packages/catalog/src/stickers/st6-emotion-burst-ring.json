@@ -1,0 +1,19 @@
+{
+  "id": "st6-emotion-burst-ring",
+  "nameZh": "情绪爆发圈",
+  "descriptionZh": "爆发情绪圈住表情反应",
+  "tags": [
+    "情绪",
+    "爆发",
+    "圈选"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "ring",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 9,
+    "rotation": 18,
+    "scale": 1.1
+  }
+}

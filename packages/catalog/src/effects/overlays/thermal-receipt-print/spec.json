@@ -1,0 +1,70 @@
+{
+  "id": "thermal-receipt-print",
+  "nameZh": "热敏小票打印",
+  "name": "Thermal Receipt Print",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 2800,
+    "exitMs": 300,
+    "defaultDurationMs": 3400,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 300 ms in and 300 ms out. Map line printing to the remaining hold."
+  },
+  "summaryZh": "热敏小票从打印机吐出，逐行打印明细并切出锯齿边。",
+  "version": "1.0.0",
+  "summary": "A thermal receipt rolls out while each line prints in order.",
+  "tags": ["scene-screen", "role-list", "slot-center", "贴纸", "小票", "打印"],
+  "useCases": [
+    "消费明细、账单与流程复盘画面。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "9:16",
+  "paramFields": [
+    {
+      "key": "lines",
+      "label": "Lines",
+      "labelZh": "明细行",
+      "type": "string-list",
+      "description": "3 to 6 lines, up to 20 code points each.",
+      "defaultValue": [
+        "商品合计",
+        "运费",
+        "优惠券",
+        "实付金额"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "lines": [
+      "商品合计",
+      "运费",
+      "优惠券",
+      "实付金额"
+    ]
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "小票从打印机上缘逐渐吐出。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8.82,
+      "description": "明细行按顺序逐行打印，底部带锯齿撕口。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.18,
+      "description": "小票整体淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "A thermal receipt rolls out while each line prints in order. 小票从打印机上缘逐渐吐出。 明细行按顺序逐行打印，底部带锯齿撕口。 小票整体淡出 Keep 300 ms in and 300 ms out. Map line printing to the remaining hold. CSS/GSAP: grow the receipt height and reveal rows with hold progress."
+}

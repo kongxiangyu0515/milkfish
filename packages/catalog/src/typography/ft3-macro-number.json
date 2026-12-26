@@ -1,0 +1,25 @@
+{
+  "id": "ft3-macro-number",
+  "group": "headline",
+  "nameZh": "关键数字强调",
+  "descriptionZh": "突出同比增速与关键指标",
+  "tags": [
+    "财经",
+    "宏观",
+    "数字"
+  ],
+  "fontRole": "sans",
+  "sample": "同比增速百分之八",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 0,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

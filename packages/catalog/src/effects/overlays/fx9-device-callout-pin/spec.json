@@ -1,0 +1,85 @@
+{
+  "id": "fx9-device-callout-pin",
+  "version": "1.0.0",
+  "name": "Device Callout Pin",
+  "nameZh": "产品卖点引线标注",
+  "category": "overlays",
+  "summary": "Pin numbered callouts around a handset outline with leader lines to short labels.",
+  "summaryZh": "围绕机身轮廓放置编号引线与短标签，逐个点出产品卖点。",
+  "useCases": [
+    "手机、耳机等数码产品卖点讲解。"
+  ],
+  "tags": ["scene-screen", "role-explain", "产品卖点", "引线", "标注",
+    "device",
+    "callout",
+    "pins"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3950,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "机身轮廓、屏幕与标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "编号圆点依次弹出，引线向外生长并带出标签。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组元素淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "机身卖点速览"
+    },
+    {
+      "key": "labels",
+      "label": "Labels",
+      "labelZh": "卖点标签",
+      "description": "2 至 4 个短标签，每个最多 8 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "轻薄机身",
+        "超长续航",
+        "双摄夜拍"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "机身卖点速览",
+    "labels": [
+      "轻薄机身",
+      "超长续航",
+      "双摄夜拍"
+    ]
+  },
+  "aiDescription": "Show a handset outline first, then pop numbered pins on alternating sides, grow leader lines outward, and slide label chips into place. Fade the whole group out on exit. CSS/GSAP: tween each pin with a staggered back.out scale, animate stroke-dashoffset on the leader lines, and slide chips along the same axis."
+}

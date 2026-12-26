@@ -1,0 +1,92 @@
+{
+  "id": "fx11-book-excerpt-page",
+  "version": "1.0.0",
+  "name": "Book Excerpt Page",
+  "nameZh": "经典书籍摘录页",
+  "category": "overlays",
+  "summary": "An open book spread reveals a key quote with its source line.",
+  "summaryZh": "摊开的书页上逐行显出原文摘录，落款标注书名与作者。",
+  "useCases": [
+    "引用经典著作与原文段落。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-quote",
+    "slot-lower-third",
+    "书籍摘录",
+    "原文引用",
+    "书页",
+    "book",
+    "excerpt",
+    "quote"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "书页、书脊与页眉淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "摘录文字自上而下逐行显出，下划线扫过并带出落款。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "书页与文字淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "页眉",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "旧书里的那句话"
+    },
+    {
+      "key": "quote",
+      "label": "Quote",
+      "labelZh": "摘录",
+      "description": "单段摘录，最多 54 个字。",
+      "type": "string",
+      "defaultValue": "真正稀缺的从来不是信息本身，而是把信息放回时间里的耐心。"
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "labelZh": "落款",
+      "description": "书名与作者，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "商业史札记"
+    }
+  ],
+  "defaultParams": {
+    "title": "旧书里的那句话",
+    "quote": "真正稀缺的从来不是信息本身，而是把信息放回时间里的耐心。",
+    "source": "商业史札记"
+  },
+  "aiDescription": "An open book spread reveals a key quote with its source line. CSS/GSAP: Mask each quote line with a rising clip rect, then sweep the underline and fade the attribution in last."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st14-boarding-pass-stamp",
+  "group": "focus",
+  "nameZh": "登机牌打卡章",
+  "descriptionZh": "登机牌样式的旅行打卡印章",
+  "tags": [
+    "登机牌",
+    "打卡",
+    "旅行",
+    "印章"
+  ],
+  "family": "evidence",
+  "scenario": "机场出发、旅行打卡与行程凭证",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "框住登机牌与登机口信息，保留安全边距"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 6,
+    "rotation": -4,
+    "scale": 0.9
+  }
+}

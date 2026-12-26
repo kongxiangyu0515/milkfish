@@ -1,0 +1,35 @@
+{
+  "id": "metric-duo",
+  "group": "headline",
+  "nameZh": "撞色数字",
+  "descriptionZh": "上下双色块强化金额对比",
+  "tags": [
+    "数字",
+    "金额",
+    "对比",
+    "收益"
+  ],
+  "family": "numeric",
+  "scenario": "金额对比撞色",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "金额短句",
+    "number": "数值",
+    "color": "success 或 accent"
+  },
+  "fontRole": "display",
+  "sample": "省 ¥3200",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 50,
+    "tracking": 1,
+    "decoration": "duotone",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

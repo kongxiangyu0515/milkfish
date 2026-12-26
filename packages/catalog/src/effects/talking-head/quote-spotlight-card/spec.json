@@ -1,0 +1,97 @@
+{
+  "id": "quote-spotlight-card",
+  "version": "1.0.0",
+  "name": "Quote Spotlight Card",
+  "nameZh": "金句聚焦引语卡",
+  "category": "talking-head",
+  "summary": "An oversized quotation mark frames a masked line reveal above a ruled attribution.",
+  "summaryZh": "大引号下的引文逐行揭开，分隔线引出署名和出处。",
+  "useCases": [
+    "Interview excerpt",
+    "Editorial pull quote",
+    "Closing thought"
+  ],
+  "tags": ["scene-presenter", "role-quote", "人物与访谈", "口播", "访谈",
+    "quote",
+    "editorial",
+    "attribution"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 650,
+    "holdMs": 2850,
+    "exitMs": 500,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1600,
+    "maxDurationMs": 14000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the first 650 ms and final 500 ms fixed. Allocate remaining time to the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Float a rounded surface card up 28 units. Set a large accent quotation mark above left-aligned lines. Reveal each line upward through its own crop, distributing starts from 10% to 45% of entry.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 16.25,
+      "description": "Draw the divider from the left after 60% of entry and fade in the author above the source. Hold the complete quotation.",
+      "easing": "static"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 87.5,
+      "description": "Shorten the divider and lower the card 28 units into a fade.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "quote",
+      "label": "Quote",
+      "labelZh": "引语",
+      "type": "string",
+      "description": "Quotation with optional hard line breaks. Long lines wrap automatically.",
+      "defaultValue": "The most powerful part\nof a story is the space\nwe leave between words."
+    },
+    {
+      "key": "author",
+      "label": "Author",
+      "labelZh": "作者",
+      "type": "string",
+      "description": "Attribution below the divider.",
+      "defaultValue": "Alex Rivera"
+    },
+    {
+      "key": "sourceLabel",
+      "label": "Source label",
+      "labelZh": "出处",
+      "type": "string",
+      "description": "Publication or episode beneath the author.",
+      "defaultValue": "Studio journal   /   08"
+    },
+    {
+      "key": "accentBar",
+      "label": "Accent bar",
+      "labelZh": "强调线",
+      "type": "boolean",
+      "description": "Emphasize the divider with the accent token.",
+      "defaultValue": true
+    }
+  ],
+  "defaultParams": {
+    "quote": "The most powerful part\nof a story is the space\nwe leave between words.",
+    "author": "Alex Rivera",
+    "sourceLabel": "Studio journal   /   08",
+    "accentBar": true
+  },
+  "aiDescription": "Use a quote card, individual line masks and an attribution group on the palette bg with inkPrimary type. Size units relative to a 720-unit short edge. Float a rounded surface card up 28 units. Set a large accent quotation mark above left-aligned lines. Reveal each line upward through its own crop, distributing starts from 10% to 45% of entry. Draw the divider from the left after 60% of entry and fade in the author above the source. Hold the complete quotation. Shorten the divider and lower the card 28 units into a fade. Keep the first 650 ms and final 500 ms fixed. Allocate remaining time to the hold."
+}

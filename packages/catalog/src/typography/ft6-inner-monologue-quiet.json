@@ -1,0 +1,25 @@
+{
+  "id": "ft6-inner-monologue-quiet",
+  "nameZh": "内心独白",
+  "descriptionZh": "小字内心独白不抢画面",
+  "tags": [
+    "独白",
+    "小字",
+    "内心"
+  ],
+  "group": "caption",
+  "fontRole": "editorial",
+  "sample": "他其实早就知道",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 400,
+    "fontSize": 26,
+    "tracking": 3,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

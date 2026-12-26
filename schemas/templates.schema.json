@@ -1,0 +1,175 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://milkfish.dev/schemas/templates.schema.json",
+  "title": "Milkfish External AE Template Index",
+  "description": "Lightweight index schema for external commercial After Effects templates. Only text/number/image slots, fixed brand palettes, and safe relative paths are allowed; layout and easing are locked so AI can never rewrite the visual structure.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "templatesRoot", "templates"],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "templatesRoot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["placeholder", "descriptionZh", "descriptionEn"],
+      "properties": {
+        "placeholder": {
+          "type": "string",
+          "const": "<LOCAL_TEMPLATES_ROOT>",
+          "description": "Token placeholder for the external local asset root (e.g. D:\\milkfish-templates). Never commit a real absolute path."
+        },
+        "descriptionZh": {
+          "type": "string",
+          "description": "Pure Chinese explanation of the external asset root."
+        },
+        "descriptionEn": {
+          "type": "string",
+          "description": "Pure English explanation of the external asset root."
+        }
+      }
+    },
+    "templates": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/template" }
+    }
+  },
+  "$defs": {
+    "template": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "code",
+        "name",
+        "aepRelativePath",
+        "compName",
+        "previewVideoRelativePath",
+        "sceneTags",
+        "durationSec",
+        "aspectRatio",
+        "slots",
+        "allowedBrandPalettes",
+        "constraints",
+        "license"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "Lowercase kebab-case slug, stable and language-neutral."
+        },
+        "code": {
+          "type": "string",
+          "pattern": "^MF-AEP-\\d{3}$",
+          "description": "Human-readable template code, e.g. MF-AEP-001."
+        },
+        "name": { "$ref": "#/$defs/localized" },
+        "aepRelativePath": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!.*(^|/)\\.\\.(/|$))(?!.*(^|/)\\.(/|$))[^\\\\/:\\s]+(/[^\\\\/:\\s]+)*\\.aep$",
+          "description": "Path to the .aep file relative to templatesRoot. Forward slashes only, no drive letter, no backslash, no . or .. segment, ends with .aep."
+        },
+        "compName": {
+          "type": "string",
+          "description": "After Effects composition name to drive. The only AE structure the bridge may inspect."
+        },
+        "previewVideoRelativePath": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(?!.*(^|/)\\.\\.(/|$))(?!.*(^|/)\\.(/|$))[^\\\\/:\\s]+(/[^\\\\/:\\s]+)*\\.(mp4|mov|mkv|m4v|webm|avi)$",
+          "description": "Path to a short (about 3 second) real preview video relative to templatesRoot. Forward slashes only, no drive letter, no backslash, no . or .. segment."
+        },
+        "sceneTags": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/localized" },
+          "description": "Applicable talking-head scenes, localized zh/en."
+        },
+        "durationSec": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "aspectRatio": {
+          "type": "string",
+          "enum": ["9:16", "16:9", "1:1", "4:5", "3:4"]
+        },
+        "slots": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/slot" }
+        },
+        "allowedBrandPalettes": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" },
+          "description": "Fixed brand palette ids. Editing is restricted to switching among these only."
+        },
+        "constraints": { "$ref": "#/$defs/constraints" },
+        "license": {
+          "type": "string",
+          "description": "License grant for the commercial .aep, e.g. 'VideoHive Regular License (single end product)'."
+        }
+      }
+    },
+    "localized": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["zh", "en"],
+      "properties": {
+        "zh": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "slot": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "layerName", "type", "label", "maxChars", "required"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "layerName": {
+          "type": "string",
+          "description": "Exact layer name inside the .aep the bridge binds to."
+        },
+        "type": {
+          "type": "string",
+          "enum": ["text", "number", "image"]
+        },
+        "label": { "$ref": "#/$defs/localized" },
+        "maxChars": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["lockLayout", "lockEasing", "allowOnlySlotAndPaletteEdits"],
+      "properties": {
+        "lockLayout": {
+          "const": true,
+          "description": "Layout and whitespace are locked; only slot text/number/image may change."
+        },
+        "lockEasing": {
+          "const": true,
+          "description": "Easing curves are locked; AI must never retime motion."
+        },
+        "allowOnlySlotAndPaletteEdits": {
+          "const": true,
+          "description": "Only slot contents and brand palette switching are permitted edits."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@milkfish/jianying-cua",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Compile a universal StoryboardSpec into a deterministic, audited Computer Use action plan and drive the Jianying desktop client (via cua-driver / orca computer) to produce an editable draft.",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "cli": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@milkfish/schema": "*",
+    "zod": "^3.24.2"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pal4-late-autumn-maple-orange",
+  "name": "Late Autumn Maple Orange",
+  "nameZh": "晚秋枫叶橙",
+  "description": "Maple orange over dry parchment with warm brown ink.",
+  "descriptionZh": "枫叶橙压在干燥纸色上，深棕文字带出晚秋的成熟暖意。",
+  "mode": "light",
+  "tags": [
+    "autumn",
+    "orange",
+    "warm"
+  ],
+  "tokens": {
+    "bg": "#FCF2E6",
+    "surface": "#FFFBF4",
+    "surfaceAlt": "#F3DEC5",
+    "inkPrimary": "#2B1E14",
+    "inkSecondary": "#4B3521",
+    "inkMuted": "#6F573F",
+    "accent": "#C1531B",
+    "accentAlt": "#9A3F16",
+    "accentSoft": "#F8DAC3",
+    "stroke": "#B79B7C",
+    "highlight": "#E8963F",
+    "danger": "#9E2F22",
+    "success": "#59703F"
+  }
+}

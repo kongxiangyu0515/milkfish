@@ -1,0 +1,15 @@
+{
+  "id": "st2-double-ring",
+  "group": "focus",
+  "nameZh": "双圈强调",
+  "descriptionZh": "双重圆圈强调核心",
+  "tags": ["圆圈", "强调", "圈选"],
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": 8,
+    "scale": 1.05
+  }
+}

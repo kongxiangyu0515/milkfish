@@ -1,0 +1,33 @@
+{
+  "id": "neon-sign",
+  "group": "headline",
+  "nameZh": "霓虹招牌",
+  "descriptionZh": "描边发光感招牌字点亮全场",
+  "tags": [
+    "标题",
+    "霓虹",
+    "招牌"
+  ],
+  "family": "impact",
+  "scenario": "招牌式预告点亮",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "招牌文案",
+    "color": "accentAlt"
+  },
+  "fontRole": "display",
+  "sample": "今晚八点开播",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 3,
+    "decoration": "outline",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

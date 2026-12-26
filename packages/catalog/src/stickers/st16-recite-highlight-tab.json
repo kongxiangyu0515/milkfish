@@ -1,0 +1,26 @@
+{
+  "id": "st16-recite-highlight-tab",
+  "nameZh": "重点背诵荧光签",
+  "descriptionZh": "荧光签条贴住要背诵的段落",
+  "tags": [
+    "背诵",
+    "荧光",
+    "重点"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "背诵段落荧光标记",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "贴住段落左端，签条不压文字"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "highlight",
+    "highlight": "accentSoft",
+    "thickness": 10,
+    "rotation": -6,
+    "scale": 1
+  }
+}

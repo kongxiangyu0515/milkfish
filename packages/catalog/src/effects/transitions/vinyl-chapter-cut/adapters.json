@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A spinning vinyl record with a chapter number sweeps in and out between scenes.",
+    "steps": [
+      "将前后两幕分层，用唱片圆形图层围绕中心旋转缩放，中间放置章节序号",
+      "[0 ms] 黑胶唱片旋转放大，盖住当前画面",
+      "[450 ms] 唱片完全覆盖，章节序号居中定格",
+      "[600 ms] 唱片继续旋转缩小，露出下一幕",
+      "Scale all three stages proportionally, preserving the covered vinyl interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 450, "holdMs": 150, "exitMs": 450, "css_gsap": "Scale and rotate the vinyl around center with easeInOutCubic, keeping the chapter number upright." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A spinning vinyl record with a chapter number sweeps in and out between scenes.",
+    "steps": [
+      "为唱片图层设置 Scale 与 Rotation 关键帧，章节序号独立保持正立",
+      "[0 ms] 黑胶唱片旋转放大，盖住当前画面",
+      "[450 ms] 唱片完全覆盖，章节序号居中定格",
+      "[600 ms] 唱片继续旋转缩小，露出下一幕",
+      "Scale all three stages proportionally, preserving the covered vinyl interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 450, "holdMs": 150, "exitMs": 450, "css_gsap": "Scale and rotate the vinyl around center with easeInOutCubic, keeping the chapter number upright." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A spinning vinyl record with a chapter number sweeps in and out between scenes.",
+    "steps": [
+      "Interpolate vinyl scale and rotation from frame time and swap the scene while fully covered",
+      "[0 ms] 黑胶唱片旋转放大，盖住当前画面",
+      "[450 ms] 唱片完全覆盖，章节序号居中定格",
+      "[600 ms] 唱片继续旋转缩小，露出下一幕",
+      "Scale all three stages proportionally, preserving the covered vinyl interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 450, "holdMs": 150, "exitMs": 450, "css_gsap": "Scale and rotate the vinyl around center with easeInOutCubic, keeping the chapter number upright." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A spinning vinyl record with a chapter number sweeps in and out between scenes.",
+    "steps": [
+      "对齐章节切换与音乐节奏，设置唱片旋转缩放和序号轨道",
+      "[0 ms] 黑胶唱片旋转放大，盖住当前画面",
+      "[450 ms] 唱片完全覆盖，章节序号居中定格",
+      "[600 ms] 唱片继续旋转缩小，露出下一幕",
+      "Scale all three stages proportionally, preserving the covered vinyl interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 450, "holdMs": 150, "exitMs": 450, "css_gsap": "Scale and rotate the vinyl around center with easeInOutCubic, keeping the chapter number upright." }
+  }
+}

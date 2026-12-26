@@ -1,0 +1,25 @@
+{
+  "id": "ft4-plus-number",
+  "group": "headline",
+  "nameZh": "上涨数字",
+  "descriptionZh": "上涨方向数字花字，标示正向变化",
+  "tags": [
+    "涨跌",
+    "数字",
+    "上涨"
+  ],
+  "fontRole": "display",
+  "sample": "上涨",
+  "textStyle": {
+    "fill": "success",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 54,
+    "tracking": 0,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

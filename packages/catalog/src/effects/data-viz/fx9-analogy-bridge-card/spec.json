@@ -1,0 +1,95 @@
+{
+  "id": "fx9-analogy-bridge-card",
+  "version": "1.0.0",
+  "name": "Analogy Bridge Card",
+  "nameZh": "生活类比桥接卡",
+  "category": "data-viz",
+  "summary": "Bridge an abstract term to an everyday scene with a drawn connecting span.",
+  "summaryZh": "把抽象概念与生活场景左右并置，中间用桥接线段连起来。",
+  "useCases": [
+    "把抽象概念类比成日常场景的科普讲解。"
+  ],
+  "tags": ["scene-analogy", "role-explain", "类比", "概念", "科普",
+    "analogy",
+    "bridge",
+    "concept"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 350,
+    "defaultDurationMs": 3550,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与左右两块卡片向中间收拢淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "桥接圆点弹出，虚线向两端生长，最后亮起类比词。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组下沉淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "为什么需要缓冲"
+    },
+    {
+      "key": "concept",
+      "label": "Concept",
+      "labelZh": "抽象概念",
+      "description": "最多 12 个字。",
+      "type": "string",
+      "defaultValue": "缓存层"
+    },
+    {
+      "key": "analogy",
+      "label": "Analogy",
+      "labelZh": "生活场景",
+      "description": "最多 12 个字。",
+      "type": "string",
+      "defaultValue": "先备菜的料理台"
+    },
+    {
+      "key": "bridge",
+      "label": "Bridge",
+      "labelZh": "桥接词",
+      "description": "最多 4 个字。",
+      "type": "string",
+      "defaultValue": "就像"
+    }
+  ],
+  "defaultParams": {
+    "title": "为什么需要缓冲",
+    "concept": "缓存层",
+    "analogy": "先备菜的料理台",
+    "bridge": "就像"
+  },
+  "aiDescription": "Bring the concept and the everyday scene in from opposite sides, then pop a bridge node between them and grow dashed connectors outward until the bridge word lands. CSS/GSAP: stagger translateX on the two cards, scale the bridge node with back.out(2), and animate stroke-dashoffset on both connectors."
+}

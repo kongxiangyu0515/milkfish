@@ -1,0 +1,34 @@
+{
+  "id": "ft13-tech-endurance-test",
+  "nameZh": "数码续航横评字",
+  "descriptionZh": "横向比较数码设备的重度续航",
+  "tags": [
+    "数码",
+    "续航",
+    "横评",
+    "对比"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "数码横评的续航对比",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "十二字以内续航结论",
+    "color": "电量条取向好语义色"
+  },
+  "fontRole": "sans",
+  "sample": "重度使用一天半",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

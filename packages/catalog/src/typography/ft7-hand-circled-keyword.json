@@ -1,0 +1,33 @@
+{
+  "id": "ft7-hand-circled-keyword",
+  "nameZh": "手写圈重点字",
+  "descriptionZh": "圈选关键词并加批注加深记忆",
+  "tags": [
+    "手写",
+    "圈选",
+    "重点"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "手写圈画批注关键词",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "关键词短句，最多十二字",
+    "color": "选用红色批注令牌"
+  },
+  "fontRole": "sans",
+  "sample": "这个词必须记住",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "circle"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ft4-step-three",
+  "group": "headline",
+  "nameZh": "步骤三",
+  "descriptionZh": "第三步结构花字，拆解教程步骤",
+  "tags": [
+    "步骤",
+    "结构",
+    "教程"
+  ],
+  "fontRole": "sans",
+  "sample": "第三步",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st15-upgraded-new-version-corner",
+  "nameZh": "升级新款角标",
+  "descriptionZh": "角标压在画面边角，新版与旧版同框时一眼分得出",
+  "tags": [
+    "升级",
+    "新款",
+    "角标",
+    "版本"
+  ],
+  "group": "pointer",
+  "family": "navigation",
+  "scenario": "新旧版本同框对照镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1500,
+  "slots": {
+    "vector": "压住画面左上角，旋转不超过十度"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": -3,
+    "scale": 0.8
+  }
+}

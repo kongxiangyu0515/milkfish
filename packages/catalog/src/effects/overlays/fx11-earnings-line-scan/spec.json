@@ -1,0 +1,91 @@
+{
+  "id": "fx11-earnings-line-scan",
+  "version": "1.0.0",
+  "name": "Earnings Line Highlighter",
+  "nameZh": "财报关键行荧光扫过",
+  "category": "overlays",
+  "summary": "A highlighter band sweeps a report table and locks onto one key row.",
+  "summaryZh": "荧光条自上而下扫过财报表格，停在关键行并圈出数值。",
+  "useCases": [
+    "强调财报中的关键科目。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-evidence",
+    "slot-center",
+    "财报",
+    "荧光",
+    "关键行",
+    "earnings",
+    "highlighter",
+    "table"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "报表标题、表头与数据行淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "荧光条自上而下扫过，停在关键行并把数值放大。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "荧光条与表格淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "财报里的关键一行"
+    },
+    {
+      "key": "rows",
+      "label": "Rows",
+      "labelZh": "科目行",
+      "description": "3 至 4 行，每行「科目,数值」，科目最多 10 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "营业收入,128",
+        "毛利率,34",
+        "经营现金流,96"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "财报里的关键一行",
+    "rows": [
+      "营业收入,128",
+      "毛利率,34",
+      "经营现金流,96"
+    ]
+  },
+  "aiDescription": "A highlighter band sweeps a report table and locks onto one key row. CSS/GSAP: Move a translucent band down the table with a clipped group, then scale the landing row and hold the highlight."
+}

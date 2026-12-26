@@ -1,0 +1,25 @@
+{
+  "id": "ft4-wait-what",
+  "group": "headline",
+  "nameZh": "停顿反转",
+  "descriptionZh": "停顿制造悬念后突然反转的口播节奏词",
+  "tags": [
+    "停顿",
+    "反转",
+    "节奏"
+  ],
+  "fontRole": "display",
+  "sample": "等等，这不对",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 2,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

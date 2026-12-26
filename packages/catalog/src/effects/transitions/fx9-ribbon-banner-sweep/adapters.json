@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Sweep stacked color ribbons sideways in a staggered wave and reveal the next shot.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutQuart) — 多条色带错峰自左向右扫入，逐层盖住画面。",
+      "210 ms (linear) — 色带满屏停一瞬，前沿亮带最亮。",
+      "490 ms (easeInQuad) — 色带继续向右扫出，露出下一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 140,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate translateX per band with an index-based delay and easeOutQuart on entry, easeInQuad on exit."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Sweep stacked color ribbons sideways in a staggered wave and reveal the next shot.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutQuart) — 多条色带错峰自左向右扫入，逐层盖住画面。",
+      "210 ms (linear) — 色带满屏停一瞬，前沿亮带最亮。",
+      "490 ms (easeInQuad) — 色带继续向右扫出，露出下一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 140,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate translateX per band with an index-based delay and easeOutQuart on entry, easeInQuad on exit."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Sweep stacked color ribbons sideways in a staggered wave and reveal the next shot.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutQuart) — 多条色带错峰自左向右扫入，逐层盖住画面。",
+      "210 ms (linear) — 色带满屏停一瞬，前沿亮带最亮。",
+      "490 ms (easeInQuad) — 色带继续向右扫出，露出下一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 140,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate translateX per band with an index-based delay and easeOutQuart on entry, easeInQuad on exit."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Sweep stacked color ribbons sideways in a staggered wave and reveal the next shot.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutQuart) — 多条色带错峰自左向右扫入，逐层盖住画面。",
+      "210 ms (linear) — 色带满屏停一瞬，前沿亮带最亮。",
+      "490 ms (easeInQuad) — 色带继续向右扫出，露出下一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 140,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate translateX per band with an index-based delay and easeOutQuart on entry, easeInQuad on exit."
+    }
+  }
+}

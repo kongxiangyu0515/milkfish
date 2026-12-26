@@ -1,0 +1,35 @@
+{
+  "id": "ft9-save-share-guide",
+  "group": "headline",
+  "nameZh": "收藏转发互动引导字",
+  "descriptionZh": "引导观众收藏并转发给需要的人",
+  "tags": [
+    "收藏",
+    "转发",
+    "互动",
+    "引导"
+  ],
+  "family": "navigation",
+  "scenario": "片尾收藏转发互动引导",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "互动短句不超过十二字",
+    "number": "互动目标数量",
+    "color": "取高亮色或强调色"
+  },
+  "fontRole": "sans",
+  "sample": "先收藏 再转发",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

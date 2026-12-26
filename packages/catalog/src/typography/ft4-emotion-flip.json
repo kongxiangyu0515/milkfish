@@ -1,0 +1,25 @@
+{
+  "id": "ft4-emotion-flip",
+  "group": "headline",
+  "nameZh": "情绪反转",
+  "descriptionZh": "反差节奏词，制造先扬后抑的张力",
+  "tags": [
+    "情绪",
+    "反差",
+    "节奏"
+  ],
+  "fontRole": "display",
+  "sample": "反转来了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

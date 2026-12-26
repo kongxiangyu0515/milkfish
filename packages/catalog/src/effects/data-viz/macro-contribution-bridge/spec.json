@@ -1,0 +1,114 @@
+{
+  "id": "macro-contribution-bridge",
+  "version": "1.0.0",
+  "name": "Macro Contribution Bridge",
+  "nameZh": "宏观贡献瀑布",
+  "category": "data-viz",
+  "summary": "Trace additive contributions from a baseline to a final total.",
+  "summaryZh": "逐项展示同口径贡献，连接期初与期末。",
+  "useCases": [
+    "Inflation attribution",
+    "Profit breakdown"
+  ],
+  "tags": ["scene-finance", "role-analysis", "财经与宏观", "金融", "经济",
+    "macro",
+    "waterfall",
+    "contributions"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 300,
+    "defaultDurationMs": 3700,
+    "minDurationMs": 1900,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed and resize the hold interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Draw zero and the starting level on a scale spanning all cumulative levels.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Through 70% connect signed changes with dashed lines and grow each from the previous level. At 70–85% grow the final sum from zero.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "Fade bars and connectors together.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "Chart title (16 characters)",
+      "type": "string",
+      "defaultValue": "通胀率变动"
+    },
+    {
+      "key": "start",
+      "label": "Start",
+      "labelZh": "期初",
+      "description": "Initial level",
+      "type": "number",
+      "defaultValue": 2
+    },
+    {
+      "key": "changes",
+      "label": "Changes",
+      "labelZh": "贡献项",
+      "description": "2–5 uniquely named additive contributions",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "食品",
+          "value": 0.4
+        },
+        {
+          "label": "能源",
+          "value": -0.2
+        }
+      ]
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "labelZh": "变化单位",
+      "description": "Change unit (百分点 uses % for levels)",
+      "type": "string",
+      "defaultValue": "百分点"
+    }
+  ],
+  "defaultParams": {
+    "title": "通胀率变动",
+    "start": 2,
+    "changes": [
+      {
+        "label": "食品",
+        "value": 0.4
+      },
+      {
+        "label": "能源",
+        "value": -0.2
+      }
+    ],
+    "unit": "百分点"
+  },
+  "aiDescription": "Draw zero and the starting level on a scale spanning all cumulative levels. Through 70% connect signed changes with dashed lines and grow each from the previous level. At 70–85% grow the final sum from zero. Fade bars and connectors together. Keep entrance and exit fixed and resize the hold interval."
+}

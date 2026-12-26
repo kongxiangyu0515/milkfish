@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-book-review-quotes",
+  "group": "explain",
+  "nameZh": "深度书评金句",
+  "descriptionZh": "金句开场、观点链条拆解、原文高亮证据、概念权衡、引语聚焦、原文引用与书评总结",
+  "tags": [
+    "书评",
+    "金句",
+    "阅读"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft4-quote-punch"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "cause-chain-vertical"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "article-highlight",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "scale-balance-compare"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st5-quote-bracket"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-source-author"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft4-quote-slow"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "fx6-magazine-page-turn",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

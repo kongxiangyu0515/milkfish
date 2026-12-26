@@ -1,0 +1,35 @@
+{
+  "id": "ft11-plot-twist-blackout",
+  "group": "headline",
+  "nameZh": "剧情反转黑屏字",
+  "descriptionZh": "黑屏定格后打出剧情反转大字",
+  "tags": [
+    "反转",
+    "黑屏",
+    "剧情",
+    "悬念"
+  ],
+  "family": "impact",
+  "scenario": "剧情反转黑屏定格、真相揭晓瞬间",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "反转结论，最多十字",
+    "hint": "补充说明，最多十二字",
+    "color": "取主文字色与警示色"
+  },
+  "fontRole": "display",
+  "sample": "真正的凶手是她",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "bg",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 54,
+    "tracking": 4,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

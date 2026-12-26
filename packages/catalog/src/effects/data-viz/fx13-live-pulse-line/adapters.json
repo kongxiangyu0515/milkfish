@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Trace a repeating pulse waveform with a sweeping playhead and a live dot.",
+    "steps": [
+      "Group the chart shapes on one compound clip and keyframe the reveal and value counters against the cue times.",
+      "0 ms (easeOutCubic) — 网格与基线先铺好，折线起点亮起。",
+      "416 ms (linear) — 折线按节拍重复描出，扫描线持续前进。",
+      "4732 ms (easeInCubic) — 折线与网格淡出。",
+      "Loop the waveform sweep inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 4400,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "sample a pulse function of sine peaks across the width, reveal it with a clipPath rect that follows the looped hold progress, and place the dot at the leading edge."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Trace a repeating pulse waveform with a sweeping playhead and a live dot.",
+    "steps": [
+      "Build the chart as shape layers, parent labels, and keyframe trim paths and counters against the cue times.",
+      "0 ms (easeOutCubic) — 网格与基线先铺好，折线起点亮起。",
+      "416 ms (linear) — 折线按节拍重复描出，扫描线持续前进。",
+      "4732 ms (easeInCubic) — 折线与网格淡出。",
+      "Loop the waveform sweep inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 4400,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "sample a pulse function of sine peaks across the width, reveal it with a clipPath rect that follows the looped hold progress, and place the dot at the leading edge."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Trace a repeating pulse waveform with a sweeping playhead and a live dot.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 网格与基线先铺好，折线起点亮起。",
+      "416 ms (linear) — 折线按节拍重复描出，扫描线持续前进。",
+      "4732 ms (easeInCubic) — 折线与网格淡出。",
+      "Loop the waveform sweep inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 4400,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "sample a pulse function of sine peaks across the width, reveal it with a clipPath rect that follows the looped hold progress, and place the dot at the leading edge."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Trace a repeating pulse waveform with a sweeping playhead and a live dot.",
+    "steps": [
+      "Place the chart on its own track and trigger each reveal beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 网格与基线先铺好，折线起点亮起。",
+      "416 ms (linear) — 折线按节拍重复描出，扫描线持续前进。",
+      "4732 ms (easeInCubic) — 折线与网格淡出。",
+      "Loop the waveform sweep inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 4400,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "sample a pulse function of sine peaks across the width, reveal it with a clipPath rect that follows the looped hold progress, and place the dot at the leading edge."
+    }
+  }
+}

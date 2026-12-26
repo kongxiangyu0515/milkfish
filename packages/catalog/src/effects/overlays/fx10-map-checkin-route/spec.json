@@ -1,0 +1,99 @@
+{
+  "id": "fx10-map-checkin-route",
+  "version": "1.0.0",
+  "name": "Map Check-in Route",
+  "nameZh": "地图打卡航线标",
+  "category": "overlays",
+  "summary": "Draw a dashed check-in route across a simplified map and pop a badge at every stop.",
+  "summaryZh": "虚线打卡航线在简化地图上逐步绘出，途经点依次弹出并显示地点徽章。",
+  "useCases": [
+    "城市漫步路线",
+    "探店动线演示",
+    "旅行打卡记录"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-evidence",
+    "地图",
+    "打卡",
+    "路线",
+    "探店"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "地图底纹与网格淡入，起点图钉先落下。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "虚线航线逐段绘出，途经点图钉依次弹出并挂上地点徽章。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "航线与图钉一起向下淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "place",
+      "label": "Place",
+      "labelZh": "地点",
+      "description": "路线终点名称，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "滨江步道"
+    },
+    {
+      "key": "stops",
+      "label": "Stops",
+      "labelZh": "途经点",
+      "description": "两到四个互不重复的途经点，每个最多 10 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "起点广场",
+        "江畔书店",
+        "日落码头"
+      ]
+    },
+    {
+      "key": "distance",
+      "label": "Distance",
+      "labelZh": "距离",
+      "description": "路线距离文案，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "3.2 公里"
+    }
+  ],
+  "defaultParams": {
+    "place": "滨江步道",
+    "stops": [
+      "起点广场",
+      "江畔书店",
+      "日落码头"
+    ],
+    "distance": "3.2 公里"
+  },
+  "aiDescription": "Fade in the map texture and grid, then drop the start pin. Trace the dashed route segment by segment and pop each stop pin with a place badge. Fade the route and pins downward together. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Reveal the dashed route with a stroke-dashoffset tween, then pop stop pins on a stagger with overshoot."
+}

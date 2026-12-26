@@ -1,0 +1,29 @@
+{
+  "id": "freeform-wealth-canvas",
+  "name": "Freeform Wealth Canvas",
+  "nameZh": "无界财富白板",
+  "description": "Warm dotted whiteboard with deep ink lettering, professional blue and muted gold accents for policy breakdowns.",
+  "descriptionZh": "暖白点阵无边画布，深墨高对比文字搭配专业蓝金强调，适合条款拆解与金融讲解。",
+  "mode": "light",
+  "tags": [
+    "finance",
+    "whiteboard",
+    "explainer",
+    "v6"
+  ],
+  "tokens": {
+    "bg": "#FAF7F0",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0E8DA",
+    "inkPrimary": "#171D26",
+    "inkSecondary": "#3D4856",
+    "inkMuted": "#5D6877",
+    "accent": "#1B4FC4",
+    "accentAlt": "#A86A12",
+    "accentSoft": "#DCE6FA",
+    "stroke": "#877D6C",
+    "highlight": "#F6D37A",
+    "danger": "#B42318",
+    "success": "#1F7A4D"
+  }
+}

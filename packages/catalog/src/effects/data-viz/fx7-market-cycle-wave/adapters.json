@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Draw an economic cycle wave and drop a marker on the current phase.",
+    "steps": [
+      "Place a rounded card with a title and a baseline.",
+      "Add four vertical phase dividers and labels.",
+      "Draw the wave left to right with a trim path.",
+      "Drop a highlighted marker on the current phase.",
+      "Caption the current phase in the footer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the wave and marker at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate Trim Paths End on the wave and a marker on the current phase.",
+    "steps": [
+      "Create the wave path from a sine expression.",
+      "Animate Trim Paths End from zero to full.",
+      "Add phase divider lines and labels.",
+      "Drop a highlighted marker on the current phase.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the wave and marker at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Sample a sine wave and reveal it with a normalized dash offset.",
+    "steps": [
+      "Sample the wave over the phase span.",
+      "Set pathLength to one and animate the dash offset.",
+      "Render phase dividers and labels.",
+      "Place the marker at the current phase center."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the wave and marker at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a wave and phase labels over the card and sync the marker.",
+    "steps": [
+      "Add the card and title.",
+      "Reveal the wave left to right.",
+      "Show the phase dividers, labels and current marker."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the wave and marker at the center"
+    }
+  }
+}

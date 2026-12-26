@@ -1,0 +1,35 @@
+{
+  "id": "ft9-formula-variable-hint",
+  "group": "headline",
+  "nameZh": "公式变量注释字",
+  "descriptionZh": "逐项注释公式中每个变量的含义",
+  "tags": [
+    "公式",
+    "变量",
+    "注释",
+    "讲解"
+  ],
+  "family": "infographic",
+  "scenario": "公式变量逐项注释讲解",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "变量注释不超过十二字",
+    "number": "变量对应数值",
+    "color": "取强调色区分变量"
+  },
+  "fontRole": "sans",
+  "sample": "本金 利率 期限",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

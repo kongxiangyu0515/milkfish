@@ -1,0 +1,104 @@
+{
+  "id": "butterfly-divergence",
+  "version": "1.0.0",
+  "name": "Butterfly Divergence",
+  "nameZh": "正负双向蝴蝶对比",
+  "category": "data-viz",
+  "summary": "Positive and negative bars grow in opposite directions from a central axis.",
+  "summaryZh": "正负数值从中央轴分别向左右生长，形成蝴蝶状双向对比。",
+  "useCases": [
+    "Surplus versus deficit",
+    "Sentiment split"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-compare",
+    "数字与占比",
+    "正负",
+    "双向",
+    "对比",
+    "butterfly",
+    "diverging"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed at 400 ms each. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Grow bars away from the central axis in input order with overlapping ease-outs.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Hold the diverging bars, accent the largest magnitude on each side.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the plot while keeping the final bar lengths.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "图表标题",
+      "type": "string",
+      "description": "Heading above the plot",
+      "defaultValue": "Net positions"
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "labelZh": "单位",
+      "type": "string",
+      "description": "Suffix on each value",
+      "defaultValue": "k"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "数据项",
+      "type": "data-series",
+      "description": "Two to six signed values with short labels",
+      "defaultValue": [
+        { "label": "A", "value": 34 },
+        { "label": "B", "value": -22 },
+        { "label": "C", "value": 48 },
+        { "label": "D", "value": -31 },
+        { "label": "E", "value": 18 }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "Net positions",
+    "unit": "k",
+    "items": [
+      { "label": "A", "value": 34 },
+      { "label": "B", "value": -22 },
+      { "label": "C", "value": 48 },
+      { "label": "D", "value": -31 },
+      { "label": "E", "value": 18 }
+    ]
+  },
+  "aiDescription": "Place a central vertical axis at the plot center. Grow positive bars right and negative bars left, scaling length by the magnitude over the shared peak. Label each row on the side opposite its bar and accent the largest magnitude on each side. Keep entrance and exit fixed and adjust the reading hold."
+}

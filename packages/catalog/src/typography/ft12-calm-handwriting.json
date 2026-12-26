@@ -1,0 +1,34 @@
+{
+  "id": "ft12-calm-handwriting",
+  "group": "caption",
+  "nameZh": "情绪安抚手写体",
+  "descriptionZh": "手写小字轻轻安抚紧绷的情绪",
+  "tags": [
+    "安抚",
+    "手写",
+    "情绪",
+    "疗愈"
+  ],
+  "family": "emotion",
+  "scenario": "情绪安抚旁白、呼吸练习提示",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "安抚短句 ≤ 14 字",
+    "color": "文字取 inkSecondary，引号取 accentSoft"
+  },
+  "fontRole": "editorial",
+  "sample": "先深呼吸 慢慢来",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 500,
+    "fontSize": 32,
+    "tracking": 3,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "product-spec-showdown",
+  "name": "Product Spec Showdown",
+  "nameZh": "数码与产品横评对比",
+  "vertical": "product-comparison",
+  "description": "Introduce the contenders, compare specs row by row and pick the best option within budget before cutting back to the host.",
+  "descriptionZh": "用人后大字引出横评，逐项对比参数，按预算选出最合适的产品，再切回口播总结。",
+  "recommendedPaletteId": "signal-lemon",
+  "recommendedAspectRatio": "9:16",
+  "shots": [
+    {
+      "effectId": "portrait-type-sandwich",
+      "note": "人后大字抛出本场横评主题 / Introduce the comparison with large type behind the host."
+    },
+    {
+      "effectId": "spec-row-duel",
+      "note": "逐项亮出参数胜负，不做黑箱总分 / Show who wins each spec without an opaque overall score."
+    },
+    {
+      "effectId": "budget-score-frontier",
+      "note": "按预算红线筛出档位最优解 / Mark the budget limit and pick the best option in range."
+    },
+    {
+      "effectId": "velocity-match-cut",
+      "note": "节奏接切进入结论口播 / Cut on the beat to the host’s verdict."
+    }
+  ]
+}

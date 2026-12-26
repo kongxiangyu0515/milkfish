@@ -1,0 +1,28 @@
+{
+  "id": "st11-high-energy-red-card",
+  "group": "focus",
+  "nameZh": "高能预警红牌",
+  "descriptionZh": "高能片段前的红色预警牌",
+  "tags": [
+    "高能",
+    "预警",
+    "红牌",
+    "警告"
+  ],
+  "family": "impact",
+  "scenario": "高能名场面预警、突发反转提示",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1600,
+  "slots": {
+    "vector": "压在画面边缘，避免遮挡主体",
+    "color": "取警示色"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "danger",
+    "highlight": "danger",
+    "thickness": 12,
+    "rotation": -3,
+    "scale": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "st11-key-point-red-star",
+  "group": "focus",
+  "nameZh": "划重点红星",
+  "descriptionZh": "标注重点的红色五角星贴纸",
+  "tags": [
+    "重点",
+    "红星",
+    "标记",
+    "强调"
+  ],
+  "family": "evidence",
+  "scenario": "拆书重点标注、干货结论强调",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "对准重点句首，留出字距",
+    "color": "取警示色"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "danger",
+    "highlight": "highlight",
+    "thickness": 8,
+    "rotation": 8,
+    "scale": 0.9
+  }
+}

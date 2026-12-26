@@ -1,0 +1,28 @@
+{
+  "id": "st11-behind-scenes-note",
+  "group": "pointer",
+  "nameZh": "幕后花絮贴纸",
+  "descriptionZh": "揭秘拍摄幕后的花絮贴纸",
+  "tags": [
+    "幕后",
+    "花絮",
+    "拍摄",
+    "揭秘"
+  ],
+  "family": "emotion",
+  "scenario": "片尾幕后花絮、拍摄花絮补充说明",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "vector": "贴在画面角落，像便签一样歪贴",
+    "color": "取柔和强调色"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accentAlt",
+    "highlight": "accentSoft",
+    "thickness": 5,
+    "rotation": -6,
+    "scale": 0.78
+  }
+}

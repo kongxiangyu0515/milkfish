@@ -1,0 +1,25 @@
+{
+  "id": "ft5-feedback-formula",
+  "group": "caption",
+  "nameZh": "反馈公式",
+  "descriptionZh": "三明治反馈法公式",
+  "tags": [
+    "职场",
+    "反馈",
+    "方法"
+  ],
+  "fontRole": "sans",
+  "sample": "先肯定再建议后鼓励",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 600,
+    "fontSize": 38,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

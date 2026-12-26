@@ -1,0 +1,33 @@
+{
+  "id": "ft10-podcast-chapter-card",
+  "group": "headline",
+  "nameZh": "播客章节卡",
+  "descriptionZh": "长播客分段处弹出章节标题卡",
+  "tags": [
+    "播客",
+    "章节",
+    "分段"
+  ],
+  "family": "navigation",
+  "scenario": "长播客章节分段镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "章节标题",
+    "color": "取 accent 或 accentAlt 语义色"
+  },
+  "fontRole": "display",
+  "sample": "第二章 选择",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "tag"
+  }
+}

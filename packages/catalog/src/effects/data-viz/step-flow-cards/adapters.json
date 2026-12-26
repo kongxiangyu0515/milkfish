@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Group each number with its title. Alternate opacity ramps with cropped arrow reveals.",
+    "steps": [
+      "Use one row in landscape and one column otherwise. Draw arrowheads at the advancing tips. Select the newest card as it begins.",
+      "Group each number with its title. Alternate opacity ramps with cropped arrow reveals.",
+      "[0 ms] Alternate node reveals and connector draws in equal time slots, starting with 01.",
+      "[700 ms] Keep the full chain visible with the last card selected if enabled.",
+      "[3500 ms] Fade all nodes and arrows together.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 2800,
+      "exitMs": 500,
+      "firstNumber": "01",
+      "slots": "2N-1"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Sequence card opacity and Trim Paths on arrow shafts. Attach heads with pointOnPath.",
+    "steps": [
+      "Use one row in landscape and one column otherwise. Draw arrowheads at the advancing tips. Select the newest card as it begins.",
+      "Sequence card opacity and Trim Paths on arrow shafts. Attach heads with pointOnPath.",
+      "[0 ms] Alternate node reveals and connector draws in equal time slots, starting with 01.",
+      "[700 ms] Keep the full chain visible with the last card selected if enabled.",
+      "[3500 ms] Fade all nodes and arrows together.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 2800,
+      "exitMs": 500,
+      "firstNumber": "01",
+      "slots": "2N-1"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Split entrance into 2N-1 slots. Clamp local progress and interpolate each connector endpoint.",
+    "steps": [
+      "Use one row in landscape and one column otherwise. Draw arrowheads at the advancing tips. Select the newest card as it begins.",
+      "Split entrance into 2N-1 slots. Clamp local progress and interpolate each connector endpoint.",
+      "[0 ms] Alternate node reveals and connector draws in equal time slots, starting with 01.",
+      "[700 ms] Keep the full chain visible with the last card selected if enabled.",
+      "[3500 ms] Fade all nodes and arrows together.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 2800,
+      "exitMs": 500,
+      "firstNumber": "01",
+      "slots": "2N-1"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Sequence numbered panels with expanding arrow overlays in the gaps. Rotate arrows for stacked layouts.",
+    "steps": [
+      "Use one row in landscape and one column otherwise. Draw arrowheads at the advancing tips. Select the newest card as it begins.",
+      "Sequence numbered panels with expanding arrow overlays in the gaps. Rotate arrows for stacked layouts.",
+      "[0 ms] Alternate node reveals and connector draws in equal time slots, starting with 01.",
+      "[700 ms] Keep the full chain visible with the last card selected if enabled.",
+      "[3500 ms] Fade all nodes and arrows together.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 2800,
+      "exitMs": 500,
+      "firstNumber": "01",
+      "slots": "2N-1"
+    }
+  }
+}

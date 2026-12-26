@@ -1,0 +1,27 @@
+{
+  "id": "st8-museum-exhibit-tag",
+  "nameZh": "博物馆展品签",
+  "descriptionZh": "展品旁悬挂的博物馆说明签",
+  "tags": [
+    "博物馆",
+    "展品签",
+    "展览",
+    "说明"
+  ],
+  "group": "pointer",
+  "family": "evidence",
+  "scenario": "博物馆导览、文物介绍与展品旁白",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "vector": "指向展品边缘，留出说明空间"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "inkPrimary",
+    "highlight": "accentAlt",
+    "thickness": 5,
+    "rotation": -4,
+    "scale": 0.86
+  }
+}

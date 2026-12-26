@@ -1,0 +1,93 @@
+{
+  "id": "fx13-bottom-ticker-marquee",
+  "version": "1.0.0",
+  "name": "Bottom Ticker Marquee",
+  "nameZh": "底部信息滚动跑马灯",
+  "category": "overlays",
+  "summary": "Run a slim bottom bar whose messages keep scrolling sideways on a seamless loop.",
+  "summaryZh": "底部细条里的信息横向滚动，首尾相接不停留，前段还带一个跳动圆点。",
+  "useCases": [
+    "资讯条与滚动字幕。",
+    "活动信息循环播报。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-list",
+    "slot-lower-third",
+    "跑马灯",
+    "滚动",
+    "资讯条",
+    "字幕",
+    "ticker",
+    "marquee",
+    "scroll"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 4000,
+    "exitMs": 400,
+    "defaultDurationMs": 4850,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "loop",
+    "stretchNote": "Loop the ticker cycle inside the hold when the clip gets longer."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "底部条带自下推入，标签块先固定。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "信息条按等速向左滚动，首尾循环接续。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "条带向下退出画面。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "标签文字",
+      "description": "最多八个字的标签文字。",
+      "type": "string",
+      "defaultValue": "快讯"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "滚动信息",
+      "description": "两到四条信息，每条最多十个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "今日更新",
+        "要点回顾",
+        "完整版见简介"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "label": "快讯",
+    "items": [
+      "今日更新",
+      "要点回顾",
+      "完整版见简介"
+    ]
+  },
+  "aiDescription": "Run a slim bottom bar whose messages keep scrolling sideways on a seamless loop. CSS/GSAP: translate a duplicated message list left by one full cycle per loop with linear easing and mask the bar with a clipPath rounded rect."
+}

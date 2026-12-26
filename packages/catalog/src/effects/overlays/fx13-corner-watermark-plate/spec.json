@@ -1,0 +1,85 @@
+{
+  "id": "fx13-corner-watermark-plate",
+  "version": "1.0.0",
+  "name": "Corner Identity Plate",
+  "nameZh": "右下角水印身份铭牌",
+  "category": "overlays",
+  "summary": "Tuck a small identity plate into the lower corner with an avatar initial and a role line.",
+  "summaryZh": "身份铭牌从右下角滑入，圆角头像块带首字，姓名与身份分两行排好。",
+  "useCases": [
+    "长期栏目水印。",
+    "访谈人物标识。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-speaker",
+    "slot-upper-right",
+    "水印",
+    "铭牌",
+    "身份",
+    "角标",
+    "watermark",
+    "identity",
+    "plate"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 480,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 4060,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "铭牌自右下角外滑入并轻微过冲。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 14,
+      "description": "头像块亮起，姓名与身份依次浮现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "铭牌缩回右下角外。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "labelZh": "姓名",
+      "description": "最多十个字的姓名或栏目名。",
+      "type": "string",
+      "defaultValue": "林间电台"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "labelZh": "身份",
+      "description": "最多十二个字的身份说明。",
+      "type": "string",
+      "defaultValue": "栏目主理人"
+    }
+  ],
+  "defaultParams": {
+    "name": "林间电台",
+    "role": "栏目主理人"
+  },
+  "aiDescription": "Tuck a small identity plate into the lower corner with an avatar initial and a role line. CSS/GSAP: translate the plate in from 40 px right and 26 px down with easeOutBack, then fade the avatar initial and role line in with a short stagger."
+}

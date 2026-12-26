@@ -1,0 +1,19 @@
+{
+  "id": "st4-hand-scribble",
+  "group": "focus",
+  "nameZh": "手绘涂鸦",
+  "descriptionZh": "手绘涂鸦角线框定关键元素",
+  "tags": [
+    "手绘",
+    "涂鸦",
+    "框选"
+  ],
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 5,
+    "rotation": -3,
+    "scale": 0.9
+  }
+}

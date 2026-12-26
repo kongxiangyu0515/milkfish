@@ -1,0 +1,34 @@
+{
+  "id": "ft12-ingredient-avoid-cross",
+  "group": "headline",
+  "nameZh": "成分表避雷红叉字",
+  "descriptionZh": "成分表里的红灯成分用红叉醒目标出",
+  "tags": [
+    "成分",
+    "避雷",
+    "红灯",
+    "科普"
+  ],
+  "family": "impact",
+  "scenario": "成分表避雷、配料表风险提示",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "成分名或避雷短句 ≤ 16 字",
+    "color": "叉线取 danger，文字取 inkPrimary"
+  },
+  "fontRole": "display",
+  "sample": "这两个成分要避开",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "strike"
+  }
+}

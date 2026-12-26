@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A book page rises in and turns a corner to reveal the chapter number.",
+    "steps": [
+      "将书页、翻角与章节序号分层，设置整体位置、翻角遮罩与透明度关键帧",
+      "enter 400 ms (easeOutCubic) · 书页从下方上浮淡入",
+      "hold 3000 ms (easeOutBack) · 书页右上角掀起翻页，露出章节序号",
+      "exit 360 ms (easeInCubic) · 书页淡出",
+      "Keep 400 ms in and 360 ms out. Map the page turn to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 3000, "exitMs": 360, "css_gsap": "Rise the page with easeOutCubic and grow the fold triangle with easeOutBack." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A book page rises in and turns a corner to reveal the chapter number.",
+    "steps": [
+      "为书页设置 Position 与 Opacity 关键帧，用形状层遮罩表现翻角",
+      "enter 400 ms (easeOutCubic) · 书页从下方上浮淡入",
+      "hold 3000 ms (easeOutBack) · 书页右上角掀起翻页，露出章节序号",
+      "exit 360 ms (easeInCubic) · 书页淡出",
+      "Keep 400 ms in and 360 ms out. Map the page turn to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 3000, "exitMs": 360, "css_gsap": "Rise the page with easeOutCubic and grow the fold triangle with easeOutBack." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A book page rises in and turns a corner to reveal the chapter number.",
+    "steps": [
+      "Interpolate the page rise and fold size from frame time and reveal the chapter ordinal",
+      "enter 400 ms (easeOutCubic) · 书页从下方上浮淡入",
+      "hold 3000 ms (easeOutBack) · 书页右上角掀起翻页，露出章节序号",
+      "exit 360 ms (easeInCubic) · 书页淡出",
+      "Keep 400 ms in and 360 ms out. Map the page turn to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 3000, "exitMs": 360, "css_gsap": "Rise the page with easeOutCubic and grow the fold triangle with easeOutBack." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A book page rises in and turns a corner to reveal the chapter number.",
+    "steps": [
+      "对齐章节切换与口播节奏，设置书页位移、翻角和序号轨道",
+      "enter 400 ms (easeOutCubic) · 书页从下方上浮淡入",
+      "hold 3000 ms (easeOutBack) · 书页右上角掀起翻页，露出章节序号",
+      "exit 360 ms (easeInCubic) · 书页淡出",
+      "Keep 400 ms in and 360 ms out. Map the page turn to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 3000, "exitMs": 360, "css_gsap": "Rise the page with easeOutCubic and grow the fold triangle with easeOutBack." }
+  }
+}

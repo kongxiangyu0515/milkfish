@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A winding river carries milestone pins and their event cards.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题与河道底纹淡入。",
+      "471 ms (easeInOutCubic) — 河水自左向右流出，插点逐个落下并展开事件卡片。",
+      "3895 ms (easeInQuad) — 河道与卡片逐渐淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stroke-draw the river with a long dash offset, then drop each pin with a quick vertical spring and unfold its card."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A winding river carries milestone pins and their event cards.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题与河道底纹淡入。",
+      "471 ms (easeInOutCubic) — 河水自左向右流出，插点逐个落下并展开事件卡片。",
+      "3895 ms (easeInQuad) — 河道与卡片逐渐淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stroke-draw the river with a long dash offset, then drop each pin with a quick vertical spring and unfold its card."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A winding river carries milestone pins and their event cards.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题与河道底纹淡入。",
+      "471 ms (easeInOutCubic) — 河水自左向右流出，插点逐个落下并展开事件卡片。",
+      "3895 ms (easeInQuad) — 河道与卡片逐渐淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stroke-draw the river with a long dash offset, then drop each pin with a quick vertical spring and unfold its card."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A winding river carries milestone pins and their event cards.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题与河道底纹淡入。",
+      "471 ms (easeInOutCubic) — 河水自左向右流出，插点逐个落下并展开事件卡片。",
+      "3895 ms (easeInQuad) — 河道与卡片逐渐淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stroke-draw the river with a long dash offset, then drop each pin with a quick vertical spring and unfold its card."
+    }
+  }
+}

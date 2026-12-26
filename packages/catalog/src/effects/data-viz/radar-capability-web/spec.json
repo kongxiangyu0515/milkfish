@@ -1,0 +1,171 @@
+{
+  "id": "radar-capability-web",
+  "version": "1.0.0",
+  "name": "Radar Capability Web",
+  "nameZh": "五维能力雷达图",
+  "category": "data-viz",
+  "summary": "Compare two five-axis score profiles with a rotating focus card.",
+  "summaryZh": "逐轴对比基线与候选得分，轮流聚焦五项能力。",
+  "useCases": [
+    "AI model benchmarks",
+    "Product comparisons"
+  ],
+  "tags": ["scene-compare", "role-compare", "评测与对比", "选购", "对照",
+    "radar",
+    "benchmark",
+    "comparison"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3400,
+    "exitMs": 350,
+    "defaultDurationMs": 4170,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Stretch only the hold, preserving the entrance and exit."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade in five guide pentagons at 20-point intervals and expand the dashed baseline clockwise from the top axis.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Expand candidate vertices over the first 25% of hold with cubic ease-out. Match labels to baseline order and highlight each axis for one fifth of hold, showing both scores.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "Fade the chart and score card together.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "Up to 16 characters",
+      "type": "string",
+      "defaultValue": "模型能力对比"
+    },
+    {
+      "key": "baseline",
+      "label": "Baseline",
+      "labelZh": "基线",
+      "description": "Five matching unique labels (up to 8 characters), integer scores from 0 to 100",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "推理",
+          "value": 71
+        },
+        {
+          "label": "代码",
+          "value": 58
+        },
+        {
+          "label": "检索",
+          "value": 82
+        },
+        {
+          "label": "写作",
+          "value": 68
+        },
+        {
+          "label": "效率",
+          "value": 90
+        }
+      ]
+    },
+    {
+      "key": "candidate",
+      "label": "Candidate",
+      "labelZh": "候选",
+      "description": "Five matching unique labels (up to 8 characters), integer scores from 0 to 100",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "推理",
+          "value": 92
+        },
+        {
+          "label": "代码",
+          "value": 89
+        },
+        {
+          "label": "检索",
+          "value": 62
+        },
+        {
+          "label": "写作",
+          "value": 83
+        },
+        {
+          "label": "效率",
+          "value": 78
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "模型能力对比",
+    "baseline": [
+      {
+        "label": "推理",
+        "value": 71
+      },
+      {
+        "label": "代码",
+        "value": 58
+      },
+      {
+        "label": "检索",
+        "value": 82
+      },
+      {
+        "label": "写作",
+        "value": 68
+      },
+      {
+        "label": "效率",
+        "value": 90
+      }
+    ],
+    "candidate": [
+      {
+        "label": "推理",
+        "value": 92
+      },
+      {
+        "label": "代码",
+        "value": 89
+      },
+      {
+        "label": "检索",
+        "value": 62
+      },
+      {
+        "label": "写作",
+        "value": 83
+      },
+      {
+        "label": "效率",
+        "value": 78
+      }
+    ]
+  },
+  "aiDescription": "Fade in five guide pentagons at 20-point intervals and expand the dashed baseline clockwise from the top axis. Expand candidate vertices over the first 25% of hold with cubic ease-out. Match labels to baseline order and highlight each axis for one fifth of hold, showing both scores. Fade the chart and score card together. Stretch only the hold, preserving the entrance and exit."
+}

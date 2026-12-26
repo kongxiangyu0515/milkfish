@@ -1,0 +1,98 @@
+{
+  "id": "fx11-ink-wash-dissolve",
+  "version": "1.0.0",
+  "name": "Ink Wash Dissolve",
+  "nameZh": "水墨晕染淡切转场",
+  "category": "transitions",
+  "summary": "Ink blooms bleed across paper and dissolve into the next scene.",
+  "summaryZh": "墨团在纸面晕开，边界渗化，画面随之淡入下一镜。",
+  "useCases": [
+    "东方美学与纪录片段落过渡。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "slot-canvas",
+    "水墨",
+    "晕染",
+    "淡切",
+    "ink",
+    "wash",
+    "dissolve"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 200,
+    "exitMs": 320,
+    "defaultDurationMs": 820,
+    "minDurationMs": 500,
+    "maxDurationMs": 2400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and keep the cut at the hold midpoint."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "纸纹与前一层场景淡入，墨点落下。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 38,
+      "description": "墨团晕开并渗化边缘，遮盖画面。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 62,
+      "description": "墨色褪去，新场景显现。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "wetness",
+      "label": "Wetness",
+      "labelZh": "晕染湿度",
+      "description": "墨团扩散的柔和程度。",
+      "type": "number",
+      "defaultValue": 0.75,
+      "min": 0.2,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "key": "bleed",
+      "label": "Bleed edge",
+      "labelZh": "渗化边缘",
+      "description": "边缘的渗化形态。",
+      "type": "enum",
+      "defaultValue": "soft",
+      "options": [
+        {
+          "value": "soft",
+          "label": "Soft bloom",
+          "labelZh": "柔和晕开"
+        },
+        {
+          "value": "sharp",
+          "label": "Crisp edge",
+          "labelZh": "清晰边缘"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "wetness": 0.75,
+    "bleed": "soft"
+  },
+  "aiDescription": "Ink blooms bleed across paper and dissolve into the next scene. CSS/GSAP: Expand several radial-gradient blobs behind a mask, then fade the whole ink layer out to reveal the next scene."
+}

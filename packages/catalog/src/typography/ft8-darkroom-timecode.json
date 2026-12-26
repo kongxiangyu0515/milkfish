@@ -1,0 +1,34 @@
+{
+  "id": "ft8-darkroom-timecode",
+  "nameZh": "胶片暗房时间码字",
+  "descriptionZh": "暗房胶片质感的时间码字幕",
+  "tags": [
+    "胶片",
+    "暗房",
+    "时间码",
+    "复古"
+  ],
+  "group": "caption",
+  "family": "navigation",
+  "scenario": "胶片片头、回忆段落与时间标记",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "text": "时间码不超过十二位",
+    "color": "取高亮色作数字"
+  },
+  "fontRole": "display",
+  "sample": "00:08:15:24",
+  "textStyle": {
+    "fill": "highlight",
+    "background": "inkPrimary",
+    "accent": "accentSoft",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 3,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "outline"
+  }
+}

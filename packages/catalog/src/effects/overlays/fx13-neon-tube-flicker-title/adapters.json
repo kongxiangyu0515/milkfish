@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Light a hollow neon headline that flickers on, buzzes, and settles into a steady glow.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (linear) — 灯管逐段通电，标题在闪烁中亮起。",
+      "740 ms (easeOutCubic) — 电流抖动收小，外层辉光稳定下来。",
+      "3915 ms (easeInQuad) — 灯管由亮转暗，辉光一并收回。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stack a blurred stroke copy under a crisp stroke copy and modulate their opacity with an absolute-sine flicker envelope that decays across the entrance."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Light a hollow neon headline that flickers on, buzzes, and settles into a steady glow.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (linear) — 灯管逐段通电，标题在闪烁中亮起。",
+      "740 ms (easeOutCubic) — 电流抖动收小，外层辉光稳定下来。",
+      "3915 ms (easeInQuad) — 灯管由亮转暗，辉光一并收回。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stack a blurred stroke copy under a crisp stroke copy and modulate their opacity with an absolute-sine flicker envelope that decays across the entrance."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Light a hollow neon headline that flickers on, buzzes, and settles into a steady glow.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (linear) — 灯管逐段通电，标题在闪烁中亮起。",
+      "740 ms (easeOutCubic) — 电流抖动收小，外层辉光稳定下来。",
+      "3915 ms (easeInQuad) — 灯管由亮转暗，辉光一并收回。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stack a blurred stroke copy under a crisp stroke copy and modulate their opacity with an absolute-sine flicker envelope that decays across the entrance."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Light a hollow neon headline that flickers on, buzzes, and settles into a steady glow.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (linear) — 灯管逐段通电，标题在闪烁中亮起。",
+      "740 ms (easeOutCubic) — 电流抖动收小，外层辉光稳定下来。",
+      "3915 ms (easeInQuad) — 灯管由亮转暗，辉光一并收回。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stack a blurred stroke copy under a crisp stroke copy and modulate their opacity with an absolute-sine flicker envelope that decays across the entrance."
+    }
+  }
+}

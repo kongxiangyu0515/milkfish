@@ -1,0 +1,25 @@
+{
+  "id": "ft4-crash-down",
+  "group": "headline",
+  "nameZh": "跌幅冲击",
+  "descriptionZh": "大跌数字冲击花字，强化下跌幅度",
+  "tags": [
+    "涨跌",
+    "数字",
+    "冲击"
+  ],
+  "fontRole": "display",
+  "sample": "暴跌",
+  "textStyle": {
+    "fill": "danger",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 58,
+    "tracking": -1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

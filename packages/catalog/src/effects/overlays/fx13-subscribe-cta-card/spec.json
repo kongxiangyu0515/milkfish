@@ -1,0 +1,85 @@
+{
+  "id": "fx13-subscribe-cta-card",
+  "version": "1.0.0",
+  "name": "Subscribe Call To Action Card",
+  "nameZh": "结尾订阅引导互动卡片",
+  "category": "overlays",
+  "summary": "Land an end card with a bell badge, a pulsing halo and a clear subscribe prompt.",
+  "summaryZh": "结尾卡片带铃铛标记与脉冲光晕落定，行动提示条随后亮起。",
+  "useCases": [
+    "视频结尾引导。",
+    "系列栏目订阅提示。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-summary",
+    "slot-center",
+    "订阅",
+    "结尾",
+    "引导",
+    "卡片",
+    "subscribe",
+    "end-card",
+    "action"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 550,
+    "holdMs": 3000,
+    "exitMs": 450,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片自下方推入，铃铛标记同时落位。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 14,
+      "description": "光晕按节拍脉冲，行动提示条亮起。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "整卡淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "卡片标题",
+      "description": "最多十个字的卡片标题。",
+      "type": "string",
+      "defaultValue": "记得订阅"
+    },
+    {
+      "key": "action",
+      "label": "Action",
+      "labelZh": "行动提示",
+      "description": "最多十个字的行动提示。",
+      "type": "string",
+      "defaultValue": "点击关注"
+    }
+  ],
+  "defaultParams": {
+    "title": "记得订阅",
+    "action": "点击关注"
+  },
+  "aiDescription": "Land an end card with a bell badge, a pulsing halo and a clear subscribe prompt. CSS/GSAP: pop the card with a back ease on entry, pulse a halo circle with a sine envelope during the hold, then fade the whole group on exit."
+}

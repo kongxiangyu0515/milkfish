@@ -1,0 +1,33 @@
+{
+  "id": "ft10-podcast-timestamp-line",
+  "group": "caption",
+  "nameZh": "播客时间戳引述",
+  "descriptionZh": "引述片段前标出播客时间戳",
+  "tags": [
+    "播客",
+    "时间戳",
+    "引述"
+  ],
+  "family": "navigation",
+  "scenario": "播客片段回听镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "时间戳与引述短句",
+    "color": "取 inkMuted 或 accent 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "十二分三十秒",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

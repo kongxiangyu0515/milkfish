@@ -1,0 +1,108 @@
+{
+  "id": "fx11-purchasing-power-bars",
+  "version": "1.0.0",
+  "name": "Purchasing Power Bars",
+  "nameZh": "购买力变化对比条",
+  "category": "data-viz",
+  "summary": "Paired bars contrast buying power between two periods row by row.",
+  "summaryZh": "每一行用两条并排的长条对比两个时期的购买力，差额随行号弹出。",
+  "useCases": [
+    "对比不同时期的购买力变化。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-compare",
+    "购买力",
+    "对比条",
+    "时期变化",
+    "purchasing",
+    "power",
+    "bars"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题、两列表头与行标签淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "每行前后两条长条依次伸长，差额标签从条尾弹出。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "购买力变了多少"
+    },
+    {
+      "key": "beforeLabel",
+      "label": "Earlier label",
+      "labelZh": "前期标签",
+      "description": "前期名称，最多 8 个字。",
+      "type": "string",
+      "defaultValue": "十年前"
+    },
+    {
+      "key": "afterLabel",
+      "label": "Later label",
+      "labelZh": "后期标签",
+      "description": "后期名称，最多 8 个字。",
+      "type": "string",
+      "defaultValue": "如今"
+    },
+    {
+      "key": "rows",
+      "label": "Rows",
+      "labelZh": "对比行",
+      "description": "3 至 4 行，每行「项目,前期数值,后期数值」，数值为 0 到 100 的整数。",
+      "type": "string-list",
+      "defaultValue": [
+        "食品,100,86",
+        "住房,100,74",
+        "教育,100,92"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "购买力变了多少",
+    "beforeLabel": "十年前",
+    "afterLabel": "如今",
+    "rows": [
+      "食品,100,86",
+      "住房,100,74",
+      "教育,100,92"
+    ]
+  },
+  "aiDescription": "Paired bars contrast buying power between two periods row by row. CSS/GSAP: Grow the two bars per row from the left baseline with staggered delays, then slide the delta chip out from the longer bar end."
+}

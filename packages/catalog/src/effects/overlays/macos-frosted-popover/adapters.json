@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A frosted glass popover springs up from its anchor and retracts.",
+    "steps": [
+      "将浮窗背景、描边、标题与正文分层，设置整体缩放与透明度关键帧",
+      "enter 360 ms (easeOutBack) · 浮窗从锚点以 0.6 比例弹性放大到 1",
+      "hold 2600 ms (linear) · 浮窗保持静止",
+      "exit 320 ms (easeInCubic) · 浮窗回缩到锚点并淡出",
+      "Keep 360 ms in and 320 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Scale from 0.6 with easeOutBack, fade with easeInCubic." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A frosted glass popover springs up from its anchor and retracts.",
+    "steps": [
+      "为浮窗图层设置 Scale 与 Opacity 关键帧，锚点置于箭头根部",
+      "enter 360 ms (easeOutBack) · 浮窗从锚点以 0.6 比例弹性放大到 1",
+      "hold 2600 ms (linear) · 浮窗保持静止",
+      "exit 320 ms (easeInCubic) · 浮窗回缩到锚点并淡出",
+      "Keep 360 ms in and 320 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Scale from 0.6 with easeOutBack, fade with easeInCubic." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A frosted glass popover springs up from its anchor and retracts.",
+    "steps": [
+      "Interpolate scale and opacity from frame time and apply to the popover group",
+      "enter 360 ms (easeOutBack) · 浮窗从锚点以 0.6 比例弹性放大到 1",
+      "hold 2600 ms (linear) · 浮窗保持静止",
+      "exit 320 ms (easeInCubic) · 浮窗回缩到锚点并淡出",
+      "Keep 360 ms in and 320 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Scale from 0.6 with easeOutBack, fade with easeInCubic." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A frosted glass popover springs up from its anchor and retracts.",
+    "steps": [
+      "对齐弹窗出现与旁白提示时机，设置缩放和透明度轨道",
+      "enter 360 ms (easeOutBack) · 浮窗从锚点以 0.6 比例弹性放大到 1",
+      "hold 2600 ms (linear) · 浮窗保持静止",
+      "exit 320 ms (easeInCubic) · 浮窗回缩到锚点并淡出",
+      "Keep 360 ms in and 320 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Scale from 0.6 with easeOutBack, fade with easeInCubic." }
+  }
+}

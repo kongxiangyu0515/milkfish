@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-history-biography",
+  "group": "explain",
+  "nameZh": "历史人物传记",
+  "descriptionZh": "人物开场、五段时间轴、年代证据、抉择权衡、细节聚焦、作者引用、人物总结与唱片转场",
+  "tags": [
+    "历史",
+    "人物",
+    "传记"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-chapter-title"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "five-node-timeline"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx9-timeline-era-scroll",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "scale-balance-compare"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st5-loupe-ring"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-source-author"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-macro-verdict"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "vinyl-chapter-cut",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft9-big-number-jump",
+  "group": "headline",
+  "nameZh": "大额数字跳动主标",
+  "descriptionZh": "大额数字弹跳突出主标题",
+  "tags": [
+    "数字",
+    "大额",
+    "主标",
+    "跳动"
+  ],
+  "family": "numeric",
+  "scenario": "保费保额与账单大数字开场",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "主标短语不超过十二字",
+    "number": "大额数字可带千分位",
+    "color": "取强调色或高亮色"
+  },
+  "fontRole": "display",
+  "sample": "总保费 128000 元",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 56,
+    "tracking": 0,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

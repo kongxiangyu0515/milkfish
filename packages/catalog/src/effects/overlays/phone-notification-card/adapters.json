@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Notification cards slide into a phone frame one after another.",
+    "steps": [
+      "将手机边框、听筒条与两张通知卡片分层，为卡片设置纵向位移关键帧",
+      "enter 360 ms (easeOutCubic) · 手机边框与第一张通知卡片滑入",
+      "hold 2600 ms (easeOutCubic) · 第二张通知卡片依次滑入并堆叠",
+      "exit 320 ms (easeInCubic) · 手机与卡片整体淡出",
+      "Keep 360 ms in and 320 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Stagger card translateY, keep the phone bezel fixed." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Notification cards slide into a phone frame one after another.",
+    "steps": [
+      "为每张卡片设置 Position 关键帧，按序号延迟入场",
+      "enter 360 ms (easeOutCubic) · 手机边框与第一张通知卡片滑入",
+      "hold 2600 ms (easeOutCubic) · 第二张通知卡片依次滑入并堆叠",
+      "exit 320 ms (easeInCubic) · 手机与卡片整体淡出",
+      "Keep 360 ms in and 320 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Stagger card translateY, keep the phone bezel fixed." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Notification cards slide into a phone frame one after another.",
+    "steps": [
+      "Interpolate each card translateY from frame time with a per-card delay",
+      "enter 360 ms (easeOutCubic) · 手机边框与第一张通知卡片滑入",
+      "hold 2600 ms (easeOutCubic) · 第二张通知卡片依次滑入并堆叠",
+      "exit 320 ms (easeInCubic) · 手机与卡片整体淡出",
+      "Keep 360 ms in and 320 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Stagger card translateY, keep the phone bezel fixed." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Notification cards slide into a phone frame one after another.",
+    "steps": [
+      "对齐通知卡入场与口播节奏，设置纵向位移与透明度",
+      "enter 360 ms (easeOutCubic) · 手机边框与第一张通知卡片滑入",
+      "hold 2600 ms (easeOutCubic) · 第二张通知卡片依次滑入并堆叠",
+      "exit 320 ms (easeInCubic) · 手机与卡片整体淡出",
+      "Keep 360 ms in and 320 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Stagger card translateY, keep the phone bezel fixed." }
+  }
+}

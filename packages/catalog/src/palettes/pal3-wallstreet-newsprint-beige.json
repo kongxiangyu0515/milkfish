@@ -1,0 +1,28 @@
+{
+  "id": "pal3-wallstreet-newsprint-beige",
+  "name": "Wall Street Newsprint Beige",
+  "nameZh": "华尔街报刊米",
+  "description": "Newsprint beige stock with charcoal columns, ink blue links, and ledger green.",
+  "descriptionZh": "报刊米黄纸感配炭黑正文、墨蓝标题与账本绿，适合财经报刊式排版。",
+  "mode": "light",
+  "tags": [
+    "newsprint",
+    "finance",
+    "editorial"
+  ],
+  "tokens": {
+    "bg": "#F1E9D8",
+    "surface": "#FBF6E9",
+    "surfaceAlt": "#E4D9C2",
+    "inkPrimary": "#1A1B1D",
+    "inkSecondary": "#3C4147",
+    "inkMuted": "#5F666D",
+    "accent": "#1E4B7A",
+    "accentAlt": "#1F6A4D",
+    "accentSoft": "#D8E3EC",
+    "stroke": "#9A8F79",
+    "highlight": "#E7C56B",
+    "danger": "#A52A2A",
+    "success": "#1D6B45"
+  }
+}

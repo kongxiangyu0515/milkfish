@@ -1,0 +1,33 @@
+{
+  "id": "circle-emphasis",
+  "group": "headline",
+  "nameZh": "手写圈注",
+  "descriptionZh": "手绘椭圆圈住最关键一句",
+  "tags": [
+    "圈选",
+    "强调",
+    "手写"
+  ],
+  "family": "emotion",
+  "scenario": "手写圈注关键句",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "关键短句 ≤ 18 字",
+    "color": "accent 或 highlight"
+  },
+  "fontRole": "sans",
+  "sample": "关键在这里",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "decoration": "circle",
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

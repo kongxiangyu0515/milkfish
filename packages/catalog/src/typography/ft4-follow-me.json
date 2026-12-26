@@ -1,0 +1,25 @@
+{
+  "id": "ft4-follow-me",
+  "group": "headline",
+  "nameZh": "片尾关注",
+  "descriptionZh": "片尾关注引导花字，引导观众订阅",
+  "tags": [
+    "片尾",
+    "引导",
+    "关注"
+  ],
+  "fontRole": "display",
+  "sample": "关注不迷路",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ft8-deadline-stamp-title",
+  "nameZh": "截稿时限印字",
+  "descriptionZh": "报纸截稿印章式时限提示",
+  "tags": [
+    "截稿",
+    "时限",
+    "印章",
+    "报纸"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "新闻片头、播报倒计时与截稿提示",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "时限提示不超过十字",
+    "color": "取警示色作印泥"
+  },
+  "fontRole": "display",
+  "sample": "距截稿 三小时",
+  "textStyle": {
+    "fill": "danger",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 3,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "stamp"
+  }
+}

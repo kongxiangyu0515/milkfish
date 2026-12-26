@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Switch the frame cell by cell in a scattered dissolve until the next shot is whole.",
+    "steps": [
+      "Stack both shots on adjacent tracks and keyframe the mask or transform on the incoming clip against the cue times.",
+      "0 ms (easeInOutCubic) — 像素格自散点次序亮起，后一镜从格子里透出。",
+      "412 ms (linear) — 全部像素格完成切换，边缘留下短促色斑。",
+      "578 ms (easeOutCubic) — 色斑褪去，画面完全交给后一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 180,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "score every cell with a deterministic hash, switch it on when the hold progress passes its threshold, and list the switched cells in a clipPath."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Switch the frame cell by cell in a scattered dissolve until the next shot is whole.",
+    "steps": [
+      "Build both shots as precomps, animate the mask or transform on the top layer, and match easing to the cue times.",
+      "0 ms (easeInOutCubic) — 像素格自散点次序亮起，后一镜从格子里透出。",
+      "412 ms (linear) — 全部像素格完成切换，边缘留下短促色斑。",
+      "578 ms (easeOutCubic) — 色斑褪去，画面完全交给后一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 180,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "score every cell with a deterministic hash, switch it on when the hold progress passes its threshold, and list the switched cells in a clipPath."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Switch the frame cell by cell in a scattered dissolve until the next shot is whole.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeInOutCubic) — 像素格自散点次序亮起，后一镜从格子里透出。",
+      "412 ms (linear) — 全部像素格完成切换，边缘留下短促色斑。",
+      "578 ms (easeOutCubic) — 色斑褪去，画面完全交给后一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 180,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "score every cell with a deterministic hash, switch it on when the hold progress passes its threshold, and list the switched cells in a clipPath."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Switch the frame cell by cell in a scattered dissolve until the next shot is whole.",
+    "steps": [
+      "Place the two shots on stacked tracks and trigger the mask or transform beat on the incoming clip at the matching phrase.",
+      "0 ms (easeInOutCubic) — 像素格自散点次序亮起，后一镜从格子里透出。",
+      "412 ms (linear) — 全部像素格完成切换，边缘留下短促色斑。",
+      "578 ms (easeOutCubic) — 色斑褪去，画面完全交给后一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 180,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "score every cell with a deterministic hash, switch it on when the hold progress passes its threshold, and list the switched cells in a clipPath."
+    }
+  }
+}

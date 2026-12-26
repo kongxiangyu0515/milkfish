@@ -1,0 +1,35 @@
+{
+  "id": "ft15-comment-link-guide",
+  "nameZh": "评论区链接指引字",
+  "descriptionZh": "片尾把链接位置说清楚，一条指引字引导观众去评论区",
+  "tags": [
+    "评论区",
+    "链接",
+    "指引",
+    "转化"
+  ],
+  "group": "caption",
+  "family": "navigation",
+  "scenario": "口播结尾的链接引导镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "指引语不超过十四字",
+    "arrow": "箭头指向评论区方向",
+    "color": "强调色高亮关键词"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 32,
+    "tracking": 1.5,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  },
+  "sample": "链接放在评论区"
+}

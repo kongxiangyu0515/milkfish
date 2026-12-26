@@ -1,0 +1,25 @@
+{
+  "id": "ft3-chapter-index",
+  "group": "headline",
+  "nameZh": "章节导览",
+  "descriptionZh": "一次列出本期全部章节",
+  "tags": [
+    "章节",
+    "导览",
+    "清单"
+  ],
+  "fontRole": "display",
+  "sample": "本期共三个章节",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

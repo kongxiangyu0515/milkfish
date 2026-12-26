@@ -1,0 +1,28 @@
+{
+  "id": "pal3-medical-clean-blue",
+  "name": "Medical Clean Blue",
+  "nameZh": "医疗科普洁净蓝",
+  "description": "Clinical white and pale azure with trustworthy cobalt and fresh teal for health explainers.",
+  "descriptionZh": "洁净白与浅天蓝配可信钴蓝和清爽青绿，适合医疗科普与健康宣教。",
+  "mode": "light",
+  "tags": [
+    "medical",
+    "clean",
+    "blue"
+  ],
+  "tokens": {
+    "bg": "#F2F8FC",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#DCECF7",
+    "inkPrimary": "#102A3E",
+    "inkSecondary": "#2C4C64",
+    "inkMuted": "#4D6C83",
+    "accent": "#1268B3",
+    "accentAlt": "#0D8478",
+    "accentSoft": "#D0E7F8",
+    "stroke": "#83A8C0",
+    "highlight": "#FFE08A",
+    "danger": "#B72E3F",
+    "success": "#187A5B"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft11-danmaku-roast-flood",
+  "group": "caption",
+  "nameZh": "弹幕刷屏吐槽字",
+  "descriptionZh": "模拟弹幕刷屏的连珠吐槽字",
+  "tags": [
+    "弹幕",
+    "刷屏",
+    "吐槽",
+    "观众"
+  ],
+  "family": "emotion",
+  "scenario": "综艺笑点弹幕刷屏、观众吐槽集中爆发",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "text": "吐槽短句，最多十二字",
+    "repeat": "刷屏条数，三到六条",
+    "color": "取强调色或次级文字色"
+  },
+  "fontRole": "sans",
+  "sample": "笑到停不下来",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 32,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "bubble"
+  }
+}

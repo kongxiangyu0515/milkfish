@@ -1,0 +1,28 @@
+{
+  "id": "pal3-kraft-paper-history",
+  "name": "History Classics Kraft Paper",
+  "nameZh": "历史古籍牛皮纸",
+  "description": "Aged kraft stock with sepia ink, cinnabar chapter marks, and faded indigo notes.",
+  "descriptionZh": "做旧牛皮纸底配深褐墨字、朱砂印记与褪色靛蓝批注，适合历史古籍类讲述。",
+  "mode": "light",
+  "tags": [
+    "history",
+    "kraft",
+    "classic"
+  ],
+  "tokens": {
+    "bg": "#EBDCC0",
+    "surface": "#F7EEDB",
+    "surfaceAlt": "#DCC9A6",
+    "inkPrimary": "#2A1D12",
+    "inkSecondary": "#4D3823",
+    "inkMuted": "#6E543A",
+    "accent": "#9B3F22",
+    "accentAlt": "#36536B",
+    "accentSoft": "#E4CBA7",
+    "stroke": "#9C8462",
+    "highlight": "#D9B05C",
+    "danger": "#8F2F25",
+    "success": "#3F6644"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "st2-warning-triangle",
+  "group": "focus",
+  "nameZh": "警示三角",
+  "descriptionZh": "警示三角框出风险区",
+  "tags": ["警示", "三角", "风险"],
+  "vector": {
+    "shape": "corners",
+    "stroke": "danger",
+    "highlight": "danger",
+    "thickness": 9,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ft10-shortcut-cheatsheet-line",
+  "group": "caption",
+  "nameZh": "快捷键速查行",
+  "descriptionZh": "一行列出最常用的快捷键组合",
+  "tags": [
+    "快捷键",
+    "速查",
+    "清单"
+  ],
+  "family": "infographic",
+  "scenario": "快捷键速查镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "速查清单行",
+    "color": "取 accent 或 highlight 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "三个键记住全部",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 32,
+    "tracking": 2,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

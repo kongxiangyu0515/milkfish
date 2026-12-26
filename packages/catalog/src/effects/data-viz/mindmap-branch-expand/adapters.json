@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A central idea expands into radiating branches with child labels.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Draw the central node, then grow each branch outward in sequence.",
+      "[0 ms] Draw the central node at the hub.",
+      "[400 ms] Grow each branch outward in sequence and reveal its child label.",
+      "[3200 ms] Fade the mind map while keeping the branch geometry fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the expanded branches and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A central idea expands into radiating branches with child labels.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Draw the central node, then grow each branch outward in sequence.",
+      "[0 ms] Draw the central node at the hub.",
+      "[400 ms] Grow each branch outward in sequence and reveal its child label.",
+      "[3200 ms] Fade the mind map while keeping the branch geometry fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the expanded branches and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A central idea expands into radiating branches with child labels.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Draw the central node, then grow each branch outward in sequence.",
+      "[0 ms] Draw the central node at the hub.",
+      "[400 ms] Grow each branch outward in sequence and reveal its child label.",
+      "[3200 ms] Fade the mind map while keeping the branch geometry fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the expanded branches and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A central idea expands into radiating branches with child labels.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Draw the central node, then grow each branch outward in sequence.",
+      "[0 ms] Draw the central node at the hub.",
+      "[400 ms] Grow each branch outward in sequence and reveal its child label.",
+      "[3200 ms] Fade the mind map while keeping the branch geometry fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the expanded branches and fade out as one group"
+    }
+  }
+}

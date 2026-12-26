@@ -1,0 +1,28 @@
+{
+  "id": "st11-bookmark-tassel",
+  "group": "pointer",
+  "nameZh": "书签流苏贴纸",
+  "descriptionZh": "夹在书页间的流苏书签贴纸",
+  "tags": [
+    "书签",
+    "流苏",
+    "书页",
+    "拆书"
+  ],
+  "family": "navigation",
+  "scenario": "拆书进度标记、书摘重点停留",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "vector": "贴在书页边缘，保持竖直",
+    "color": "取强调色或柔和强调色"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.85
+  }
+}

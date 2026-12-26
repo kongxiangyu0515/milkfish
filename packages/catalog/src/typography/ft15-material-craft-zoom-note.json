@@ -1,0 +1,36 @@
+{
+  "id": "ft15-material-craft-zoom-note",
+  "nameZh": "材质工艺放大标注字",
+  "descriptionZh": "在面料与做工特写旁放大标注工艺名称，讲清质感来源",
+  "tags": [
+    "材质",
+    "工艺",
+    "放大",
+    "标注",
+    "细节"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "面料的材质与工艺特写镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "工艺名不超过十字",
+    "zoom": "放大倍率写进数值位",
+    "color": "主色取描边色"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "stroke",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  },
+  "sample": "亲肤面料工艺"
+}

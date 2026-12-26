@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A folded corner annotation with a leader line points to a margin note.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Fold the page corner down, then extend a leader line to the handwritten note.",
+      "[0 ms] Fold the page corner and fade in the note.",
+      "[400 ms] Extend the leader line from the folded corner to the margin note.",
+      "[3200 ms] Fade the annotation while keeping the corner fold.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the annotation and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A folded corner annotation with a leader line points to a margin note.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Fold the page corner down, then extend a leader line to the handwritten note.",
+      "[0 ms] Fold the page corner and fade in the note.",
+      "[400 ms] Extend the leader line from the folded corner to the margin note.",
+      "[3200 ms] Fade the annotation while keeping the corner fold.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the annotation and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A folded corner annotation with a leader line points to a margin note.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Fold the page corner down, then extend a leader line to the handwritten note.",
+      "[0 ms] Fold the page corner and fade in the note.",
+      "[400 ms] Extend the leader line from the folded corner to the margin note.",
+      "[3200 ms] Fade the annotation while keeping the corner fold.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the annotation and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A folded corner annotation with a leader line points to a margin note.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Fold the page corner down, then extend a leader line to the handwritten note.",
+      "[0 ms] Fold the page corner and fade in the note.",
+      "[400 ms] Extend the leader line from the folded corner to the margin note.",
+      "[3200 ms] Fade the annotation while keeping the corner fold.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the annotation and fade out as one group"
+    }
+  }
+}

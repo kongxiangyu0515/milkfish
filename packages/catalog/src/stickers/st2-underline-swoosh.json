@@ -1,0 +1,15 @@
+{
+  "id": "st2-underline-swoosh",
+  "group": "pointer",
+  "nameZh": "下划线划过",
+  "descriptionZh": "手绘下划线快速划过重点",
+  "tags": ["下划线", "划过", "强调"],
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "accent",
+    "thickness": 8,
+    "rotation": -4,
+    "scale": 1.05
+  }
+}

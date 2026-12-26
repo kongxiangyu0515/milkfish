@@ -1,0 +1,80 @@
+{
+  "id": "fx9-grid-tile-mosaic",
+  "version": "1.0.0",
+  "name": "Grid Tile Flip Mosaic",
+  "nameZh": "方格矩阵翻牌过场",
+  "category": "transitions",
+  "summary": "Flip a full-frame grid of tiles away in a ripple until the next shot takes over.",
+  "summaryZh": "满屏方格按波纹次序翻面消失，把画面交给下一镜。",
+  "useCases": [
+    "快节奏剪辑、章节切换等过场。"
+  ],
+  "tags": ["scene-wipe", "role-transition", "方格", "翻牌", "矩阵",
+    "grid",
+    "tiles",
+    "flip"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 140,
+    "exitMs": 350,
+    "defaultDurationMs": 840,
+    "minDurationMs": 500,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "方格按对角波纹次序翻起，整屏盖住画面。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "最后一格翻合，接缝亮一条强调色描边。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "方格按同一波纹次序继续翻走，露出下一镜。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "order",
+      "label": "Order",
+      "labelZh": "波纹方向",
+      "description": "方格翻起的推进方向。",
+      "type": "enum",
+      "defaultValue": "diagonal",
+      "options": [
+        {
+          "value": "diagonal",
+          "label": "Diagonal",
+          "labelZh": "对角推进"
+        },
+        {
+          "value": "rows",
+          "label": "Rows",
+          "labelZh": "逐行推进"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "order": "diagonal"
+  },
+  "aiDescription": "Cover the frame with a grid of tiles that flip in a diagonal wave, hold the sealed frame for a beat, then flip the tiles away in the same order to reveal the next shot. CSS/GSAP: stagger scaleY from 1 to 0 per tile with easeInOutCubic and offset the delay by column plus row."
+}

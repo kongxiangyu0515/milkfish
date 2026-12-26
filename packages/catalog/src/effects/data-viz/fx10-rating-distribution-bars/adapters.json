@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Unroll five star-level bars, label each share and settle an average rating stamp.",
+    "steps": [
+      "把卡片与文字拆成独立图层，编组到一个复合片段，按提示时间打上位置、缩放与不透明度关键帧。",
+      "0 毫秒（easeOutCubic）· 坐标底板与标题弹入，五条刻度槽先排好。",
+      "420 毫秒（easeOutCubic）· 五个星级长条依次展开，占比数字跟着累加到位。",
+      "3620 毫秒（easeInCubic）· 长条缩短并随底板淡出。",
+      "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Unroll each bar with scaleX on a stagger, then count the share labels and stamp the average rating last."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Unroll five star-level bars, label each share and settle an average rating stamp.",
+    "steps": [
+      "每个元素各建一个形状图层，按行父级绑定到主卡片，再对变换与不透明度打关键帧。",
+      "0 毫秒（easeOutCubic）· 坐标底板与标题弹入，五条刻度槽先排好。",
+      "420 毫秒（easeOutCubic）· 五个星级长条依次展开，占比数字跟着累加到位。",
+      "3620 毫秒（easeInCubic）· 长条缩短并随底板淡出。",
+      "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Unroll each bar with scaleX on a stagger, then count the share labels and stamp the average rating last."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Unroll five star-level bars, label each share and settle an average rating stamp.",
+    "steps": [
+      "用 useCurrentFrame 与 fps 推导每一帧，通过 resolvePhaseProgress 保证任意时刻都能重放。",
+      "0 毫秒（easeOutCubic）· 坐标底板与标题弹入，五条刻度槽先排好。",
+      "420 毫秒（easeOutCubic）· 五个星级长条依次展开，占比数字跟着累加到位。",
+      "3620 毫秒（easeInCubic）· 长条缩短并随底板淡出。",
+      "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Unroll each bar with scaleX on a stagger, then count the share labels and stamp the average rating last."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Unroll five star-level bars, label each share and settle an average rating stamp.",
+    "steps": [
+      "把整组元素放在单独轨道上，按口播提示词触发每个节拍，保持入场与退场时长不变。",
+      "0 毫秒（easeOutCubic）· 坐标底板与标题弹入，五条刻度槽先排好。",
+      "420 毫秒（easeOutCubic）· 五个星级长条依次展开，占比数字跟着累加到位。",
+      "3620 毫秒（easeInCubic）· 长条缩短并随底板淡出。",
+      "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Unroll each bar with scaleX on a stagger, then count the share labels and stamp the average rating last."
+    }
+  }
+}

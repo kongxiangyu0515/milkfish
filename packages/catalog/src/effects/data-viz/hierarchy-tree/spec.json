@@ -1,0 +1,88 @@
+{
+  "id": "hierarchy-tree",
+  "version": "1.0.0",
+  "name": "Hierarchy Tree",
+  "nameZh": "层级结构树",
+  "category": "data-viz",
+  "summary": "A root node settles first, then child branches fan out beneath it along connector lines.",
+  "summaryZh": "根节点先落位，子节点沿连线依次展开，展示层级结构。",
+  "useCases": [
+    "Org structure",
+    "Mind-map breakdown"
+  ],
+  "tags": ["scene-structure", "role-overview", "数据与结构", "层级", "流程",
+    "tree",
+    "hierarchy",
+    "structure"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 700,
+    "holdMs": 2400,
+    "exitMs": 500,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1500,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entry and exit fixed. Allocate the remainder to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Drop in the root node, then draw connector lines and fan out child nodes in sequence.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 19,
+      "description": "Hold the full tree with a subtle accent tint on the root.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 86,
+      "description": "Fade the tree while children collapse toward the root.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "root",
+      "label": "Root",
+      "labelZh": "根节点",
+      "type": "string",
+      "description": "Top node label.",
+      "defaultValue": "内容体系"
+    },
+    {
+      "key": "children",
+      "label": "Children",
+      "labelZh": "子节点",
+      "type": "string-list",
+      "description": "Two to five branches below the root.",
+      "defaultValue": [
+        "选题",
+        "脚本",
+        "包装",
+        "发布"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "root": "内容体系",
+    "children": [
+      "选题",
+      "脚本",
+      "包装",
+      "发布"
+    ]
+  },
+  "aiDescription": "Use a surface canvas on the palette bg with inkPrimary node labels. Drop in the root node, then draw connector lines and fan out child nodes in sequence. Hold the full tree with a subtle accent tint on the root. Fade the tree while children collapse toward the root. Keep entry and exit fixed and allocate the remainder to the reading hold."
+}

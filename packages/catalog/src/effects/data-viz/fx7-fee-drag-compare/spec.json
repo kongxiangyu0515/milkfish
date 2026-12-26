@@ -1,0 +1,110 @@
+{
+  "id": "fx7-fee-drag-compare",
+  "version": "1.0.0",
+  "name": "Fee Drag Compare",
+  "nameZh": "费率长期损耗双轨图",
+  "category": "data-viz",
+  "summary": "Two growth curves separate a no-fee path from a fee-dragged path and shade the long-term cost.",
+  "summaryZh": "用两条增长曲线对照无费率与扣费后的长期差异，并填色标出损耗。",
+  "useCases": [
+    "Fee impact explainers",
+    "Fund cost comparisons",
+    "Long-term cost lessons"
+  ],
+  "tags": ["scene-finance", "role-analysis", "费率", "损耗", "双轨", "长期", "fee", "drag"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3300,
+    "exitMs": 400,
+    "defaultDurationMs": 4150,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Draw both curves across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Draw the no-fee curve, then the fee-dragged curve, and shade the gap between them.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the chart",
+      "defaultValue": "费率长期损耗演示"
+    },
+    {
+      "key": "principal",
+      "label": "Principal",
+      "labelZh": "本金",
+      "type": "number",
+      "description": "Starting amount",
+      "defaultValue": 10000,
+      "min": 0,
+      "max": 100000000,
+      "step": 1000
+    },
+    {
+      "key": "ratePct",
+      "label": "Annual rate percent",
+      "labelZh": "年化收益率",
+      "type": "number",
+      "description": "Annual return before fees",
+      "defaultValue": 8,
+      "min": 0,
+      "max": 30,
+      "step": 0.1
+    },
+    {
+      "key": "feePct",
+      "label": "Annual fee percent",
+      "labelZh": "年费率",
+      "type": "number",
+      "description": "Annual fee that drags the return",
+      "defaultValue": 2,
+      "min": 0,
+      "max": 20,
+      "step": 0.1
+    },
+    {
+      "key": "years",
+      "label": "Years",
+      "labelZh": "年限",
+      "type": "number",
+      "description": "Horizon of the comparison",
+      "defaultValue": 30,
+      "min": 2,
+      "max": 60,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "费率长期损耗演示",
+    "principal": 10000,
+    "ratePct": 8,
+    "feePct": 2,
+    "years": 30
+  },
+  "aiDescription": "Plot a no-fee growth curve and a fee-dragged growth curve, then shade the widening gap between them to show long-term cost. Print the final values and the total drag. Caption the figure as a demonstration."
+}

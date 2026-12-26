@@ -1,0 +1,90 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Lay in the main slide, expand the clipped circular window from the chosen corner and unwind its accent ring.",
+      "320 ms (linear) — Hold the speaker silhouette inside the circle while the on-air ring and live dot pulse.",
+      "2920 ms (easeInCubic) — Collapse the circular window back toward its corner and fade the name pill.",
+      "Keep the 320 ms entrance and 300 ms exit. Extend only the held speaker window."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "speaker": "主讲",
+      "corner": "bottom-right",
+      "size": 21,
+      "css_gsap": "Clip the duplicate speaker layer with a circle, scale the wrapper from zero at the corner and animate strokeDashoffset for the ring."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Lay in the main slide, expand the clipped circular window from the chosen corner and unwind its accent ring.",
+      "320 ms (linear) — Hold the speaker silhouette inside the circle while the on-air ring and live dot pulse.",
+      "2920 ms (easeInCubic) — Collapse the circular window back toward its corner and fade the name pill.",
+      "Keep the 320 ms entrance and 300 ms exit. Extend only the held speaker window."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "speaker": "主讲",
+      "corner": "bottom-right",
+      "size": 21,
+      "css_gsap": "Clip the duplicate speaker layer with a circle, scale the wrapper from zero at the corner and animate strokeDashoffset for the ring."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Lay in the main slide, expand the clipped circular window from the chosen corner and unwind its accent ring.",
+      "320 ms (linear) — Hold the speaker silhouette inside the circle while the on-air ring and live dot pulse.",
+      "2920 ms (easeInCubic) — Collapse the circular window back toward its corner and fade the name pill.",
+      "Keep the 320 ms entrance and 300 ms exit. Extend only the held speaker window."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "speaker": "主讲",
+      "corner": "bottom-right",
+      "size": 21,
+      "css_gsap": "Clip the duplicate speaker layer with a circle, scale the wrapper from zero at the corner and animate strokeDashoffset for the ring."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Lay in the main slide, expand the clipped circular window from the chosen corner and unwind its accent ring.",
+      "320 ms (linear) — Hold the speaker silhouette inside the circle while the on-air ring and live dot pulse.",
+      "2920 ms (easeInCubic) — Collapse the circular window back toward its corner and fade the name pill.",
+      "Keep the 320 ms entrance and 300 ms exit. Extend only the held speaker window."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "speaker": "主讲",
+      "corner": "bottom-right",
+      "size": 21,
+      "css_gsap": "Clip the duplicate speaker layer with a circle, scale the wrapper from zero at the corner and animate strokeDashoffset for the ring."
+    }
+  }
+}

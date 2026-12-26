@@ -1,0 +1,87 @@
+{
+  "id": "fx13-pixel-grid-dissolve",
+  "version": "1.0.0",
+  "name": "Pixel Grid Dissolve",
+  "nameZh": "像素格栅溶解",
+  "category": "transitions",
+  "summary": "Switch the frame cell by cell in a scattered dissolve until the next shot is whole.",
+  "summaryZh": "画面按像素格逐格溶掉，散点式的次序把前一镜换成后一镜。",
+  "useCases": [
+    "科技感转场。",
+    "画面破格切换。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "像素",
+    "格栅",
+    "溶解",
+    "散点",
+    "pixel",
+    "grid",
+    "dissolve"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 180,
+    "exitMs": 400,
+    "defaultDurationMs": 980,
+    "minDurationMs": 600,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "像素格自散点次序亮起，后一镜从格子里透出。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "全部像素格完成切换，边缘留下短促色斑。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 59,
+      "description": "色斑褪去，画面完全交给后一镜。",
+      "easing": "easeOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "density",
+      "label": "Density",
+      "labelZh": "格栅密度",
+      "description": "像素格的疏密程度。",
+      "type": "enum",
+      "defaultValue": "coarse",
+      "options": [
+        {
+          "value": "coarse",
+          "label": "Coarse",
+          "labelZh": "粗格"
+        },
+        {
+          "value": "fine",
+          "label": "Fine",
+          "labelZh": "细格"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "density": "coarse"
+  },
+  "aiDescription": "Switch the frame cell by cell in a scattered dissolve until the next shot is whole. CSS/GSAP: score every cell with a deterministic hash, switch it on when the hold progress passes its threshold, and list the switched cells in a clipPath."
+}

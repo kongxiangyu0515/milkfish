@@ -1,0 +1,19 @@
+{
+  "id": "st6-hand-underline-mark",
+  "nameZh": "手绘下划线",
+  "descriptionZh": "手绘下划线压住重点词",
+  "tags": [
+    "手绘",
+    "下划线",
+    "强调"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": -4,
+    "scale": 0.95
+  }
+}

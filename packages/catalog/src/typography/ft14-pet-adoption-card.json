@@ -1,0 +1,34 @@
+{
+  "id": "ft14-pet-adoption-card",
+  "group": "caption",
+  "nameZh": "领养信息卡片字",
+  "descriptionZh": "救助与领养信息做成卡片角标",
+  "tags": [
+    "领养",
+    "信息",
+    "萌宠",
+    "救助"
+  ],
+  "family": "evidence",
+  "scenario": "领养信息、救助故事与找家进度",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "领养要点，不超过十六字",
+    "color": "主字取 inkPrimary，标签角取 success"
+  },
+  "fontRole": "sans",
+  "sample": "等一个家 已绝育",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 600,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

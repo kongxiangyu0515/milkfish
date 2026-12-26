@@ -1,0 +1,35 @@
+{
+  "id": "ft9-year-span-compare",
+  "group": "headline",
+  "nameZh": "年份跨度对比字",
+  "descriptionZh": "年份跨度左右对照展现时间变化",
+  "tags": [
+    "数字",
+    "年份",
+    "跨度",
+    "对比"
+  ],
+  "family": "numeric",
+  "scenario": "十年二十年跨度的时间对比",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "年份跨度短语不超过十二字",
+    "number": "起止年份与跨度年数",
+    "color": "起点取次强调色终点取高亮色"
+  },
+  "fontRole": "display",
+  "sample": "十年跨度 一眼看清",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

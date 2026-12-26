@@ -1,0 +1,34 @@
+{
+  "id": "ft14-golden-hour-note",
+  "group": "caption",
+  "nameZh": "日落黄金时段标注字",
+  "descriptionZh": "标注日落时间与黄金拍摄时段",
+  "tags": [
+    "日落",
+    "时段",
+    "光线",
+    "旅拍"
+  ],
+  "family": "numeric",
+  "scenario": "日落光线、拍摄时段与成片对比",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "时段文本，不超过十四字",
+    "color": "主字取 inkPrimary，高亮取 highlight"
+  },
+  "fontRole": "sans",
+  "sample": "十八点二十 黄金光",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 600,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

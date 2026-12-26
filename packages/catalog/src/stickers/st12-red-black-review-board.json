@@ -1,0 +1,27 @@
+{
+  "id": "st12-red-black-review-board",
+  "group": "focus",
+  "nameZh": "红黑榜对比牌",
+  "descriptionZh": "对比牌左右分开好评与差评两栏",
+  "tags": [
+    "红黑榜",
+    "对比",
+    "测评",
+    "美食"
+  ],
+  "family": "infographic",
+  "scenario": "红黑榜对比、好评差评对照",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "vector": "分栏框住两组结论，保持等高"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "danger",
+    "highlight": "success",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 1.08
+  }
+}

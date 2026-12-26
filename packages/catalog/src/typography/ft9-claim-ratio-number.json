@@ -1,0 +1,35 @@
+{
+  "id": "ft9-claim-ratio-number",
+  "group": "headline",
+  "nameZh": "理赔比例大字",
+  "descriptionZh": "大字突出理赔比例关键数值",
+  "tags": [
+    "数字",
+    "理赔",
+    "比例",
+    "百分比"
+  ],
+  "family": "numeric",
+  "scenario": "理赔比例与赔付占比口播",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "比例短句不超过十二字",
+    "number": "理赔比例百分比",
+    "color": "取强调色盖印突出"
+  },
+  "fontRole": "display",
+  "sample": "赔付比例 70% 起",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 900,
+    "fontSize": 54,
+    "tracking": 0,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stamp"
+  }
+}

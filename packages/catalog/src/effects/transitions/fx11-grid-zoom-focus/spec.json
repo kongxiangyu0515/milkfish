@@ -1,0 +1,103 @@
+{
+  "id": "fx11-grid-zoom-focus",
+  "version": "1.0.0",
+  "name": "Grid Zoom Focus",
+  "nameZh": "网格缩放聚焦转场",
+  "category": "transitions",
+  "summary": "A technical grid stretches and punches through a focus cell.",
+  "summaryZh": "技术网格整体拉伸，焦点格放大穿透，切换到下一镜。",
+  "useCases": [
+    "数据界面与图表的镜头衔接。"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "slot-canvas",
+    "网格",
+    "缩放",
+    "聚焦",
+    "grid",
+    "zoom",
+    "focus"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 220,
+    "holdMs": 200,
+    "exitMs": 240,
+    "defaultDurationMs": 660,
+    "minDurationMs": 500,
+    "maxDurationMs": 2000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and keep the cut at the hold midpoint."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "细网格与前一层场景淡入。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 38,
+      "description": "焦点格被放大框定，网格线向外拉伸。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 62,
+      "description": "焦点格填满画面，新场景落定。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "focus",
+      "label": "Focus cell",
+      "labelZh": "焦点位置",
+      "description": "放大框取的位置。",
+      "type": "enum",
+      "defaultValue": "center",
+      "options": [
+        {
+          "value": "center",
+          "label": "Center",
+          "labelZh": "画面中央"
+        },
+        {
+          "value": "upper",
+          "label": "Upper third",
+          "labelZh": "画面上方"
+        },
+        {
+          "value": "lower",
+          "label": "Lower third",
+          "labelZh": "画面下方"
+        }
+      ]
+    },
+    {
+      "key": "columns",
+      "label": "Columns",
+      "labelZh": "网格列数",
+      "description": "网格列数，四到十之间。",
+      "type": "number",
+      "defaultValue": 7,
+      "min": 4,
+      "max": 10,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "focus": "center",
+    "columns": 7
+  },
+  "aiDescription": "A technical grid stretches and punches through a focus cell. CSS/GSAP: Scale a clipped focus rect from one cell to full frame, and translate the grid lines outward at a slower rate for parallax."
+}

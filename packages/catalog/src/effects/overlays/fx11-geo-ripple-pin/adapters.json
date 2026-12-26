@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A coordinate pin drops onto a map plate and sends out ripple rings.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 地图底板、经纬网格与标题淡入。",
+      "438 ms (easeInOutCubic) — 坐标钉落下，波纹扩散，地名与坐标标牌弹出。",
+      "3622 ms (easeInQuad) — 波纹收敛，整组淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Drop the pin with a falling ease, then expand three ripple rings with staggered delays and clip them to the map plate."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A coordinate pin drops onto a map plate and sends out ripple rings.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 地图底板、经纬网格与标题淡入。",
+      "438 ms (easeInOutCubic) — 坐标钉落下，波纹扩散，地名与坐标标牌弹出。",
+      "3622 ms (easeInQuad) — 波纹收敛，整组淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Drop the pin with a falling ease, then expand three ripple rings with staggered delays and clip them to the map plate."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A coordinate pin drops onto a map plate and sends out ripple rings.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 地图底板、经纬网格与标题淡入。",
+      "438 ms (easeInOutCubic) — 坐标钉落下，波纹扩散，地名与坐标标牌弹出。",
+      "3622 ms (easeInQuad) — 波纹收敛，整组淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Drop the pin with a falling ease, then expand three ripple rings with staggered delays and clip them to the map plate."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A coordinate pin drops onto a map plate and sends out ripple rings.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 地图底板、经纬网格与标题淡入。",
+      "438 ms (easeInOutCubic) — 坐标钉落下，波纹扩散，地名与坐标标牌弹出。",
+      "3622 ms (easeInQuad) — 波纹收敛，整组淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Drop the pin with a falling ease, then expand three ripple rings with staggered delays and clip them to the map plate."
+    }
+  }
+}

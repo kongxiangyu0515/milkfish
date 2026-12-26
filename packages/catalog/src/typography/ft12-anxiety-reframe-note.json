@@ -1,0 +1,34 @@
+{
+  "id": "ft12-anxiety-reframe-note",
+  "group": "caption",
+  "nameZh": "焦虑转念贴片字",
+  "descriptionZh": "便签把焦虑念头换成另一种说法",
+  "tags": [
+    "焦虑",
+    "转念",
+    "便签",
+    "疗愈"
+  ],
+  "family": "emotion",
+  "scenario": "焦虑转念练习、认知重评",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "转念短句 ≤ 16 字",
+    "color": "便签取 surfaceAlt，标记取 accentAlt"
+  },
+  "fontRole": "sans",
+  "sample": "换个角度也没那么糟",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

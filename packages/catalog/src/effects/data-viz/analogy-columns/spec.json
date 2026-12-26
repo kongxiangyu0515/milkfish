@@ -1,0 +1,89 @@
+{
+  "id": "analogy-columns",
+  "nameZh": "术语类比卡",
+  "name": "Analogy Columns",
+  "category": "data-viz",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3930,
+    "minDurationMs": 2000,
+    "maxDurationMs": 30000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "将 2 至 4 组概念、生活类比和风险标签配对，随口播依次出现。",
+  "version": "1.0.0",
+  "summary": "Reveal concepts paired with everyday metaphors and risk labels.",
+  "tags": [
+    "scene-analogy",
+    "role-analogy",
+    "概念与类比",
+    "分红",
+    "风险",
+    "比喻",
+    "拆解"
+  ],
+  "useCases": [
+    "将 2 至 4 组概念、生活类比和风险标签配对，随口播依次出现。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Single line, up to 24 Unicode code points.",
+      "defaultValue": "三种分红 · 类比示例"
+    },
+    {
+      "key": "columns",
+      "label": "Columns",
+      "labelZh": "概念=比喻=风险",
+      "type": "string-list",
+      "description": "2–4 lines, up to 12/12/24 characters. 概念=生活比喻=风险标签",
+      "defaultValue": [
+        "保证收益=工资=固定保证",
+        "年度分红=年终奖=落袋",
+        "终期分红=股票=可能回撤"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "heading": "三种分红 · 类比示例",
+    "columns": [
+      "保证收益=工资=固定保证",
+      "年度分红=年终奖=落袋",
+      "终期分红=股票=可能回撤"
+    ]
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题上浮淡入",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.67,
+      "description": "前 60% 按条目数均分间隔，每项在 15% 内入场，保留已揭示内容。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.09,
+      "description": "卡片整体淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Reveal concepts paired with everyday metaphors and risk labels. 将 2 至 4 组概念、生活类比和风险标签配对，随口播依次出现。 横屏分栏，方形及竖屏叠放。标题上浮淡入 前 60% 按条目数均分间隔，每项在 15% 内入场，保留已揭示内容。 卡片整体淡出 Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: stagger by 60% of hold divided by item count."
+}

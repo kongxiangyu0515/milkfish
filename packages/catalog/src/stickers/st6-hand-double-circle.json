@@ -1,0 +1,19 @@
+{
+  "id": "st6-hand-double-circle",
+  "nameZh": "双笔手绘圈",
+  "descriptionZh": "两道手绘圈叠加强调",
+  "tags": [
+    "手绘",
+    "圈选",
+    "强调"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "danger",
+    "thickness": 6,
+    "rotation": -12,
+    "scale": 1.05
+  }
+}

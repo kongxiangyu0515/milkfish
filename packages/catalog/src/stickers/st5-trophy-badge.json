@@ -1,0 +1,19 @@
+{
+  "id": "st5-trophy-badge",
+  "group": "focus",
+  "nameZh": "奖杯勋章",
+  "descriptionZh": "圆环勋章标注成绩与荣誉",
+  "tags": [
+    "荣誉",
+    "成绩",
+    "勋章"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "highlight",
+    "highlight": "accentAlt",
+    "thickness": 8,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

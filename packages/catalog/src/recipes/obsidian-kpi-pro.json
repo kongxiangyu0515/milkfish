@@ -1,0 +1,78 @@
+{
+  "id": "obsidian-kpi-pro",
+  "group": "explain",
+  "nameZh": "曜石指标大屏",
+  "descriptionZh": "黑金数据大屏母版，适配曜石暗底、金属巨字与磨砂玻璃双栏。参数白名单仅开放枚举、语义色、文本、滑块、开关与坐标六类控件，支持镜头、场景与全局作用域及补丁式修改映射；拒绝缓动曲线、层级顺序与任意十六进制色值，文本与数字变更须通过金融零编造校验。允许三维翻转、数字滚轮与微震落章，禁用机械推滑、光圈转场与纯淡入淡出。",
+  "tags": [
+    "v6",
+    "master:obsidian-kpi-pro",
+    "contract:plainly-creatomate-whitelist",
+    "曜石指标大屏",
+    "数据大屏",
+    "controls:enum|colorToken|text|slider|checkbox|point",
+    "scope:shot|scene|global",
+    "modifications:patch",
+    "allow-transitions:card-flip|odometer-roll|stamp-slam",
+    "deny-transitions:slidePush|irisReveal|fade-only",
+    "scenario:kpi dashboard, benchmark recap, dark luxury product launch"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "macro-contribution-bridge"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "kpi-counter-card"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "velocity-match-cut"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "bar-compare-chart"
+      }
+    }
+  ]
+}

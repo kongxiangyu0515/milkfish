@@ -1,0 +1,46 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Animate a ring trace and light up stage nodes in sequence.",
+    "steps": [
+      "Place stage nodes evenly around a ring.",
+      "Trace the ring clockwise while nodes pop in.",
+      "[700 ms] Light up each stage in sequence during the hold.",
+      "[3300 ms] Fade the ring while nodes collapse toward the center."
+    ],
+    "keyParameters": { "enterMs": 700, "holdMs": 2600, "exitMs": 500 }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate Trim Paths on the ring and keyframe each node highlight.",
+    "steps": [
+      "Place stage nodes evenly around a ring.",
+      "Trace the ring clockwise while nodes pop in.",
+      "[700 ms] Light up each stage in sequence during the hold.",
+      "[3300 ms] Fade the ring while nodes collapse toward the center."
+    ],
+    "keyParameters": { "enterMs": 700, "holdMs": 2600, "exitMs": 500 }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive ring dash offset and node highlight from frame and fps.",
+    "steps": [
+      "Place stage nodes evenly around a ring.",
+      "Trace the ring clockwise while nodes pop in.",
+      "[700 ms] Light up each stage in sequence during the hold.",
+      "[3300 ms] Fade the ring while nodes collapse toward the center."
+    ],
+    "keyParameters": { "enterMs": 700, "holdMs": 2600, "exitMs": 500 }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Composite a ring and swap node states by keyframed highlight.",
+    "steps": [
+      "Place stage nodes evenly around a ring.",
+      "Trace the ring clockwise while nodes pop in.",
+      "[700 ms] Light up each stage in sequence during the hold.",
+      "[3300 ms] Fade the ring while nodes collapse toward the center."
+    ],
+    "keyParameters": { "enterMs": 700, "holdMs": 2600, "exitMs": 500 }
+  }
+}

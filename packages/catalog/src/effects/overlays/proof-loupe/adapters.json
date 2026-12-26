@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Connect a precise source location to a circular magnified copy.",
+    "steps": [
+      "Duplicate the screenshot as picture-in-picture. Center a circle mask on the detail, enlarge the copy and keyframe the masked group outward.",
+      "0–400 ms, cubic out. Brush a rough highlight across the browser window and expand an accent ring at the target. Draw a connector toward the free side and open a circular lens there. Stack the lens below the source in portrait.",
+      "Duplicate the same source under a circular crop. Keep the target pixel at the lens center and use the requested zoom, default 1.28×.",
+      "Final 200 ms, quadratic in. Move the shrinking lens back to the target and erase the connector from the lens end.",
+      "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 1800,
+      "exitMs": 200,
+      "lensRadius": 18,
+      "sourceRadius": 5,
+      "css_gsap": "Use a circular overflow:hidden wrapper. Offset a scaled source copy by the negative target coordinates and tween the wrapper center and strokeDashoffset together."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Connect a precise source location to a circular magnified copy.",
+    "steps": [
+      "Reuse one source precomp twice. Set the duplicate anchor to the target pixel, add a circular matte and trim the leader path.",
+      "0–400 ms, cubic out. Brush a rough highlight across the browser window and expand an accent ring at the target. Draw a connector toward the free side and open a circular lens there. Stack the lens below the source in portrait.",
+      "Duplicate the same source under a circular crop. Keep the target pixel at the lens center and use the requested zoom, default 1.28×.",
+      "Final 200 ms, quadratic in. Move the shrinking lens back to the target and erase the connector from the lens end.",
+      "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 1800,
+      "exitMs": 200,
+      "lensRadius": 18,
+      "sourceRadius": 5,
+      "css_gsap": "Use a circular overflow:hidden wrapper. Offset a scaled source copy by the negative target coordinates and tween the wrapper center and strokeDashoffset together."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Connect a precise source location to a circular magnified copy.",
+    "steps": [
+      "Draw the same document twice. Translate the target to local zero before applying zoom, then clip the copy to the lens radius.",
+      "0–400 ms, cubic out. Brush a rough highlight across the browser window and expand an accent ring at the target. Draw a connector toward the free side and open a circular lens there. Stack the lens below the source in portrait.",
+      "Duplicate the same source under a circular crop. Keep the target pixel at the lens center and use the requested zoom, default 1.28×.",
+      "Final 200 ms, quadratic in. Move the shrinking lens back to the target and erase the connector from the lens end.",
+      "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 1800,
+      "exitMs": 200,
+      "lensRadius": 18,
+      "sourceRadius": 5,
+      "css_gsap": "Use a circular overflow:hidden wrapper. Offset a scaled source copy by the negative target coordinates and tween the wrapper center and strokeDashoffset together."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Connect a precise source location to a circular magnified copy.",
+    "steps": [
+      "Keep the original screenshot in place. Attach a circular crop of the selected point to the moving end of the line.",
+      "0–400 ms, cubic out. Brush a rough highlight across the browser window and expand an accent ring at the target. Draw a connector toward the free side and open a circular lens there. Stack the lens below the source in portrait.",
+      "Duplicate the same source under a circular crop. Keep the target pixel at the lens center and use the requested zoom, default 1.28×.",
+      "Final 200 ms, quadratic in. Move the shrinking lens back to the target and erase the connector from the lens end.",
+      "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 1800,
+      "exitMs": 200,
+      "lensRadius": 18,
+      "sourceRadius": 5,
+      "css_gsap": "Use a circular overflow:hidden wrapper. Offset a scaled source copy by the negative target coordinates and tween the wrapper center and strokeDashoffset together."
+    }
+  }
+}

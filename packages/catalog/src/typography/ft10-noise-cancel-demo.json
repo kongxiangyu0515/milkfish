@@ -1,0 +1,33 @@
+{
+  "id": "ft10-noise-cancel-demo",
+  "group": "headline",
+  "nameZh": "降噪对比提示",
+  "descriptionZh": "开启降噪前后对比的字幕提示",
+  "tags": [
+    "降噪",
+    "对比",
+    "提示"
+  ],
+  "family": "infographic",
+  "scenario": "耳机降噪对比镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "降噪感受短句",
+    "color": "取 accent 与 inkMuted 双色语义"
+  },
+  "fontRole": "sans",
+  "sample": "世界突然安静",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

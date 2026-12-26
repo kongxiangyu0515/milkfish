@@ -1,0 +1,33 @@
+{
+  "id": "ft16-mental-model-frame",
+  "nameZh": "思维模型框架主标",
+  "descriptionZh": "先搭框架再填内容撑起结构",
+  "tags": [
+    "思维模型",
+    "框架",
+    "结构"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "思维模型总框架标题",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "框架主标，最多十二字",
+    "color": "取 accent 压住框架主线"
+  },
+  "fontRole": "sans",
+  "sample": "先搭框架再填内容",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

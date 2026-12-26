@@ -1,0 +1,33 @@
+{
+  "id": "ft10-lifestyle-daily-note",
+  "group": "caption",
+  "nameZh": "生活方式日常便签",
+  "descriptionZh": "日常片段贴一张轻声说话的便签",
+  "tags": [
+    "生活",
+    "便签",
+    "日常"
+  ],
+  "family": "emotion",
+  "scenario": "生活方式日常片段镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "日常短句",
+    "color": "取 accentSoft 或 highlight 语义色"
+  },
+  "fontRole": "editorial",
+  "sample": "今天也好好生活",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentSoft",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 0,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "bubble"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ft10-tech-verdict-line",
+  "group": "headline",
+  "nameZh": "科技评测结论",
+  "descriptionZh": "评测收尾给出买或等的结论",
+  "tags": [
+    "评测",
+    "结论",
+    "收尾"
+  ],
+  "family": "impact",
+  "scenario": "科技评测收尾结论镜头",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "收尾结论短句",
+    "color": "取 highlight 或 accent 语义色"
+  },
+  "fontRole": "display",
+  "sample": "这次可以先等等",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "highlight"
+  }
+}

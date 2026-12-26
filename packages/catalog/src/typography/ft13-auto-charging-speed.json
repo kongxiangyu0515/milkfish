@@ -1,0 +1,35 @@
+{
+  "id": "ft13-auto-charging-speed",
+  "nameZh": "充电速度实测字",
+  "descriptionZh": "展示充电补能速度的实测结果",
+  "tags": [
+    "新能源",
+    "充电",
+    "速度",
+    "实测",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "新能源车补能速度实测",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "十四字以内补能结论",
+    "color": "补能数字取强调色"
+  },
+  "fontRole": "sans",
+  "sample": "二十分钟补能八成",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

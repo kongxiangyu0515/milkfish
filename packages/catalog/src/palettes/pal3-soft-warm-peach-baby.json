@@ -1,0 +1,28 @@
+{
+  "id": "pal3-soft-warm-peach-baby",
+  "name": "Soft Warm Peach Baby",
+  "nameZh": "母婴柔和暖桃",
+  "description": "Gentle peach cream, cocoa text, and powder teal accents for warm parenting stories.",
+  "descriptionZh": "柔和暖桃奶油底配可可棕文字与粉青点缀，适合母婴护理与亲子内容。",
+  "mode": "light",
+  "tags": [
+    "baby",
+    "peach",
+    "warm"
+  ],
+  "tokens": {
+    "bg": "#FFF2EB",
+    "surface": "#FFFBF8",
+    "surfaceAlt": "#FBE1D6",
+    "inkPrimary": "#3B2824",
+    "inkSecondary": "#633F37",
+    "inkMuted": "#835C52",
+    "accent": "#A84A56",
+    "accentAlt": "#3D7C85",
+    "accentSoft": "#F8D3CE",
+    "stroke": "#CBA79E",
+    "highlight": "#FFD9A0",
+    "danger": "#B53C48",
+    "success": "#2E7A63"
+  }
+}

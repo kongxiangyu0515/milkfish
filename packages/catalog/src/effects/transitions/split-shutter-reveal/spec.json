@@ -1,0 +1,81 @@
+{
+  "id": "split-shutter-reveal",
+  "version": "1.0.0",
+  "name": "Split Shutter Reveal",
+  "nameZh": "双扇开合转场",
+  "category": "transitions",
+  "summary": "Close opposing blades and part them over the next scene.",
+  "summaryZh": "双扇合拢，中心闪线后展开下一镜。",
+  "useCases": [
+    "Chapter cuts",
+    "Architectural B-roll"
+  ],
+  "tags": ["scene-wipe", "role-transition", "遮罩转场", "擦除", "遮罩",
+    "shutter",
+    "split",
+    "transition"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 150,
+    "exitMs": 350,
+    "defaultDurationMs": 850,
+    "minDurationMs": 500,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide two opposing blades to center along the travel axis.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 41,
+      "description": "Keep the seam shut. Pulse a short accent bar and cut A to B at center.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 59,
+      "description": "Part both blades to uncover B.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "orientation",
+      "label": "Travel axis",
+      "labelZh": "移动方向",
+      "description": "Horizontal moves left/right, vertical moves up/down",
+      "type": "enum",
+      "defaultValue": "horizontal",
+      "options": [
+        {
+          "value": "horizontal",
+          "label": "horizontal",
+          "labelZh": "左右"
+        },
+        {
+          "value": "vertical",
+          "label": "vertical",
+          "labelZh": "上下"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "orientation": "horizontal"
+  },
+  "aiDescription": "Slide two opposing blades to center along the travel axis. Keep the seam shut. Pulse a short accent bar and cut A to B at center. Part both blades to uncover B. Scale all three phases proportionally."
+}

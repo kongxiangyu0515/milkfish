@@ -1,0 +1,97 @@
+{
+  "id": "fx13-direction-blur-whip",
+  "version": "1.0.0",
+  "name": "Directional Blur Whip",
+  "nameZh": "极速方向模糊甩镜",
+  "category": "transitions",
+  "summary": "Whip both shots past the frame in one direction with a motion blur ramp at the peak.",
+  "summaryZh": "前后两镜朝同一方向急速甩过画面，速度峰值处带一层方向模糊。",
+  "useCases": [
+    "快剪节奏转场。",
+    "动作镜头衔接。"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "甩镜",
+    "模糊",
+    "快切",
+    "方向",
+    "whip",
+    "blur",
+    "pan"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 120,
+    "exitMs": 450,
+    "defaultDurationMs": 1020,
+    "minDurationMs": 600,
+    "maxDurationMs": 2000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "前一镜加速甩出画面，速度峰值带方向模糊。",
+      "easing": "easeInCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 44,
+      "description": "两镜在画面边缘交叠一瞬。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 56,
+      "description": "后一镜减速落定，模糊随之消失。",
+      "easing": "easeOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "direction",
+      "label": "Direction",
+      "labelZh": "甩镜方向",
+      "description": "两镜甩动的方向。",
+      "type": "enum",
+      "defaultValue": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left",
+          "labelZh": "向左"
+        },
+        {
+          "value": "right",
+          "label": "Right",
+          "labelZh": "向右"
+        },
+        {
+          "value": "up",
+          "label": "Up",
+          "labelZh": "向上"
+        },
+        {
+          "value": "down",
+          "label": "Down",
+          "labelZh": "向下"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "direction": "left"
+  },
+  "aiDescription": "Whip both shots past the frame in one direction with a motion blur ramp at the peak. CSS/GSAP: translate both shots along one axis with a velocity ramp, and scale the blur radius on a feGaussianBlur filter with the sampled speed."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "st5-calendar-node",
+  "group": "focus",
+  "nameZh": "日历节点",
+  "descriptionZh": "菱形角标圈出重要日期节点",
+  "tags": [
+    "日期",
+    "节点",
+    "日程"
+  ],
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 6,
+    "rotation": 45,
+    "scale": 0.85
+  }
+}

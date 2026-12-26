@@ -1,0 +1,28 @@
+{
+  "id": "pal4-jiangnan-mist-teal",
+  "name": "Jiangnan Mist Teal",
+  "nameZh": "江南烟雨青",
+  "description": "Rain-washed teal on rice paper for quiet literati moods.",
+  "descriptionZh": "雨洗青绿压着宣纸底，留出文人式的安静与疏朗。",
+  "mode": "light",
+  "tags": [
+    "guofeng",
+    "teal",
+    "mist"
+  ],
+  "tokens": {
+    "bg": "#F2F5F4",
+    "surface": "#FBFFFE",
+    "surfaceAlt": "#DDE8E5",
+    "inkPrimary": "#1B2A2A",
+    "inkSecondary": "#38514C",
+    "inkMuted": "#5C726B",
+    "accent": "#3E6F6A",
+    "accentAlt": "#7A9B92",
+    "accentSoft": "#CFE2DD",
+    "stroke": "#9FB3AC",
+    "highlight": "#B7CFC6",
+    "danger": "#A44A44",
+    "success": "#3C6E52"
+  }
+}

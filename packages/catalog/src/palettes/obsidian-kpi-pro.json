@@ -1,0 +1,29 @@
+{
+  "id": "obsidian-kpi-pro",
+  "name": "Obsidian KPI Pro",
+  "nameZh": "曜石指标大屏",
+  "description": "Obsidian dark stage with champagne gold accents and coral warnings for metallic display type and frosted dual-pane KPI boards.",
+  "descriptionZh": "深海曜石暗底，香槟金强调搭配珊瑚红警示，适合金属巨字与真磨砂玻璃双栏数据大屏。",
+  "mode": "dark",
+  "tags": [
+    "finance",
+    "kpi",
+    "dark",
+    "v6"
+  ],
+  "tokens": {
+    "bg": "#0B0D12",
+    "surface": "#12161F",
+    "surfaceAlt": "#1B212E",
+    "inkPrimary": "#F8F3E7",
+    "inkSecondary": "#D8D0BF",
+    "inkMuted": "#A39C8C",
+    "accent": "#E7BE7A",
+    "accentAlt": "#C9954F",
+    "accentSoft": "#3A2F1C",
+    "stroke": "#6E6654",
+    "highlight": "#FFE2A8",
+    "danger": "#FF7A6B",
+    "success": "#6FD6A0"
+  }
+}

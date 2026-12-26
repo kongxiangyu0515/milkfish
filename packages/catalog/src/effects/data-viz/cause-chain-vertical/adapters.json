@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A vertical causal chain links causes to effects with downward arrows.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Reveal each cause node top to bottom, drawing an arrow to the next effect.",
+      "[0 ms] Reveal the first cause node at the top.",
+      "[400 ms] Reveal each subsequent node and draw its connecting arrow downward.",
+      "[3200 ms] Fade the chain while keeping node positions fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the causal chain and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A vertical causal chain links causes to effects with downward arrows.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Reveal each cause node top to bottom, drawing an arrow to the next effect.",
+      "[0 ms] Reveal the first cause node at the top.",
+      "[400 ms] Reveal each subsequent node and draw its connecting arrow downward.",
+      "[3200 ms] Fade the chain while keeping node positions fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the causal chain and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A vertical causal chain links causes to effects with downward arrows.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Reveal each cause node top to bottom, drawing an arrow to the next effect.",
+      "[0 ms] Reveal the first cause node at the top.",
+      "[400 ms] Reveal each subsequent node and draw its connecting arrow downward.",
+      "[3200 ms] Fade the chain while keeping node positions fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the causal chain and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A vertical causal chain links causes to effects with downward arrows.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Reveal each cause node top to bottom, drawing an arrow to the next effect.",
+      "[0 ms] Reveal the first cause node at the top.",
+      "[400 ms] Reveal each subsequent node and draw its connecting arrow downward.",
+      "[3200 ms] Fade the chain while keeping node positions fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the causal chain and fade out as one group"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "id": "fx6-dynamic-pointer-arc",
+  "version": "1.0.0",
+  "name": "Dynamic Pointer Arc",
+  "nameZh": "弧线动态指向箭头",
+  "category": "overlays",
+  "summary": "Draw a curved arrow from a speaker anchor to a pulsing target card.",
+  "summaryZh": "弧线箭头从讲者锚点画出，指向脉冲强调的目标卡片。",
+  "useCases": [
+    "Onboarding tutorials",
+    "Product annotations"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-pointer",
+    "聚焦强调",
+    "指向箭头",
+    "弧线",
+    "引导",
+    "标注"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 2300,
+    "exitMs": 300,
+    "defaultDurationMs": 2980,
+    "minDurationMs": 1500,
+    "maxDurationMs": 8500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 380 ms entrance and 300 ms exit. Stretch only the held pointer pose."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Drop the anchor dot and target card in, then draw the curved arrow stroke toward the target with the arrowhead snapping on arrival.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12.75,
+      "description": "Hold the annotated target while its halo pulses and a small bead runs along the arc.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89.93,
+      "description": "Retract the arrow stroke back toward the anchor and fade the target card.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Target label",
+      "labelZh": "指向文案",
+      "description": "Short label printed on the target card, up to 14 characters.",
+      "type": "string",
+      "defaultValue": "LOOK HERE"
+    },
+    {
+      "key": "targetX",
+      "label": "Target X",
+      "labelZh": "目标横坐标",
+      "description": "Horizontal target position in percent of the stage width.",
+      "type": "number",
+      "defaultValue": 64,
+      "min": 35,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "key": "targetY",
+      "label": "Target Y",
+      "labelZh": "目标纵坐标",
+      "description": "Vertical target position in percent of the stage height.",
+      "type": "number",
+      "defaultValue": 36,
+      "min": 20,
+      "max": 70,
+      "step": 1
+    },
+    {
+      "key": "curve",
+      "label": "Arc bend",
+      "labelZh": "弧线弯曲",
+      "description": "Sideways offset of the arc control point in stage units.",
+      "type": "number",
+      "defaultValue": 40,
+      "min": -80,
+      "max": 80,
+      "step": 4
+    }
+  ],
+  "defaultParams": {
+    "label": "LOOK HERE",
+    "targetX": 64,
+    "targetY": 36,
+    "curve": 40
+  },
+  "aiDescription": "Drop the anchor dot and target card in, then draw the curved arrow stroke toward the target with the arrowhead snapping on arrival. Hold the annotated target while its halo pulses and a small bead runs along the arc. Retract the arrow stroke back toward the anchor and fade the target card. Keep the 380 ms entrance and 300 ms exit. Stretch only the held pointer pose. CSS/GSAP: Animate strokeDashoffset on a quadratic bezier path with pathLength one, rotate the arrowhead to the end tangent and pulse a target halo."
+}

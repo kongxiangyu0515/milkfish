@@ -1,0 +1,96 @@
+{
+  "id": "fx12-terminal-clear-flash",
+  "version": "1.0.0",
+  "name": "Terminal Clear Flash",
+  "nameZh": "终端清屏闪烁转场",
+  "category": "transitions",
+  "summary": "A terminal prints a clear command, the frame flashes, then the next shot appears.",
+  "summaryZh": "终端窗口刷出清屏指令，画面闪白后切入下一镜。",
+  "useCases": [
+    "命令行演示、界面切换等过场。"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "镜头接切",
+    "切换",
+    "terminal",
+    "flash",
+    "clear"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 160,
+    "exitMs": 360,
+    "defaultDurationMs": 880,
+    "minDurationMs": 520,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "上一镜压上终端窗口。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "清屏指令逐字打出。",
+      "easing": "linear"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 40,
+      "description": "连续闪白覆盖整屏。",
+      "easing": "linear"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 62,
+      "description": "下一镜从闪白中显影。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "扫描条收尾淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "command",
+      "label": "Command",
+      "labelZh": "清屏指令",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "清屏"
+    },
+    {
+      "key": "flashes",
+      "label": "Flash count",
+      "labelZh": "闪烁次数",
+      "description": "2 至 6 次。",
+      "type": "number",
+      "defaultValue": 3,
+      "min": 2,
+      "max": 6,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "command": "清屏",
+    "flashes": 3
+  },
+  "aiDescription": "Overlay a terminal panel on the outgoing shot, type a clear command, then flash the frame repeatedly with scan bars before the incoming shot settles. CSS/GSAP: step the typed text, pulse a full-frame overlay opacity, and slide scan bars on exit."
+}

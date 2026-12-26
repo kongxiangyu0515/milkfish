@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Draw a slim ring up to a percentage and count the number inside it.",
+    "steps": [
+      "Group the chart shapes on one compound clip and keyframe the reveal and value counters against the cue times.",
+      "0 ms (easeOutCubic) — 底环与刻度先画出，标题淡入。",
+      "522 ms (easeOutCubic) — 强调弧从起点扫到目标值，环心数字同步跳动。",
+      "3959 ms (easeInCubic) — 环与数字整体淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "draw the ring with a circle and pathLength 1000 plus strokeDasharray, sweep the dash offset from the hold progress, and interpolate the center number."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Draw a slim ring up to a percentage and count the number inside it.",
+    "steps": [
+      "Build the chart as shape layers, parent labels, and keyframe trim paths and counters against the cue times.",
+      "0 ms (easeOutCubic) — 底环与刻度先画出，标题淡入。",
+      "522 ms (easeOutCubic) — 强调弧从起点扫到目标值，环心数字同步跳动。",
+      "3959 ms (easeInCubic) — 环与数字整体淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "draw the ring with a circle and pathLength 1000 plus strokeDasharray, sweep the dash offset from the hold progress, and interpolate the center number."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Draw a slim ring up to a percentage and count the number inside it.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 底环与刻度先画出，标题淡入。",
+      "522 ms (easeOutCubic) — 强调弧从起点扫到目标值，环心数字同步跳动。",
+      "3959 ms (easeInCubic) — 环与数字整体淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "draw the ring with a circle and pathLength 1000 plus strokeDasharray, sweep the dash offset from the hold progress, and interpolate the center number."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Draw a slim ring up to a percentage and count the number inside it.",
+    "steps": [
+      "Place the chart on its own track and trigger each reveal beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 底环与刻度先画出，标题淡入。",
+      "522 ms (easeOutCubic) — 强调弧从起点扫到目标值，环心数字同步跳动。",
+      "3959 ms (easeInCubic) — 环与数字整体淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "draw the ring with a circle and pathLength 1000 plus strokeDasharray, sweep the dash offset from the hold progress, and interpolate the center number."
+    }
+  }
+}

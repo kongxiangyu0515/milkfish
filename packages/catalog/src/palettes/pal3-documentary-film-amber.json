@@ -1,0 +1,28 @@
+{
+  "id": "pal3-documentary-film-amber",
+  "name": "Documentary Film Amber",
+  "nameZh": "纪录片胶片琥珀",
+  "description": "Smoky charcoal frames with amber tungsten light and faded teal shadows for documentary cuts.",
+  "descriptionZh": "烟熏炭黑画面配琥珀钨丝暖光与旧青色阴影，适合纪录片访谈与纪实叙事。",
+  "mode": "dark",
+  "tags": [
+    "film",
+    "amber",
+    "documentary"
+  ],
+  "tokens": {
+    "bg": "#12100E",
+    "surface": "#1C1814",
+    "surfaceAlt": "#29221B",
+    "inkPrimary": "#F7EEDC",
+    "inkSecondary": "#D9C9AE",
+    "inkMuted": "#B5A488",
+    "accent": "#E9A23B",
+    "accentAlt": "#6FA8A0",
+    "accentSoft": "#3D2D18",
+    "stroke": "#806F59",
+    "highlight": "#FFD27A",
+    "danger": "#E47363",
+    "success": "#94C98A"
+  }
+}

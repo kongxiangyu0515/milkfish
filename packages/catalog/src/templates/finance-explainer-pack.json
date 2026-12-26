@@ -1,0 +1,32 @@
+{
+  "id": "finance-explainer-pack",
+  "name": "Finance Explainer Pack",
+  "nameZh": "财经热点拆解 · 宏观与财报节奏",
+  "vertical": "finance",
+  "description": "Trace a policy change through the economy, break down its drivers, then replay the trading session and compare the result with a benchmark.",
+  "descriptionZh": "从财经问题切入，梳理政策传导路径与各项贡献，回放关键交易日，再对照基准解读指标。",
+  "recommendedPaletteId": "finance-terminal",
+  "recommendedAspectRatio": "16:9",
+  "shots": [
+    {
+      "effectId": "hook-title-card",
+      "note": "开场抛出财经核心问题 / Open with the central financial question."
+    },
+    {
+      "effectId": "macro-transmission-fork",
+      "note": "拆解政策传导路径与条件假设 / Explain how the policy takes effect and state the assumptions."
+    },
+    {
+      "effectId": "macro-contribution-bridge",
+      "note": "用同口径贡献瀑布拆解变动来源 / Use a waterfall chart to compare contributions on a consistent basis."
+    },
+    {
+      "effectId": "ohlc-session-replay",
+      "note": "行情逐烛回放并锚定关键交易日 / Replay the candles one by one and mark the key trading day."
+    },
+    {
+      "effectId": "metric-threshold-ruling",
+      "note": "对照基准给出最终指标判读 / Interpret the final metric against its benchmark."
+    }
+  ]
+}

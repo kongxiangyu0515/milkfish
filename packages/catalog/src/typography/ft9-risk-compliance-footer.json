@@ -1,0 +1,35 @@
+{
+  "id": "ft9-risk-compliance-footer",
+  "group": "caption",
+  "nameZh": "风险提示合规脚标",
+  "descriptionZh": "脚标标注风险提示与合规声明",
+  "tags": [
+    "风险",
+    "提示",
+    "合规",
+    "脚标"
+  ],
+  "family": "evidence",
+  "scenario": "视频底部风险提示合规脚标",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "合规脚标不超过十八字",
+    "number": "风险等级或备案编号",
+    "color": "取警示色点缀文字"
+  },
+  "fontRole": "sans",
+  "sample": "风险提示 投资需谨慎",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 400,
+    "fontSize": 24,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

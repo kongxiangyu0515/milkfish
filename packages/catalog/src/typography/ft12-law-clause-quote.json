@@ -1,0 +1,34 @@
+{
+  "id": "ft12-law-clause-quote",
+  "group": "caption",
+  "nameZh": "法条原文引述条",
+  "descriptionZh": "引述条原样呈现法条的关键一句",
+  "tags": [
+    "法条",
+    "原文",
+    "引述",
+    "维权"
+  ],
+  "family": "evidence",
+  "scenario": "法条原文引述、合同条款解读",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3200,
+  "slots": {
+    "text": "法条摘句 ≤ 18 字",
+    "color": "引述条取 surfaceAlt，竖线取 accent"
+  },
+  "fontRole": "editorial",
+  "sample": "原文是这样写的",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 32,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

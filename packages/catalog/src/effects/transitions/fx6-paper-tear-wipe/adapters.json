@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeInOutCubic) — Slide a jagged torn paper sheet across the frame from the entry edge until it covers the whole stage.",
+      "380 ms (linear) — Hold the paper sheet fully covering the frame while fibers and a deckle shadow breathe gently.",
+      "560 ms (easeInOutCubic) — Continue the paper sheet off the opposite edge and reveal the incoming scene beneath its trailing tear.",
+      "Scale all three phases proportionally. Keep the paper sheet covering the full frame during hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 180,
+      "exitMs": 380,
+      "stretchMode": "scale",
+      "tilt": 5,
+      "fiber": 0.6,
+      "css_gsap": "Clip the incoming scene with a jagged polygon that follows the trailing tear edge while translating a paper sheet polygon with matching deckle points."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeInOutCubic) — Slide a jagged torn paper sheet across the frame from the entry edge until it covers the whole stage.",
+      "380 ms (linear) — Hold the paper sheet fully covering the frame while fibers and a deckle shadow breathe gently.",
+      "560 ms (easeInOutCubic) — Continue the paper sheet off the opposite edge and reveal the incoming scene beneath its trailing tear.",
+      "Scale all three phases proportionally. Keep the paper sheet covering the full frame during hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 180,
+      "exitMs": 380,
+      "stretchMode": "scale",
+      "tilt": 5,
+      "fiber": 0.6,
+      "css_gsap": "Clip the incoming scene with a jagged polygon that follows the trailing tear edge while translating a paper sheet polygon with matching deckle points."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeInOutCubic) — Slide a jagged torn paper sheet across the frame from the entry edge until it covers the whole stage.",
+      "380 ms (linear) — Hold the paper sheet fully covering the frame while fibers and a deckle shadow breathe gently.",
+      "560 ms (easeInOutCubic) — Continue the paper sheet off the opposite edge and reveal the incoming scene beneath its trailing tear.",
+      "Scale all three phases proportionally. Keep the paper sheet covering the full frame during hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 180,
+      "exitMs": 380,
+      "stretchMode": "scale",
+      "tilt": 5,
+      "fiber": 0.6,
+      "css_gsap": "Clip the incoming scene with a jagged polygon that follows the trailing tear edge while translating a paper sheet polygon with matching deckle points."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeInOutCubic) — Slide a jagged torn paper sheet across the frame from the entry edge until it covers the whole stage.",
+      "380 ms (linear) — Hold the paper sheet fully covering the frame while fibers and a deckle shadow breathe gently.",
+      "560 ms (easeInOutCubic) — Continue the paper sheet off the opposite edge and reveal the incoming scene beneath its trailing tear.",
+      "Scale all three phases proportionally. Keep the paper sheet covering the full frame during hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 180,
+      "exitMs": 380,
+      "stretchMode": "scale",
+      "tilt": 5,
+      "fiber": 0.6,
+      "css_gsap": "Clip the incoming scene with a jagged polygon that follows the trailing tear edge while translating a paper sheet polygon with matching deckle points."
+    }
+  }
+}

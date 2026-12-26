@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Pop three numbered conclusion cards in sequence.",
+    "steps": [
+      "Place a title above the stack.",
+      "Add three numbered cards.",
+      "Pop each card in with a spring scale.",
+      "Show a number badge and conclusion per card.",
+      "Fade the stack in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the stack at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate three card scales with staggered spring timing.",
+    "steps": [
+      "Create three card layers with number badges.",
+      "Animate each card scale with an overshoot ease.",
+      "Stagger the pops across the hold.",
+      "Add the conclusion text to each card.",
+      "Fade the stack in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the stack at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive each card scale from a staggered spring progress.",
+    "steps": [
+      "Compute a spring pop per card from the hold progress.",
+      "Render numbered badges and conclusion text.",
+      "Scale and slide each card as it pops.",
+      "Fade the whole stack at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the stack at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer three conclusion cards that pop in sequence.",
+    "steps": [
+      "Add the title and three cards.",
+      "Pop each card in with a spring motion.",
+      "Show the number badge and conclusion."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the stack at the center"
+    }
+  }
+}

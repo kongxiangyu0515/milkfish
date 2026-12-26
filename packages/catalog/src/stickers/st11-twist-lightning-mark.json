@@ -1,0 +1,28 @@
+{
+  "id": "st11-twist-lightning-mark",
+  "group": "focus",
+  "nameZh": "反转闪电标",
+  "descriptionZh": "剧情反转瞬间劈下的闪电标",
+  "tags": [
+    "反转",
+    "闪电",
+    "剧情",
+    "突发"
+  ],
+  "family": "impact",
+  "scenario": "剧情反转瞬间、真相劈开悬念",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1600,
+  "slots": {
+    "vector": "放在反转信息旁，避免遮挡人脸",
+    "color": "取警示色或高亮色"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "danger",
+    "highlight": "highlight",
+    "thickness": 10,
+    "rotation": -20,
+    "scale": 1.1
+  }
+}

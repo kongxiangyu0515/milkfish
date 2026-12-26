@@ -1,0 +1,85 @@
+{
+  "id": "fx10-camera-shutter-flash",
+  "version": "1.0.0",
+  "name": "Camera Shutter Flash",
+  "nameZh": "相机快门闪白转场",
+  "category": "transitions",
+  "summary": "Close rotating aperture blades into a bright shutter flash before the next scene opens.",
+  "summaryZh": "旋转快门叶片向中心合拢并闪出高光，随后重新打开露出下一幕。",
+  "useCases": [
+    "照片定格衔接",
+    "抓拍节奏演示",
+    "快闪切换"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "快门",
+    "闪白",
+    "相机",
+    "光圈"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 160,
+    "exitMs": 420,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 500,
+    "maxDurationMs": 2600,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and keep the cut centered at the midpoint."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "光圈叶片向中心旋转合拢，取景框对焦线收紧。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "快门在切点闪出白光，下一幕在白光后换入。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "叶片重新张开，白光从新画面上褪去。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "stamp",
+      "label": "Stamp",
+      "labelZh": "角标文字",
+      "description": "取景框角标，最多 6 个字。",
+      "type": "string",
+      "defaultValue": "定格"
+    },
+    {
+      "key": "blades",
+      "label": "Blades",
+      "labelZh": "叶片数量",
+      "description": "光圈叶片数量，介于 4 与 12 之间。",
+      "type": "number",
+      "defaultValue": 6,
+      "min": 4,
+      "max": 12,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "stamp": "定格",
+    "blades": 6
+  },
+  "aiDescription": "Rotate the aperture blades toward the center and tighten the focus brackets. Peak on a bright shutter flash at the cut and swap the next scene in behind it. Open the blades again and let the flash fade off the new scene. Scale all three phases proportionally and keep the cut centered at the midpoint. CSS/GSAP: Rotate and scale polygon blades on a shared progress value, then peak a full-frame highlight layer at midpoint."
+}

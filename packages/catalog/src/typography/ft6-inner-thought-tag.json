@@ -1,0 +1,25 @@
+{
+  "id": "ft6-inner-thought-tag",
+  "nameZh": "心声标签",
+  "descriptionZh": "心声标签贴住人物表情",
+  "tags": [
+    "心声",
+    "标签",
+    "独白"
+  ],
+  "group": "caption",
+  "fontRole": "editorial",
+  "sample": "他嘴上没说",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 28,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "quote"
+  }
+}

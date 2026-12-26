@@ -1,0 +1,27 @@
+{
+  "id": "st12-warm-healing-star",
+  "group": "focus",
+  "nameZh": "暖心治愈星标",
+  "descriptionZh": "小星标落在最治愈的那一句旁边",
+  "tags": [
+    "治愈",
+    "星标",
+    "暖心",
+    "情绪"
+  ],
+  "family": "emotion",
+  "scenario": "治愈金句标记、情绪高光",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "贴近治愈句末尾，可轻微旋转"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accentAlt",
+    "highlight": "accentSoft",
+    "thickness": 5,
+    "rotation": 8,
+    "scale": 0.9
+  }
+}

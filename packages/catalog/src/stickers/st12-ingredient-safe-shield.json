@@ -1,0 +1,27 @@
+{
+  "id": "st12-ingredient-safe-shield",
+  "group": "focus",
+  "nameZh": "成分安全绿盾",
+  "descriptionZh": "绿盾标记通过安全筛查的成分",
+  "tags": [
+    "成分",
+    "安全",
+    "盾牌",
+    "科普"
+  ],
+  "family": "evidence",
+  "scenario": "成分安全检查、安心成分标注",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "护住成分名称，尺寸略大于文字"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "success",
+    "highlight": "accentSoft",
+    "thickness": 8,
+    "rotation": 0,
+    "scale": 0.94
+  }
+}

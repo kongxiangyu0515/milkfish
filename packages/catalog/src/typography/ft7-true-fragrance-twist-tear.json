@@ -1,0 +1,33 @@
+{
+  "id": "ft7-true-fragrance-twist-tear",
+  "nameZh": "真香反转撕裂字",
+  "descriptionZh": "前后态度反转用撕裂字打出真香现场",
+  "tags": [
+    "反转",
+    "真香",
+    "打脸"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "反转真香打脸现场",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "反转短句，最多十四字",
+    "color": "选用撞色强调令牌"
+  },
+  "fontRole": "display",
+  "sample": "嘴上说不要，结果真香",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 900,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "torn"
+  }
+}

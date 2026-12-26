@@ -1,0 +1,118 @@
+{
+  "id": "model-benchmark-podium",
+  "version": "1.0.0",
+  "name": "Model Benchmark Podium",
+  "nameZh": "模型跑分榜",
+  "category": "data-viz",
+  "summary": "Reveal task scores and rank models by arithmetic mean.",
+  "summaryZh": "按任务揭分，以未舍入均分稳定排序并标出并列首名。",
+  "useCases": [
+    "AI evaluations",
+    "Benchmark comparisons"
+  ],
+  "tags": ["scene-ai", "role-demo", "AI与代码", "编程", "智能体",
+    "AI",
+    "benchmark",
+    "ranking"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 4000,
+    "exitMs": 400,
+    "defaultDurationMs": 4800,
+    "minDurationMs": 2600,
+    "maxDurationMs": 12000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Show models in input order with the suite version.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8,
+      "description": "Fill task columns to score percentages through 50%. Move rows by descending unrounded mean through 75%. Preserve tie order, share ranks and skip places. Star all leaders.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "Fade the full table.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "suite",
+      "label": "Suite",
+      "labelZh": "测试集",
+      "description": "Suite and version",
+      "type": "string",
+      "defaultValue": "示例集v1"
+    },
+    {
+      "key": "tasks",
+      "label": "Tasks",
+      "labelZh": "任务",
+      "description": "2–4 unique task names",
+      "type": "string-list",
+      "defaultValue": [
+        "推理",
+        "代码"
+      ]
+    },
+    {
+      "key": "models",
+      "label": "Models",
+      "labelZh": "模型",
+      "description": "3–5 unique model names",
+      "type": "string-list",
+      "defaultValue": [
+        "甲",
+        "乙",
+        "丙"
+      ]
+    },
+    {
+      "key": "results",
+      "label": "Results",
+      "labelZh": "成绩",
+      "description": "One comma-separated row per model, integer 0–100 per task",
+      "type": "string-list",
+      "defaultValue": [
+        "80,90",
+        "91,85",
+        "78,82"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "suite": "示例集v1",
+    "tasks": [
+      "推理",
+      "代码"
+    ],
+    "models": [
+      "甲",
+      "乙",
+      "丙"
+    ],
+    "results": [
+      "80,90",
+      "91,85",
+      "78,82"
+    ]
+  },
+  "aiDescription": "Show models in input order with the suite version. Fill task columns to score percentages through 50%. Move rows by descending unrounded mean through 75%. Preserve tie order, share ranks and skip places. Star all leaders. Fade the full table. Scale all three phases proportionally."
+}

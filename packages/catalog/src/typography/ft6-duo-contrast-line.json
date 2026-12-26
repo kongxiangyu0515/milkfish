@@ -1,0 +1,25 @@
+{
+  "id": "ft6-duo-contrast-line",
+  "nameZh": "双色对撞句",
+  "descriptionZh": "前后半句双色形成对撞",
+  "tags": [
+    "字幕",
+    "双色",
+    "对比"
+  ],
+  "group": "headline",
+  "fontRole": "display",
+  "sample": "表面省钱 其实更贵",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

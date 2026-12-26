@@ -1,0 +1,46 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Stack text lines on a card and reveal the target underline with a mask.",
+    "steps": [
+      "Place a surface card with a source label and stacked text lines.",
+      "Animate each line upward with staggered starts.",
+      "[600 ms] Sweep a highlight bar behind the target line and draw its underline left to right.",
+      "[3200 ms] Slide the card down and fade out."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2600, "exitMs": 500, "accentIndex": 1 }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate a matte on the highlight bar and a Trim Paths underline.",
+    "steps": [
+      "Place a surface card with a source label and stacked text lines.",
+      "Animate each line upward with staggered starts.",
+      "[600 ms] Sweep a highlight bar behind the target line and draw its underline left to right.",
+      "[3200 ms] Slide the card down and fade out."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2600, "exitMs": 500, "accentIndex": 1 }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive the bar width and underline path offset from frame and fps.",
+    "steps": [
+      "Place a surface card with a source label and stacked text lines.",
+      "Animate each line upward with staggered starts.",
+      "[600 ms] Sweep a highlight bar behind the target line and draw its underline left to right.",
+      "[3200 ms] Slide the card down and fade out."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2600, "exitMs": 500, "accentIndex": 1 }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Composite text lines and clip the highlight bar by keyframed width.",
+    "steps": [
+      "Place a surface card with a source label and stacked text lines.",
+      "Animate each line upward with staggered starts.",
+      "[600 ms] Sweep a highlight bar behind the target line and draw its underline left to right.",
+      "[3200 ms] Slide the card down and fade out."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2600, "exitMs": 500, "accentIndex": 1 }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st10-mic-recording-mark",
+  "group": "focus",
+  "nameZh": "麦克风收音标",
+  "descriptionZh": "麦克风标记提示此刻正在收音",
+  "tags": [
+    "麦克风",
+    "收音",
+    "标记"
+  ],
+  "family": "evidence",
+  "scenario": "现场收音提示镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "四角框住麦克风，保持水平不遮挡手指",
+    "shape": "四角锁定"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 4,
+    "rotation": 0,
+    "scale": 0.85
+  }
+}

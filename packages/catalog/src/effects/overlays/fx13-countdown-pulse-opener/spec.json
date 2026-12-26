@@ -1,0 +1,88 @@
+{
+  "id": "fx13-countdown-pulse-opener",
+  "version": "1.0.0",
+  "name": "Countdown Pulse Opener",
+  "nameZh": "倒计时脉冲开场标",
+  "category": "overlays",
+  "summary": "Pulse a countdown ring once per beat before the opening label lands.",
+  "summaryZh": "倒计时环按节拍脉冲，数字逐格收小，最后一格时开场标落定。",
+  "useCases": [
+    "直播开场倒计时。",
+    "短片开场节拍。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-hook",
+    "slot-center",
+    "倒计时",
+    "脉冲",
+    "开场",
+    "节拍",
+    "countdown",
+    "pulse",
+    "opener"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 500,
+    "holdMs": 3600,
+    "exitMs": 400,
+    "defaultDurationMs": 4500,
+    "minDurationMs": 2000,
+    "maxDurationMs": 12000,
+    "stretchMode": "loop",
+    "stretchNote": "Loop the countdown beats inside the hold when the clip gets longer."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "外环与内环同时脉冲，数字由大收正。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "每一下脉冲换一次数字，环上刻度同步走位。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组元素向内收束并淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "开场标语",
+      "description": "最多十个字的开场标语。",
+      "type": "string",
+      "defaultValue": "即将开场"
+    },
+    {
+      "key": "count",
+      "label": "Count",
+      "labelZh": "倒数格数",
+      "description": "倒数的总格数。",
+      "type": "number",
+      "defaultValue": 3,
+      "min": 2,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "label": "即将开场",
+    "count": 3
+  },
+  "aiDescription": "Pulse a countdown ring once per beat before the opening label lands. CSS/GSAP: map the looped hold progress to an integer index, pop each number with scale 1.18 to 1, and inflate a ring stroke once per beat."
+}

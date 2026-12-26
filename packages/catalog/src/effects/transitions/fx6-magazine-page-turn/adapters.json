@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeInOutCubic) — Lift the glossy magazine page at its outer corner with a soft fold shadow and a paper sheen.",
+      "420 ms (linear) — Swing the page around the left spine through its vertical fold while the next spread waits underneath.",
+      "620 ms (easeInOutCubic) — Let the page backside fan past the spine and settle the incoming spread with a thin folio rule.",
+      "Scale all three phases proportionally. Keep the page fold centered through the spread."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 420,
+      "holdMs": 200,
+      "exitMs": 420,
+      "stretchMode": "scale",
+      "pageLabel": "042",
+      "sheen": 0.65,
+      "css_gsap": "Transform the page around its spine with scaleX equal to cos of the turn angle, swap to the backside after 90 degrees and crossfade the shadow."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeInOutCubic) — Lift the glossy magazine page at its outer corner with a soft fold shadow and a paper sheen.",
+      "420 ms (linear) — Swing the page around the left spine through its vertical fold while the next spread waits underneath.",
+      "620 ms (easeInOutCubic) — Let the page backside fan past the spine and settle the incoming spread with a thin folio rule.",
+      "Scale all three phases proportionally. Keep the page fold centered through the spread."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 420,
+      "holdMs": 200,
+      "exitMs": 420,
+      "stretchMode": "scale",
+      "pageLabel": "042",
+      "sheen": 0.65,
+      "css_gsap": "Transform the page around its spine with scaleX equal to cos of the turn angle, swap to the backside after 90 degrees and crossfade the shadow."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeInOutCubic) — Lift the glossy magazine page at its outer corner with a soft fold shadow and a paper sheen.",
+      "420 ms (linear) — Swing the page around the left spine through its vertical fold while the next spread waits underneath.",
+      "620 ms (easeInOutCubic) — Let the page backside fan past the spine and settle the incoming spread with a thin folio rule.",
+      "Scale all three phases proportionally. Keep the page fold centered through the spread."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 420,
+      "holdMs": 200,
+      "exitMs": 420,
+      "stretchMode": "scale",
+      "pageLabel": "042",
+      "sheen": 0.65,
+      "css_gsap": "Transform the page around its spine with scaleX equal to cos of the turn angle, swap to the backside after 90 degrees and crossfade the shadow."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeInOutCubic) — Lift the glossy magazine page at its outer corner with a soft fold shadow and a paper sheen.",
+      "420 ms (linear) — Swing the page around the left spine through its vertical fold while the next spread waits underneath.",
+      "620 ms (easeInOutCubic) — Let the page backside fan past the spine and settle the incoming spread with a thin folio rule.",
+      "Scale all three phases proportionally. Keep the page fold centered through the spread."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 420,
+      "holdMs": 200,
+      "exitMs": 420,
+      "stretchMode": "scale",
+      "pageLabel": "042",
+      "sheen": 0.65,
+      "css_gsap": "Transform the page around its spine with scaleX equal to cos of the turn angle, swap to the backside after 90 degrees and crossfade the shadow."
+    }
+  }
+}

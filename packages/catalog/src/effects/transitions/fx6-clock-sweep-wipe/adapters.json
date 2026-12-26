@@ -1,0 +1,94 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeInOutCubic) — Fade in the clock dial, sweep the radial wedge halfway around with the clock hand and reveal the first half of the incoming scene.",
+      "400 ms (linear) — Hold the sweep at the half rotation while the dial ticks shimmer and the hand nudges on the beat.",
+      "560 ms (easeInOutCubic) — Complete the rotation, carry the wedge around the dial and cover the frame with the incoming scene.",
+      "Scale all three phases proportionally. Keep the sweep continuous from start to end."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 160,
+      "exitMs": 400,
+      "stretchMode": "scale",
+      "centerX": 50,
+      "centerY": 50,
+      "radius": 40,
+      "ticks": 24,
+      "css_gsap": "Build a pie wedge path from the dial center using an SVG arc, use it as a clipPath on the incoming scene and rotate the hand with the same angle."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeInOutCubic) — Fade in the clock dial, sweep the radial wedge halfway around with the clock hand and reveal the first half of the incoming scene.",
+      "400 ms (linear) — Hold the sweep at the half rotation while the dial ticks shimmer and the hand nudges on the beat.",
+      "560 ms (easeInOutCubic) — Complete the rotation, carry the wedge around the dial and cover the frame with the incoming scene.",
+      "Scale all three phases proportionally. Keep the sweep continuous from start to end."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 160,
+      "exitMs": 400,
+      "stretchMode": "scale",
+      "centerX": 50,
+      "centerY": 50,
+      "radius": 40,
+      "ticks": 24,
+      "css_gsap": "Build a pie wedge path from the dial center using an SVG arc, use it as a clipPath on the incoming scene and rotate the hand with the same angle."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeInOutCubic) — Fade in the clock dial, sweep the radial wedge halfway around with the clock hand and reveal the first half of the incoming scene.",
+      "400 ms (linear) — Hold the sweep at the half rotation while the dial ticks shimmer and the hand nudges on the beat.",
+      "560 ms (easeInOutCubic) — Complete the rotation, carry the wedge around the dial and cover the frame with the incoming scene.",
+      "Scale all three phases proportionally. Keep the sweep continuous from start to end."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 160,
+      "exitMs": 400,
+      "stretchMode": "scale",
+      "centerX": 50,
+      "centerY": 50,
+      "radius": 40,
+      "ticks": 24,
+      "css_gsap": "Build a pie wedge path from the dial center using an SVG arc, use it as a clipPath on the incoming scene and rotate the hand with the same angle."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeInOutCubic) — Fade in the clock dial, sweep the radial wedge halfway around with the clock hand and reveal the first half of the incoming scene.",
+      "400 ms (linear) — Hold the sweep at the half rotation while the dial ticks shimmer and the hand nudges on the beat.",
+      "560 ms (easeInOutCubic) — Complete the rotation, carry the wedge around the dial and cover the frame with the incoming scene.",
+      "Scale all three phases proportionally. Keep the sweep continuous from start to end."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 160,
+      "exitMs": 400,
+      "stretchMode": "scale",
+      "centerX": 50,
+      "centerY": 50,
+      "radius": 40,
+      "ticks": 24,
+      "css_gsap": "Build a pie wedge path from the dial center using an SVG arc, use it as a clipPath on the incoming scene and rotate the hand with the same angle."
+    }
+  }
+}

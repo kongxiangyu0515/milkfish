@@ -1,0 +1,15 @@
+{
+  "id": "st2-bracket-callout",
+  "group": "focus",
+  "nameZh": "括号批注",
+  "descriptionZh": "中括号框出批注区",
+  "tags": ["括号", "批注", "框选"],
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 1
+  }
+}

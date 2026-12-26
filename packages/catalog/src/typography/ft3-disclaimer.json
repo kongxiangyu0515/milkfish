@@ -1,0 +1,25 @@
+{
+  "id": "ft3-disclaimer",
+  "group": "caption",
+  "nameZh": "免责声明",
+  "descriptionZh": "补充不构成建议的免责文字",
+  "tags": [
+    "来源",
+    "免责",
+    "声明"
+  ],
+  "fontRole": "sans",
+  "sample": "本文仅供参考",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surface",
+    "accent": "inkMuted",
+    "weight": 400,
+    "fontSize": 24,
+    "tracking": 1,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "fx13-filmstrip-vertical-roll",
+  "version": "1.0.0",
+  "name": "Filmstrip Vertical Roll",
+  "nameZh": "胶片帧格垂直滚动",
+  "category": "transitions",
+  "summary": "Roll a perforated film strip upward to swap the outgoing frame for the next one.",
+  "summaryZh": "带齿孔的胶片竖着向上滚动，把前一格画面换成下一格。",
+  "useCases": [
+    "怀旧胶片转场。",
+    "章节翻页衔接。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "胶片",
+    "齿孔",
+    "滚动",
+    "帧格",
+    "filmstrip",
+    "roll",
+    "film"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 160,
+    "exitMs": 420,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 600,
+    "maxDurationMs": 2000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "片格起点亮齿孔，胶片开始向上滚。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "接缝经过画面中线，两格画面完成交接。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "胶片减速停稳，后一镜对齐。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "frames",
+      "label": "Frames",
+      "labelZh": "片格数量",
+      "description": "胶带上可见的片格数量。",
+      "type": "number",
+      "defaultValue": 3,
+      "min": 2,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "frames": 3
+  },
+  "aiDescription": "Roll a perforated film strip upward to swap the outgoing frame for the next one. CSS/GSAP: translate a stacked strip by one frame height with easeInOutCubic, and draw two perforation columns with alternating rects on each edge."
+}

@@ -1,0 +1,81 @@
+{
+  "id": "fx7-asset-allocation-bar",
+  "version": "1.0.0",
+  "name": "Asset Allocation Bar",
+  "nameZh": "资产配置比例条",
+  "category": "data-viz",
+  "summary": "A segmented allocation bar fills each asset class in order and prints its share.",
+  "summaryZh": "把资产配置按比例切成若干色块，逐段展开并标注占比。",
+  "useCases": [
+    "Portfolio allocation briefings",
+    "Risk appetite education",
+    "Asset mix explainers"
+  ],
+  "tags": ["scene-finance", "role-metric", "资产配置", "比例", "组合", "配置", "allocation", "portfolio"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4050,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Expand segments across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Grow each allocation segment left to right in share order.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the bar",
+      "defaultValue": "示例资产配置"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "配置项",
+      "type": "string-list",
+      "description": "One name,share pair per item, comma separated without percent signs, totaling 100",
+      "defaultValue": [
+        "稳健,40",
+        "进取,30",
+        "现金,20",
+        "另类,10"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "示例资产配置",
+    "items": [
+      "稳健,40",
+      "进取,30",
+      "现金,20",
+      "另类,10"
+    ]
+  },
+  "aiDescription": "Split a horizontal bar into segments proportional to each allocation share. Expand segments left to right and print each name with its percentage. Always caption the mix as an example, not investment advice."
+}

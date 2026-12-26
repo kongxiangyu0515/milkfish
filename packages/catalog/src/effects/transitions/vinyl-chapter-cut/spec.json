@@ -1,0 +1,81 @@
+{
+  "id": "vinyl-chapter-cut",
+  "version": "1.0.0",
+  "name": "Vinyl Chapter Cut",
+  "nameZh": "黑胶章节序号过场",
+  "category": "transitions",
+  "summary": "A spinning vinyl record with a chapter number sweeps in and out between scenes.",
+  "summaryZh": "带章节序号的黑胶唱片旋转扫入，再旋转扫出衔接下一幕。",
+  "useCases": [
+    "黑胶唱片过场、章节序号与极简音乐转场。"
+  ],
+  "tags": ["scene-cut", "role-transition", "镜头接切", "运镜", "切换", "vinyl", "chapter", "minimal"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 150,
+    "exitMs": 450,
+    "defaultDurationMs": 1050,
+    "minDurationMs": 600,
+    "maxDurationMs": 3000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three stages proportionally, preserving the covered vinyl interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "黑胶唱片旋转放大，盖住当前画面。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42.86,
+      "description": "唱片完全覆盖，章节序号居中定格。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 57.14,
+      "description": "唱片继续旋转缩小，露出下一幕。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "sceneALabel",
+      "label": "Scene a label",
+      "labelZh": "前一幕",
+      "type": "string",
+      "description": "Outgoing shot caption",
+      "defaultValue": "SCENE A"
+    },
+    {
+      "key": "sceneBLabel",
+      "label": "Scene b label",
+      "labelZh": "后一幕",
+      "type": "string",
+      "description": "Incoming shot caption",
+      "defaultValue": "SCENE B"
+    },
+    {
+      "key": "chapterNumber",
+      "label": "Chapter number",
+      "labelZh": "章节序号",
+      "type": "number",
+      "description": "Chapter ordinal shown on the record label",
+      "defaultValue": 3,
+      "min": 1,
+      "max": 99,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "sceneALabel": "SCENE A",
+    "sceneBLabel": "SCENE B",
+    "chapterNumber": 3
+  },
+  "aiDescription": "A spinning vinyl record with a chapter number sweeps in and out between scenes. 黑胶唱片旋转放大，盖住当前画面。 唱片完全覆盖，章节序号居中定格。 唱片继续旋转缩小，露出下一幕 Scale all three stages proportionally, preserving the covered vinyl interval. CSS/GSAP: scale and rotate the vinyl around center with easeInOutCubic, keeping the chapter number upright."
+}

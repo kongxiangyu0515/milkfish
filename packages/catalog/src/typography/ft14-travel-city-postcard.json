@@ -1,0 +1,34 @@
+{
+  "id": "ft14-travel-city-postcard",
+  "group": "headline",
+  "nameZh": "旅拍城市明信片大字",
+  "descriptionZh": "把城市名做成明信片大字压在旅拍片头",
+  "tags": [
+    "旅拍",
+    "城市",
+    "明信片",
+    "片头"
+  ],
+  "family": "impact",
+  "scenario": "旅拍片头、城市打卡与地标空镜",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "城市名加一句短句，不超过十二字",
+    "color": "主字取 inkPrimary，邮戳取 accentAlt"
+  },
+  "fontRole": "display",
+  "sample": "青岛浮山湾",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 52,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

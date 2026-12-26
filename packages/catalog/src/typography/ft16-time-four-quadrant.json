@@ -1,0 +1,33 @@
+{
+  "id": "ft16-time-four-quadrant",
+  "nameZh": "时间管理四象限字",
+  "descriptionZh": "先做重要不紧急的事",
+  "tags": [
+    "时间管理",
+    "四象限",
+    "效率"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "时间四象限任务排序",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "象限短句，最多十八字",
+    "color": "取 success 标记优先象限"
+  },
+  "fontRole": "sans",
+  "sample": "先做重要不紧急",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

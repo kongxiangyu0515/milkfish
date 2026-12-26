@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Whip both shots past the frame in one direction with a motion blur ramp at the peak.",
+    "steps": [
+      "Stack both shots on adjacent tracks and keyframe the mask or transform on the incoming clip against the cue times.",
+      "0 ms (easeInCubic) — 前一镜加速甩出画面，速度峰值带方向模糊。",
+      "449 ms (linear) — 两镜在画面边缘交叠一瞬。",
+      "571 ms (easeOutCubic) — 后一镜减速落定，模糊随之消失。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 120,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate both shots along one axis with a velocity ramp, and scale the blur radius on a feGaussianBlur filter with the sampled speed."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Whip both shots past the frame in one direction with a motion blur ramp at the peak.",
+    "steps": [
+      "Build both shots as precomps, animate the mask or transform on the top layer, and match easing to the cue times.",
+      "0 ms (easeInCubic) — 前一镜加速甩出画面，速度峰值带方向模糊。",
+      "449 ms (linear) — 两镜在画面边缘交叠一瞬。",
+      "571 ms (easeOutCubic) — 后一镜减速落定，模糊随之消失。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 120,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate both shots along one axis with a velocity ramp, and scale the blur radius on a feGaussianBlur filter with the sampled speed."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Whip both shots past the frame in one direction with a motion blur ramp at the peak.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeInCubic) — 前一镜加速甩出画面，速度峰值带方向模糊。",
+      "449 ms (linear) — 两镜在画面边缘交叠一瞬。",
+      "571 ms (easeOutCubic) — 后一镜减速落定，模糊随之消失。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 120,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate both shots along one axis with a velocity ramp, and scale the blur radius on a feGaussianBlur filter with the sampled speed."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Whip both shots past the frame in one direction with a motion blur ramp at the peak.",
+    "steps": [
+      "Place the two shots on stacked tracks and trigger the mask or transform beat on the incoming clip at the matching phrase.",
+      "0 ms (easeInCubic) — 前一镜加速甩出画面，速度峰值带方向模糊。",
+      "449 ms (linear) — 两镜在画面边缘交叠一瞬。",
+      "571 ms (easeOutCubic) — 后一镜减速落定，模糊随之消失。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 120,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate both shots along one axis with a velocity ramp, and scale the blur radius on a feGaussianBlur filter with the sampled speed."
+    }
+  }
+}

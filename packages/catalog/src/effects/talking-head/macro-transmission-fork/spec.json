@@ -1,0 +1,117 @@
+{
+  "id": "macro-transmission-fork",
+  "nameZh": "政策传导分叉",
+  "name": "Policy Transmission Fork",
+  "category": "talking-head",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 300,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2200,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "讲者解释同一政策对两个对象的不同影响。保留条件词，避免把假设画成必然结论。",
+  "version": "1.0.0",
+  "summary": "Trace two conditional outcomes through a shared economic driver.",
+  "tags": ["scene-finance", "role-analysis", "财经与宏观", "金融", "经济",
+    "policy",
+    "macro",
+    "explainer"
+  ],
+  "useCases": [
+    "讲者解释同一政策对两个对象的不同影响",
+    "保留条件词，避免把假设画成必然结论"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "trigger",
+      "label": "Trigger",
+      "labelZh": "起因",
+      "type": "string",
+      "description": "Trigger, up to 12 Unicode code points.",
+      "defaultValue": "利率调整"
+    },
+    {
+      "key": "via",
+      "label": "Via",
+      "labelZh": "中介",
+      "type": "string",
+      "description": "Via, up to 12 Unicode code points.",
+      "defaultValue": "融资成本"
+    },
+    {
+      "key": "branches",
+      "label": "Branches",
+      "labelZh": "分支",
+      "type": "string-list",
+      "description": "Enter two distinct labels, one per line.",
+      "defaultValue": [
+        "企业投资",
+        "家庭支出"
+      ]
+    },
+    {
+      "key": "signs",
+      "label": "Signs",
+      "labelZh": "方向",
+      "type": "string-list",
+      "description": "Two directions, one per line (↑, ↓, ≈).",
+      "defaultValue": [
+        "↓",
+        "↓"
+      ]
+    },
+    {
+      "key": "caveat",
+      "label": "Caveat",
+      "labelZh": "条件",
+      "type": "string",
+      "description": "Caveat, up to 16 Unicode code points.",
+      "defaultValue": "其他条件不变"
+    }
+  ],
+  "defaultParams": {
+    "trigger": "利率调整",
+    "via": "融资成本",
+    "branches": [
+      "企业投资",
+      "家庭支出"
+    ],
+    "signs": [
+      "↓",
+      "↓"
+    ],
+    "caveat": "其他条件不变"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "在讲者肩旁放起因圆",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.26,
+      "description": "0–30% 描出通往中介的 accent 路径，30–65% 同时分叉到两个带方向符号的终点，65% 起亮出条件文字",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92.31,
+      "description": "反向收线。与线性步骤卡的区别在共享中介和同时分流。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Trace two conditional outcomes through a shared economic driver. Use 1000 units per short edge and 6% margins. 横右侧树、人物占左 38%。竖人上树下，分支左右排。方左下留人像，分支沿右侧纵排。 在讲者肩旁放起因圆 0–30% 描出通往中介的 accent 路径，30–65% 同时分叉到两个带方向符号的终点，65% 起亮出条件文字 反向收线。与线性步骤卡的区别在共享中介和同时分流。 Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration. CSS/GSAP: Animate strokeDashoffset on normalized paths together."
+}

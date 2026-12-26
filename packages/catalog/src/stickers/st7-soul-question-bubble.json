@@ -1,0 +1,26 @@
+{
+  "id": "st7-soul-question-bubble",
+  "nameZh": "灵魂拷问气泡",
+  "descriptionZh": "气泡贴纸抛出灵魂拷问直击内心",
+  "tags": [
+    "气泡",
+    "拷问",
+    "内心"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "灵魂拷问互动追问",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "贴在人像肩侧，避开眼神交流区"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 5,
+    "rotation": -3,
+    "scale": 0.9
+  }
+}

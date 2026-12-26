@@ -1,0 +1,27 @@
+{
+  "id": "st14-pet-inner-bubble",
+  "group": "pointer",
+  "nameZh": "毛孩子内心气泡",
+  "descriptionZh": "箭头气泡指出毛孩子的心里话",
+  "tags": [
+    "气泡",
+    "内心",
+    "萌宠",
+    "指向"
+  ],
+  "family": "emotion",
+  "scenario": "萌宠内心戏、配音气泡与搞笑对白",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "箭头指向毛孩子头部，气泡留出文字区"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": 30,
+    "scale": 0.8
+  }
+}

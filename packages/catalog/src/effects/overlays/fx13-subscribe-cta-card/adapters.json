@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Land an end card with a bell badge, a pulsing halo and a clear subscribe prompt.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutBack) — 卡片自下方推入，铃铛标记同时落位。",
+      "560 ms (linear) — 光晕按节拍脉冲，行动提示条亮起。",
+      "3600 ms (easeInQuad) — 整卡淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 550,
+      "holdMs": 3000,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "pop the card with a back ease on entry, pulse a halo circle with a sine envelope during the hold, then fade the whole group on exit."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Land an end card with a bell badge, a pulsing halo and a clear subscribe prompt.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutBack) — 卡片自下方推入，铃铛标记同时落位。",
+      "560 ms (linear) — 光晕按节拍脉冲，行动提示条亮起。",
+      "3600 ms (easeInQuad) — 整卡淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 550,
+      "holdMs": 3000,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "pop the card with a back ease on entry, pulse a halo circle with a sine envelope during the hold, then fade the whole group on exit."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Land an end card with a bell badge, a pulsing halo and a clear subscribe prompt.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutBack) — 卡片自下方推入，铃铛标记同时落位。",
+      "560 ms (linear) — 光晕按节拍脉冲，行动提示条亮起。",
+      "3600 ms (easeInQuad) — 整卡淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 550,
+      "holdMs": 3000,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "pop the card with a back ease on entry, pulse a halo circle with a sine envelope during the hold, then fade the whole group on exit."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Land an end card with a bell badge, a pulsing halo and a clear subscribe prompt.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutBack) — 卡片自下方推入，铃铛标记同时落位。",
+      "560 ms (linear) — 光晕按节拍脉冲，行动提示条亮起。",
+      "3600 ms (easeInQuad) — 整卡淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 550,
+      "holdMs": 3000,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "pop the card with a back ease on entry, pulse a halo circle with a sine envelope during the hold, then fade the whole group on exit."
+    }
+  }
+}

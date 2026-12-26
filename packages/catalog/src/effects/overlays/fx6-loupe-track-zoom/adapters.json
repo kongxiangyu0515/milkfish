@@ -1,0 +1,90 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Drop the magnifier into frame with a handle bounce and unwind its accent rim around the starting detail.",
+      "340 ms (linear) — Hold the lens while it glides across the target row, enlarging the clipped copy beneath it.",
+      "2940 ms (easeInCubic) — Lift the lens away toward the corner and settle the highlighted row.",
+      "Keep the 340 ms entrance and 300 ms exit. Stretch only the held tracking move."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "zoom": 2.4,
+      "row": 3,
+      "travel": 42,
+      "css_gsap": "Duplicate the document inside a circular overflow hidden lens, offset by scaled target coordinates, and tween the lens translate across the row."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Drop the magnifier into frame with a handle bounce and unwind its accent rim around the starting detail.",
+      "340 ms (linear) — Hold the lens while it glides across the target row, enlarging the clipped copy beneath it.",
+      "2940 ms (easeInCubic) — Lift the lens away toward the corner and settle the highlighted row.",
+      "Keep the 340 ms entrance and 300 ms exit. Stretch only the held tracking move."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "zoom": 2.4,
+      "row": 3,
+      "travel": 42,
+      "css_gsap": "Duplicate the document inside a circular overflow hidden lens, offset by scaled target coordinates, and tween the lens translate across the row."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Drop the magnifier into frame with a handle bounce and unwind its accent rim around the starting detail.",
+      "340 ms (linear) — Hold the lens while it glides across the target row, enlarging the clipped copy beneath it.",
+      "2940 ms (easeInCubic) — Lift the lens away toward the corner and settle the highlighted row.",
+      "Keep the 340 ms entrance and 300 ms exit. Stretch only the held tracking move."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "zoom": 2.4,
+      "row": 3,
+      "travel": 42,
+      "css_gsap": "Duplicate the document inside a circular overflow hidden lens, offset by scaled target coordinates, and tween the lens translate across the row."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Drop the magnifier into frame with a handle bounce and unwind its accent rim around the starting detail.",
+      "340 ms (linear) — Hold the lens while it glides across the target row, enlarging the clipped copy beneath it.",
+      "2940 ms (easeInCubic) — Lift the lens away toward the corner and settle the highlighted row.",
+      "Keep the 340 ms entrance and 300 ms exit. Stretch only the held tracking move."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "zoom": 2.4,
+      "row": 3,
+      "travel": 42,
+      "css_gsap": "Duplicate the document inside a circular overflow hidden lens, offset by scaled target coordinates, and tween the lens translate across the row."
+    }
+  }
+}

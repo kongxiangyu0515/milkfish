@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Pin a viewer question with an avatar, optional verification and a reply tail.",
+    "steps": [
+      "复合片段内分别设置引文和气泡尾关键帧",
+      "横屏左上，其余画幅顶部居中，气泡尾朝下",
+      "enter 300 ms (easeOutCubic) · 头像和评论气泡上浮",
+      "hold 2600 ms (linear) · 前 18% 展开引文与指向答主的尾巴，然后保持静止",
+      "exit 300 ms (easeInQuad) · 整组下沉淡出",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "css_gsap": "Anchor the tail to the bottom edge."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Pin a viewer question with an avatar, optional verification and a reply tail.",
+    "steps": [
+      "从气泡底边向下展开形状图层",
+      "横屏左上，其余画幅顶部居中，气泡尾朝下",
+      "enter 300 ms (easeOutCubic) · 头像和评论气泡上浮",
+      "hold 2600 ms (linear) · 前 18% 展开引文与指向答主的尾巴，然后保持静止",
+      "exit 300 ms (easeInQuad) · 整组下沉淡出",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "css_gsap": "Anchor the tail to the bottom edge."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Pin a viewer question with an avatar, optional verification and a reply tail.",
+    "steps": [
+      "Interpolate tail height and quote opacity",
+      "横屏左上，其余画幅顶部居中，气泡尾朝下",
+      "enter 300 ms (easeOutCubic) · 头像和评论气泡上浮",
+      "hold 2600 ms (linear) · 前 18% 展开引文与指向答主的尾巴，然后保持静止",
+      "exit 300 ms (easeInQuad) · 整组下沉淡出",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "css_gsap": "Anchor the tail to the bottom edge."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Pin a viewer question with an avatar, optional verification and a reply tail.",
+    "steps": [
+      "Pin the question before the answer begins",
+      "横屏左上，其余画幅顶部居中，气泡尾朝下",
+      "enter 300 ms (easeOutCubic) · 头像和评论气泡上浮",
+      "hold 2600 ms (linear) · 前 18% 展开引文与指向答主的尾巴，然后保持静止",
+      "exit 300 ms (easeInQuad) · 整组下沉淡出",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "css_gsap": "Anchor the tail to the bottom edge."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ft8-broadsheet-byline",
+  "nameZh": "大报署名细线栏",
+  "descriptionZh": "细线分隔的记者署名与发稿地",
+  "tags": [
+    "大报",
+    "署名",
+    "发稿地",
+    "版式"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "深度报道署名、特派记者连线与专栏落款",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "署名与发稿地不超过十四字",
+    "color": "取细线色作分隔"
+  },
+  "fontRole": "editorial",
+  "sample": "本报记者 林间",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "stroke",
+    "weight": 400,
+    "fontSize": 26,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

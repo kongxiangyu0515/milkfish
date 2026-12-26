@@ -1,0 +1,34 @@
+{
+  "id": "ft14-pet-daily-routine",
+  "group": "caption",
+  "nameZh": "毛孩子作息表字",
+  "descriptionZh": "盘点毛孩子一天睡多久吃几顿",
+  "tags": [
+    "作息",
+    "日常",
+    "萌宠",
+    "清单"
+  ],
+  "family": "infographic",
+  "scenario": "毛孩子作息盘点、喂养记录与日常清单",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "作息要点，不超过十六字",
+    "color": "主字取 inkPrimary，下划线取 accentAlt"
+  },
+  "fontRole": "sans",
+  "sample": "睡十六小时 吃四顿",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

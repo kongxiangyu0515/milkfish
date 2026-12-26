@@ -1,0 +1,25 @@
+{
+  "id": "ft4-look-out",
+  "group": "headline",
+  "nameZh": "注意警示",
+  "descriptionZh": "注意型警示花字，聚焦关键信息",
+  "tags": [
+    "注意",
+    "警告",
+    "聚焦"
+  ],
+  "fontRole": "display",
+  "sample": "注意看这里",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

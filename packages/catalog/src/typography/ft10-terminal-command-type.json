@@ -1,0 +1,33 @@
+{
+  "id": "ft10-terminal-command-type",
+  "group": "headline",
+  "nameZh": "终端命令打字",
+  "descriptionZh": "终端命令逐字敲出后再回车执行",
+  "tags": [
+    "终端",
+    "命令",
+    "打字"
+  ],
+  "family": "infographic",
+  "scenario": "科技教程命令演示镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "text": "命令动作短句",
+    "color": "取 success 或 accent 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "敲下回车就开始",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 700,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

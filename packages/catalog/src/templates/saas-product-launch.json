@@ -1,0 +1,66 @@
+{
+  "id": "saas-product-launch",
+  "name": "SaaS Product Launch",
+  "nameZh": "团队审阅工具发布",
+  "vertical": "screen-demo",
+  "description": "Launch a review workspace by showing how a team shares a draft, leaves feedback and approves it.",
+  "descriptionZh": "演示团队如何分享初稿、集中批注并确认定稿，串起审阅工具的发布短片。",
+  "recommendedPaletteId": "tech-obsidian",
+  "recommendedAspectRatio": "16:9",
+  "shots": [
+    {
+      "effectId": "hook-title-card",
+      "params": {
+        "kicker": "NEW RELEASE",
+        "headline": "反馈散在几个群里？",
+        "subheadline": "把审阅集中到一个链接。"
+      },
+      "note": "用协作痛点开场。 / Open on the cost of scattered feedback."
+    },
+    {
+      "effectId": "step-flow-cards",
+      "params": {
+        "heading": "一次团队审阅",
+        "steps": [
+          "上传初稿",
+          "分享链接",
+          "集中批注",
+          "确认定稿"
+        ]
+      },
+      "note": "先给出完整路径。 / Preview the review process."
+    },
+    {
+      "effectId": "browser-focus-window",
+      "params": {
+        "url": "studio.example/review",
+        "label": "分享链接"
+      },
+      "note": "聚焦分享入口。 / Spotlight the share button."
+    },
+    {
+      "effectId": "proof-loupe",
+      "params": {
+        "target": [
+          0.7,
+          0.4
+        ],
+        "zoom": 2
+      },
+      "note": "放大审阅权限，停一拍。 / Hold on the review permissions."
+    },
+    {
+      "effectId": "checklist-reveal",
+      "params": {
+        "title": "准备定稿",
+        "items": [
+          "已共享",
+          "批注已处理",
+          "负责人已确认"
+        ],
+        "checkedCount": 3
+      },
+      "note": "展示定稿前的确认项。 / Check off the steps before approval."
+    }
+  ]
+}

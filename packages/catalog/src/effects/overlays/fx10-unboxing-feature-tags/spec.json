@@ -1,0 +1,92 @@
+{
+  "id": "fx10-unboxing-feature-tags",
+  "version": "1.0.0",
+  "name": "Unboxing Feature Tags",
+  "nameZh": "开箱卖点浮标",
+  "category": "overlays",
+  "summary": "Open a product box and float its selling-point tags out on connector dots.",
+  "summaryZh": "产品包装盒打开，卖点标签带着连接光点从盒中依次浮出。",
+  "useCases": [
+    "开箱卖点拆解",
+    "产品亮点介绍",
+    "新品发布演示"
+  ],
+  "tags": [
+    "scene-compare",
+    "role-evidence",
+    "开箱",
+    "卖点",
+    "浮标",
+    "标签"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "包装盒盖向上翻开，盒身轮廓与产品名浮现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "卖点标签带着连接光点依次浮出，落位后轻微浮动。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "标签收回盒中，盒盖合上并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "product",
+      "label": "Product",
+      "labelZh": "产品名称",
+      "description": "产品名称，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "无线降噪耳机"
+    },
+    {
+      "key": "tags",
+      "label": "Tags",
+      "labelZh": "卖点标签",
+      "description": "三到四条互不重复的卖点，每条最多 8 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "长续航",
+        "主动降噪",
+        "轻巧佩戴",
+        "快充"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "product": "无线降噪耳机",
+    "tags": [
+      "长续航",
+      "主动降噪",
+      "轻巧佩戴",
+      "快充"
+    ]
+  },
+  "aiDescription": "Rotate the box lid open and draw the box outline with the product name. Float the selling-point tags out on connector dots, then let them hover gently. Pull the tags back into the box, close the lid and fade away. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Rotate the lid open, then float each tag out from inside the box on a stagger with connector dots."
+}

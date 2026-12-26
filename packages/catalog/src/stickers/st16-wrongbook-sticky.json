@@ -1,0 +1,26 @@
+{
+  "id": "st16-wrongbook-sticky",
+  "nameZh": "学霸错题本贴纸",
+  "descriptionZh": "贴在错题页角标出复盘重点",
+  "tags": [
+    "错题",
+    "笔记",
+    "复盘"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "错题本页角标注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "贴住错题页角，保持四周留白"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accent",
+    "highlight": "accentSoft",
+    "thickness": 5,
+    "rotation": -4,
+    "scale": 0.85
+  }
+}

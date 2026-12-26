@@ -1,0 +1,25 @@
+{
+  "id": "ft5-rate-change",
+  "group": "headline",
+  "nameZh": "利率变动",
+  "descriptionZh": "房贷利率变动标注",
+  "tags": [
+    "房产",
+    "利率",
+    "数字"
+  ],
+  "fontRole": "display",
+  "sample": "利率再降一个点",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 0,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

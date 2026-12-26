@@ -1,0 +1,35 @@
+{
+  "id": "ft11-character-relation-label",
+  "group": "caption",
+  "nameZh": "人物关系标签字",
+  "descriptionZh": "给人物关系贴上的说明标签字",
+  "tags": [
+    "人物",
+    "关系",
+    "标签",
+    "身份"
+  ],
+  "family": "emotion",
+  "scenario": "人物关系图谱标注、访谈嘉宾身份说明",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "关系称谓，最多八字",
+    "detail": "关系说明，最多十二字",
+    "color": "取强调色或高亮色"
+  },
+  "fontRole": "sans",
+  "sample": "亦师亦友的老搭档",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

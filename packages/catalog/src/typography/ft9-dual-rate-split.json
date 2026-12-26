@@ -1,0 +1,35 @@
+{
+  "id": "ft9-dual-rate-split",
+  "group": "headline",
+  "nameZh": "双利率对照字",
+  "descriptionZh": "并排对照单利与复利的差异",
+  "tags": [
+    "数字",
+    "利率",
+    "对比",
+    "复利"
+  ],
+  "family": "numeric",
+  "scenario": "单利复利与费率对照讲解",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "对照短语不超过十二字",
+    "number": "两组利率数值并列填写",
+    "color": "两侧分别取强调色与高亮色"
+  },
+  "fontRole": "display",
+  "sample": "单利与复利差多少",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

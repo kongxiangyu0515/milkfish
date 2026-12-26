@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Anchor each rectangle at bottom center. Stagger vertical scale keys and move paired captions with the tops.",
+    "steps": [
+      "Divide available width equally. Scale each height by value / max(1, peak). Use accentSoft and stroke for ordinary columns.",
+      "Anchor each rectangle at bottom center. Stagger vertical scale keys and move paired captions with the tops.",
+      "[0 ms] Grow columns from a common baseline in input order with overlapping cubic ease-outs. Float values above their tips.",
+      "[850 ms] Keep four dashed intervals fixed and emphasize the first maximum in accent when enabled.",
+      "[3300 ms] Fade the whole plot while retaining final bar heights.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 850,
+      "holdMs": 2450,
+      "exitMs": 500,
+      "gridIntervals": 4,
+      "overlap": 0.6
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Set shape anchors at the baseline. Parent each text position to its rectangle top edge via an expression.",
+    "steps": [
+      "Divide available width equally. Scale each height by value / max(1, peak). Use accentSoft and stroke for ordinary columns.",
+      "Set shape anchors at the baseline. Parent each text position to its rectangle top edge via an expression.",
+      "[0 ms] Grow columns from a common baseline in input order with overlapping cubic ease-outs. Float values above their tips.",
+      "[850 ms] Keep four dashed intervals fixed and emphasize the first maximum in accent when enabled.",
+      "[3300 ms] Fade the whole plot while retaining final bar heights.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 850,
+      "holdMs": 2450,
+      "exitMs": 500,
+      "gridIntervals": 4,
+      "overlap": 0.6
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Map series to rects with y = baseline - height. Offset local frame progress by column index.",
+    "steps": [
+      "Divide available width equally. Scale each height by value / max(1, peak). Use accentSoft and stroke for ordinary columns.",
+      "Map series to rects with y = baseline - height. Offset local frame progress by column index.",
+      "[0 ms] Grow columns from a common baseline in input order with overlapping cubic ease-outs. Float values above their tips.",
+      "[850 ms] Keep four dashed intervals fixed and emphasize the first maximum in accent when enabled.",
+      "[3300 ms] Fade the whole plot while retaining final bar heights.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 850,
+      "holdMs": 2450,
+      "exitMs": 500,
+      "gridIntervals": 4,
+      "overlap": 0.6
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Align column bottoms and delay successive growth clips. Pin each numeric title to its moving edge.",
+    "steps": [
+      "Divide available width equally. Scale each height by value / max(1, peak). Use accentSoft and stroke for ordinary columns.",
+      "Align column bottoms and delay successive growth clips. Pin each numeric title to its moving edge.",
+      "[0 ms] Grow columns from a common baseline in input order with overlapping cubic ease-outs. Float values above their tips.",
+      "[850 ms] Keep four dashed intervals fixed and emphasize the first maximum in accent when enabled.",
+      "[3300 ms] Fade the whole plot while retaining final bar heights.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 850,
+      "holdMs": 2450,
+      "exitMs": 500,
+      "gridIntervals": 4,
+      "overlap": 0.6
+    }
+  }
+}

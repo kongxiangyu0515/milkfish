@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Follow parallel tasks and unlock delivery only after every task succeeds.",
+    "steps": [
+      "节点贴纸加路径光点",
+      "横左入右出、中间纵列。竖上入下出、中间横排。方上下端点居中，工人节点等宽换行。",
+      "enter 400 ms (easeOutCubic) · 完整有向图淡入",
+      "hold 3600 ms (linear) · 0–20% accent 圆点从输入分流，20–45% 普通节点打勾，慢节点至 65% 完成；65–80% 仅在全部完成时沿边汇入终点。blocked 时慢节点显示 danger 叉，汇总锁定，其他结果保留",
+      "exit 400 ms (easeInQuad) · 隐去状态再退图。这里有执行屏障，01 仅表达因果。",
+      "Scale all three phases proportionally and preserve relative hold cues."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "css_gsap": "Interpolate edge positions only for eligible tasks."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Follow parallel tasks and unlock delivery only after every task succeeds.",
+    "steps": [
+      "按边插值并检查所有状态，按帧号 × 1000 ÷ 30 计算毫秒。",
+      "横左入右出、中间纵列。竖上入下出、中间横排。方上下端点居中，工人节点等宽换行。",
+      "enter 400 ms (easeOutCubic) · 完整有向图淡入",
+      "hold 3600 ms (linear) · 0–20% accent 圆点从输入分流，20–45% 普通节点打勾，慢节点至 65% 完成；65–80% 仅在全部完成时沿边汇入终点。blocked 时慢节点显示 danger 叉，汇总锁定，其他结果保留",
+      "exit 400 ms (easeInQuad) · 隐去状态再退图。这里有执行屏障，01 仅表达因果。",
+      "Scale all three phases proportionally and preserve relative hold cues."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "css_gsap": "Interpolate edge positions only for eligible tasks."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Follow parallel tasks and unlock delivery only after every task succeeds.",
+    "steps": [
+      "路径点跟随加条件透明度",
+      "横左入右出、中间纵列。竖上入下出、中间横排。方上下端点居中，工人节点等宽换行。",
+      "enter 400 ms (easeOutCubic) · 完整有向图淡入",
+      "hold 3600 ms (linear) · 0–20% accent 圆点从输入分流，20–45% 普通节点打勾，慢节点至 65% 完成；65–80% 仅在全部完成时沿边汇入终点。blocked 时慢节点显示 danger 叉，汇总锁定，其他结果保留",
+      "exit 400 ms (easeInQuad) · 隐去状态再退图。这里有执行屏障，01 仅表达因果。",
+      "Scale all three phases proportionally and preserve relative hold cues."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "css_gsap": "Interpolate edge positions only for eligible tasks."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Follow parallel tasks and unlock delivery only after every task succeeds.",
+    "steps": [
+      "慢节点完成后才显示汇总，失败停在阻塞处。",
+      "横左入右出、中间纵列。竖上入下出、中间横排。方上下端点居中，工人节点等宽换行。",
+      "enter 400 ms (easeOutCubic) · 完整有向图淡入",
+      "hold 3600 ms (linear) · 0–20% accent 圆点从输入分流，20–45% 普通节点打勾，慢节点至 65% 完成；65–80% 仅在全部完成时沿边汇入终点。blocked 时慢节点显示 danger 叉，汇总锁定，其他结果保留",
+      "exit 400 ms (easeInQuad) · 隐去状态再退图。这里有执行屏障，01 仅表达因果。",
+      "Scale all three phases proportionally and preserve relative hold cues."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "css_gsap": "Interpolate edge positions only for eligible tasks."
+    }
+  }
+}

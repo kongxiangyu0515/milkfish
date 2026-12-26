@@ -1,0 +1,33 @@
+{
+  "id": "ft16-wrong-answer-review",
+  "nameZh": "错题复盘批注字",
+  "descriptionZh": "在错题旁批注卡住的那一步",
+  "tags": [
+    "错题",
+    "复盘",
+    "批注"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "错题本逐题批注",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "批注短句，最多十八字",
+    "color": "取 danger 圈住出错步骤"
+  },
+  "fontRole": "sans",
+  "sample": "错在这一步",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 600,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "circle"
+  }
+}

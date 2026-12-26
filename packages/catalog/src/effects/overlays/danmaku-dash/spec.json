@@ -1,0 +1,74 @@
+{
+  "id": "danmaku-dash",
+  "version": "1.0.0",
+  "name": "Danmaku Dash",
+  "nameZh": "弹幕吐槽横飘",
+  "category": "overlays",
+  "summary": "A bullet comment pill slides horizontally across a chosen lane.",
+  "summaryZh": "吐槽弹幕胶囊沿指定轨道从右向左横向飘过。",
+  "useCases": [
+    "弹幕吐槽、网友评论与彩蛋字幕画面。"
+  ],
+  "tags": ["scene-screen", "role-focus", "slot-center", "贴纸", "弹幕", "吐槽"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 240,
+    "holdMs": 3000,
+    "exitMs": 240,
+    "defaultDurationMs": 3480,
+    "minDurationMs": 1800,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 240 ms in and 240 ms out. Slide the pill across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "弹幕胶囊从右侧淡入，开始横向移动。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 6.9,
+      "description": "胶囊匀速从右向左横穿画面。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93.1,
+      "description": "胶囊驶出左侧并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "comment",
+      "label": "Comment",
+      "labelZh": "弹幕内容",
+      "type": "string",
+      "description": "Single line, up to 20 Unicode code points.",
+      "defaultValue": "前方高能预警"
+    },
+    {
+      "key": "lane",
+      "label": "Lane",
+      "labelZh": "轨道",
+      "type": "enum",
+      "description": "Vertical lane for the scrolling pill.",
+      "defaultValue": "middle",
+      "options": [
+        { "value": "top", "label": "top" },
+        { "value": "middle", "label": "middle" },
+        { "value": "bottom", "label": "bottom" }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "comment": "前方高能预警",
+    "lane": "middle"
+  },
+  "aiDescription": "A bullet comment pill slides horizontally across a chosen lane. 弹幕胶囊从右侧淡入，开始横向移动。 胶囊匀速从右向左横穿画面。 胶囊驶出左侧并淡出 Keep 240 ms in and 240 ms out. Slide the pill across the remaining hold. CSS/GSAP: translateX the pill from right to left linearly while fading in and out."
+}

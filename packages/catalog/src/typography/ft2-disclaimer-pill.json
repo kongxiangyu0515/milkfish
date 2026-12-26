@@ -1,0 +1,21 @@
+{
+  "id": "ft2-disclaimer-pill",
+  "group": "headline",
+  "nameZh": "免责胶囊",
+  "descriptionZh": "胶囊形免责声明",
+  "tags": ["免责", "声明", "胶囊"],
+  "fontRole": "sans",
+  "sample": "仅供参考",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "stroke",
+    "weight": 500,
+    "fontSize": 30,
+    "tracking": 2,
+    "decoration": "stripe",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

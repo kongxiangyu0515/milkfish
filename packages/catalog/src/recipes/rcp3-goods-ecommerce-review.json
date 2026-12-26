@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-goods-ecommerce-review",
+  "group": "demo",
+  "nameZh": "好物电商测评",
+  "descriptionZh": "开箱开场、规格对照讲解、价格证据、优缺点对比、价签聚焦、测评结论、来源标注与色块转场",
+  "tags": [
+    "电商",
+    "测评",
+    "好物"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-tech-score-callout"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "spec-row-duel"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "tier-pricing-matrix",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "pros-cons-pk"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st6-price-tag-corner"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-tech-verdict"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-tech-source-cite"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "color-block-wipe",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

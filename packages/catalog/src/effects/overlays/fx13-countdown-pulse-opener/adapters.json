@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Pulse a countdown ring once per beat before the opening label lands.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutBack) — 外环与内环同时脉冲，数字由大收正。",
+      "540 ms (linear) — 每一下脉冲换一次数字，环上刻度同步走位。",
+      "4095 ms (easeInQuad) — 整组元素向内收束并淡出。",
+      "Loop the countdown beats inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "map the looped hold progress to an integer index, pop each number with scale 1.18 to 1, and inflate a ring stroke once per beat."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Pulse a countdown ring once per beat before the opening label lands.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutBack) — 外环与内环同时脉冲，数字由大收正。",
+      "540 ms (linear) — 每一下脉冲换一次数字，环上刻度同步走位。",
+      "4095 ms (easeInQuad) — 整组元素向内收束并淡出。",
+      "Loop the countdown beats inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "map the looped hold progress to an integer index, pop each number with scale 1.18 to 1, and inflate a ring stroke once per beat."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Pulse a countdown ring once per beat before the opening label lands.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutBack) — 外环与内环同时脉冲，数字由大收正。",
+      "540 ms (linear) — 每一下脉冲换一次数字，环上刻度同步走位。",
+      "4095 ms (easeInQuad) — 整组元素向内收束并淡出。",
+      "Loop the countdown beats inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "map the looped hold progress to an integer index, pop each number with scale 1.18 to 1, and inflate a ring stroke once per beat."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Pulse a countdown ring once per beat before the opening label lands.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutBack) — 外环与内环同时脉冲，数字由大收正。",
+      "540 ms (linear) — 每一下脉冲换一次数字，环上刻度同步走位。",
+      "4095 ms (easeInQuad) — 整组元素向内收束并淡出。",
+      "Loop the countdown beats inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "map the looped hold progress to an integer index, pop each number with scale 1.18 to 1, and inflate a ring stroke once per beat."
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st8-red-blue-proof-mark",
+  "nameZh": "红蓝审校印记",
+  "descriptionZh": "红蓝双色叠印的审校圈记",
+  "tags": [
+    "审校",
+    "印记",
+    "红蓝",
+    "校对"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "校样核对、文本勘误与编辑批注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "圈住待校对字句，可轻微倾斜"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "danger",
+    "highlight": "accentAlt",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.86
+  }
+}

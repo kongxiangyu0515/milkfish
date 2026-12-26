@@ -1,0 +1,15 @@
+{
+  "id": "st2-red-stamp-box",
+  "group": "focus",
+  "nameZh": "红章方框",
+  "descriptionZh": "红色印章式方框圈定",
+  "tags": ["印章", "方框", "圈定"],
+  "vector": {
+    "shape": "corners",
+    "stroke": "danger",
+    "highlight": "inkPrimary",
+    "thickness": 8,
+    "rotation": 0,
+    "scale": 0.95
+  }
+}

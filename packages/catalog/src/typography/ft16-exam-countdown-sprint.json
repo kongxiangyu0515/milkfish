@@ -1,0 +1,33 @@
+{
+  "id": "ft16-exam-countdown-sprint",
+  "nameZh": "期末冲刺倒计时字",
+  "descriptionZh": "倒计时提醒期末冲刺剩余天数",
+  "tags": [
+    "倒计时",
+    "期末",
+    "备考"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "期末冲刺天数提醒",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "倒计时短句，最多十八字",
+    "color": "取 danger 强调剩余天数"
+  },
+  "fontRole": "sans",
+  "sample": "距离考试还有三十天",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

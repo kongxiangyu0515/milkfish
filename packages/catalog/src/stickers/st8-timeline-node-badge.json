@@ -1,0 +1,27 @@
+{
+  "id": "st8-timeline-node-badge",
+  "nameZh": "时间轴节点圆徽",
+  "descriptionZh": "落在时间节点上的圆形徽记",
+  "tags": [
+    "时间轴",
+    "节点",
+    "圆徽",
+    "里程碑"
+  ],
+  "group": "focus",
+  "family": "infographic",
+  "scenario": "年代梳理、里程碑事件与进程节点",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "压在线条节点上，保持圆心对齐"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

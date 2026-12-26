@@ -1,0 +1,19 @@
+{
+  "id": "st4-note-bracket",
+  "group": "focus",
+  "nameZh": "批注角标",
+  "descriptionZh": "批注角标框选关键信息",
+  "tags": [
+    "批注",
+    "角标",
+    "框选"
+  ],
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.95
+  }
+}

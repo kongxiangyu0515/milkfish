@@ -1,0 +1,69 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Animate income bars growing upward and expense bars downward from a shared zero axis.",
+    "steps": [
+      "Place a rounded card with a title and a horizontal zero axis.",
+      "Scale each income bar up from the axis and each expense bar down.",
+      "Stagger the columns left to right across the hold.",
+      "Label each bar with its value and the period index.",
+      "Show a legend and a running net remainder in the footer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the diverging columns around the center axis"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Drive bar scale from a per-column index expression, staggered across time.",
+    "steps": [
+      "Create income and expense shape layers pinned to the zero axis.",
+      "Animate each bar scale from zero with a staggered delay.",
+      "Parent labels to the bars so they track the growth.",
+      "Add the legend and net remainder as text layers.",
+      "Fade the card in and out with fixed edge durations."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the diverging columns around the center axis"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute per-column reveal from the hold progress and scale the bar heights.",
+    "steps": [
+      "Parse each income,expense pair into two numbers.",
+      "Scale bar heights by a staggered reveal function.",
+      "Render income above and expense below the shared axis.",
+      "Print the value and period labels.",
+      "Footer shows the total net remainder."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the diverging columns around the center axis"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer diverging bars over a baseline and sync the value captions.",
+    "steps": [
+      "Add the card, title and zero axis.",
+      "Grow income bars upward and expense bars downward in order.",
+      "Attach value labels above and below each bar.",
+      "Add a legend and a footer net-remainder caption."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the diverging columns around the center axis"
+    }
+  }
+}

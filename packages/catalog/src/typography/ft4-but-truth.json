@@ -1,0 +1,25 @@
+{
+  "id": "ft4-but-truth",
+  "group": "headline",
+  "nameZh": "但是转折",
+  "descriptionZh": "转折连词花字，引出与预期相反的事实",
+  "tags": [
+    "转折",
+    "反差",
+    "口播"
+  ],
+  "fontRole": "display",
+  "sample": "但真相是",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

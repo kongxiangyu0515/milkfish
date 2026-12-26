@@ -1,0 +1,21 @@
+{
+  "id": "ft2-truth-bomb",
+  "group": "headline",
+  "nameZh": "真相炸弹",
+  "descriptionZh": "重字冲击揭示反常识的真相结论",
+  "tags": ["真相", "反转", "冲击"],
+  "fontRole": "display",
+  "sample": "真相只有一个",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "accentSoft",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 54,
+    "tracking": 2,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

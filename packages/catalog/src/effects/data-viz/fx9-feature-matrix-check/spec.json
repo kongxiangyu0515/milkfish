@@ -1,0 +1,119 @@
+{
+  "id": "fx9-feature-matrix-check",
+  "version": "1.0.0",
+  "name": "Feature Matrix Check",
+  "nameZh": "功能支持度矩阵",
+  "category": "data-viz",
+  "summary": "Check which features each plan supports on a grid of ticks and dashes.",
+  "summaryZh": "用对勾与横线矩阵，呈现各版本对每项功能的支持情况。",
+  "useCases": [
+    "功能清单、版本差异等支持度对比讲解。"
+  ],
+  "tags": ["scene-compare", "role-compare", "评测与对比", "选购", "对照",
+    "features",
+    "matrix",
+    "check"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 300,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与表头淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "逐列点开对勾与横线，支持项亮绿。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整卡淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 20 个字。",
+      "type": "string",
+      "defaultValue": "功能支持度对比"
+    },
+    {
+      "key": "plans",
+      "label": "Plans",
+      "labelZh": "方案列",
+      "description": "2–3 个方案名称。",
+      "type": "string-list",
+      "defaultValue": [
+        "基础版",
+        "进阶版",
+        "旗舰版"
+      ]
+    },
+    {
+      "key": "features",
+      "label": "Features",
+      "labelZh": "功能行",
+      "description": "3–5 项功能名称。",
+      "type": "string-list",
+      "defaultValue": [
+        "云端同步",
+        "团队协作",
+        "数据导出"
+      ]
+    },
+    {
+      "key": "matrix",
+      "label": "Matrix",
+      "labelZh": "支持矩阵",
+      "description": "每行与功能对应，1 表示支持，0 表示不支持。",
+      "type": "string-list",
+      "defaultValue": [
+        "1,1,1",
+        "0,1,1",
+        "0,0,1"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "功能支持度对比",
+    "plans": [
+      "基础版",
+      "进阶版",
+      "旗舰版"
+    ],
+    "features": [
+      "云端同步",
+      "团队协作",
+      "数据导出"
+    ],
+    "matrix": [
+      "1,1,1",
+      "0,1,1",
+      "0,0,1"
+    ]
+  },
+  "aiDescription": "Check which features each plan supports on a grid of ticks and dashes. 标题与表头淡入。 逐列点开对勾与横线，支持项亮绿。 整卡淡出。 Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration. CSS/GSAP: reveal cells column by column over the first 60% of hold."
+}

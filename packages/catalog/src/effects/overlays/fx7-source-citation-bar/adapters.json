@@ -1,0 +1,66 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Slide a citation bar up from the bottom with a quote mark and source line.",
+    "steps": [
+      "Place a full-width bar near the bottom.",
+      "Add a large accent quote mark on the left.",
+      "Type the cited claim in the middle.",
+      "Add the source and date below the claim.",
+      "Slide the bar up on entrance and down on exit."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the citation bar at the bottom"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate a citation bar position and opacity.",
+    "steps": [
+      "Create the bar, quote mark and text layers.",
+      "Animate the bar from below the frame to its rest position.",
+      "Hold fully opaque through the reading time.",
+      "Slide the bar down and fade on exit."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the citation bar at the bottom"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive bar translateY and opacity from phase progress.",
+    "steps": [
+      "Compute the bar position from entrance and exit progress.",
+      "Render the quote mark, claim, source and date.",
+      "Animate the vertical lift with ease-out.",
+      "Fade the bar out at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the citation bar at the bottom"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a citation bar over the video and sync its slide.",
+    "steps": [
+      "Add the bar, quote mark and claim text.",
+      "Add the source and date line.",
+      "Slide the bar up on entrance and down on exit."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the citation bar at the bottom"
+    }
+  }
+}

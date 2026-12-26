@@ -1,0 +1,19 @@
+{
+  "id": "st6-price-tag-corner",
+  "nameZh": "价格角标",
+  "descriptionZh": "角标锁定价格与优惠",
+  "tags": [
+    "价格",
+    "角标",
+    "优惠"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "highlight",
+    "thickness": 5,
+    "rotation": -3,
+    "scale": 0.9
+  }
+}

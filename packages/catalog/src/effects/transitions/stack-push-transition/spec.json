@@ -1,0 +1,82 @@
+{
+  "id": "stack-push-transition",
+  "version": "1.0.0",
+  "name": "Stack Push Transition",
+  "nameZh": "栈推切场转场",
+  "category": "transitions",
+  "summary": "A new scene slides up from the bottom and pushes the current one off frame.",
+  "summaryZh": "下一幕从底部滑入，把当前画面向上推出画面。",
+  "useCases": [
+    "章节推进、信息层级递进与节奏切场。"
+  ],
+  "tags": ["scene-wipe", "role-transition", "镜头接切", "运镜", "切换", "push", "stack", "slide"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 60,
+    "exitMs": 400,
+    "defaultDurationMs": 860,
+    "minDurationMs": 450,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three stages proportionally, preserving the covered push interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "当前画面向上加速推出，下一幕从底部跟入。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 46.51,
+      "description": "切场瞬间被新画面完全覆盖。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 53.49,
+      "description": "下一幕减速落位。",
+      "easing": "easeOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "sceneALabel",
+      "label": "Scene a label",
+      "labelZh": "前一幕",
+      "type": "string",
+      "description": "Outgoing shot caption",
+      "defaultValue": "SCENE A"
+    },
+    {
+      "key": "sceneBLabel",
+      "label": "Scene b label",
+      "labelZh": "后一幕",
+      "type": "string",
+      "description": "Incoming shot caption",
+      "defaultValue": "SCENE B"
+    },
+    {
+      "key": "direction",
+      "label": "Direction",
+      "labelZh": "方向",
+      "type": "enum",
+      "description": "Push axis for the outgoing scene",
+      "defaultValue": "up",
+      "options": [
+        { "value": "up", "label": "up" },
+        { "value": "down", "label": "down" }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "sceneALabel": "SCENE A",
+    "sceneBLabel": "SCENE B",
+    "direction": "up"
+  },
+  "aiDescription": "A new scene slides up from the bottom and pushes the current one off frame. 当前画面向上加速推出，下一幕从底部跟入。 切场瞬间被新画面完全覆盖。 下一幕减速落位 Scale all three stages proportionally, preserving the covered push interval. CSS/GSAP: translate both scenes vertically with easeInOutCubic in opposite directions."
+}

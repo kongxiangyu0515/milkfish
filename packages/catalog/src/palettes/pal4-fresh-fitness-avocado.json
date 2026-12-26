@@ -1,0 +1,28 @@
+{
+  "id": "pal4-fresh-fitness-avocado",
+  "name": "Fresh Fitness Avocado",
+  "nameZh": "健康轻食牛油果",
+  "description": "Avocado green and oat cream for healthy food and training logs.",
+  "descriptionZh": "牛油果绿配燕麦奶白，清爽低负担，适合轻食与训练记录。",
+  "mode": "light",
+  "tags": [
+    "fitness",
+    "avocado",
+    "healthy"
+  ],
+  "tokens": {
+    "bg": "#F4F8ED",
+    "surface": "#FDFEFA",
+    "surfaceAlt": "#E1ECCE",
+    "inkPrimary": "#1F2718",
+    "inkSecondary": "#374327",
+    "inkMuted": "#566340",
+    "accent": "#6E8F38",
+    "accentAlt": "#B6C36A",
+    "accentSoft": "#E6F0CE",
+    "stroke": "#A3B48F",
+    "highlight": "#CBD98A",
+    "danger": "#A85A3E",
+    "success": "#4C7F3F"
+  }
+}

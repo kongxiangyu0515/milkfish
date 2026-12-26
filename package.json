@@ -1,0 +1,55 @@
+{
+  "name": "milkfish",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "video-editing",
+    "storyboard",
+    "motion-graphics",
+    "mcp",
+    "jianying",
+    "capcut",
+    "remotion",
+    "after-effects",
+    "ai-agents"
+  ],
+  "description": "Open-source visual motion preset workbench & AI storyboard translation layer",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:registry": "npm run build:registry --workspace=@milkfish/catalog",
+    "build:handbook": "npm run build:handbook --workspace=@milkfish/catalog",
+    "check:assets": "npm run build:registry && npm run lint:catalog && vitest run --pool=forks --poolOptions.forks.singleFork packages/catalog packages/planner",
+    "check:oss-hygiene": "node scripts/check-oss-hygiene.mjs",
+    "lint:catalog": "npm run lint:catalog --workspace=@milkfish/catalog",
+    "new:effect": "node packages/catalog/scripts/new-effect.mjs",
+    "dev": "npm run dev --workspace=@milkfish/web",
+    "build": "npm run build --workspace=@milkfish/web",
+    "typecheck": "npm run typecheck --workspaces && tsc -p scripts/render",
+    "direct:srt": "tsx scripts/render/direct.ts",
+    "render:mp4": "tsx scripts/render/cli.ts",
+    "render:highlight": "tsx scripts/render/highlight.ts",
+    "render:demo": "tsx scripts/render/demo.tsx",
+    "build:sfx": "tsx scripts/render/synthesize.ts",
+    "test": "npm run test:scripts && vitest run",
+    "test:scripts": "node --test packages/catalog/scripts/catalog.test.mjs scripts/verify-browser.test.mjs",
+    "verify:browser": "node scripts/verify-browser.mjs",
+    "mcp:stdio": "npx tsx packages/mcp-server/src/stdio.ts"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "@types/node": "^22.14.0",
+    "playwright-core": "^1.66.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

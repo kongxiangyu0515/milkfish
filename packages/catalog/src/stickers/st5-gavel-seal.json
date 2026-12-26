@@ -1,0 +1,19 @@
+{
+  "id": "st5-gavel-seal",
+  "group": "focus",
+  "nameZh": "法槌警示章",
+  "descriptionZh": "圆环盖印强调法律裁决与禁止事项",
+  "tags": [
+    "法律",
+    "警示",
+    "盖章"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 10,
+    "rotation": -10,
+    "scale": 0.95
+  }
+}

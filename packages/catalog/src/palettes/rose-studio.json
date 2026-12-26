@@ -1,0 +1,27 @@
+{
+  "id": "rose-studio",
+  "name": "Rose Studio",
+  "nameZh": "柔粉影棚",
+  "description": "Blush and ivory frame portraits with a deep rose title.",
+  "descriptionZh": "浅粉与米白衬托人像，深玫红突出标题。",
+  "mode": "light",
+  "tags": [
+    "portrait",
+    "studio"
+  ],
+  "tokens": {
+    "bg": "#F6E2DE",
+    "surface": "#FFF9F6",
+    "surfaceAlt": "#EFD3CF",
+    "inkPrimary": "#301E24",
+    "inkSecondary": "#58383B",
+    "inkMuted": "#72535A",
+    "accent": "#9B344E",
+    "accentAlt": "#624581",
+    "accentSoft": "#F5CBD2",
+    "stroke": "#A07478",
+    "highlight": "#FFBC8E",
+    "danger": "#B21936",
+    "success": "#116348"
+  }
+}

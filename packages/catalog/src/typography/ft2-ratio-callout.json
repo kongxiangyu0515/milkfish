@@ -1,0 +1,21 @@
+{
+  "id": "ft2-ratio-callout",
+  "group": "headline",
+  "nameZh": "占比标注",
+  "descriptionZh": "圈出关键占比数字",
+  "tags": ["数字", "占比", "标注"],
+  "fontRole": "display",
+  "sample": "占比超过一半",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

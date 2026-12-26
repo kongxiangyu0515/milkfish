@@ -1,0 +1,28 @@
+{
+  "id": "pal4-future-titanium-silver",
+  "name": "Future Titanium Silver",
+  "nameZh": "未来银灰钛",
+  "description": "Cold titanium silver with pale steel highlights for future tech.",
+  "descriptionZh": "冷调钛银配浅钢高光，锋利干净，适合未来科技与硬核产品。",
+  "mode": "dark",
+  "tags": [
+    "future",
+    "titanium",
+    "tech"
+  ],
+  "tokens": {
+    "bg": "#0D0F11",
+    "surface": "#16191C",
+    "surfaceAlt": "#212629",
+    "inkPrimary": "#E9EDF0",
+    "inkSecondary": "#C2C9CE",
+    "inkMuted": "#93A0A8",
+    "accent": "#86A9C7",
+    "accentAlt": "#B9C6D1",
+    "accentSoft": "#212B33",
+    "stroke": "#6B747A",
+    "highlight": "#D3E2EC",
+    "danger": "#DE6F63",
+    "success": "#86C2A3"
+  }
+}

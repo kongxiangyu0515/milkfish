@@ -1,0 +1,25 @@
+{
+  "id": "ft4-rank-drop",
+  "group": "headline",
+  "nameZh": "排名下滑",
+  "descriptionZh": "排名下滑花字，凸显名次下降",
+  "tags": [
+    "榜单",
+    "排名",
+    "下滑"
+  ],
+  "fontRole": "sans",
+  "sample": "排名暴跌",
+  "textStyle": {
+    "fill": "danger",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 0,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

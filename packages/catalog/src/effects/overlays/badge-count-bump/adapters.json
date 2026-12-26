@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A notification badge bumps its count with an elastic pop.",
+    "steps": [
+      "将应用图标、角标底与数字分层，为角标设置缩放关键帧",
+      "enter 320 ms (easeOutCubic) · 应用图标与角标淡入",
+      "hold 2600 ms (easeOutBack) · 角标数字弹性放大并回弹，红色高亮提示",
+      "exit 300 ms (easeInCubic) · 图标与角标淡出",
+      "Keep 320 ms in and 300 ms out. Map the count bump to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 320, "holdMs": 2600, "exitMs": 300, "css_gsap": "Scale the badge with easeOutBack, hold the count, then fade." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A notification badge bumps its count with an elastic pop.",
+    "steps": [
+      "为角标图层设置 Scale 关键帧，数字使用源文本更新",
+      "enter 320 ms (easeOutCubic) · 应用图标与角标淡入",
+      "hold 2600 ms (easeOutBack) · 角标数字弹性放大并回弹，红色高亮提示",
+      "exit 300 ms (easeInCubic) · 图标与角标淡出",
+      "Keep 320 ms in and 300 ms out. Map the count bump to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 320, "holdMs": 2600, "exitMs": 300, "css_gsap": "Scale the badge with easeOutBack, hold the count, then fade." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A notification badge bumps its count with an elastic pop.",
+    "steps": [
+      "Drive badge scale from frame time with easeOutBack and render the count",
+      "enter 320 ms (easeOutCubic) · 应用图标与角标淡入",
+      "hold 2600 ms (easeOutBack) · 角标数字弹性放大并回弹，红色高亮提示",
+      "exit 300 ms (easeInCubic) · 图标与角标淡出",
+      "Keep 320 ms in and 300 ms out. Map the count bump to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 320, "holdMs": 2600, "exitMs": 300, "css_gsap": "Scale the badge with easeOutBack, hold the count, then fade." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A notification badge bumps its count with an elastic pop.",
+    "steps": [
+      "对齐角标跳动与旁白数量提示，设置缩放与数字动画",
+      "enter 320 ms (easeOutCubic) · 应用图标与角标淡入",
+      "hold 2600 ms (easeOutBack) · 角标数字弹性放大并回弹，红色高亮提示",
+      "exit 300 ms (easeInCubic) · 图标与角标淡出",
+      "Keep 320 ms in and 300 ms out. Map the count bump to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 320, "holdMs": 2600, "exitMs": 300, "css_gsap": "Scale the badge with easeOutBack, hold the count, then fade." }
+  }
+}

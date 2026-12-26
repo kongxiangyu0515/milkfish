@@ -1,0 +1,25 @@
+{
+  "id": "ft4-rank-list",
+  "group": "headline",
+  "nameZh": "榜单揭晓",
+  "descriptionZh": "榜单揭晓花字，引出排名结果",
+  "tags": [
+    "榜单",
+    "揭晓",
+    "排名"
+  ],
+  "fontRole": "sans",
+  "sample": "榜单揭晓",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

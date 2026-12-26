@@ -1,0 +1,112 @@
+{
+  "id": "fx6-depth-focus-frame",
+  "version": "1.0.0",
+  "name": "Depth of Field Focus Frame",
+  "nameZh": "景深柔焦聚焦框",
+  "category": "overlays",
+  "summary": "Pull focus from a blurred backdrop onto a sharp bracket frame with depth ticks.",
+  "summaryZh": "背景由虚转实，取景框收拢并标出景深刻度。",
+  "useCases": [
+    "Cinematic callouts",
+    "Product detail focus"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-focus",
+    "聚焦强调",
+    "景深",
+    "柔焦",
+    "取景框",
+    "电影感"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2600,
+    "exitMs": 360,
+    "defaultDurationMs": 3360,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 360 ms exit. Stretch only the held focus frame."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Open the blurred backdrop, contract the focus brackets toward the chosen point and pull the sharp clipped copy into focus.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11.9,
+      "description": "Hold the sharp frame while focus breathing nudges the lens and depth ticks slide along the range rail.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89.29,
+      "description": "Blur the backdrop again, release the brackets and fade the focus frame.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "focusX",
+      "label": "Focus X",
+      "labelZh": "焦点横坐标",
+      "description": "Horizontal focus point in percent of the stage width.",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 20,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "key": "focusY",
+      "label": "Focus Y",
+      "labelZh": "焦点纵坐标",
+      "description": "Vertical focus point in percent of the stage height.",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 25,
+      "max": 75,
+      "step": 1
+    },
+    {
+      "key": "frameWidth",
+      "label": "Frame width",
+      "labelZh": "取景框宽度",
+      "description": "Width of the sharp focus frame as a share of the short edge.",
+      "type": "number",
+      "defaultValue": 52,
+      "min": 30,
+      "max": 70,
+      "step": 1
+    },
+    {
+      "key": "blur",
+      "label": "Blur amount",
+      "labelZh": "虚化强度",
+      "description": "Maximum Gaussian blur radius outside the focus frame.",
+      "type": "number",
+      "defaultValue": 12,
+      "min": 2,
+      "max": 24,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "focusX": 50,
+    "focusY": 50,
+    "frameWidth": 52,
+    "blur": 12
+  },
+  "aiDescription": "Open the blurred backdrop, contract the focus brackets toward the chosen point and pull the sharp clipped copy into focus. Hold the sharp frame while focus breathing nudges the lens and depth ticks slide along the range rail. Blur the backdrop again, release the brackets and fade the focus frame. Keep the 400 ms entrance and 360 ms exit. Stretch only the held focus frame. CSS/GSAP: Layer a blurred copy under a clipped sharp copy, animate the SVG feGaussianBlur deviation and expand four corner brackets around the focus center."
+}

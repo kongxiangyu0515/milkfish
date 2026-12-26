@@ -1,0 +1,34 @@
+{
+  "id": "ft8-black-gold-figure",
+  "nameZh": "黑金奢华数字大字",
+  "descriptionZh": "深底亮金放大关键数字与单位",
+  "tags": [
+    "数字",
+    "黑金",
+    "奢华",
+    "大字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "高客单价数据、年份与核心指标",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "数字与单位不超过十字",
+    "color": "取暗底与亮金字"
+  },
+  "fontRole": "display",
+  "sample": "壹佰贰拾亿",
+  "textStyle": {
+    "fill": "highlight",
+    "background": "inkPrimary",
+    "accent": "accentSoft",
+    "weight": 800,
+    "fontSize": 56,
+    "tracking": 2,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Stepped waterfall bars show cumulative increments from a starting value.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Build each step from the previous level, coloring gains and losses distinctly.",
+      "[0 ms] Draw connecting steps from the start value in order, coloring gains and losses.",
+      "[500 ms] Hold the cascade, show the final total and per-step deltas.",
+      "[3300 ms] Fade the waterfall while keeping the final step levels.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the final cascade and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Stepped waterfall bars show cumulative increments from a starting value.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Build each step from the previous level, coloring gains and losses distinctly.",
+      "[0 ms] Draw connecting steps from the start value in order, coloring gains and losses.",
+      "[500 ms] Hold the cascade, show the final total and per-step deltas.",
+      "[3300 ms] Fade the waterfall while keeping the final step levels.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the final cascade and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Stepped waterfall bars show cumulative increments from a starting value.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Build each step from the previous level, coloring gains and losses distinctly.",
+      "[0 ms] Draw connecting steps from the start value in order, coloring gains and losses.",
+      "[500 ms] Hold the cascade, show the final total and per-step deltas.",
+      "[3300 ms] Fade the waterfall while keeping the final step levels.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the final cascade and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Stepped waterfall bars show cumulative increments from a starting value.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Build each step from the previous level, coloring gains and losses distinctly.",
+      "[0 ms] Draw connecting steps from the start value in order, coloring gains and losses.",
+      "[500 ms] Hold the cascade, show the final total and per-step deltas.",
+      "[3300 ms] Fade the waterfall while keeping the final step levels.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the final cascade and fade out as one group"
+    }
+  }
+}

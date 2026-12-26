@@ -1,0 +1,94 @@
+{
+  "id": "three-point-takeaway",
+  "nameZh": "三点总结",
+  "name": "Three-Point Takeaway",
+  "category": "talking-head",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3930,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "口播收尾依次强调三个要点，进度胶囊同步更新。",
+  "version": "1.0.0",
+  "summary": "Reveal three numbered takeaways beside the presenter and track the current point.",
+  "tags": ["scene-structure", "role-summary", "章节与总结", "结构", "清单",
+    "summary",
+    "recap",
+    "tutorial"
+  ],
+  "useCases": [
+    "口播收尾依次强调三个要点，进度胶囊同步更新。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Single line, up to 24 Unicode code points.",
+      "defaultValue": "操作要点"
+    },
+    {
+      "key": "badge",
+      "label": "Badge",
+      "labelZh": "徽章",
+      "type": "string",
+      "description": "Single line, up to 12 Unicode code points.",
+      "defaultValue": "RECAP"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "要点",
+      "type": "string-list",
+      "description": "Exactly three points, up to 32 characters each.",
+      "defaultValue": [
+        "打开命令面板",
+        "搜索目标操作",
+        "确认执行结果"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "heading": "操作要点",
+    "badge": "RECAP",
+    "items": [
+      "打开命令面板",
+      "搜索目标操作",
+      "确认执行结果"
+    ]
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题、徽章与卡片一起上浮",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.67,
+      "description": "在 0%、30%、60% 依次滑入 01、02、03，每次用 12% 移动高亮条并显现新行。进度胶囊显示当前序号，保留已讲要点。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.09,
+      "description": "卡片整体下沉淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Reveal three numbered takeaways beside the presenter and track the current point. 横屏左侧、其余画幅上方放置总结卡，主持人位于剩余空间。 标题、徽章与卡片一起上浮 在 0%、30%、60% 依次滑入 01、02、03，每次用 12% 移动高亮条并显现新行。进度胶囊显示当前序号，保留已讲要点。 卡片整体下沉淡出 Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: Stagger rows by 30% of hold and tween the rail over 12%."
+}

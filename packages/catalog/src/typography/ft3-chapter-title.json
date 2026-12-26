@@ -1,0 +1,25 @@
+{
+  "id": "ft3-chapter-title",
+  "group": "headline",
+  "nameZh": "章节标题",
+  "descriptionZh": "标示当前章节的主题",
+  "tags": [
+    "章节",
+    "导视",
+    "标题"
+  ],
+  "fontRole": "display",
+  "sample": "第二章核心逻辑",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

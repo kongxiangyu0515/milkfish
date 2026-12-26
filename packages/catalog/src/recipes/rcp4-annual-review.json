@@ -1,0 +1,59 @@
+{
+  "id": "rcp4-annual-review",
+  "group": "explain",
+  "nameZh": "年度总结复盘",
+  "descriptionZh": "年度开场、四格数据、进度清单、同比讲解、拼图转场与三点复盘。",
+  "tags": [
+    "年度",
+    "总结",
+    "复盘"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft6-dry-points-title"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "kpi-quad-grid",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "fx7-checklist-progress-card"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "bar-compare-chart"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "fx7-three-takeaway-stack",
+        "overlay": {
+          "typographyId": "ft2-bottom-line-bar"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "grid-mosaic-wipe",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

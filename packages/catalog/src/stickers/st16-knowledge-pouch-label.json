@@ -1,0 +1,26 @@
+{
+  "id": "st16-knowledge-pouch-label",
+  "nameZh": "知识锦囊标签",
+  "descriptionZh": "给小知识卡片贴上锦囊标签",
+  "tags": [
+    "知识",
+    "锦囊",
+    "标签"
+  ],
+  "group": "pointer",
+  "family": "navigation",
+  "scenario": "知识卡片锦囊标签",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "贴住卡片左上角，标签方向朝内"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accent",
+    "highlight": "accentSoft",
+    "thickness": 6,
+    "rotation": 4,
+    "scale": 0.9
+  }
+}

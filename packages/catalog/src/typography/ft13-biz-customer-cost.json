@@ -1,0 +1,35 @@
+{
+  "id": "ft13-biz-customer-cost",
+  "nameZh": "获客成本对比字",
+  "descriptionZh": "对比获客成本与转化效率",
+  "tags": [
+    "商业",
+    "获客",
+    "成本",
+    "对比",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "增长复盘的获客成本对比",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "十二字以内对比结论",
+    "color": "下降数字取警示语义色"
+  },
+  "fontRole": "sans",
+  "sample": "获客成本降了一半",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "strike"
+  }
+}

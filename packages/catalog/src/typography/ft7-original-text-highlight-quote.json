@@ -1,0 +1,33 @@
+{
+  "id": "ft7-original-text-highlight-quote",
+  "nameZh": "原文高亮引述条",
+  "descriptionZh": "摘录原文证据并高亮关键句增强可信度",
+  "tags": [
+    "原文",
+    "证据",
+    "高亮"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "原文证据摘录高亮",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "原文摘录短句，最多十八字",
+    "color": "选用荧光笔高亮令牌"
+  },
+  "fontRole": "editorial",
+  "sample": "原文写得很清楚",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

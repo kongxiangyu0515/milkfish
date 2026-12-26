@@ -1,0 +1,76 @@
+{
+  "id": "fx6-film-burn-flash",
+  "version": "1.0.0",
+  "name": "Film Burn Flash",
+  "nameZh": "胶片暖光过场",
+  "category": "transitions",
+  "summary": "Bloom a warm film burn from the corner and cut through a bright flash at the peak.",
+  "summaryZh": "暖光从边角晕开，在漏光最亮处切换镜头。",
+  "useCases": [
+    "Music video cuts",
+    "Podcast chapter changes"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "转场",
+    "胶片",
+    "漏光",
+    "闪白",
+    "暖光"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "timing": {
+    "fps": 30,
+    "enterMs": 180,
+    "holdMs": 140,
+    "exitMs": 180,
+    "defaultDurationMs": 500,
+    "minDurationMs": 400,
+    "maxDurationMs": 1800,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally. Keep the exposure peak at the 50 percent cut."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Grow a layered warm burn bloom from the lower corner and sweep translucent gate bars across the frame.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 36,
+      "description": "Hold the burn at its peak while the white flash clears and the scene changes on the bright beat.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 64,
+      "description": "Shrink the burn bloom toward the opposite corner and settle the incoming scene.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "intensity",
+      "label": "Burn intensity",
+      "labelZh": "漏光强度",
+      "description": "Peak opacity of the film burn bloom and flash.",
+      "type": "number",
+      "defaultValue": 0.85,
+      "min": 0.2,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "defaultParams": {
+    "intensity": 0.85
+  },
+  "aiDescription": "Grow a layered warm burn bloom from the lower corner and sweep translucent gate bars across the frame. Hold the burn at its peak while the white flash clears and the scene changes on the bright beat. Shrink the burn bloom toward the opposite corner and settle the incoming scene. Scale all three phases proportionally. Keep the exposure peak at the 50 percent cut. CSS/GSAP: Stack radial gradient ellipses with screen-like opacity, scale them with the burn progress and fade a highlight overlay at the midpoint cut."
+}

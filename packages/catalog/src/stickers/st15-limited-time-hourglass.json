@@ -1,0 +1,27 @@
+{
+  "id": "st15-limited-time-hourglass",
+  "nameZh": "限时提示沙漏",
+  "descriptionZh": "沙漏挨着倒计时，把限时活动的紧迫感补足",
+  "tags": [
+    "限时",
+    "沙漏",
+    "倒计时",
+    "活动"
+  ],
+  "group": "pointer",
+  "family": "navigation",
+  "scenario": "限时活动与倒计时镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1500,
+  "slots": {
+    "vector": "靠倒计时数字左侧，沙漏竖直放置"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "danger",
+    "highlight": "accentAlt",
+    "thickness": 5,
+    "rotation": -90,
+    "scale": 0.8
+  }
+}

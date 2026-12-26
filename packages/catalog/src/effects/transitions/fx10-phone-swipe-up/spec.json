@@ -1,0 +1,82 @@
+{
+  "id": "fx10-phone-swipe-up",
+  "version": "1.0.0",
+  "name": "Phone Swipe Up",
+  "nameZh": "手机上滑切屏转场",
+  "category": "transitions",
+  "summary": "Swipe the current phone screen upward and bring the next screen in from the bottom.",
+  "summaryZh": "上一屏沿手机上滑出画，下一屏从底部同步滑入完成切屏。",
+  "useCases": [
+    "竖屏短视频衔接",
+    "手机操作演示",
+    "页面切换过渡"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "手机",
+    "上滑",
+    "切屏",
+    "转场"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 160,
+    "exitMs": 420,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 500,
+    "maxDurationMs": 2600,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and keep the cut centered at the midpoint."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "手机外框与上一屏内容淡入，底部滑动手势条亮起。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "上一屏向上滑出画外，下一屏从底部同步滑入并盖过画面。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "下一屏落稳，手势条与边框光晕淡出。",
+      "easing": "easeOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "previousLabel",
+      "label": "Previous Label",
+      "labelZh": "上一屏标签",
+      "description": "被滑走的页面标签，最多 6 个字。",
+      "type": "string",
+      "defaultValue": "上一屏"
+    },
+    {
+      "key": "pageLabel",
+      "label": "Page Label",
+      "labelZh": "新页面标签",
+      "description": "滑入的页面标签，最多 6 个字。",
+      "type": "string",
+      "defaultValue": "新页面"
+    }
+  ],
+  "defaultParams": {
+    "previousLabel": "上一屏",
+    "pageLabel": "新页面"
+  },
+  "aiDescription": "Fade in the phone frame and the current screen, then light the bottom gesture bar. Slide the current screen up out of frame while the next screen rises from the bottom. Land the next screen and fade the gesture bar and frame glow. Scale all three phases proportionally and keep the cut centered at the midpoint. CSS/GSAP: Translate both screens with a shared progress value, offset one full stage height, and ease with easeInOutCubic."
+}

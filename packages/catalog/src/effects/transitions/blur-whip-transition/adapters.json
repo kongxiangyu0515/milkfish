@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "The scene whips sideways through directional motion blur and settles on the next.",
+    "steps": [
+      "将前后两幕分层，设置水平位移关键帧，叠加横向速度线表现模糊",
+      "[0 ms] 当前画面沿方向加速甩出，横向速度线渐强",
+      "[380 ms] 模糊达到峰值，画面被速度线覆盖",
+      "[460 ms] 下一幕从反方向甩入并落位",
+      "Scale all three stages proportionally, preserving the covered blur interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 380, "holdMs": 80, "exitMs": 440, "css_gsap": "Translate the scene sideways with easeInCubic and fade horizontal streak lines." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "The scene whips sideways through directional motion blur and settles on the next.",
+    "steps": [
+      "为预合成设置 Position 关键帧，叠加方向模糊与速度线图层",
+      "[0 ms] 当前画面沿方向加速甩出，横向速度线渐强",
+      "[380 ms] 模糊达到峰值，画面被速度线覆盖",
+      "[460 ms] 下一幕从反方向甩入并落位",
+      "Scale all three stages proportionally, preserving the covered blur interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 380, "holdMs": 80, "exitMs": 440, "css_gsap": "Translate the scene sideways with easeInCubic and fade horizontal streak lines." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "The scene whips sideways through directional motion blur and settles on the next.",
+    "steps": [
+      "Interpolate the scene translation and streak opacity from frame time",
+      "[0 ms] 当前画面沿方向加速甩出，横向速度线渐强",
+      "[380 ms] 模糊达到峰值，画面被速度线覆盖",
+      "[460 ms] 下一幕从反方向甩入并落位",
+      "Scale all three stages proportionally, preserving the covered blur interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 380, "holdMs": 80, "exitMs": 440, "css_gsap": "Translate the scene sideways with easeInCubic and fade horizontal streak lines." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "The scene whips sideways through directional motion blur and settles on the next.",
+    "steps": [
+      "对齐甩镜与卡点节奏，设置画面水平位移和速度线轨道",
+      "[0 ms] 当前画面沿方向加速甩出，横向速度线渐强",
+      "[380 ms] 模糊达到峰值，画面被速度线覆盖",
+      "[460 ms] 下一幕从反方向甩入并落位",
+      "Scale all three stages proportionally, preserving the covered blur interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 380, "holdMs": 80, "exitMs": 440, "css_gsap": "Translate the scene sideways with easeInCubic and fade horizontal streak lines." }
+  }
+}

@@ -1,0 +1,47 @@
+Milkfish
+Copyright (c) 2026 Milkfish contributors
+
+This product is licensed under the MIT License. A copy of the license text
+is available in the file `LICENSE` at the root of this repository.
+
+----------------------------------------------------------------------------
+No vendored third-party source
+----------------------------------------------------------------------------
+This repository does not vendor, bundle, or redistribute any third-party
+source code, fonts, audio, images, or model weights. All third-party
+software is installed as npm dependencies at build/install time, and each
+dependency retains its own copyright notice and license terms. A full
+inventory of direct dependencies and their declared licenses is maintained
+in `THIRD_PARTY_LICENSES.md`.
+
+----------------------------------------------------------------------------
+Reference projects (ideas and engineering parameters only)
+----------------------------------------------------------------------------
+The following open-source projects were studied as license-cleared references
+for algorithms, physical-feel parameters, protocol shapes, and API designs.
+Milkfish reimplements the relevant ideas as original TypeScript; no source
+snippets or assets from these projects are copied into this repository:
+
+  - oil-oil/oil-video (MIT)                physical feel primitives, QA checks
+  - whaleyxbt/claude-motion (MIT)          quantified motion timing rules
+  - Remocn/remocn (MIT)                    anti-"AI-plastic" aesthetic checklist
+  - inlife/nexrender (MIT)                 nexrender-job.json schema shape
+  - midrender/revideo (Apache-2.0)         declarative deterministic rendering
+  - LottieFiles/dotlottie-web (MIT)        future Lottie parameter replacement
+  - airbnb/lottie-web (MIT)                Lottie player architecture
+  - renezander030/capcut-cli (MIT)         plaintext draft automation principles
+  - heygen-com/hyperframes (Apache-2.0)    HTML/CSS/JS deterministic timeline
+  - Vincentwei1021/video-shotcraft (Apache-2.0)  CSS zoom rasterization, AAC priming
+  - GuanYixuan/pyJianYingDraft (Apache-2.0)      Jianying plaintext draft model
+  - google-ai-edge/mediapipe (Apache-2.0)  future selfie segmentation reference
+
+Apache-2.0 references are listed for provenance only. Milkfish does not copy
+Apache-2.0 source; if a future change vendors Apache-2.0 code, the full
+license text, copyright notices, and a modification statement must be added
+to this repository in the same change, in accordance with the Apache License,
+Version 2.0.
+
+The complete compliance boundary, including red-line exclusions (no GPL/AGPL,
+no PolyForm Noncommercial, no Remotion/GSAP paid runtime, no non-commercial
+model weights), is documented in `docs/V6-LICENSES.md` and
+`THIRD_PARTY_LICENSES.md`.

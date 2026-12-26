@@ -1,0 +1,26 @@
+{
+  "id": "flag-marker",
+  "group": "pointer",
+  "nameZh": "三角旗标",
+  "descriptionZh": "旗杆加三角旗指向关键位置",
+  "tags": [
+    "指向",
+    "旗标",
+    "标记"
+  ],
+  "family": "navigation",
+  "scenario": "旗标指向关键位置",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "指向位置，选方向与旋转"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": -6,
+    "scale": 1
+  }
+}

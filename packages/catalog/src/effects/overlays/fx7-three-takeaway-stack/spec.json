@@ -1,0 +1,79 @@
+{
+  "id": "fx7-three-takeaway-stack",
+  "version": "1.0.0",
+  "name": "Three Takeaway Stack",
+  "nameZh": "三条核心结论逐条弹栈",
+  "category": "overlays",
+  "summary": "Three conclusion cards pop in one by one to close out a segment.",
+  "summaryZh": "三条核心结论卡片逐条弹出，为段落收尾。",
+  "useCases": [
+    "Segment summaries",
+    "Key takeaways",
+    "Recap lists"
+  ],
+  "tags": ["scene-structure", "role-summary", "slot-center", "结论", "弹栈", "总结", "takeaway", "stack"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1500,
+    "maxDurationMs": 16000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Pop each card across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the title in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Pop each conclusion card in order with a numbered badge.",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole stack out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the stack",
+      "defaultValue": "三条核心结论"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "结论条目",
+      "type": "string-list",
+      "description": "Exactly three conclusion lines",
+      "defaultValue": [
+        "先看条款再看演示",
+        "分红分为保证与非保证",
+        "长期持有再谈收益"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "三条核心结论",
+    "items": [
+      "先看条款再看演示",
+      "分红分为保证与非保证",
+      "长期持有再谈收益"
+    ]
+  },
+  "aiDescription": "Stack three numbered conclusion cards vertically and pop each in with a spring ease in order. Reveal a number badge and the conclusion text per card."
+}

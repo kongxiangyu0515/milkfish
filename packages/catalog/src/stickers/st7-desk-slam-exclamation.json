@@ -1,0 +1,26 @@
+{
+  "id": "st7-desk-slam-exclamation",
+  "nameZh": "拍桌惊叹号",
+  "descriptionZh": "惊叹号配合拍桌动作放大惊讶冲击",
+  "tags": [
+    "惊叹",
+    "拍桌",
+    "冲击"
+  ],
+  "group": "focus",
+  "family": "impact",
+  "scenario": "拍桌惊叹情绪爆点",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "紧贴爆点角落，略微倾斜更带劲"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "danger",
+    "highlight": "accentAlt",
+    "thickness": 10,
+    "rotation": -4,
+    "scale": 0.8
+  }
+}

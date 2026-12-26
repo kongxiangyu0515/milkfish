@@ -1,0 +1,90 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Build the editorial backdrop, swing the square card in from off screen with its hard accent shadow and settle at the tilt.",
+      "380 ms (linear) — Hold the card with a subtle caption ticker while the offset shadow breathes.",
+      "2880 ms (easeInCubic) — Lift the card out of frame and settle the backdrop.",
+      "Keep the 380 ms entrance and 320 ms exit. Stretch only the held card."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 2500,
+      "exitMs": 320,
+      "stretchMode": "hold",
+      "caption": "FIELD NOTES",
+      "side": "right",
+      "tilt": -3,
+      "css_gsap": "Wrap the square card in a rotate and translate group with a hard box-shadow; animate the clipPath rect for the reveal."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Build the editorial backdrop, swing the square card in from off screen with its hard accent shadow and settle at the tilt.",
+      "380 ms (linear) — Hold the card with a subtle caption ticker while the offset shadow breathes.",
+      "2880 ms (easeInCubic) — Lift the card out of frame and settle the backdrop.",
+      "Keep the 380 ms entrance and 320 ms exit. Stretch only the held card."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 2500,
+      "exitMs": 320,
+      "stretchMode": "hold",
+      "caption": "FIELD NOTES",
+      "side": "right",
+      "tilt": -3,
+      "css_gsap": "Wrap the square card in a rotate and translate group with a hard box-shadow; animate the clipPath rect for the reveal."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Build the editorial backdrop, swing the square card in from off screen with its hard accent shadow and settle at the tilt.",
+      "380 ms (linear) — Hold the card with a subtle caption ticker while the offset shadow breathes.",
+      "2880 ms (easeInCubic) — Lift the card out of frame and settle the backdrop.",
+      "Keep the 380 ms entrance and 320 ms exit. Stretch only the held card."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 2500,
+      "exitMs": 320,
+      "stretchMode": "hold",
+      "caption": "FIELD NOTES",
+      "side": "right",
+      "tilt": -3,
+      "css_gsap": "Wrap the square card in a rotate and translate group with a hard box-shadow; animate the clipPath rect for the reveal."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Build the editorial backdrop, swing the square card in from off screen with its hard accent shadow and settle at the tilt.",
+      "380 ms (linear) — Hold the card with a subtle caption ticker while the offset shadow breathes.",
+      "2880 ms (easeInCubic) — Lift the card out of frame and settle the backdrop.",
+      "Keep the 380 ms entrance and 320 ms exit. Stretch only the held card."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 2500,
+      "exitMs": 320,
+      "stretchMode": "hold",
+      "caption": "FIELD NOTES",
+      "side": "right",
+      "tilt": -3,
+      "css_gsap": "Wrap the square card in a rotate and translate group with a hard box-shadow; animate the clipPath rect for the reveal."
+    }
+  }
+}

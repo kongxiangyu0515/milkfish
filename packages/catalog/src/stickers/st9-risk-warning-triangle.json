@@ -1,0 +1,27 @@
+{
+  "id": "st9-risk-warning-triangle",
+  "group": "focus",
+  "nameZh": "风险提示三角标",
+  "descriptionZh": "三角标线提示潜在风险与注意事项",
+  "tags": [
+    "风险",
+    "提示",
+    "警示",
+    "三角"
+  ],
+  "family": "impact",
+  "scenario": "风险条款警示标注",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "框住风险提示段落并保持安全边距"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "danger",
+    "highlight": "danger",
+    "thickness": 9,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Slide each layer in from the left, bottom-up.",
+    "steps": [
+      "每层做成独立色块与文本层，按自底向上顺序设置位置关键帧。",
+      "0 ms (easeOutCubic) — 卡片与标题淡入。",
+      "400 ms (easeOutCubic) — 自底向上逐层滑入堆叠，每层左侧点亮序号。",
+      "3800 ms (easeInQuad) — 整卡淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "css_gsap": "Translate each layer from the left with a bottom-up stagger."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate layer precomps with a bottom-up stagger.",
+    "steps": [
+      "把每层做成形状预合成，用位置关键帧从左滑入。",
+      "0 ms (easeOutCubic) — 卡片与标题淡入。",
+      "400 ms (easeOutCubic) — 自底向上逐层滑入堆叠，每层左侧点亮序号。",
+      "3800 ms (easeInQuad) — 整卡淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "css_gsap": "Translate each layer from the left with a bottom-up stagger."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute per-layer slide from the frame.",
+    "steps": [
+      "用 frame × 1000 / 30 换算毫秒，逐层计算进度与偏移。",
+      "0 ms (easeOutCubic) — 卡片与标题淡入。",
+      "400 ms (easeOutCubic) — 自底向上逐层滑入堆叠，每层左侧点亮序号。",
+      "3800 ms (easeInQuad) — 整卡淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "css_gsap": "Translate each layer from the left with a bottom-up stagger."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Reveal each layer as it is named.",
+    "steps": [
+      "讲到哪一层就让哪一层滑入，已讲层保持可见。",
+      "0 ms (easeOutCubic) — 卡片与标题淡入。",
+      "400 ms (easeOutCubic) — 自底向上逐层滑入堆叠，每层左侧点亮序号。",
+      "3800 ms (easeInQuad) — 整卡淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "css_gsap": "Translate each layer from the left with a bottom-up stagger."
+    }
+  }
+}

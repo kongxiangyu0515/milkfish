@@ -1,0 +1,100 @@
+{
+  "id": "fx11-classified-dossier",
+  "version": "1.0.0",
+  "name": "Classified Dossier Reveal",
+  "nameZh": "机密档案袋揭秘卡",
+  "category": "overlays",
+  "summary": "A manila dossier opens, stamps itself classified and uncovers redacted lines.",
+  "summaryZh": "档案袋抽出一角纸张，机密印章落下，遮盖条依次移开露出文字。",
+  "useCases": [
+    "揭秘档案、内幕与旧文件。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-evidence",
+    "slot-center",
+    "档案袋",
+    "机密",
+    "揭秘",
+    "dossier",
+    "classified",
+    "reveal"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "档案袋轮廓、封口与标签淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "纸张抽出，印章落下，遮盖条逐行移开。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "档案袋合拢并淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "尘封的档案"
+    },
+    {
+      "key": "code",
+      "label": "Code",
+      "labelZh": "档案编号",
+      "description": "最多 12 个字。",
+      "type": "string",
+      "defaultValue": "编号 07"
+    },
+    {
+      "key": "lines",
+      "label": "Lines",
+      "labelZh": "档案要点",
+      "description": "2 至 3 条，每条最多 16 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "当年的会议记录",
+        "手写的批注意见",
+        "被忽略的风险提示"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "尘封的档案",
+    "code": "编号 07",
+    "lines": [
+      "当年的会议记录",
+      "手写的批注意见",
+      "被忽略的风险提示"
+    ]
+  },
+  "aiDescription": "A manila dossier opens, stamps itself classified and uncovers redacted lines. CSS/GSAP: Slide the paper sheet up, slam the stamp with a back ease, then retract each redaction bar to its left edge."
+}

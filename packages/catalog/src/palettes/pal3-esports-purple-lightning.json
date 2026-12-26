@@ -1,0 +1,28 @@
+{
+  "id": "pal3-esports-purple-lightning",
+  "name": "Esports Purple Lightning",
+  "nameZh": "游戏电竞紫电",
+  "description": "Arena black violet with electric violet, lightning cyan, and trophy gold for match recaps.",
+  "descriptionZh": "赛场黑紫底配电光紫、闪电青与奖杯金，适合游戏电竞高能集锦与战报。",
+  "mode": "dark",
+  "tags": [
+    "gaming",
+    "esports",
+    "purple"
+  ],
+  "tokens": {
+    "bg": "#0C0818",
+    "surface": "#161026",
+    "surfaceAlt": "#241A3D",
+    "inkPrimary": "#F5F1FF",
+    "inkSecondary": "#D0C4F5",
+    "inkMuted": "#A79AD0",
+    "accent": "#A66BFF",
+    "accentAlt": "#4FE3FF",
+    "accentSoft": "#2D1B55",
+    "stroke": "#665A94",
+    "highlight": "#FFD75E",
+    "danger": "#FF6B8A",
+    "success": "#5AF0B4"
+  }
+}

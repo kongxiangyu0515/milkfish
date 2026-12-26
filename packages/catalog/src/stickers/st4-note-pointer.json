@@ -1,0 +1,19 @@
+{
+  "id": "st4-note-pointer",
+  "group": "pointer",
+  "nameZh": "批注指向",
+  "descriptionZh": "批注箭头点出重点内容",
+  "tags": [
+    "批注",
+    "箭头",
+    "指向"
+  ],
+  "vector": {
+    "shape": "arrow",
+    "stroke": "highlight",
+    "highlight": "inkPrimary",
+    "thickness": 9,
+    "rotation": 20,
+    "scale": 1
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "social-comment-pin",
+  "nameZh": "评论置顶",
+  "name": "Social Comment Pin",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 2600,
+    "exitMs": 300,
+    "defaultDurationMs": 3200,
+    "minDurationMs": 1600,
+    "maxDurationMs": 8500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "问答口播置顶观众评论，用气泡尾指向答主。",
+  "version": "1.0.0",
+  "summary": "Pin a viewer question with an avatar, optional verification and a reply tail.",
+  "tags": ["scene-screen", "role-focus", "录屏与标注", "教程", "聚焦",
+    "comment",
+    "reply",
+    "qa"
+  ],
+  "useCases": [
+    "问答口播置顶观众评论，用气泡尾指向答主。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "avatar",
+      "label": "Avatar",
+      "labelZh": "头像字符",
+      "type": "string",
+      "description": "Single line, up to 1 Unicode code points.",
+      "defaultValue": "林"
+    },
+    {
+      "key": "handle",
+      "label": "Handle",
+      "labelZh": "用户名",
+      "type": "string",
+      "description": "Single line, up to 24 Unicode code points.",
+      "defaultValue": "@lin_studio"
+    },
+    {
+      "key": "verified",
+      "label": "Verified",
+      "labelZh": "认证",
+      "type": "boolean",
+      "description": "Display the verification check.",
+      "defaultValue": true
+    },
+    {
+      "key": "quote",
+      "label": "Quote",
+      "labelZh": "评论",
+      "type": "string",
+      "description": "Single line, up to 72 Unicode code points.",
+      "defaultValue": "播放量涨了，为什么转化率没变？"
+    }
+  ],
+  "defaultParams": {
+    "avatar": "林",
+    "handle": "@lin_studio",
+    "verified": true,
+    "quote": "播放量涨了，为什么转化率没变？"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "头像和评论气泡上浮",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.38,
+      "description": "前 18% 展开引文与指向答主的尾巴，然后保持静止",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.63,
+      "description": "整组下沉淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Pin a viewer question with an avatar, optional verification and a reply tail. 横屏左上，其余画幅顶部居中，气泡尾朝下 头像和评论气泡上浮 前 18% 展开引文与指向答主的尾巴，然后保持静止 整组下沉淡出 Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration. CSS/GSAP: Anchor the tail to the bottom edge."
+}

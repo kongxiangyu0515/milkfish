@@ -1,0 +1,35 @@
+{
+  "id": "ft11-case-clue-dossier-strip",
+  "group": "caption",
+  "nameZh": "案件线索档案条",
+  "descriptionZh": "悬疑案件里标注关键线索的档案条",
+  "tags": [
+    "案件",
+    "线索",
+    "档案",
+    "悬疑"
+  ],
+  "family": "evidence",
+  "scenario": "悬疑案件线索标注、推理故事证据提示",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "线索要点，最多十四字",
+    "clueNo": "线索编号，最多六字",
+    "color": "取强调色或高亮色"
+  },
+  "fontRole": "sans",
+  "sample": "线索三 消失的怀表",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 32,
+    "tracking": 1,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

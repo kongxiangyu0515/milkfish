@@ -1,0 +1,33 @@
+{
+  "id": "torn-note",
+  "group": "caption",
+  "nameZh": "撕纸便签",
+  "descriptionZh": "撕边便签贴片记录随手笔记",
+  "tags": [
+    "贴片",
+    "手账",
+    "便签"
+  ],
+  "family": "emotion",
+  "scenario": "撕纸便签笔记",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "便签短句",
+    "color": "accent"
+  },
+  "fontRole": "sans",
+  "sample": "随手记一笔",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 1,
+    "decoration": "torn",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

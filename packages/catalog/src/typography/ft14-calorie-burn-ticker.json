@@ -1,0 +1,34 @@
+{
+  "id": "ft14-calorie-burn-ticker",
+  "group": "headline",
+  "nameZh": "卡路里消耗跳动字",
+  "descriptionZh": "用跳动的数字播报一组动作的消耗",
+  "tags": [
+    "卡路里",
+    "消耗",
+    "减脂",
+    "数据"
+  ],
+  "family": "numeric",
+  "scenario": "训练数据播报、卡路里消耗与热量缺口",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "动作名加消耗数值，不超过十二字",
+    "color": "主字取 inkPrimary，下划线取 danger"
+  },
+  "fontRole": "display",
+  "sample": "一组燃烧一百二十八卡",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pal2-cream-knowledge",
+  "name": "Cream Knowledge",
+  "nameZh": "奶油知识博",
+  "description": "Soft cream surfaces with warm orange and muted teal accents.",
+  "descriptionZh": "奶油底色配暖橙与灰绿，适合柔和的知识科普博主。",
+  "mode": "light",
+  "tags": [
+    "cream",
+    "knowledge",
+    "warm"
+  ],
+  "tokens": {
+    "bg": "#FAF3E6",
+    "surface": "#FFFBF1",
+    "surfaceAlt": "#EFE3CB",
+    "inkPrimary": "#2A2117",
+    "inkSecondary": "#4E3F2E",
+    "inkMuted": "#73614B",
+    "accent": "#D9772B",
+    "accentAlt": "#3E7A6B",
+    "accentSoft": "#F5DEC0",
+    "stroke": "#A58F70",
+    "highlight": "#F5C15C",
+    "danger": "#C0402E",
+    "success": "#3B7D4E"
+  }
+}

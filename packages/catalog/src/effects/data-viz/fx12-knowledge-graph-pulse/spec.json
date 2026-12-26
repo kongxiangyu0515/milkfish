@@ -1,0 +1,106 @@
+{
+  "id": "fx12-knowledge-graph-pulse",
+  "version": "1.0.0",
+  "name": "Knowledge Graph Pulse",
+  "nameZh": "知识图谱关联脉冲",
+  "category": "data-viz",
+  "summary": "A hub concept rings its related ideas while pulses travel along the edges and light each node.",
+  "summaryZh": "主概念与相关概念成环分布，关联脉冲沿边线扩散并逐个点亮。",
+  "useCases": [
+    "知识体系、概念关联等讲解。"
+  ],
+  "tags": [
+    "scene-ai",
+    "role-overview",
+    "知识",
+    "关联",
+    "knowledge",
+    "graph",
+    "pulse"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 3400,
+    "exitMs": 300,
+    "defaultDurationMs": 4060,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "loop",
+    "stretchNote": "Keep 360 ms in and 300 ms out. Repeat 3400 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "主概念与相关节点淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "关联脉冲沿虚线边扩散，相邻节点依次点亮。",
+      "easing": "linear"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 60,
+      "description": "主概念连续发出光环，边线保持流动。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "知识关联"
+    },
+    {
+      "key": "center",
+      "label": "Hub concept",
+      "labelZh": "主概念",
+      "description": "中心概念名，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "主概念"
+    },
+    {
+      "key": "related",
+      "label": "Related concepts",
+      "labelZh": "相关概念",
+      "description": "3 至 6 个，每个最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "概念甲",
+        "概念乙",
+        "概念丙",
+        "概念丁"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "知识关联",
+    "center": "主概念",
+    "related": [
+      "概念甲",
+      "概念乙",
+      "概念丙",
+      "概念丁"
+    ]
+  },
+  "aiDescription": "Arrange the hub in the center with related nodes on a ring. Draw dashed edges, send pulses outward in sequence, and keep a soft expanding ring on the hub. CSS/GSAP: animate stroke-dashoffset for the flow and loop the hub rings with a linear cycle."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ft13-biz-moat-headline",
+  "nameZh": "商业护城河标题字",
+  "descriptionZh": "点出企业护城河与竞争壁垒",
+  "tags": [
+    "商业",
+    "护城河",
+    "竞争",
+    "标题"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "商业模式拆解的开场标题",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "四到十字标题",
+    "color": "主字取主文字色，描边取强调色"
+  },
+  "fontRole": "display",
+  "sample": "护城河到底有多深",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 3,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "outline"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "fx12-input-output-compare-flow",
+  "version": "1.0.0",
+  "name": "Input Output Compare Flow",
+  "nameZh": "输入输出对照流图",
+  "category": "data-viz",
+  "summary": "Input rows flow through a center processor into matched output rows with lights following each arrow.",
+  "summaryZh": "左侧输入清单经中间处理节点流向右侧输出结果，箭头逐条对齐点亮。",
+  "useCases": [
+    "输入输出、数据加工流程等讲解。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-compare",
+    "对照",
+    "流向",
+    "flow",
+    "input",
+    "output"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2200,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 380 ms in and 320 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "两侧清单与中心处理节点淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "输入箭头先点亮，处理节点转动。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 45,
+      "description": "输出箭头依次点亮，右侧结果逐条落位。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "输入输出对照"
+    },
+    {
+      "key": "inputs",
+      "label": "Inputs",
+      "labelZh": "输入项",
+      "description": "2 至 4 个，每个最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "素材清单",
+        "节奏标记",
+        "字幕文本"
+      ]
+    },
+    {
+      "key": "outputs",
+      "label": "Outputs",
+      "labelZh": "输出项",
+      "description": "2 至 4 个，每个最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "粗剪段落",
+        "精剪时间线",
+        "成片导出"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "输入输出对照",
+    "inputs": [
+      "素材清单",
+      "节奏标记",
+      "字幕文本"
+    ],
+    "outputs": [
+      "粗剪段落",
+      "精剪时间线",
+      "成片导出"
+    ]
+  },
+  "aiDescription": "Lay input rows on the left and output rows on the right, then route arrows through a center processor. Light the input arrows first, spin the processor, then light the output arrows in order. CSS/GSAP: tween each arrow's stroke-dashoffset and rotate the processor once per beat."
+}

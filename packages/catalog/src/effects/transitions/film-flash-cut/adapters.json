@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Group the perforated strips separately from the moving shutter mask.",
+    "steps": [
+      "Keyframe the shutter mask at 0, 180, 320 and 500 ms. Put the exposure overlay below the strips.",
+      "0 ms (easeInOutCubic) — Fade in paired sprocket rails on the long edges. Sweep an opaque shutter across the short dimension until it covers A.",
+      "180 ms (quartic pulse) — Keep the gate closed. Expand accent and highlight bands with intensity × [4u(1−u)]² for hold fraction u. Cut to B at peak exposure (250 ms).",
+      "320 ms (easeInOutCubic) — Continue the shutter sweep to reveal B and fade out both registration strips.",
+      "Scale all three phases proportionally. Keep the exposure peak at 50%."
+    ],
+    "keyParameters": {
+      "enterMs": 180,
+      "holdMs": 140,
+      "exitMs": 180,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Animate shutter translation across the short axis. Pulse nested leak widths and opacity at center during hold."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Parent two repeater rails and nested leak solids to a gate aligned to the long edge.",
+    "steps": [
+      "Use a shape repeater at equal pitch and key the leak opacity on a separate adjustment layer.",
+      "0 ms (easeInOutCubic) — Fade in paired sprocket rails on the long edges. Sweep an opaque shutter across the short dimension until it covers A.",
+      "180 ms (quartic pulse) — Keep the gate closed. Expand accent and highlight bands with intensity × [4u(1−u)]² for hold fraction u. Cut to B at peak exposure (250 ms).",
+      "320 ms (easeInOutCubic) — Continue the shutter sweep to reveal B and fade out both registration strips.",
+      "Scale all three phases proportionally. Keep the exposure peak at 50%."
+    ],
+    "keyParameters": {
+      "enterMs": 180,
+      "holdMs": 140,
+      "exitMs": 180,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Animate shutter translation across the short axis. Pulse nested leak widths and opacity at center during hold."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render the shutter and perforations as SVG shapes above one scene at a time.",
+    "steps": [
+      "Convert frame to milliseconds at 30 fps and evaluate the peak analytically without rounding to a frame.",
+      "0 ms (easeInOutCubic) — Fade in paired sprocket rails on the long edges. Sweep an opaque shutter across the short dimension until it covers A.",
+      "180 ms (quartic pulse) — Keep the gate closed. Expand accent and highlight bands with intensity × [4u(1−u)]² for hold fraction u. Cut to B at peak exposure (250 ms).",
+      "320 ms (easeInOutCubic) — Continue the shutter sweep to reveal B and fade out both registration strips.",
+      "Scale all three phases proportionally. Keep the exposure peak at 50%."
+    ],
+    "keyParameters": {
+      "enterMs": 180,
+      "holdMs": 140,
+      "exitMs": 180,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Animate shutter translation across the short axis. Pulse nested leak widths and opacity at center during hold."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Place the final spoken beat on the flash and bring in the episode cover under the closed gate.",
+    "steps": [
+      "Trim the two shots to meet at the midpoint. Preserve audio across the edit.",
+      "0 ms (easeInOutCubic) — Fade in paired sprocket rails on the long edges. Sweep an opaque shutter across the short dimension until it covers A.",
+      "180 ms (quartic pulse) — Keep the gate closed. Expand accent and highlight bands with intensity × [4u(1−u)]² for hold fraction u. Cut to B at peak exposure (250 ms).",
+      "320 ms (easeInOutCubic) — Continue the shutter sweep to reveal B and fade out both registration strips.",
+      "Scale all three phases proportionally. Keep the exposure peak at 50%."
+    ],
+    "keyParameters": {
+      "enterMs": 180,
+      "holdMs": 140,
+      "exitMs": 180,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Animate shutter translation across the short axis. Pulse nested leak widths and opacity at center during hold."
+    }
+  }
+}

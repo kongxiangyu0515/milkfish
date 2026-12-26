@@ -1,0 +1,53 @@
+{
+  "id": "rcp4-healing-monologue",
+  "group": "explain",
+  "nameZh": "心理疗愈独白",
+  "descriptionZh": "低语开场、金句引用、心理解读、类比拆解、轻柔转场与温柔收束。",
+  "tags": [
+    "心理",
+    "疗愈",
+    "独白"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft6-inner-monologue-quiet"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft6-caption-emotion-warm"
+        }
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "analogy-columns"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft6-inner-whisper-notes"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "blur-whip-transition",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

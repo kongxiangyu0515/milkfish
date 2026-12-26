@@ -1,0 +1,28 @@
+{
+  "id": "pal4-docu-warm-sand",
+  "name": "Documentary Warm Sand",
+  "nameZh": "人文纪录暖砂",
+  "description": "Warm sand and umber ink for human documentary narration.",
+  "descriptionZh": "暖砂底色配赭褐文字，质朴沉静，适合人文纪录与口述故事。",
+  "mode": "light",
+  "tags": [
+    "documentary",
+    "sand",
+    "human"
+  ],
+  "tokens": {
+    "bg": "#F7F0E6",
+    "surface": "#FFFCF6",
+    "surfaceAlt": "#E9DCC8",
+    "inkPrimary": "#26201A",
+    "inkSecondary": "#43382C",
+    "inkMuted": "#675647",
+    "accent": "#A15E3A",
+    "accentAlt": "#C99062",
+    "accentSoft": "#EFDCC8",
+    "stroke": "#B49C82",
+    "highlight": "#DDB179",
+    "danger": "#A04A3C",
+    "success": "#5D7856"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft15-core-selling-point-burst",
+  "nameZh": "核心卖点炸裂主标",
+  "descriptionZh": "把一件好物最想说的一句卖点砸在画面正中，适合开场立主张",
+  "tags": [
+    "核心卖点",
+    "炸裂",
+    "主标",
+    "电商"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "好物开场与卖点总纲镜头",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "主标不超过十二字",
+    "subline": "副标不超过十八字",
+    "color": "取强调色与高亮色双色分级"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 54,
+    "tracking": -1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "stamp"
+  },
+  "sample": "核心卖点一次讲透"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ft4-rank-top-three",
+  "group": "headline",
+  "nameZh": "前三名次",
+  "descriptionZh": "前三名花字，点出头部排名",
+  "tags": [
+    "榜单",
+    "排名",
+    "前三"
+  ],
+  "fontRole": "sans",
+  "sample": "前三甲",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 50,
+    "tracking": 0,
+    "decoration": "stripe",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

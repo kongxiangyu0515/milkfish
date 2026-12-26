@@ -1,0 +1,35 @@
+{
+  "id": "ft15-brand-slogan-outro",
+  "nameZh": "品牌口号收尾大字",
+  "descriptionZh": "片尾把品牌口号与关注引导合成一块，收束整条好物视频",
+  "tags": [
+    "品牌口号",
+    "收尾",
+    "大字",
+    "片尾"
+  ],
+  "group": "headline",
+  "family": "navigation",
+  "scenario": "片尾品牌口号与关注引导镜头",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 3200,
+  "slots": {
+    "text": "口号不超过十字",
+    "brand": "品牌名不超过六字",
+    "action": "关注引导用短句"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "surface",
+    "background": "inkPrimary",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 54,
+    "tracking": 3,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "outline"
+  },
+  "sample": "把好物留给懂的人"
+}

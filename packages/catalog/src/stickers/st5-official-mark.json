@@ -1,0 +1,19 @@
+{
+  "id": "st5-official-mark",
+  "group": "focus",
+  "nameZh": "官方印记",
+  "descriptionZh": "圆环印记强调权威与认证来源",
+  "tags": [
+    "官方",
+    "认证",
+    "印记"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "danger",
+    "thickness": 10,
+    "rotation": -12,
+    "scale": 1
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "host-evidence-dock",
+  "name": "Evidence Dock",
+  "nameZh": "口播侧栏",
+  "category": "talking-head",
+  "version": "1.0.0",
+  "summary": "Make space beside the speaker for a screenshot without losing eye contact.",
+  "summaryZh": "人物画框缩窄让出证据位，竖屏按人物、截图上下排列。",
+  "useCases": [
+    "Screenshot citation",
+    "Fact check",
+    "Reaction breakdown"
+  ],
+  "tags": ["role-metric", "slot-upper-right", "scene-presenter", "role-speaker", "人物与访谈", "口播", "访谈",
+    "speaker",
+    "source",
+    "dock"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "timing": {
+    "fps": 30,
+    "enterMs": 500,
+    "holdMs": 2200,
+    "exitMs": 300,
+    "defaultDurationMs": 3000,
+    "minDurationMs": 1400,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance at 500 ms and exit at 300 ms. Extend or trim only the middle pose."
+  },
+  "paramFields": [
+    {
+      "key": "side",
+      "label": "Side",
+      "labelZh": "证据位置",
+      "description": "Side of the evidence pane. Portrait always keeps the speaker above the evidence.",
+      "defaultValue": "right",
+      "type": "enum",
+      "options": [
+        {
+          "value": "left",
+          "label": "Left",
+          "labelZh": "左"
+        },
+        {
+          "value": "right",
+          "label": "Right",
+          "labelZh": "右"
+        }
+      ]
+    },
+    {
+      "key": "evidenceLabel",
+      "label": "Evidence label",
+      "labelZh": "证据角标",
+      "description": "Source label in the upper corner of the screenshot.",
+      "defaultValue": "原始记录",
+      "type": "string"
+    }
+  ],
+  "defaultParams": {
+    "side": "right",
+    "evidenceLabel": "原始记录"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Reduce the host pane from 100% to 56% of the safe span. From 250 ms reveal the adjoining evidence pane from zero to 40%.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 16.67,
+      "description": "Keep a 4% gutter and an accent corner label. In portrait use the vertical axis with the speaker first.",
+      "easing": "static"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Collapse the evidence during the first half of exit. Restore the host to the full span in the second half.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Use 100 units per short edge, bg canvas, surface panels, stroke outlines and inkPrimary text. Reduce the host pane from 100% to 56% of the safe span. From 250 ms reveal the adjoining evidence pane from zero to 40%. Keep a 4% gutter and an accent corner label. In portrait use the vertical axis with the speaker first. Collapse the evidence during the first half of exit. Restore the host to the full span in the second half. Keep entrance at 500 ms and exit at 300 ms. Extend or trim only the middle pose. CSS/GSAP: Use overflow:hidden wrappers. Tween host flex-basis to 56% over 0.5 s and evidence to 40% from 0.25 s. Set column flow in portrait."
+}

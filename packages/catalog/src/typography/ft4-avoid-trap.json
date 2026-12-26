@@ -1,0 +1,25 @@
+{
+  "id": "ft4-avoid-trap",
+  "group": "headline",
+  "nameZh": "避雷提示",
+  "descriptionZh": "避雷花字，标出容易上当的陷阱",
+  "tags": [
+    "避雷",
+    "警告",
+    "提醒"
+  ],
+  "fontRole": "display",
+  "sample": "这里有个坑",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

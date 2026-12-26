@@ -1,0 +1,72 @@
+{
+  "id": "badge-count-bump",
+  "nameZh": "角标数字跳动",
+  "name": "Badge Count Bump",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 2600,
+    "exitMs": 300,
+    "defaultDurationMs": 3220,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 320 ms in and 300 ms out. Map the count bump to the remaining hold."
+  },
+  "summaryZh": "应用图标上的角标数字弹性跳增，红色高亮提示新消息。",
+  "version": "1.0.0",
+  "summary": "A notification badge bumps its count with an elastic pop.",
+  "tags": ["scene-screen", "role-focus", "slot-center", "界面交互", "角标", "数字"],
+  "useCases": [
+    "未读消息、待办数量与提醒计数演示画面。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "应用名",
+      "type": "string",
+      "description": "Single line, up to 16 Unicode code points.",
+      "defaultValue": "消息"
+    },
+    {
+      "key": "count",
+      "label": "Count",
+      "labelZh": "数量",
+      "type": "number",
+      "description": "Integer from 1 to 99.",
+      "defaultValue": 5,
+      "min": 1,
+      "max": 99,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "label": "消息",
+    "count": 5
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "应用图标与角标淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.94,
+      "description": "角标数字弹性放大并回弹，红色高亮提示。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.68,
+      "description": "图标与角标淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "A notification badge bumps its count with an elastic pop. 应用图标与角标淡入。 角标数字弹性放大并回弹，红色高亮提示。 图标与角标淡出 Keep 320 ms in and 300 ms out. Map the count bump to the remaining hold. CSS/GSAP: scale the badge with easeOutBack, hold the count, then fade."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "podcast-clip-vertical",
+  "name": "Podcast Clip · The Two-Second Pause",
+  "nameZh": "竖屏播客 · 多等两秒",
+  "vertical": "talking-head",
+  "description": "Open with a guest quote, let the listener hear the pause, then recap the interview technique in three steps.",
+  "descriptionZh": "用嘉宾金句开场，保留原声里的停顿，再用三个章节回顾采访技巧。",
+  "recommendedPaletteId": "terracotta-warm",
+  "recommendedAspectRatio": "9:16",
+  "shots": [
+    {
+      "effectId": "speaker-split-quote",
+      "params": {
+        "monogram": "SY",
+        "speaker": "沈言",
+        "role": "访谈主持人",
+        "lines": ["多等两秒，", "故事才刚开始。"]
+      },
+      "note": "先亮出沈言的署名，再随原声逐行点亮引言。 / Introduce Shen Yan and highlight each line as she speaks."
+    },
+    {
+      "effectId": "audio-waveform-bar",
+      "durationMs": 7000,
+      "params": { "speaker": "沈言", "barCount": 32 },
+      "note": "保留问题后的两秒停顿，再接嘉宾的补充回答。 / Leave two seconds after the question before the guest continues."
+    },
+    {
+      "effectId": "chapter-progress-bar",
+      "params": { "chapters": ["提问", "静候", "追问"], "placement": "top", "showPercent": false },
+      "note": "依次回顾提问、静候和追问，把画面下方留给字幕。 / Recap the question, pause and follow-up above the captions."
+    },
+    {
+      "effectId": "film-flash-cut",
+      "fallbackEffectId": "split-shutter-reveal",
+      "durationMs": 500,
+      "note": "在最后一个字落下时快速切到完整节目封面。 / Cut quickly to the full episode cover on the final word."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Two opposing argument columns face off around a versus medallion.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 左右两块底板与中间徽章淡入。",
+      "438 ms (easeInOutCubic) — 两侧论点依次弹入，徽章旋转对正并短暂放大。",
+      "3622 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Split the card diagonally, pop each point from its own side, then rotate the versus medallion into place."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Two opposing argument columns face off around a versus medallion.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 左右两块底板与中间徽章淡入。",
+      "438 ms (easeInOutCubic) — 两侧论点依次弹入，徽章旋转对正并短暂放大。",
+      "3622 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Split the card diagonally, pop each point from its own side, then rotate the versus medallion into place."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Two opposing argument columns face off around a versus medallion.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 左右两块底板与中间徽章淡入。",
+      "438 ms (easeInOutCubic) — 两侧论点依次弹入，徽章旋转对正并短暂放大。",
+      "3622 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Split the card diagonally, pop each point from its own side, then rotate the versus medallion into place."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Two opposing argument columns face off around a versus medallion.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 左右两块底板与中间徽章淡入。",
+      "438 ms (easeInOutCubic) — 两侧论点依次弹入，徽章旋转对正并短暂放大。",
+      "3622 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Split the card diagonally, pop each point from its own side, then rotate the versus medallion into place."
+    }
+  }
+}

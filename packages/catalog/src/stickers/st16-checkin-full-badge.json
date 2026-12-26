@@ -1,0 +1,26 @@
+{
+  "id": "st16-checkin-full-badge",
+  "nameZh": "打卡满分勋章",
+  "descriptionZh": "给满分打卡盖上勋章外圈",
+  "tags": [
+    "打卡",
+    "满分",
+    "勋章"
+  ],
+  "group": "focus",
+  "family": "numeric",
+  "scenario": "打卡满分成果展示",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "套住满分数字，环形完整不断线"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "success",
+    "highlight": "accentAlt",
+    "thickness": 8,
+    "rotation": -6,
+    "scale": 1
+  }
+}

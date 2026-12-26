@@ -1,0 +1,78 @@
+{
+  "id": "news-pull-quote",
+  "version": "1.0.0",
+  "name": "News Pull Quote",
+  "nameZh": "新闻划线引言",
+  "category": "overlays",
+  "summary": "An oversized quote mark settles before a marker underline draws beneath a cited line.",
+  "summaryZh": "大引号先落位，再在引语下方扫出荧光底线，强调新闻原句。",
+  "useCases": [
+    "Editorial pull quote",
+    "Cited statement emphasis"
+  ],
+  "tags": ["scene-screen", "role-quote", "文档与新闻", "引言", "划线",
+    "quote",
+    "citation",
+    "editorial"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 500,
+    "holdMs": 2600,
+    "exitMs": 450,
+    "defaultDurationMs": 3550,
+    "minDurationMs": 1500,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entry and exit fixed. Allocate the remainder to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade in the oversized quote mark then the cited line rises 20 units.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 14,
+      "description": "Draw a marker underline beneath the quote and settle the attribution below.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 87,
+      "description": "Fade the quote while sliding down 24 units.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "quote",
+      "label": "Quote",
+      "labelZh": "引语",
+      "type": "string",
+      "description": "The cited sentence.",
+      "defaultValue": "增长不是目标，而是结果。"
+    },
+    {
+      "key": "attribution",
+      "label": "Attribution",
+      "labelZh": "出处",
+      "type": "string",
+      "description": "Speaker or source below the quote.",
+      "defaultValue": "—— 某企业创始人"
+    }
+  ],
+  "defaultParams": {
+    "quote": "增长不是目标，而是结果。",
+    "attribution": "—— 某企业创始人"
+  },
+  "aiDescription": "Use a surface panel on the palette bg with inkPrimary quote type. Fade in the oversized quote mark then the cited line rises 20 units. Draw a marker underline beneath the quote and settle the attribution below. Fade the quote while sliding down 24 units. Keep entry and exit fixed and allocate the remainder to the reading hold."
+}

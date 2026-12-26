@@ -1,0 +1,107 @@
+{
+  "id": "lower-third-badge",
+  "version": "1.0.0",
+  "name": "Lower Third Badge",
+  "nameZh": "左下角人物章节条",
+  "category": "talking-head",
+  "summary": "A vertical spine leads two staggered name plates and a breathing status light.",
+  "summaryZh": "竖向强调线先伸展，姓名与身份条错时展开，状态灯缓慢呼吸。",
+  "useCases": [
+    "Guest introduction",
+    "Speaker change",
+    "Chapter ID"
+  ],
+  "tags": ["scene-presenter", "role-speaker", "slot-lower-third", "人物与访谈", "口播", "访谈",
+    "broadcast",
+    "speaker",
+    "lower-third"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 520,
+    "holdMs": 2680,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1400,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the first 520 ms and final 400 ms fixed. Allocate remaining time to the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Anchor low inside the safe margin. Grow the accent spine vertically over 160 ms. Wipe the name at 80 ms and the role at 200 ms, each over 320 ms. Mirror wipe origins for right docking.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 14.44,
+      "description": "Keep type stationary. Pulse the success dot between 50% and full opacity twice over the hold.",
+      "easing": "cosine"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 88.89,
+      "description": "Retract the role then the name towards the spine. Collapse the spine last.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "labelZh": "姓名",
+      "type": "string",
+      "description": "Primary speaker identification.",
+      "defaultValue": "Maya Chen"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "labelZh": "身份",
+      "type": "string",
+      "description": "Secondary plate below the name.",
+      "defaultValue": "Documentary editor"
+    },
+    {
+      "key": "chapterTag",
+      "label": "Chapter tag",
+      "labelZh": "章节标签",
+      "type": "string",
+      "description": "Short label beside the status dot.",
+      "defaultValue": "ON SET   /   02"
+    },
+    {
+      "key": "position",
+      "label": "Position",
+      "labelZh": "停靠方向",
+      "type": "enum",
+      "description": "Dock edge and origin for plate wipes.",
+      "defaultValue": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "left"
+        },
+        {
+          "value": "right",
+          "label": "right"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "name": "Maya Chen",
+    "role": "Documentary editor",
+    "chapterTag": "ON SET   /   02",
+    "position": "left"
+  },
+  "aiDescription": "Use a spine, two horizontal mattes and a chapter lamp on the palette bg with inkPrimary type. Size units relative to a 720-unit short edge. Anchor low inside the safe margin. Grow the accent spine vertically over 160 ms. Wipe the name at 80 ms and the role at 200 ms, each over 320 ms. Mirror wipe origins for right docking. Keep type stationary. Pulse the success dot between 50% and full opacity twice over the hold. Retract the role then the name towards the spine. Collapse the spine last. Keep the first 520 ms and final 400 ms fixed. Allocate remaining time to the hold."
+}

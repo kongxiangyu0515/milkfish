@@ -1,0 +1,26 @@
+{
+  "id": "st16-review-check-badge",
+  "nameZh": "复盘勾选徽章",
+  "descriptionZh": "给已完成的复盘条目打勾",
+  "tags": [
+    "复盘",
+    "勾选",
+    "徽章"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "复盘清单完成勾选",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "对齐清单左侧勾选位，四角留白"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "success",
+    "highlight": "highlight",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

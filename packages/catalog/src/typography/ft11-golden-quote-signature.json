@@ -1,0 +1,35 @@
+{
+  "id": "ft11-golden-quote-signature",
+  "group": "caption",
+  "nameZh": "金句手写签名体",
+  "descriptionZh": "金句落款处的手写签名风格花字",
+  "tags": [
+    "金句",
+    "手写",
+    "签名",
+    "落款"
+  ],
+  "family": "emotion",
+  "scenario": "金句落款签名、书摘摘录作者手写署名",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "金句短句，最多十四字",
+    "sign": "签名落款，最多六字",
+    "color": "取主文字色与强调色"
+  },
+  "fontRole": "editorial",
+  "sample": "慢慢来 比较快",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 42,
+    "tracking": 2,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

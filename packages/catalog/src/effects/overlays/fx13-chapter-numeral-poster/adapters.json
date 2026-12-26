@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Raise an oversized outlined numeral behind a chapter label like a printed poster.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutExpo) — 巨型序号自上而下压入画面，空心描边先出现。",
+      "608 ms (easeOutCubic) — 序号下半部被实色填充，章节标题横向滑入。",
+      "3645 ms (easeInCubic) — 序号与标题一同缩退淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 600,
+      "holdMs": 3000,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stroke the numeral with a transparent fill, then clip a solid copy from the baseline upward with a growing clipPath rect and slide the label in from the right."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Raise an oversized outlined numeral behind a chapter label like a printed poster.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutExpo) — 巨型序号自上而下压入画面，空心描边先出现。",
+      "608 ms (easeOutCubic) — 序号下半部被实色填充，章节标题横向滑入。",
+      "3645 ms (easeInCubic) — 序号与标题一同缩退淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 600,
+      "holdMs": 3000,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stroke the numeral with a transparent fill, then clip a solid copy from the baseline upward with a growing clipPath rect and slide the label in from the right."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Raise an oversized outlined numeral behind a chapter label like a printed poster.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutExpo) — 巨型序号自上而下压入画面，空心描边先出现。",
+      "608 ms (easeOutCubic) — 序号下半部被实色填充，章节标题横向滑入。",
+      "3645 ms (easeInCubic) — 序号与标题一同缩退淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 600,
+      "holdMs": 3000,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stroke the numeral with a transparent fill, then clip a solid copy from the baseline upward with a growing clipPath rect and slide the label in from the right."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Raise an oversized outlined numeral behind a chapter label like a printed poster.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutExpo) — 巨型序号自上而下压入画面，空心描边先出现。",
+      "608 ms (easeOutCubic) — 序号下半部被实色填充，章节标题横向滑入。",
+      "3645 ms (easeInCubic) — 序号与标题一同缩退淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 600,
+      "holdMs": 3000,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stroke the numeral with a transparent fill, then clip a solid copy from the baseline upward with a growing clipPath rect and slide the label in from the right."
+    }
+  }
+}

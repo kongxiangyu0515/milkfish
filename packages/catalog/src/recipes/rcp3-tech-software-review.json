@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-tech-software-review",
+  "group": "demo",
+  "nameZh": "科技软件实测",
+  "descriptionZh": "实测开场、跑分讲解、竞品证据、规格对比、窗口聚焦、故障转场、购买结论与来源标注",
+  "tags": [
+    "科技",
+    "软件",
+    "实测"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-tech-score-callout"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "model-benchmark-card"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx9-benchmark-bar-race",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "fx9-spec-sheet-table"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "browser-focus-window",
+        "overlay": {
+          "stickerId": "st2-corner-focus"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "fx6-signal-glitch-cut",
+        "sfxHint": "whoosh"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-tech-verdict"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-tech-source-cite"
+        }
+      }
+    }
+  ]
+}

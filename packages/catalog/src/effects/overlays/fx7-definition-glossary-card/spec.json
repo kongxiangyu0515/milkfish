@@ -1,0 +1,71 @@
+{
+  "id": "fx7-definition-glossary-card",
+  "version": "1.0.0",
+  "name": "Definition Glossary Card",
+  "nameZh": "专业术语白话词典卡",
+  "category": "overlays",
+  "summary": "A glossary card pairs a jargon term with a plain-language definition.",
+  "summaryZh": "词典卡把专业术语与一句大白话解释并列呈现。",
+  "useCases": [
+    "Jargon translation",
+    "Term explainers",
+    "Financial literacy"
+  ],
+  "tags": ["scene-analogy", "role-explain", "slot-center", "术语", "白话", "词典", "glossary", "definition"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1500,
+    "maxDurationMs": 16000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Hold the card across the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Reveal the term, then the plain-language definition below it.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "term",
+      "label": "Term",
+      "labelZh": "术语",
+      "type": "string",
+      "description": "The jargon term to explain",
+      "defaultValue": "内部收益率"
+    },
+    {
+      "key": "definition",
+      "label": "Definition",
+      "labelZh": "白话解释",
+      "type": "string",
+      "description": "Plain-language explanation of the term",
+      "defaultValue": "通俗说，就是这笔投入折算成每年的回报率大约是多少"
+    }
+  ],
+  "defaultParams": {
+    "term": "内部收益率",
+    "definition": "通俗说，就是这笔投入折算成每年的回报率大约是多少"
+  },
+  "aiDescription": "Draw a glossary card with the jargon term large, a divider, and a plain-language definition below. Reveal the term first, then the definition."
+}

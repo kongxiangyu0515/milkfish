@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A thermal receipt rolls out while each line prints in order.",
+    "steps": [
+      "将小票纸面、虚线分隔与各行文字分层，为纸面设置高度关键帧",
+      "enter 300 ms (easeOutCubic) · 小票从打印机上缘逐渐吐出",
+      "hold 2800 ms (linear) · 明细行按顺序逐行打印，底部带锯齿撕口",
+      "exit 300 ms (easeInCubic) · 小票整体淡出",
+      "Keep 300 ms in and 300 ms out. Map line printing to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 300, "holdMs": 2800, "exitMs": 300, "css_gsap": "Grow the receipt height and reveal rows with hold progress." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A thermal receipt rolls out while each line prints in order.",
+    "steps": [
+      "为小票设置矩形路径或蒙版高度关键帧，各行文字按序号显现",
+      "enter 300 ms (easeOutCubic) · 小票从打印机上缘逐渐吐出",
+      "hold 2800 ms (linear) · 明细行按顺序逐行打印，底部带锯齿撕口",
+      "exit 300 ms (easeInCubic) · 小票整体淡出",
+      "Keep 300 ms in and 300 ms out. Map line printing to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 300, "holdMs": 2800, "exitMs": 300, "css_gsap": "Grow the receipt height and reveal rows with hold progress." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A thermal receipt rolls out while each line prints in order.",
+    "steps": [
+      "Grow the receipt height and slice visible rows from hold progress",
+      "enter 300 ms (easeOutCubic) · 小票从打印机上缘逐渐吐出",
+      "hold 2800 ms (linear) · 明细行按顺序逐行打印，底部带锯齿撕口",
+      "exit 300 ms (easeInCubic) · 小票整体淡出",
+      "Keep 300 ms in and 300 ms out. Map line printing to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 300, "holdMs": 2800, "exitMs": 300, "css_gsap": "Grow the receipt height and reveal rows with hold progress." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A thermal receipt rolls out while each line prints in order.",
+    "steps": [
+      "对齐逐行打印与旁白明细节奏，设置纸面高度与文字显现",
+      "enter 300 ms (easeOutCubic) · 小票从打印机上缘逐渐吐出",
+      "hold 2800 ms (linear) · 明细行按顺序逐行打印，底部带锯齿撕口",
+      "exit 300 ms (easeInCubic) · 小票整体淡出",
+      "Keep 300 ms in and 300 ms out. Map line printing to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 300, "holdMs": 2800, "exitMs": 300, "css_gsap": "Grow the receipt height and reveal rows with hold progress." }
+  }
+}

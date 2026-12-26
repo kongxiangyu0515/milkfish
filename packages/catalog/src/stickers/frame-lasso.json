@@ -1,0 +1,26 @@
+{
+  "id": "frame-lasso",
+  "group": "focus",
+  "nameZh": "套索方框",
+  "descriptionZh": "圆角方框加粗边锁定主体",
+  "tags": [
+    "圈选",
+    "套索",
+    "聚焦"
+  ],
+  "family": "evidence",
+  "scenario": "套索锁定主体",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "框定主体，选方向与旋转"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 1.05
+  }
+}

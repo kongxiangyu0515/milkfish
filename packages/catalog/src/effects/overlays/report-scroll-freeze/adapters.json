@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A research report scrolls to a key chart, freezes, and spotlights the figure.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Scroll the report viewport, freeze on the key chart, and brighten a spotlight.",
+      "[0 ms] Scroll the report viewport down to the key chart.",
+      "[500 ms] Freeze on the chart, dim the surroundings and brighten the figure.",
+      "[3300 ms] Fade the report while keeping the frozen chart visible.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the frozen chart and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A research report scrolls to a key chart, freezes, and spotlights the figure.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Scroll the report viewport, freeze on the key chart, and brighten a spotlight.",
+      "[0 ms] Scroll the report viewport down to the key chart.",
+      "[500 ms] Freeze on the chart, dim the surroundings and brighten the figure.",
+      "[3300 ms] Fade the report while keeping the frozen chart visible.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the frozen chart and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A research report scrolls to a key chart, freezes, and spotlights the figure.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Scroll the report viewport, freeze on the key chart, and brighten a spotlight.",
+      "[0 ms] Scroll the report viewport down to the key chart.",
+      "[500 ms] Freeze on the chart, dim the surroundings and brighten the figure.",
+      "[3300 ms] Fade the report while keeping the frozen chart visible.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the frozen chart and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A research report scrolls to a key chart, freezes, and spotlights the figure.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Scroll the report viewport, freeze on the key chart, and brighten a spotlight.",
+      "[0 ms] Scroll the report viewport down to the key chart.",
+      "[500 ms] Freeze on the chart, dim the surroundings and brighten the figure.",
+      "[3300 ms] Fade the report while keeping the frozen chart visible.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the frozen chart and fade out as one group"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "typewriter",
+  "group": "caption",
+  "nameZh": "打字机逐字",
+  "descriptionZh": "逐字敲出旁白营造叙事感",
+  "tags": [
+    "打字机",
+    "逐字",
+    "叙事"
+  ],
+  "family": "emotion",
+  "scenario": "叙事旁白逐字",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "旁白短句",
+    "color": "accent"
+  },
+  "fontRole": "editorial",
+  "sample": "故事从这里开始",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

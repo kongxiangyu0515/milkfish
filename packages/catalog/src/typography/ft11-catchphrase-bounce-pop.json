@@ -1,0 +1,35 @@
+{
+  "id": "ft11-catchphrase-bounce-pop",
+  "group": "headline",
+  "nameZh": "高频口头禅弹字",
+  "descriptionZh": "高频口头禅像弹幕一样弹出来",
+  "tags": [
+    "口头禅",
+    "弹字",
+    "弹幕",
+    "高频"
+  ],
+  "family": "emotion",
+  "scenario": "综艺口头禅反复出现、人物标志性台词",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1600,
+  "slots": {
+    "text": "口头禅短词，最多六字",
+    "repeat": "重复次数，二到四次",
+    "color": "取强调色或柔和强调色"
+  },
+  "fontRole": "display",
+  "sample": "好家伙 又是这句",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "accentSoft",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 2,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "bubble"
+  }
+}

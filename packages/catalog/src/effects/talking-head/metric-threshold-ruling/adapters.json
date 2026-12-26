@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Compare fixed readings and stamp the signed difference against a tolerance.",
+    "steps": [
+      "固定文字加印章缩放",
+      "横肩侧并排值和章。竖下三分之一上下两值，章居右。方下沿并列两值，章在上方。",
+      "enter 300 ms (easeOutCubic) · 肩侧出现双行读数",
+      "hold 2000 ms (linear) · 0–35% 括号连接两值，35–50% 结论章从 115% 缩到 100%。差值绝对值 ≤ 容差显示 ≈ 持平，否则按 better 显示 success 勾或 danger 叉，保留原始正负差，百分比相减标百分点",
+      "exit 300 ms (easeInQuad) · 章与括号一起淡出。",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2000,
+      "exitMs": 300,
+      "css_gsap": "Scale the stamp around its center."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compare fixed readings and stamp the signed difference against a tolerance.",
+    "steps": [
+      "先算判定再插值 scale，按帧号 × 1000 ÷ 30 计算毫秒。",
+      "横肩侧并排值和章。竖下三分之一上下两值，章居右。方下沿并列两值，章在上方。",
+      "enter 300 ms (easeOutCubic) · 肩侧出现双行读数",
+      "hold 2000 ms (linear) · 0–35% 括号连接两值，35–50% 结论章从 115% 缩到 100%。差值绝对值 ≤ 容差显示 ≈ 持平，否则按 better 显示 success 勾或 danger 叉，保留原始正负差，百分比相减标百分点",
+      "exit 300 ms (easeInQuad) · 章与括号一起淡出。",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2000,
+      "exitMs": 300,
+      "css_gsap": "Scale the stamp around its center."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Compare fixed readings and stamp the signed difference against a tolerance.",
+    "steps": [
+      "文本表达式配形状章",
+      "横肩侧并排值和章。竖下三分之一上下两值，章居右。方下沿并列两值，章在上方。",
+      "enter 300 ms (easeOutCubic) · 肩侧出现双行读数",
+      "hold 2000 ms (linear) · 0–35% 括号连接两值，35–50% 结论章从 115% 缩到 100%。差值绝对值 ≤ 容差显示 ≈ 持平，否则按 better 显示 success 勾或 danger 叉，保留原始正负差，百分比相减标百分点",
+      "exit 300 ms (easeInQuad) · 章与括号一起淡出。",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2000,
+      "exitMs": 300,
+      "css_gsap": "Scale the stamp around its center."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Compare fixed readings and stamp the signed difference against a tolerance.",
+    "steps": [
+      "基准读完再叠判断章。",
+      "横肩侧并排值和章。竖下三分之一上下两值，章居右。方下沿并列两值，章在上方。",
+      "enter 300 ms (easeOutCubic) · 肩侧出现双行读数",
+      "hold 2000 ms (linear) · 0–35% 括号连接两值，35–50% 结论章从 115% 缩到 100%。差值绝对值 ≤ 容差显示 ≈ 持平，否则按 better 显示 success 勾或 danger 叉，保留原始正负差，百分比相减标百分点",
+      "exit 300 ms (easeInQuad) · 章与括号一起淡出。",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2000,
+      "exitMs": 300,
+      "css_gsap": "Scale the stamp around its center."
+    }
+  }
+}

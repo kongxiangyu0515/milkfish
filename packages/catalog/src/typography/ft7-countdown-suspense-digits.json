@@ -1,0 +1,33 @@
+{
+  "id": "ft7-countdown-suspense-digits",
+  "nameZh": "悬念倒计时字",
+  "descriptionZh": "倒计时悬念字吊住观众期待",
+  "tags": [
+    "倒计时",
+    "悬念",
+    "期待"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "倒计时悬念压轴揭晓",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "倒计时短句，最多十二字",
+    "color": "选用警示红描边令牌"
+  },
+  "fontRole": "display",
+  "sample": "倒数三秒，马上揭晓",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 0,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stamp"
+  }
+}

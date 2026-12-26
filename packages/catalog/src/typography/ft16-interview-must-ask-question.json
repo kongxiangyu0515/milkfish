@@ -1,0 +1,33 @@
+{
+  "id": "ft16-interview-must-ask-question",
+  "nameZh": "面试必杀高频题",
+  "descriptionZh": "标记面试官每场必问的高频题",
+  "tags": [
+    "面试",
+    "高频题",
+    "求职"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "面试复盘点名必考问题",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "面试问题短句，最多十八字",
+    "color": "取 danger 或 highlight 强调关键词"
+  },
+  "fontRole": "sans",
+  "sample": "这题几乎每场都问",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  }
+}

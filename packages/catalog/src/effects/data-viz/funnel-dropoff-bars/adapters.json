@@ -1,0 +1,75 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Keyframe horizontal scale on centered shape layers.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in the title and first bar.",
+      "400 ms (linear) — Grow centered bars in order through 72% of hold. Divide loss by the prior count, showing a dash for zero base. Reveal final / first at 72–88%.",
+      "3600 ms (easeInQuad) — Fade out the entire funnel.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Animate SVG width from center during hold, using one common count scale."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Link rectangle widths to the first count and parent badges to rows.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in the title and first bar.",
+      "400 ms (linear) — Grow centered bars in order through 72% of hold. Divide loss by the prior count, showing a dash for zero base. Reveal final / first at 72–88%.",
+      "3600 ms (easeInQuad) — Fade out the entire funnel.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Animate SVG width from center during hold, using one common count scale."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Map hold progress to sequential row widths and badge opacity.",
+    "steps": [
+      "Convert frame to milliseconds at 30 fps.",
+      "0 ms (easeOutCubic) — Fade in the title and first bar.",
+      "400 ms (linear) — Grow centered bars in order through 72% of hold. Divide loss by the prior count, showing a dash for zero base. Reveal final / first at 72–88%.",
+      "3600 ms (easeInQuad) — Fade out the entire funnel.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Animate SVG width from center during hold, using one common count scale."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Narrate each loss against its preceding stage before reading overall conversion.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in the title and first bar.",
+      "400 ms (linear) — Grow centered bars in order through 72% of hold. Divide loss by the prior count, showing a dash for zero base. Reveal final / first at 72–88%.",
+      "3600 ms (easeInQuad) — Fade out the entire funnel.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Animate SVG width from center during hold, using one common count scale."
+    }
+  }
+}

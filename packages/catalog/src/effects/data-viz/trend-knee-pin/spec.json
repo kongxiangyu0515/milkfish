@@ -1,0 +1,148 @@
+{
+  "id": "trend-knee-pin",
+  "version": "1.0.0",
+  "name": "Inflection Pin",
+  "nameZh": "折线拐点",
+  "category": "data-viz",
+  "summary": "An x-axis reveal pins a dated event while keeping the latest observation visible.",
+  "summaryZh": "折线沿时间展开，虚线钉住事件日期，末值保留供对照。",
+  "useCases": [
+    "Conversion changes",
+    "Launch retrospectives"
+  ],
+  "tags": ["scene-metrics", "role-evidence", "数字与占比", "图表", "数据",
+    "trend",
+    "line",
+    "annotation"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 800,
+    "holdMs": 1800,
+    "exitMs": 200,
+    "defaultDurationMs": 2800,
+    "minDurationMs": 1500,
+    "maxDurationMs": 8000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Reveal the accent line horizontally. Raise a dashed leader as the reveal reaches the event.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 29,
+      "description": "Keep the event date, value and note above the line and the final reading below.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93,
+      "description": "Remove the note first, then fade the chart.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "points",
+      "label": "Observations",
+      "labelZh": "观测点",
+      "description": "Ordered time labels and finite readings",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "Jun 10",
+          "value": 14
+        },
+        {
+          "label": "Jun 11",
+          "value": 19
+        },
+        {
+          "label": "Jun 12",
+          "value": 17
+        },
+        {
+          "label": "Jun 13",
+          "value": 42
+        },
+        {
+          "label": "Jun 14",
+          "value": 48
+        },
+        {
+          "label": "Jun 15",
+          "value": 46
+        },
+        {
+          "label": "Jun 16",
+          "value": 54
+        }
+      ]
+    },
+    {
+      "key": "focusIndex",
+      "label": "Event index",
+      "labelZh": "事件索引",
+      "description": "Zero-based observation to annotate",
+      "type": "number",
+      "defaultValue": 3,
+      "min": 0,
+      "max": 59,
+      "step": 1
+    },
+    {
+      "key": "note",
+      "label": "Explanation",
+      "labelZh": "事件说明",
+      "description": "Short cause shown above the event",
+      "type": "string",
+      "defaultValue": "Checkout redesign"
+    }
+  ],
+  "defaultParams": {
+    "points": [
+      {
+        "label": "Jun 10",
+        "value": 14
+      },
+      {
+        "label": "Jun 11",
+        "value": 19
+      },
+      {
+        "label": "Jun 12",
+        "value": 17
+      },
+      {
+        "label": "Jun 13",
+        "value": 42
+      },
+      {
+        "label": "Jun 14",
+        "value": 48
+      },
+      {
+        "label": "Jun 15",
+        "value": 46
+      },
+      {
+        "label": "Jun 16",
+        "value": 54
+      }
+    ],
+    "focusIndex": 3,
+    "note": "Checkout redesign"
+  },
+  "aiDescription": "Space readings evenly in time. Center a flat series vertically. Show No data alone for missing readings. Reveal the accent line horizontally. Raise a dashed leader as the reveal reaches the event. Keep the event date, value and note above the line and the final reading below. Remove the note first, then fade the chart. Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+}

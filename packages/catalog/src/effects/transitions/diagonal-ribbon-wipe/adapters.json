@@ -1,0 +1,75 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Group three slanted masks and keyframe horizontal travel.",
+    "steps": [
+      "0 ms (easeInQuad) — Sweep a surface panel with an accent leading edge and ink tail across A at the chosen tilt. Mirror for leftward travel.",
+      "320 ms (linear) — Slide the bands across the fully covered viewport and switch scenes at center.",
+      "480 ms (easeOutQuad) — Continue in the same direction until the ink tail leaves B fully visible.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 160,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Translate one skewed panel with edge strips, ensuring full coverage at the center cut."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Parent the three parallelograms to a single null with height-dependent overscan.",
+    "steps": [
+      "0 ms (easeInQuad) — Sweep a surface panel with an accent leading edge and ink tail across A at the chosen tilt. Mirror for leftward travel.",
+      "320 ms (linear) — Slide the bands across the fully covered viewport and switch scenes at center.",
+      "480 ms (easeOutQuad) — Continue in the same direction until the ink tail leaves B fully visible.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 160,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Translate one skewed panel with edge strips, ensuring full coverage at the center cut."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Project the full height by tan(angle) to calculate the panel width.",
+    "steps": [
+      "Convert frame to milliseconds at 30 fps.",
+      "0 ms (easeInQuad) — Sweep a surface panel with an accent leading edge and ink tail across A at the chosen tilt. Mirror for leftward travel.",
+      "320 ms (linear) — Slide the bands across the fully covered viewport and switch scenes at center.",
+      "480 ms (easeOutQuad) — Continue in the same direction until the ink tail leaves B fully visible.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 160,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Translate one skewed panel with edge strips, ensuring full coverage at the center cut."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Align the edit to the concealed midpoint and match ribbon direction to camera motion.",
+    "steps": [
+      "0 ms (easeInQuad) — Sweep a surface panel with an accent leading edge and ink tail across A at the chosen tilt. Mirror for leftward travel.",
+      "320 ms (linear) — Slide the bands across the fully covered viewport and switch scenes at center.",
+      "480 ms (easeOutQuad) — Continue in the same direction until the ink tail leaves B fully visible.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 160,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Translate one skewed panel with edge strips, ensuring full coverage at the center cut."
+    }
+  }
+}

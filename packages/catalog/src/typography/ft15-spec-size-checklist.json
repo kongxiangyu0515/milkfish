@@ -1,0 +1,35 @@
+{
+  "id": "ft15-spec-size-checklist",
+  "nameZh": "规格尺寸清单字",
+  "descriptionZh": "把宽高重量等规格逐行列清，让参数党一眼看完",
+  "tags": [
+    "规格",
+    "尺寸",
+    "清单",
+    "参数"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "参数表与尺码说明镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "规格项不超过八字",
+    "rows": "最多三行参数",
+    "unit": "单位跟随数值书写"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "stroke",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 1.5,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  },
+  "sample": "宽三十二高十八"
+}

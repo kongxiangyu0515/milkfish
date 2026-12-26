@@ -1,0 +1,69 @@
+{
+  "id": "ios-banner-alert",
+  "nameZh": "顶部消息横幅",
+  "name": "iOS Banner Alert",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 2600,
+    "exitMs": 340,
+    "defaultDurationMs": 3320,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 380 ms in and 340 ms out. Allocate the remainder to the hold."
+  },
+  "summaryZh": "顶部消息横幅从上缘滑入并轻弹，停顿后滑回上缘。",
+  "version": "1.0.0",
+  "summary": "A banner notification slides down from the top edge and retracts.",
+  "tags": ["scene-screen", "role-focus", "slot-top", "界面交互", "通知", "手机"],
+  "useCases": [
+    "移动端消息提醒、应用通知与系统提示的演示画面。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "9:16",
+  "paramFields": [
+    {
+      "key": "app",
+      "label": "App",
+      "labelZh": "应用名",
+      "type": "string",
+      "description": "Single line, up to 16 Unicode code points.",
+      "defaultValue": "信息"
+    },
+    {
+      "key": "message",
+      "label": "Message",
+      "labelZh": "消息",
+      "type": "string",
+      "description": "Single line, up to 36 Unicode code points, wrapped to fit.",
+      "defaultValue": "你有一条新的消息提醒"
+    }
+  ],
+  "defaultParams": {
+    "app": "信息",
+    "message": "你有一条新的消息提醒"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "横幅从画面上缘外滑入，带轻微回弹停在顶部。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11.45,
+      "description": "横幅静止显示应用名与消息。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89.76,
+      "description": "横幅上移滑回画面上缘外。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "A banner notification slides down from the top edge and retracts. 横幅从画面上缘外滑入，带轻微回弹停在顶部。 横幅静止显示应用名与消息。 横幅上移滑回画面上缘外 Keep 380 ms in and 340 ms out. Allocate the remainder to the hold. CSS/GSAP: translateY from -120% to 0 with easeOutBack, then back with easeInCubic."
+}

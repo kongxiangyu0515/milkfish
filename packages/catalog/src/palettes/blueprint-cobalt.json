@@ -1,0 +1,27 @@
+{
+  "id": "blueprint-cobalt",
+  "name": "Blueprint Cobalt",
+  "nameZh": "钴蓝图纸",
+  "description": "Cyan drafting lines and amber annotations on a deep navy grid.",
+  "descriptionZh": "深海军蓝网格衬托青色制图线与琥珀色标注。",
+  "mode": "dark",
+  "tags": [
+    "blueprint",
+    "technical"
+  ],
+  "tokens": {
+    "bg": "#0C1829",
+    "surface": "#14243B",
+    "surfaceAlt": "#1C304E",
+    "inkPrimary": "#F1F5FA",
+    "inkSecondary": "#CBDCEF",
+    "inkMuted": "#9FB6D0",
+    "accent": "#38BDF8",
+    "accentAlt": "#A5B4FC",
+    "accentSoft": "#164568",
+    "stroke": "#678BB1",
+    "highlight": "#FBBF24",
+    "danger": "#FF858F",
+    "success": "#5EE4AD"
+  }
+}

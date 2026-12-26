@@ -1,0 +1,34 @@
+{
+  "id": "ft12-medication-timing-note",
+  "group": "caption",
+  "nameZh": "用药时间提醒字",
+  "descriptionZh": "小字条提示服药的最佳时间点",
+  "tags": [
+    "用药",
+    "时间",
+    "提醒",
+    "健康"
+  ],
+  "family": "numeric",
+  "scenario": "用药时间提醒、服药间隔说明",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "时间提醒短句 ≤ 14 字",
+    "color": "时间标签取 accent，正文取 inkSecondary"
+  },
+  "fontRole": "editorial",
+  "sample": "饭后半小时再吃",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "tag"
+  }
+}

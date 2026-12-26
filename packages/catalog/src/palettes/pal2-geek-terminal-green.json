@@ -1,0 +1,28 @@
+{
+  "id": "pal2-geek-terminal-green",
+  "name": "Geek Terminal Green",
+  "nameZh": "极客黑绿终端",
+  "description": "Black terminal surfaces with phosphor green and cyan accents.",
+  "descriptionZh": "黑底荧光绿与青色点缀，还原极客终端与代码场景。",
+  "mode": "dark",
+  "tags": [
+    "terminal",
+    "geek",
+    "code"
+  ],
+  "tokens": {
+    "bg": "#070C08",
+    "surface": "#0F1610",
+    "surfaceAlt": "#16211A",
+    "inkPrimary": "#DFF5E2",
+    "inkSecondary": "#B9D8C0",
+    "inkMuted": "#8FB89A",
+    "accent": "#3ADF6E",
+    "accentAlt": "#7FDBFF",
+    "accentSoft": "#123A22",
+    "stroke": "#4E7A5C",
+    "highlight": "#B7FF6E",
+    "danger": "#FF7A80",
+    "success": "#4BE089"
+  }
+}

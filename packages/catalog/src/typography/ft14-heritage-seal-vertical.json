@@ -1,0 +1,34 @@
+{
+  "id": "ft14-heritage-seal-vertical",
+  "group": "headline",
+  "nameZh": "非遗匠心竖排印字",
+  "descriptionZh": "印章样式的竖排题字落在工艺特写",
+  "tags": [
+    "非遗",
+    "匠心",
+    "竖排",
+    "印章"
+  ],
+  "family": "impact",
+  "scenario": "非遗技艺、匠人特写与工艺记录",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "竖排题字，不超过十字",
+    "color": "边框取 danger，主字取 inkPrimary"
+  },
+  "fontRole": "editorial",
+  "sample": "一针一线 皆有讲究",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 4,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "stamp"
+  }
+}

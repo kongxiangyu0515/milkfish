@@ -1,0 +1,25 @@
+{
+  "id": "ft6-outro-follow-guide",
+  "nameZh": "片尾关注引导",
+  "descriptionZh": "片尾引导观众点击关注",
+  "tags": [
+    "片尾",
+    "关注",
+    "引导"
+  ],
+  "group": "headline",
+  "fontRole": "sans",
+  "sample": "点个关注不迷路",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

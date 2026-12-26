@@ -1,0 +1,27 @@
+{
+  "id": "st10-terminal-cursor-badge",
+  "group": "focus",
+  "nameZh": "终端光标徽章",
+  "descriptionZh": "光标方块提示命令正在输入",
+  "tags": [
+    "终端",
+    "光标",
+    "徽章"
+  ],
+  "family": "evidence",
+  "scenario": "终端命令演示镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "光标方块贴住输入行尾，保持等宽网格",
+    "shape": "光标方框"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "inkPrimary",
+    "highlight": "success",
+    "thickness": 3,
+    "rotation": 0,
+    "scale": 0.7
+  }
+}

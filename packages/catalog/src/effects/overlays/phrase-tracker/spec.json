@@ -1,0 +1,97 @@
+{
+  "id": "phrase-tracker",
+  "name": "Phrase Tracker",
+  "nameZh": "跟读底标",
+  "category": "overlays",
+  "version": "1.0.0",
+  "summary": "Move a single backing pill beneath a fixed sentence in sync with speech.",
+  "summaryZh": "整行字幕位置固定，圆角底标按词界移向下一短语。",
+  "useCases": [
+    "Read-along captions",
+    "Language lesson",
+    "Date emphasis"
+  ],
+  "tags": ["scene-titles", "role-subtitle", "slot-lower-third", "标题与字幕", "字幕", "开场",
+    "caption",
+    "karaoke",
+    "speech"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "timing": {
+    "fps": 30,
+    "enterMs": 200,
+    "holdMs": 2400,
+    "exitMs": 200,
+    "defaultDurationMs": 2800,
+    "minDurationMs": 1200,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance at 200 ms and exit at 200 ms. Map normalized cues over the remaining time."
+  },
+  "paramFields": [
+    {
+      "key": "chunks",
+      "label": "Chunks",
+      "labelZh": "跟读短语",
+      "description": "One phrase per line in spoken order. Empty input displays an empty state.",
+      "defaultValue": [
+        "转化率",
+        "在哪天",
+        "变了？"
+      ],
+      "type": "string-list"
+    },
+    {
+      "key": "cueFractions",
+      "label": "Cue fractions",
+      "labelZh": "词界比例",
+      "description": "Strictly ascending hold boundaries from 0 to 1, one more than chunks. Omit all cues for even spacing.",
+      "defaultValue": [
+        0,
+        0.32,
+        0.74,
+        1
+      ],
+      "type": "string-list"
+    }
+  ],
+  "defaultParams": {
+    "chunks": [
+      "转化率",
+      "在哪天",
+      "变了？"
+    ],
+    "cueFractions": [
+      0,
+      0.32,
+      0.74,
+      1
+    ]
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade in one stationary sentence with baseline at 76% of frame height and 12% side margins.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 7.14,
+      "description": "Multiply each cue fraction by effective hold duration. During the last 20% of each nonfinal interval interpolate the accentSoft pill center and width to the next phrase. Never shift glyphs.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92.86,
+      "description": "Compress the pill vertically around its center and fade the sentence.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Use 100 units per short edge, bg canvas, surface panels, stroke outlines and inkPrimary text. Fade in one stationary sentence with baseline at 76% of frame height and 12% side margins. Multiply each cue fraction by effective hold duration. During the last 20% of each nonfinal interval interpolate the accentSoft pill center and width to the next phrase. Never shift glyphs. Compress the pill vertically around its center and fade the sentence. Keep entrance at 200 ms and exit at 200 ms. Map normalized cues over the remaining time. CSS/GSAP: Use a fixed flex row with an absolute pill. Tween x and width at each interval’s 80% point with ease:none for its remaining fifth."
+}

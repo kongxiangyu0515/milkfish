@@ -1,0 +1,35 @@
+{
+  "id": "ft11-guest-nameplate-intro",
+  "group": "caption",
+  "nameZh": "嘉宾介绍名牌字",
+  "descriptionZh": "综艺访谈嘉宾登场时的介绍名牌",
+  "tags": [
+    "嘉宾",
+    "名牌",
+    "介绍",
+    "人物"
+  ],
+  "family": "emotion",
+  "scenario": "嘉宾登场介绍、访谈人物身份名牌",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "name": "嘉宾姓名，最多八字",
+    "title": "身份头衔，最多十四字",
+    "color": "取强调色"
+  },
+  "fontRole": "sans",
+  "sample": "老戏骨 张老师",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

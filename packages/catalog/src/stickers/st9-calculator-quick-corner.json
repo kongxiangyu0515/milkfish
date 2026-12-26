@@ -1,0 +1,27 @@
+{
+  "id": "st9-calculator-quick-corner",
+  "group": "focus",
+  "nameZh": "计算器速算角标",
+  "descriptionZh": "四角角标框出速算数字过程",
+  "tags": [
+    "计算",
+    "速算",
+    "角标",
+    "数字"
+  ],
+  "family": "numeric",
+  "scenario": "速算过程与算式角标框选",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "四角框住速算数字或算式区域"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.85
+  }
+}

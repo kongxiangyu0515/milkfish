@@ -1,0 +1,25 @@
+{
+  "id": "ft5-statute-cite",
+  "group": "headline",
+  "nameZh": "法条引用",
+  "descriptionZh": "法条编号与依据引用",
+  "tags": [
+    "法律",
+    "法条",
+    "引用"
+  ],
+  "fontRole": "sans",
+  "sample": "白纸黑字有依据",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

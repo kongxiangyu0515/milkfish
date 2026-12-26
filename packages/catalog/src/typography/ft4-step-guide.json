@@ -1,0 +1,25 @@
+{
+  "id": "ft4-step-guide",
+  "group": "headline",
+  "nameZh": "步骤总览",
+  "descriptionZh": "步骤总览花字，一句话概括操作流程",
+  "tags": [
+    "步骤",
+    "结构",
+    "总览"
+  ],
+  "fontRole": "sans",
+  "sample": "三步搞定",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

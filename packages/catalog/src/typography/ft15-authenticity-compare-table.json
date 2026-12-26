@@ -1,0 +1,35 @@
+{
+  "id": "ft15-authenticity-compare-table",
+  "nameZh": "真假鉴别对照字",
+  "descriptionZh": "对照正品与仿品的细节差异，盖章式标出鉴别要点",
+  "tags": [
+    "真假",
+    "鉴别",
+    "对照",
+    "证据"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "真假对比与细节凭证镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "鉴别点不超过十字",
+    "real": "正品特征用短句",
+    "fake": "仿品特征用短句"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stamp"
+  },
+  "sample": "看封口辨真假"
+}

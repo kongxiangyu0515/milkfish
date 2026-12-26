@@ -1,0 +1,28 @@
+{
+  "id": "pal3-deep-navy-calm-finance",
+  "name": "Deep Navy Calm Finance",
+  "nameZh": "深蓝冷静金融",
+  "description": "Steady navy panels with ice blue signals and restrained gold for market analysis.",
+  "descriptionZh": "沉稳深蓝底配冰蓝信号与克制金色，适合冷静客观的金融分析画面。",
+  "mode": "dark",
+  "tags": [
+    "finance",
+    "navy",
+    "calm"
+  ],
+  "tokens": {
+    "bg": "#0B1626",
+    "surface": "#122238",
+    "surfaceAlt": "#1B304C",
+    "inkPrimary": "#F2F7FF",
+    "inkSecondary": "#C6D7EE",
+    "inkMuted": "#9DB2CC",
+    "accent": "#4DA3FF",
+    "accentAlt": "#E6B65C",
+    "accentSoft": "#1D3C60",
+    "stroke": "#5D7CA1",
+    "highlight": "#FFD98A",
+    "danger": "#FF7E87",
+    "success": "#56D6A0"
+  }
+}

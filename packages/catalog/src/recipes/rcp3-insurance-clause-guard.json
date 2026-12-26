@@ -1,0 +1,82 @@
+{
+  "id": "rcp3-insurance-clause-guard",
+  "group": "explain",
+  "nameZh": "保险条款避坑",
+  "descriptionZh": "风险开场、条款拆解、免责证据、陷阱对照、核对清单、总结与条款引用",
+  "tags": [
+    "保险",
+    "条款",
+    "避坑"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-policy-alert"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "clause-spotlight-loupe"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "withdrawal-summary-table",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "bar-compare-chart",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "focus-brackets"
+        }
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft4-pitfall-alert"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-macro-verdict"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-policy-clause"
+        }
+      }
+    }
+  ]
+}

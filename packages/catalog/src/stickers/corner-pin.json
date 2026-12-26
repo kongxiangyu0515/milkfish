@@ -1,0 +1,26 @@
+{
+  "id": "corner-pin",
+  "group": "focus",
+  "nameZh": "四角锁定",
+  "descriptionZh": "四角短线加中心准星框定证据",
+  "tags": [
+    "圈选",
+    "锁定",
+    "证据"
+  ],
+  "family": "evidence",
+  "scenario": "四角锁定证据",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "框定证据区域"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 1.1
+  }
+}

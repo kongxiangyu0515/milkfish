@@ -1,0 +1,33 @@
+{
+  "id": "ft10-step-shortcut-hint",
+  "group": "headline",
+  "nameZh": "步骤快捷键提示",
+  "descriptionZh": "步骤旁提示要按下的快捷键组合",
+  "tags": [
+    "步骤",
+    "快捷键",
+    "提示"
+  ],
+  "family": "infographic",
+  "scenario": "效率工具操作步骤镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "按键动作短句",
+    "color": "取 accent 或 highlight 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "按下这个组合键",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

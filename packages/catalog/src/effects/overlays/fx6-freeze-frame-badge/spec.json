@@ -1,0 +1,94 @@
+{
+  "id": "fx6-freeze-frame-badge",
+  "version": "1.0.0",
+  "name": "Freeze Frame Badge",
+  "nameZh": "关键瞬间定格标记",
+  "category": "overlays",
+  "summary": "Snap a cinematic freeze frame with crop marks, flash and a stamped key moment badge.",
+  "summaryZh": "闪光定格关键瞬间，取景角标与定格徽章同时落下。",
+  "useCases": [
+    "Highlight moments",
+    "Sports and reaction recaps"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-impact",
+    "强调标记",
+    "定格",
+    "关键瞬间",
+    "徽章",
+    "电影感"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 2500,
+    "exitMs": 300,
+    "defaultDurationMs": 3120,
+    "minDurationMs": 1700,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 320 ms entrance and 300 ms exit. Stretch only the held freeze frame."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Punch the photo frame in with a brief exposure flash, then snap it to rest behind a static film border.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.26,
+      "description": "Stagger the four crop marks in, slam the tilted badge with a bounce and blink the record dot beside the timecode.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.38,
+      "description": "Lift the badge and crop marks away, push the frame out and fade the border.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Badge text",
+      "labelZh": "定格徽章文案",
+      "description": "Text stamped on the freeze frame badge, up to 16 characters.",
+      "type": "string",
+      "defaultValue": "KEY MOMENT"
+    },
+    {
+      "key": "timecode",
+      "label": "Timecode",
+      "labelZh": "时间码",
+      "description": "Timecode printed beside the badge, up to 11 characters.",
+      "type": "string",
+      "defaultValue": "00:03:14"
+    },
+    {
+      "key": "tilt",
+      "label": "Badge tilt",
+      "labelZh": "徽章倾斜",
+      "description": "Rotation of the stamped badge in degrees.",
+      "type": "number",
+      "defaultValue": -4,
+      "min": -6,
+      "max": 6,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "label": "KEY MOMENT",
+    "timecode": "00:03:14",
+    "tilt": -4
+  },
+  "aiDescription": "Punch the photo frame in with a brief exposure flash, then snap it to rest behind a static film border. Stagger the four crop marks in, slam the tilted badge with a bounce and blink the record dot beside the timecode. Lift the badge and crop marks away, push the frame out and fade the border. Keep the 320 ms entrance and 300 ms exit. Stretch only the held freeze frame. CSS/GSAP: Scale the photo frame from a slight overshoot with a white flash overlay, then animate the badge from scale 1.4 to one with stagger for the crop marks."
+}

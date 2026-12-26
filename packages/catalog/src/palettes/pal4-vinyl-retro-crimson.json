@@ -1,0 +1,28 @@
+{
+  "id": "pal4-vinyl-retro-crimson",
+  "name": "Vinyl Retro Crimson",
+  "nameZh": "复古黑胶暗红",
+  "description": "Ink-black sleeve with retro crimson labels and amber grooves.",
+  "descriptionZh": "墨黑唱片封套配复古暗红标签，琥珀光勾出年代质感。",
+  "mode": "dark",
+  "tags": [
+    "retro",
+    "vinyl",
+    "crimson"
+  ],
+  "tokens": {
+    "bg": "#120D0E",
+    "surface": "#1A1214",
+    "surfaceAlt": "#251A1C",
+    "inkPrimary": "#F4E9E3",
+    "inkSecondary": "#D9C6BE",
+    "inkMuted": "#B29B92",
+    "accent": "#C43B3B",
+    "accentAlt": "#E0A24C",
+    "accentSoft": "#33191B",
+    "stroke": "#7E6360",
+    "highlight": "#EBC07E",
+    "danger": "#D94545",
+    "success": "#8CB08A"
+  }
+}

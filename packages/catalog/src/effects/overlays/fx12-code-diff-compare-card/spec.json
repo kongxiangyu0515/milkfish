@@ -1,0 +1,114 @@
+{
+  "id": "fx12-code-diff-compare-card",
+  "version": "1.0.0",
+  "name": "Code Diff Compare Card",
+  "nameZh": "代码差异高亮对照卡",
+  "category": "overlays",
+  "summary": "Removed and added lines pair up in one card, each row lighting up with a change counter.",
+  "summaryZh": "删除行与新增行成对排布，逐行高亮并标出改动计数。",
+  "useCases": [
+    "代码改动、配置修订等差异讲解。"
+  ],
+  "tags": [
+    "scene-ai",
+    "role-evidence",
+    "编程",
+    "差异",
+    "code",
+    "diff",
+    "patch"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片与标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "删除行先染为警示色，行号逐条出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 48,
+      "description": "新增行随后染为成功色，成对对齐。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 78,
+      "description": "右侧改动计数累加到位。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整卡下沉淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "代码改动"
+    },
+    {
+      "key": "before",
+      "label": "Removed lines",
+      "labelZh": "删除行",
+      "description": "2 至 4 行，每行最多 22 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "- 逐个处理",
+        "- 手动合并"
+      ]
+    },
+    {
+      "key": "after",
+      "label": "Added lines",
+      "labelZh": "新增行",
+      "description": "2 至 4 行，每行最多 22 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "+ 批量处理",
+        "+ 自动合并"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "代码改动",
+    "before": [
+      "- 逐个处理",
+      "- 手动合并"
+    ],
+    "after": [
+      "+ 批量处理",
+      "+ 自动合并"
+    ]
+  },
+  "aiDescription": "List removed rows then added rows in one card with line numbers on the left. Tint removals danger and additions success, reveal rows in order, and count the changed lines on the right. CSS/GSAP: stagger row opacity and translateX, then count up the change tally."
+}

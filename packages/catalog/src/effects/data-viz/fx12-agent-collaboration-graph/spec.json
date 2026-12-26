@@ -1,0 +1,99 @@
+{
+  "id": "fx12-agent-collaboration-graph",
+  "version": "1.0.0",
+  "name": "Agent Collaboration Graph",
+  "nameZh": "多智能体协作节点图",
+  "category": "data-viz",
+  "summary": "Agents orbit a shared task while a pulse hands work around the ring.",
+  "summaryZh": "多个智能体围绕中心任务分布，脉冲沿连线转交任务并依次点亮。",
+  "useCases": [
+    "多智能体协作、分工转交等流程讲解。"
+  ],
+  "tags": [
+    "scene-ai",
+    "role-explain",
+    "编程",
+    "智能体",
+    "协作",
+    "节点",
+    "agents",
+    "collaboration",
+    "graph"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 300,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2200,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与中心任务节点先淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "脉冲沿连线依次走向各个智能体，走过的连线转为强调色。",
+      "easing": "linear"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 62,
+      "description": "全部智能体点亮，中心节点泛起一圈光环。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "协作分工"
+    },
+    {
+      "key": "agents",
+      "label": "Agents",
+      "labelZh": "智能体",
+      "description": "3 至 6 个，每个最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "规划",
+        "检索",
+        "写作",
+        "校验"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "协作分工",
+    "agents": [
+      "规划",
+      "检索",
+      "写作",
+      "校验"
+    ]
+  },
+  "aiDescription": "Draw one card, pin the shared task at the center and orbit the agents around it. Run a pulse dot along each connector, tint travelled connectors in the accent color, and ring the hub once the last agent lights up. CSS/GSAP: animate the dot with a linear tween per edge and pop each node on arrival."
+}

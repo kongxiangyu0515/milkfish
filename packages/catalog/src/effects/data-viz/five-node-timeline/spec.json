@@ -1,0 +1,94 @@
+{
+  "id": "five-node-timeline",
+  "version": "1.0.0",
+  "name": "Five Node Timeline",
+  "nameZh": "五节点横排时间轴",
+  "category": "data-viz",
+  "summary": "Five circular nodes connect along a horizontal spine, lighting one at a time.",
+  "summaryZh": "五个圆节点沿横轴排布，连线逐段点亮，节点依次高亮并显示标签。",
+  "useCases": [
+    "Process timeline",
+    "Roadmap"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-overview",
+    "时间轴",
+    "流程",
+    "节点",
+    "timeline",
+    "roadmap"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed at 400 ms each. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Draw the connecting spine from the first node.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Light each node in sequence and reveal its label below the spine.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the timeline while keeping the node positions fixed.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "时间轴标题",
+      "type": "string",
+      "description": "Heading above the timeline",
+      "defaultValue": "Launch plan"
+    },
+    {
+      "key": "nodes",
+      "label": "Nodes",
+      "labelZh": "节点标签",
+      "type": "string-list",
+      "description": "Three to five node labels in order",
+      "defaultValue": [
+        "Research",
+        "Design",
+        "Build",
+        "Launch",
+        "Scale"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "Launch plan",
+    "nodes": [
+      "Research",
+      "Design",
+      "Build",
+      "Launch",
+      "Scale"
+    ]
+  },
+  "aiDescription": "Place three to five circular nodes evenly along a spine. Draw the spine progressively and light each node in sequence, revealing its label beneath. Keep entrance and exit fixed and adjust the reading hold."
+}

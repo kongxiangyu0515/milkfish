@@ -1,0 +1,25 @@
+{
+  "id": "ft6-subtitle-key-punch",
+  "nameZh": "字幕关键词重读",
+  "descriptionZh": "关键词单独放大重读",
+  "tags": [
+    "字幕",
+    "关键词",
+    "重读"
+  ],
+  "group": "headline",
+  "fontRole": "sans",
+  "sample": "记住这个关键词",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

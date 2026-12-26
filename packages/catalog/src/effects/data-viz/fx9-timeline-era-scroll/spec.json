@@ -1,0 +1,85 @@
+{
+  "id": "fx9-timeline-era-scroll",
+  "version": "1.0.0",
+  "name": "Timeline Era Scroll",
+  "nameZh": "演进横向时间标尺",
+  "category": "data-viz",
+  "summary": "Pan a ruler of eras sideways as each milestone card slides into focus.",
+  "summaryZh": "横向标尺缓缓推移，各个年代要点依次进入焦点。",
+  "useCases": [
+    "技术演进、行业历史等时间线讲解。"
+  ],
+  "tags": ["scene-structure", "role-explain", "时间线", "演进", "年代",
+    "timeline",
+    "eras",
+    "history"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3600,
+    "exitMs": 350,
+    "defaultDurationMs": 4350,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与横向标尺淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "标尺整体向左推移，年代节点逐个进入焦点并亮起卡片。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "三次技术跃迁"
+    },
+    {
+      "key": "eras",
+      "label": "Eras",
+      "labelZh": "年代",
+      "description": "3 至 5 行，每行「年份,要点」，年份四位数，要点最多 10 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "2000,拨号上网",
+        "2010,移动网络",
+        "2020,云端协同"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "三次技术跃迁",
+    "eras": [
+      "2000,拨号上网",
+      "2010,移动网络",
+      "2020,云端协同"
+    ]
+  },
+  "aiDescription": "Reveal the horizontal ruler, then slide the whole scale to the left while era nodes light up one after another and their cards lift into focus. CSS/GSAP: translate the ruler group with easeInOutCubic, then stagger each card with a short scale and opacity tween."
+}

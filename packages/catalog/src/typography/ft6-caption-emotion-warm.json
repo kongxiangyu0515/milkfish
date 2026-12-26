@@ -1,0 +1,25 @@
+{
+  "id": "ft6-caption-emotion-warm",
+  "nameZh": "情绪共鸣句",
+  "descriptionZh": "温柔共鸣句收住情绪",
+  "tags": [
+    "字幕",
+    "共鸣",
+    "情绪"
+  ],
+  "group": "caption",
+  "fontRole": "editorial",
+  "sample": "这句话说到心里",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 500,
+    "fontSize": 30,
+    "tracking": 3,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

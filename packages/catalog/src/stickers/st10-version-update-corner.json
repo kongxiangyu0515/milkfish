@@ -1,0 +1,27 @@
+{
+  "id": "st10-version-update-corner",
+  "group": "focus",
+  "nameZh": "版本更新角标",
+  "descriptionZh": "四角角标提示版本已经更新",
+  "tags": [
+    "版本",
+    "更新",
+    "角标"
+  ],
+  "family": "navigation",
+  "scenario": "版本更新提示镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "角标收在角落，避开状态栏文字",
+    "shape": "四角角标"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "success",
+    "thickness": 4,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

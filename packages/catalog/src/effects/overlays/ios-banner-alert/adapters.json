@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A banner notification slides down from the top edge and retracts.",
+    "steps": [
+      "将横幅背景、图标与应用名、消息分层，设置纵向位移关键帧",
+      "enter 380 ms (easeOutBack) · 横幅从画面上缘外滑入，带轻微回弹停在顶部",
+      "hold 2600 ms (linear) · 横幅静止显示应用名与消息",
+      "exit 340 ms (easeInCubic) · 横幅上移滑回画面上缘外",
+      "Keep 380 ms in and 340 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 380, "holdMs": 2600, "exitMs": 340, "css_gsap": "translateY from -120% to 0 with easeOutBack, then back with easeInCubic." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A banner notification slides down from the top edge and retracts.",
+    "steps": [
+      "为横幅图层设置 Position 关键帧，从上缘外滑入并回弹",
+      "enter 380 ms (easeOutBack) · 横幅从画面上缘外滑入，带轻微回弹停在顶部",
+      "hold 2600 ms (linear) · 横幅静止显示应用名与消息",
+      "exit 340 ms (easeInCubic) · 横幅上移滑回画面上缘外",
+      "Keep 380 ms in and 340 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 380, "holdMs": 2600, "exitMs": 340, "css_gsap": "translateY from -120% to 0 with easeOutBack, then back with easeInCubic." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A banner notification slides down from the top edge and retracts.",
+    "steps": [
+      "Drive banner translateY from frame time and apply to the banner group",
+      "enter 380 ms (easeOutBack) · 横幅从画面上缘外滑入，带轻微回弹停在顶部",
+      "hold 2600 ms (linear) · 横幅静止显示应用名与消息",
+      "exit 340 ms (easeInCubic) · 横幅上移滑回画面上缘外",
+      "Keep 380 ms in and 340 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 380, "holdMs": 2600, "exitMs": 340, "css_gsap": "translateY from -120% to 0 with easeOutBack, then back with easeInCubic." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A banner notification slides down from the top edge and retracts.",
+    "steps": [
+      "对齐通知出现与口播提示时机，设置纵向位移与透明度",
+      "enter 380 ms (easeOutBack) · 横幅从画面上缘外滑入，带轻微回弹停在顶部",
+      "hold 2600 ms (linear) · 横幅静止显示应用名与消息",
+      "exit 340 ms (easeInCubic) · 横幅上移滑回画面上缘外",
+      "Keep 380 ms in and 340 ms out. Allocate the remainder to the hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 380, "holdMs": 2600, "exitMs": 340, "css_gsap": "translateY from -120% to 0 with easeOutBack, then back with easeInCubic." }
+  }
+}

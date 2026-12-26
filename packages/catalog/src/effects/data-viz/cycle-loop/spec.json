@@ -1,0 +1,79 @@
+{
+  "id": "cycle-loop",
+  "version": "1.0.0",
+  "name": "Cycle Loop",
+  "nameZh": "循环流程环",
+  "category": "data-viz",
+  "summary": "Stages sit around a ring and light up in sequence to show a repeating loop.",
+  "summaryZh": "阶段节点环绕成环，停留阶段按顺序点亮，展示循环流程。",
+  "useCases": [
+    "Feedback loop",
+    "Lifecycle stages"
+  ],
+  "tags": ["scene-structure", "role-progress", "数据与结构", "循环", "流程",
+    "cycle",
+    "loop",
+    "process"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 700,
+    "holdMs": 2600,
+    "exitMs": 500,
+    "defaultDurationMs": 3800,
+    "minDurationMs": 1600,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entry and exit fixed. Allocate the remainder to the loop hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Trace the ring clockwise while stage nodes pop in around it.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 18,
+      "description": "Light up each stage in sequence, one per loop interval.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 87,
+      "description": "Fade the ring while nodes collapse toward the center.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "stages",
+      "label": "Stages",
+      "labelZh": "阶段",
+      "type": "string-list",
+      "description": "Three to six stages around the loop.",
+      "defaultValue": [
+        "策划",
+        "制作",
+        "发布",
+        "复盘"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "stages": [
+      "策划",
+      "制作",
+      "发布",
+      "复盘"
+    ]
+  },
+  "aiDescription": "Use a ring on the palette bg with inkPrimary stage labels. Trace the ring clockwise while stage nodes pop in around it. Light up each stage in sequence, one per loop interval. Fade the ring while nodes collapse toward the center. Keep entry and exit fixed and allocate the remainder to the loop hold."
+}

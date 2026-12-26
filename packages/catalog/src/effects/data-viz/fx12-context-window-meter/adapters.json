@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A capacity gauge fills to the current usage and tints the overflow past the threshold.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题与刻度尺淡入。",
+      "413 ms (easeOutCubic) — 填充段从左侧推进到当前占用，数字同步累加。",
+      "1892 ms (linear) — 越过阈值的区段转为警示色，阈值标记闪烁。",
+      "3165 ms (easeInQuad) — 整组淡出。",
+      "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the fill width and a numeric counter together, then blink the threshold marker once."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A capacity gauge fills to the current usage and tints the overflow past the threshold.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题与刻度尺淡入。",
+      "413 ms (easeOutCubic) — 填充段从左侧推进到当前占用，数字同步累加。",
+      "1892 ms (linear) — 越过阈值的区段转为警示色，阈值标记闪烁。",
+      "3165 ms (easeInQuad) — 整组淡出。",
+      "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the fill width and a numeric counter together, then blink the threshold marker once."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A capacity gauge fills to the current usage and tints the overflow past the threshold.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题与刻度尺淡入。",
+      "413 ms (easeOutCubic) — 填充段从左侧推进到当前占用，数字同步累加。",
+      "1892 ms (linear) — 越过阈值的区段转为警示色，阈值标记闪烁。",
+      "3165 ms (easeInQuad) — 整组淡出。",
+      "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the fill width and a numeric counter together, then blink the threshold marker once."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A capacity gauge fills to the current usage and tints the overflow past the threshold.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题与刻度尺淡入。",
+      "413 ms (easeOutCubic) — 填充段从左侧推进到当前占用，数字同步累加。",
+      "1892 ms (linear) — 越过阈值的区段转为警示色，阈值标记闪烁。",
+      "3165 ms (easeInQuad) — 整组淡出。",
+      "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the fill width and a numeric counter together, then blink the threshold marker once."
+    }
+  }
+}

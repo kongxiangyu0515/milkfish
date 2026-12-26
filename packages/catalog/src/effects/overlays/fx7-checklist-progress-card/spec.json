@@ -1,0 +1,81 @@
+{
+  "id": "fx7-checklist-progress-card",
+  "version": "1.0.0",
+  "name": "Checklist Progress Card",
+  "nameZh": "避坑核对清单逐项打勾",
+  "category": "overlays",
+  "summary": "A checklist card ticks each item in order and counts progress.",
+  "summaryZh": "核对清单卡片逐项打勾，并累计完成进度。",
+  "useCases": [
+    "Pitfall checklists",
+    "Step verification",
+    "Buying decision lists"
+  ],
+  "tags": ["scene-structure", "role-list", "slot-center", "清单", "核对", "打勾", "checklist", "progress"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1500,
+    "maxDurationMs": 16000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Tick each item across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Tick each item in order and advance the progress counter.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the list",
+      "defaultValue": "避坑核对清单"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "清单条目",
+      "type": "string-list",
+      "description": "Three to six items to check off",
+      "defaultValue": [
+        "看清保证与非保证",
+        "核对费用与期限",
+        "确认领取方式",
+        "阅读免责条款"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "避坑核对清单",
+    "items": [
+      "看清保证与非保证",
+      "核对费用与期限",
+      "确认领取方式",
+      "阅读免责条款"
+    ]
+  },
+  "aiDescription": "Render a checklist of items, each with a checkbox. Tick items in order with a check mark and advance a completed counter as the hold progresses."
+}

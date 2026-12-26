@@ -1,0 +1,33 @@
+{
+  "id": "ft7-ending-twist-line",
+  "nameZh": "结尾神反转字幕",
+  "descriptionZh": "结尾一句神反转字幕把观众打个措手不及",
+  "tags": [
+    "反转",
+    "结尾",
+    "爆点"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "结尾神反转收束",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "结尾反转短句，最多十四字",
+    "color": "选用警示红撕裂令牌"
+  },
+  "fontRole": "display",
+  "sample": "结局你一定想不到",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 0,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "torn"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ft16-essay-framework-outline",
+  "nameZh": "申论框架提纲字",
+  "descriptionZh": "按问题原因对策搭申论提纲",
+  "tags": [
+    "申论",
+    "框架",
+    "备考"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "申论答题提纲",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "提纲短句，最多十八字",
+    "color": "取 accentAlt 区分三个层次"
+  },
+  "fontRole": "sans",
+  "sample": "问题原因对策",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

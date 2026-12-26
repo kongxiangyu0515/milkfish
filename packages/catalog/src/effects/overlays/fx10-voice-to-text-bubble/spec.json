@@ -1,0 +1,94 @@
+{
+  "id": "fx10-voice-to-text-bubble",
+  "version": "1.0.0",
+  "name": "Voice to Text Bubble",
+  "nameZh": "语音转文字气泡条",
+  "category": "overlays",
+  "summary": "Pulse a microphone waveform, type the speech into a bubble and tag the recognition confidence.",
+  "summaryZh": "麦克风声波跳动，语音逐字转成圆角文字气泡并标出识别置信度。",
+  "useCases": [
+    "语音转写演示",
+    "口播字幕示意",
+    "会议记录讲解"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-explain",
+    "语音",
+    "转写",
+    "气泡",
+    "字幕"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "麦克风圆标与声波条弹入，声波开始上下跳动。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "文字逐字落进气泡，末尾光标闪烁，置信度标签随后亮起。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "气泡向上收拢，声波条归零淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "speaker",
+      "label": "Speaker",
+      "labelZh": "说话人",
+      "description": "说话人显示名，最多 8 个字。",
+      "type": "string",
+      "defaultValue": "主持人"
+    },
+    {
+      "key": "transcript",
+      "label": "Transcript",
+      "labelZh": "转写文字",
+      "description": "转写内容，最多 44 个字。",
+      "type": "string",
+      "defaultValue": "这段话会自动转成文字气泡，方便观众跟上节奏"
+    },
+    {
+      "key": "confidence",
+      "label": "Confidence",
+      "labelZh": "置信度",
+      "description": "识别置信度百分比，介于 80 与 100 之间。",
+      "type": "number",
+      "defaultValue": 96,
+      "min": 80,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "speaker": "主持人",
+    "transcript": "这段话会自动转成文字气泡，方便观众跟上节奏",
+    "confidence": 96
+  },
+  "aiDescription": "Pop in the microphone badge and waveform bars, then start the waveform pulsing. Type the transcript character by character into the bubble, blink the cursor and light the confidence chip. Draw the bubble upward and flatten the waveform as it fades. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Animate waveform bars from a sine of time, then type characters by progress and fade the confidence chip last."
+}

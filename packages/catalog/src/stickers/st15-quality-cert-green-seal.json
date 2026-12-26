@@ -1,0 +1,28 @@
+{
+  "id": "st15-quality-cert-green-seal",
+  "nameZh": "品质认证绿章",
+  "descriptionZh": "质检报告旁的认证绿章，用成功色把过关结论盖实",
+  "tags": [
+    "品质",
+    "认证",
+    "绿章",
+    "质检"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "质检报告与认证展示镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "覆盖认证标志右侧，顺时针微转",
+    "label": "章内文字不超过六字"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "success",
+    "highlight": "success",
+    "thickness": 8,
+    "rotation": -6,
+    "scale": 1
+  }
+}

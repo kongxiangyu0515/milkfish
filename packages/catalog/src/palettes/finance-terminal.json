@@ -1,0 +1,27 @@
+{
+  "id": "finance-terminal",
+  "name": "Finance Terminal",
+  "nameZh": "金融终端",
+  "description": "Slate charts with emerald signals and gold highlights.",
+  "descriptionZh": "深灰蓝图表配翡翠绿信号和金色高亮。",
+  "mode": "dark",
+  "tags": [
+    "finance",
+    "charts"
+  ],
+  "tokens": {
+    "bg": "#101820",
+    "surface": "#192631",
+    "surfaceAlt": "#233441",
+    "inkPrimary": "#F4FAFF",
+    "inkSecondary": "#CADBEA",
+    "inkMuted": "#A4B6C8",
+    "accent": "#4DD9BC",
+    "accentAlt": "#FFAF74",
+    "accentSoft": "#194741",
+    "stroke": "#688599",
+    "highlight": "#FFE080",
+    "danger": "#FF8289",
+    "success": "#52DE99"
+  }
+}

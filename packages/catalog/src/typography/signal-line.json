@@ -1,0 +1,35 @@
+{
+  "id": "signal-line",
+  "group": "headline",
+  "nameZh": "划线重点",
+  "descriptionZh": "高亮底线标记结论",
+  "tags": [
+    "标题",
+    "重点",
+    "数字",
+    "收益率",
+    "回本"
+  ],
+  "family": "impact",
+  "scenario": "结论、关键词的划线强调",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "结论短句",
+    "color": "accent"
+  },
+  "fontRole": "sans",
+  "sample": "三个关键词",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 46,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

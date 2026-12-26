@@ -1,0 +1,34 @@
+{
+  "id": "ft12-study-note-highlight",
+  "group": "headline",
+  "nameZh": "学霸笔记荧光框字",
+  "descriptionZh": "荧光框框住必考重点像笔记一样醒目",
+  "tags": [
+    "笔记",
+    "荧光",
+    "学霸",
+    "重点"
+  ],
+  "family": "evidence",
+  "scenario": "学霸笔记划重点、考点提醒",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "笔记短句 ≤ 16 字",
+    "color": "荧光取 highlight，文字取 inkPrimary"
+  },
+  "fontRole": "display",
+  "sample": "这一页考试必考",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

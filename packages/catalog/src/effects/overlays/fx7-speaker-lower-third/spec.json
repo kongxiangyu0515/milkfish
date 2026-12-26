@@ -1,0 +1,89 @@
+{
+  "id": "fx7-speaker-lower-third",
+  "version": "1.0.0",
+  "name": "Speaker Lower Third",
+  "nameZh": "讲者身份专业下三分之一条",
+  "category": "overlays",
+  "summary": "A lower-third card introduces a speaker with name, role and organization.",
+  "summaryZh": "用下三分之一身份条展示讲者姓名、职称与机构。",
+  "useCases": [
+    "Expert introductions",
+    "Interview lower thirds",
+    "Host identification"
+  ],
+  "tags": ["scene-presenter", "role-speaker", "slot-lower-third", "讲者", "身份", "下三分之一", "lower-third", "speaker"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 400,
+    "defaultDurationMs": 3800,
+    "minDurationMs": 1200,
+    "maxDurationMs": 20000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Hold the card across the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide the card up from the bottom edge and fade in.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Hold the identity card fully opaque.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Slide the card back down and fade out.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "labelZh": "姓名",
+      "type": "string",
+      "description": "Speaker display name",
+      "defaultValue": "林舟"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "labelZh": "职称",
+      "type": "string",
+      "description": "Speaker title or role",
+      "defaultValue": "财经内容主理人"
+    },
+    {
+      "key": "org",
+      "label": "Organization",
+      "labelZh": "机构",
+      "type": "string",
+      "description": "Affiliated organization",
+      "defaultValue": "示例研究工作室"
+    },
+    {
+      "key": "showOrg",
+      "label": "Show organization",
+      "labelZh": "显示机构",
+      "type": "boolean",
+      "description": "Include the organization line",
+      "defaultValue": true
+    }
+  ],
+  "defaultParams": {
+    "name": "林舟",
+    "role": "财经内容主理人",
+    "org": "示例研究工作室",
+    "showOrg": true
+  },
+  "aiDescription": "Place a rounded lower-third card near the bottom with an accent bar on its left. Print the speaker name large, the role below it in a secondary color, and an optional organization line. Slide the card up from the bottom edge and back down on exit."
+}

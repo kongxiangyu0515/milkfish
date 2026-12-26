@@ -1,0 +1,55 @@
+{
+  "id": "rcp2-chapter-guide",
+  "group": "demo",
+  "nameZh": "章节导视",
+  "descriptionZh": "章节开场、议程清单、进度讲解、转场、总结与聚焦",
+  "tags": [
+    "章节",
+    "导视",
+    "演示"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-chapter-title"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "chapter-agenda-rail"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "chapter-progress-bar"
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "color-block-wipe",
+        "sfxHint": "whoosh"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe"
+      }
+    }
+  ]
+}

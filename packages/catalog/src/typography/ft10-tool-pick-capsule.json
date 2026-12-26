@@ -1,0 +1,33 @@
+{
+  "id": "ft10-tool-pick-capsule",
+  "group": "headline",
+  "nameZh": "工具推荐胶囊字",
+  "descriptionZh": "胶囊底托住本期唯一的工具推荐",
+  "tags": [
+    "工具",
+    "推荐",
+    "胶囊"
+  ],
+  "family": "impact",
+  "scenario": "效率工具推荐口播镜头",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "推荐结论短句",
+    "color": "取 highlight 或 accent 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "本周只推这一个",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

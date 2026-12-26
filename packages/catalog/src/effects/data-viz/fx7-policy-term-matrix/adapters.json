@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Reveal policy dimension rows top to bottom with colored rating badges.",
+    "steps": [
+      "Place a rounded card with a title.",
+      "Add one row per policy dimension.",
+      "Reveal rows top to bottom with a soft slide.",
+      "Color each rating badge by sentiment.",
+      "Caption the matrix as a summary, not legal advice."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the matrix rows at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Stagger row opacity and position for a clean table reveal.",
+    "steps": [
+      "Create a row group per dimension.",
+      "Stagger each row slide and fade in sequence.",
+      "Recolor the rating badge from its sentiment.",
+      "Add dimension, content and rating text layers.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the matrix rows at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render rows with staggered reveal and a sentiment-colored badge.",
+    "steps": [
+      "Parse each dimension,content,rating triple.",
+      "Map each rating to a token color by sentiment.",
+      "Stagger row reveal from the hold progress.",
+      "Print names, contents and badges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the matrix rows at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer matrix rows over a card and sync the badge colors.",
+    "steps": [
+      "Add the card and title.",
+      "Reveal rows in order.",
+      "Show dimension, content and colored rating badges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the matrix rows at the center"
+    }
+  }
+}

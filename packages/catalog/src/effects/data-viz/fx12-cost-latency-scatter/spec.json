@@ -1,0 +1,115 @@
+{
+  "id": "fx12-cost-latency-scatter",
+  "version": "1.0.0",
+  "name": "Cost And Latency Scatter",
+  "nameZh": "耗时与成本散点对比",
+  "category": "data-viz",
+  "summary": "Each option lands as a dot on latency and cost axes while the best zone is framed.",
+  "summaryZh": "各方案以散点落在耗时与成本坐标上，低耗时低成本的最优区间被框出。",
+  "useCases": [
+    "方案选型、模型调用等耗时成本对比讲解。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-compare",
+    "图表",
+    "散点",
+    "scatter",
+    "latency",
+    "cost"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2200,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 320 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "坐标轴与网格先行铺开。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "散点按顺序落位，标签跟随浮出。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 58,
+      "description": "左下最优区间被框出并着色。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 20 个字。",
+      "type": "string",
+      "defaultValue": "方案耗时与成本"
+    },
+    {
+      "key": "xLabel",
+      "label": "X axis",
+      "labelZh": "横轴名",
+      "description": "横轴名称，最多 6 个字。",
+      "type": "string",
+      "defaultValue": "耗时"
+    },
+    {
+      "key": "yLabel",
+      "label": "Y axis",
+      "labelZh": "纵轴名",
+      "description": "纵轴名称，最多 6 个字。",
+      "type": "string",
+      "defaultValue": "成本"
+    },
+    {
+      "key": "points",
+      "label": "Points",
+      "labelZh": "散点",
+      "description": "3 至 6 组，格式为名称,耗时,成本。",
+      "type": "string-list",
+      "defaultValue": [
+        "方案甲,12,38",
+        "方案乙,28,22",
+        "方案丙,45,58",
+        "方案丁,18,12"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "方案耗时与成本",
+    "xLabel": "耗时",
+    "yLabel": "成本",
+    "points": [
+      "方案甲,12,38",
+      "方案乙,28,22",
+      "方案丙,45,58",
+      "方案丁,18,12"
+    ]
+  },
+  "aiDescription": "Draw two axes and plot one dot per option at its latency and cost. Reveal dots in order, label each one, and frame the low-latency low-cost corner in the accent color. CSS/GSAP: pop the dots with a small overshoot, then fade the best-zone frame in."
+}

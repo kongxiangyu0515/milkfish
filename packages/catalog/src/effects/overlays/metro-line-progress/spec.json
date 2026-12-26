@@ -1,0 +1,70 @@
+{
+  "id": "metro-line-progress",
+  "version": "1.0.0",
+  "name": "Metro Line Progress",
+  "nameZh": "地铁站点进度条",
+  "category": "overlays",
+  "summary": "A metro track fills station by station as a train dot rides the line.",
+  "summaryZh": "地铁线路逐站填充，列车圆点沿线驶过并点亮到站。",
+  "useCases": [
+    "流程进度、路线站点与多步骤进度展示画面。"
+  ],
+  "tags": ["scene-structure", "role-progress", "slot-top", "章节与总结", "结构", "进度"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 3400,
+    "exitMs": 320,
+    "defaultDurationMs": 4080,
+    "minDurationMs": 2000,
+    "maxDurationMs": 15000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 360 ms in and 320 ms out. Map the station fill and train ride to the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "轨道与站点整体淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8.82,
+      "description": "线路逐站填充，列车圆点匀速驶过并点亮到站。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92.16,
+      "description": "整条线路淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "stations",
+      "label": "Stations",
+      "labelZh": "站点",
+      "type": "string-list",
+      "description": "3 to 6 station labels, up to 12 Unicode code points each.",
+      "defaultValue": [
+        "立项",
+        "拍摄",
+        "剪辑",
+        "发布"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "stations": [
+      "立项",
+      "拍摄",
+      "剪辑",
+      "发布"
+    ]
+  },
+  "aiDescription": "A metro track fills station by station as a train dot rides the line. 轨道与站点整体淡入。 线路逐站填充，列车圆点匀速驶过并点亮到站。 整条线路淡出 Keep 360 ms in and 320 ms out. Map the station fill and train ride to the remaining hold. CSS/GSAP: stroke-dashoffset the accent track and translate the train dot with linear timing."
+}

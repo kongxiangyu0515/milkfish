@@ -1,0 +1,28 @@
+{
+  "id": "pal3-minimal-bw-film",
+  "name": "Minimal Black White Film",
+  "nameZh": "极简黑白胶片",
+  "description": "Monochrome film frames with warm silver whites, graphite blacks, and a single amber cue.",
+  "descriptionZh": "极简黑白胶片质感配暖银白与石墨黑，以一点琥珀色作为视觉提示。",
+  "mode": "dark",
+  "tags": [
+    "minimal",
+    "monochrome",
+    "film"
+  ],
+  "tokens": {
+    "bg": "#0D0D0D",
+    "surface": "#171717",
+    "surfaceAlt": "#242424",
+    "inkPrimary": "#F4F2EC",
+    "inkSecondary": "#D2CEC4",
+    "inkMuted": "#ABA69A",
+    "accent": "#E0B15A",
+    "accentAlt": "#9FB4C7",
+    "accentSoft": "#2E2A22",
+    "stroke": "#6F6B63",
+    "highlight": "#F0E3C0",
+    "danger": "#E77B6E",
+    "success": "#8CC79A"
+  }
+}

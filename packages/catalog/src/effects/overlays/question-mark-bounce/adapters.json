@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A hand-drawn question or exclamation mark bounces in with a wobble.",
+    "steps": [
+      "将符号与下划线草稿分层，设置缩放与旋转关键帧",
+      "enter 280 ms (easeOutBack) · 符号弹性放大弹出，带轻微摇摆",
+      "hold 2600 ms (linear) · 符号保持悬浮并轻微起伏",
+      "exit 280 ms (easeInCubic) · 符号淡出",
+      "Keep 280 ms in and 280 ms out. Map the bounce to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 280, "holdMs": 2600, "exitMs": 280, "css_gsap": "Scale with easeOutBack and add a decaying wobble rotation." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A hand-drawn question or exclamation mark bounces in with a wobble.",
+    "steps": [
+      "为符号设置 Scale 与 Rotation 关键帧，模拟手绘弹出",
+      "enter 280 ms (easeOutBack) · 符号弹性放大弹出，带轻微摇摆",
+      "hold 2600 ms (linear) · 符号保持悬浮并轻微起伏",
+      "exit 280 ms (easeInCubic) · 符号淡出",
+      "Keep 280 ms in and 280 ms out. Map the bounce to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 280, "holdMs": 2600, "exitMs": 280, "css_gsap": "Scale with easeOutBack and add a decaying wobble rotation." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A hand-drawn question or exclamation mark bounces in with a wobble.",
+    "steps": [
+      "Drive mark scale and a decaying wobble rotation from frame time",
+      "enter 280 ms (easeOutBack) · 符号弹性放大弹出，带轻微摇摆",
+      "hold 2600 ms (linear) · 符号保持悬浮并轻微起伏",
+      "exit 280 ms (easeInCubic) · 符号淡出",
+      "Keep 280 ms in and 280 ms out. Map the bounce to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 280, "holdMs": 2600, "exitMs": 280, "css_gsap": "Scale with easeOutBack and add a decaying wobble rotation." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A hand-drawn question or exclamation mark bounces in with a wobble.",
+    "steps": [
+      "对齐符号弹出与旁白情绪重音，设置缩放旋转动画",
+      "enter 280 ms (easeOutBack) · 符号弹性放大弹出，带轻微摇摆",
+      "hold 2600 ms (linear) · 符号保持悬浮并轻微起伏",
+      "exit 280 ms (easeInCubic) · 符号淡出",
+      "Keep 280 ms in and 280 ms out. Map the bounce to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 280, "holdMs": 2600, "exitMs": 280, "css_gsap": "Scale with easeOutBack and add a decaying wobble rotation." }
+  }
+}

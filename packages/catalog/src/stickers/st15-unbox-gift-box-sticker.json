@@ -1,0 +1,27 @@
+{
+  "id": "st15-unbox-gift-box-sticker",
+  "nameZh": "开箱礼盒贴纸",
+  "descriptionZh": "礼盒上方加一枚贴纸，开箱镜头立刻有了节日感",
+  "tags": [
+    "开箱",
+    "礼盒",
+    "贴纸",
+    "节日"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "开箱与礼盒堆叠镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "放在礼盒上方，轻转并保持礼盒完整"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 5,
+    "rotation": 5,
+    "scale": 0.85
+  }
+}

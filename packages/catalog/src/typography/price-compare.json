@@ -1,0 +1,35 @@
+{
+  "id": "price-compare",
+  "group": "headline",
+  "nameZh": "价格对比杠",
+  "descriptionZh": "中间划线对比新旧价格",
+  "tags": [
+    "数字",
+    "金额",
+    "对比",
+    "促销"
+  ],
+  "family": "numeric",
+  "scenario": "新旧价格对比划线",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "降价短句",
+    "number": "差价或现价",
+    "color": "danger"
+  },
+  "fontRole": "display",
+  "sample": "直降 ¥500",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 1,
+    "decoration": "strike",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

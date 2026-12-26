@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A hub concept rings its related ideas while pulses travel along the edges and light each node.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 主概念与相关节点淡入。",
+      "406 ms (linear) — 关联脉冲沿虚线边扩散，相邻节点依次点亮。",
+      "2436 ms (linear) — 主概念连续发出光环，边线保持流动。",
+      "3735 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 300 ms out. Repeat 3400 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "animate stroke-dashoffset for the flow and loop the hub rings with a linear cycle."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A hub concept rings its related ideas while pulses travel along the edges and light each node.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 主概念与相关节点淡入。",
+      "406 ms (linear) — 关联脉冲沿虚线边扩散，相邻节点依次点亮。",
+      "2436 ms (linear) — 主概念连续发出光环，边线保持流动。",
+      "3735 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 300 ms out. Repeat 3400 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "animate stroke-dashoffset for the flow and loop the hub rings with a linear cycle."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A hub concept rings its related ideas while pulses travel along the edges and light each node.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 主概念与相关节点淡入。",
+      "406 ms (linear) — 关联脉冲沿虚线边扩散，相邻节点依次点亮。",
+      "2436 ms (linear) — 主概念连续发出光环，边线保持流动。",
+      "3735 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 300 ms out. Repeat 3400 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "animate stroke-dashoffset for the flow and loop the hub rings with a linear cycle."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A hub concept rings its related ideas while pulses travel along the edges and light each node.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 主概念与相关节点淡入。",
+      "406 ms (linear) — 关联脉冲沿虚线边扩散，相邻节点依次点亮。",
+      "2436 ms (linear) — 主概念连续发出光环，边线保持流动。",
+      "3735 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 300 ms out. Repeat 3400 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "animate stroke-dashoffset for the flow and loop the hub rings with a linear cycle."
+    }
+  }
+}

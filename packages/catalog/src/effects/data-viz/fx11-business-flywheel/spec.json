@@ -1,0 +1,92 @@
+{
+  "id": "fx11-business-flywheel",
+  "version": "1.0.0",
+  "name": "Business Flywheel Loop",
+  "nameZh": "商业模式飞轮循环图",
+  "category": "data-viz",
+  "summary": "Four linked stages spin a flywheel with a traveling highlight.",
+  "summaryZh": "四个环节首尾相接组成飞轮，高亮弧段绕环转动带出循环势能。",
+  "useCases": [
+    "讲解商业模式的循环增长。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-explain",
+    "商业模式",
+    "飞轮",
+    "循环增长",
+    "business",
+    "flywheel",
+    "loop"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "loop",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Loop the highlight sweep across the hold phase."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题、环形轨道与中心图标淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "四个环节节点依次亮起，箭头连成闭环，高亮弧段持续绕环。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "商业模式飞轮"
+    },
+    {
+      "key": "steps",
+      "label": "Steps",
+      "labelZh": "环节",
+      "description": "4 个环节，每个最多 6 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "获客",
+        "转化",
+        "复购",
+        "推荐"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "商业模式飞轮",
+    "steps": [
+      "获客",
+      "转化",
+      "复购",
+      "推荐"
+    ]
+  },
+  "aiDescription": "Four linked stages spin a flywheel with a traveling highlight. CSS/GSAP: Draw the ring in four arc segments, pop node chips at the cardinal points, then rotate a short highlight stroke with the loop progress."
+}

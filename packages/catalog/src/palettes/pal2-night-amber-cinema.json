@@ -1,0 +1,28 @@
+{
+  "id": "pal2-night-amber-cinema",
+  "name": "Night Amber Cinema",
+  "nameZh": "暗夜琥珀电影感",
+  "description": "Cool near-black studio with amber light and warm bone lettering.",
+  "descriptionZh": "冷调近黑影棚配琥珀光与骨白文字，营造电影感氛围。",
+  "mode": "dark",
+  "tags": [
+    "cinema",
+    "amber",
+    "night"
+  ],
+  "tokens": {
+    "bg": "#0B0D12",
+    "surface": "#141824",
+    "surfaceAlt": "#1F2638",
+    "inkPrimary": "#F2EBDD",
+    "inkSecondary": "#D8CCB6",
+    "inkMuted": "#B3A68F",
+    "accent": "#E8933A",
+    "accentAlt": "#C97B4A",
+    "accentSoft": "#3A2E1C",
+    "stroke": "#8A7A5E",
+    "highlight": "#FFD98A",
+    "danger": "#E07060",
+    "success": "#9BC97E"
+  }
+}

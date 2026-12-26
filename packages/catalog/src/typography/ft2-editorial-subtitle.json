@@ -1,0 +1,21 @@
+{
+  "id": "ft2-editorial-subtitle",
+  "group": "caption",
+  "nameZh": "编辑副标",
+  "descriptionZh": "副标题级编辑排版",
+  "tags": ["副标", "编辑", "排版"],
+  "fontRole": "editorial",
+  "sample": "深度拆解",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 3,
+    "decoration": "stripe",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

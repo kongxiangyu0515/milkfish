@@ -1,0 +1,77 @@
+{
+  "id": "fx11-film-burn-cut",
+  "version": "1.0.0",
+  "name": "Film Burn Cut",
+  "nameZh": "胶片烧灼切场转场",
+  "category": "transitions",
+  "summary": "A scorched film gate burns through the frame and cuts to the next scene.",
+  "summaryZh": "胶片齿孔带与烧灼孔洞从边缘蔓延，烧穿画面时切到下一镜。",
+  "useCases": [
+    "复古胶片感的段落切换。"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "slot-canvas",
+    "胶片",
+    "烧灼",
+    "切场",
+    "film",
+    "burn",
+    "cut"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 260,
+    "holdMs": 180,
+    "exitMs": 200,
+    "defaultDurationMs": 640,
+    "minDurationMs": 500,
+    "maxDurationMs": 2000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and keep the cut at the hold midpoint."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "齿孔带与暖色烧灼孔从画面边角冒出。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 38,
+      "description": "孔洞扩大烧穿画面，亮度峰值处完成切镜。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 62,
+      "description": "新镜头从余烬中稳定下来。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "intensity",
+      "label": "Burn intensity",
+      "labelZh": "烧灼强度",
+      "description": "烧灼与余烬的峰值强度。",
+      "type": "number",
+      "defaultValue": 0.8,
+      "min": 0.2,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "defaultParams": {
+    "intensity": 0.8
+  },
+  "aiDescription": "A scorched film gate burns through the frame and cuts to the next scene. CSS/GSAP: Drive a radial-gradient burn ellipse with a 0 to 1 progress curve and swap the scene layers at the 50 percent peak."
+}

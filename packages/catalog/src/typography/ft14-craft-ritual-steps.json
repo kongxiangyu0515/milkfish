@@ -1,0 +1,34 @@
+{
+  "id": "ft14-craft-ritual-steps",
+  "group": "caption",
+  "nameZh": "工序节奏步骤字",
+  "descriptionZh": "按工序顺序讲清每一步的手法",
+  "tags": [
+    "工序",
+    "步骤",
+    "节奏",
+    "非遗"
+  ],
+  "family": "infographic",
+  "scenario": "非遗工序分步讲解、手法特写与节奏拆解",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "步骤短句，不超过十六字",
+    "color": "主字取 inkPrimary，条纹取 accent"
+  },
+  "fontRole": "sans",
+  "sample": "三道工序 一步不省",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

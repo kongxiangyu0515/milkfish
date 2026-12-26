@@ -1,0 +1,25 @@
+{
+  "id": "ft5-policy-keypoint",
+  "group": "headline",
+  "nameZh": "政策要点",
+  "descriptionZh": "房产政策核心要点",
+  "tags": [
+    "房产",
+    "政策",
+    "要点"
+  ],
+  "fontRole": "display",
+  "sample": "新政就改这三点",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

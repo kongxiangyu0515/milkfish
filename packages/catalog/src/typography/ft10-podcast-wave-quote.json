@@ -1,0 +1,33 @@
+{
+  "id": "ft10-podcast-wave-quote",
+  "group": "caption",
+  "nameZh": "播客声波金句",
+  "descriptionZh": "声波起伏托住播客里值得重听的金句",
+  "tags": [
+    "播客",
+    "声波",
+    "金句"
+  ],
+  "family": "emotion",
+  "scenario": "深度播客金句重听镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "播客金句引述",
+    "color": "取 accent 或 highlight 语义色"
+  },
+  "fontRole": "editorial",
+  "sample": "这句话值得重听",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 36,
+    "tracking": 0,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

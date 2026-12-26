@@ -1,0 +1,124 @@
+{
+  "id": "fx10-sales-growth-curve",
+  "version": "1.0.0",
+  "name": "Sales Growth Curve",
+  "nameZh": "销量增长冲顶曲线",
+  "category": "data-viz",
+  "summary": "Draw a rising sales curve period by period and pin the peak with a summit tag.",
+  "summaryZh": "销量曲线沿五个周期逐段绘出，最高点插上冲顶标记与峰值标签。",
+  "useCases": [
+    "销量趋势演示",
+    "增长曲线讲解",
+    "业绩汇报收尾"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-metric",
+    "销量",
+    "增长",
+    "曲线",
+    "峰值"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3940,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "坐标网格与刻度淡入，首个月份柱子立起。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.66,
+      "description": "曲线线段逐段延伸，面积填充同步铺开，峰值插旗弹出。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.88,
+      "description": "曲线整体向下收拢淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "图表标题，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "季度销量冲顶"
+    },
+    {
+      "key": "points",
+      "label": "Points",
+      "labelZh": "销量数据点",
+      "description": "固定五个互不重复的周期，数值上限 100000。",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "一月",
+          "value": 12000
+        },
+        {
+          "label": "二月",
+          "value": 18500
+        },
+        {
+          "label": "三月",
+          "value": 26800
+        },
+        {
+          "label": "四月",
+          "value": 41200
+        },
+        {
+          "label": "五月",
+          "value": 58600
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "季度销量冲顶",
+    "points": [
+      {
+        "label": "一月",
+        "value": 12000
+      },
+      {
+        "label": "二月",
+        "value": 18500
+      },
+      {
+        "label": "三月",
+        "value": 26800
+      },
+      {
+        "label": "四月",
+        "value": 41200
+      },
+      {
+        "label": "五月",
+        "value": 58600
+      }
+    ]
+  },
+  "aiDescription": "Fade in the grid and ticks, then raise the first month column. Extend the curve segment by segment, fill the area underneath and pin the peak. Collapse the curve downward and fade it out. Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration. CSS/GSAP: Animate the polyline with pathLength and a clip rect, then pop the peak pin once the curve lands."
+}

@@ -1,0 +1,85 @@
+{
+  "id": "fx10-blinds-louver-wipe",
+  "version": "1.0.0",
+  "name": "Blinds Louver Wipe",
+  "nameZh": "百叶窗光栅切换转场",
+  "category": "transitions",
+  "summary": "Close staggered louver slats over the frame, then open them onto the next scene.",
+  "summaryZh": "横向百叶光栅错落合拢盖住画面切换，再依次打开露出新场景。",
+  "useCases": [
+    "节奏切换过渡",
+    "章节段落衔接",
+    "快剪串联"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "百叶窗",
+    "光栅",
+    "切换",
+    "遮罩"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 160,
+    "exitMs": 420,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 500,
+    "maxDurationMs": 2600,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and keep the cut centered at the midpoint."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "光栅条自上而下依次压平，条缝透出高光。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "整幅画面被光栅完全盖住，切点在此时完成。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "光栅条自下而上依次翻开，新场景逐条露出。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "slats",
+      "label": "Slats",
+      "labelZh": "光栅条数",
+      "description": "光栅条数，介于 4 与 12 之间。",
+      "type": "number",
+      "defaultValue": 8,
+      "min": 4,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "key": "hintLabel",
+      "label": "Hint Label",
+      "labelZh": "提示文字",
+      "description": "切换时显示的提示文字，最多 6 个字。",
+      "type": "string",
+      "defaultValue": "切换"
+    }
+  ],
+  "defaultParams": {
+    "slats": 8,
+    "hintLabel": "切换"
+  },
+  "aiDescription": "Close the louver slats from top to bottom with a highlight in every gap. Cover the whole frame with the closed louvers and complete the cut at mid point. Open the slats from bottom to top so the next scene appears strip by strip. Scale all three phases proportionally and keep the cut centered at the midpoint. CSS/GSAP: Scale each slat vertically from its center on a stagger, then flip them open with the same stagger in reverse."
+}

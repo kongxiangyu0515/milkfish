@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Type a prompt and reveal its text or image result alongside it.",
+    "steps": [
+      "打字机文字接成品蒙版",
+      "横输入输出等宽。竖上输入下输出 4:6。方输入占上三分之一，结果居下。",
+      "enter 300 ms (easeOutCubic) · 出现输入框与模型名",
+      "hold 4000 ms (linear) · 0–45% 按 floor(字符数×局部进度) 截取码点，accent 光标跟随；45–65% 三个圆点依次点亮；65–85% 展开输出框，text 显示文字，image 显示山形路径与图注",
+      "exit 300 ms (easeInQuad) · 输入输出同时收窄。生成时长为示意。",
+      "Scale all three phases proportionally and preserve relative hold cues."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 4000,
+      "exitMs": 300,
+      "css_gsap": "Slice Unicode code points and animate the panel clip width."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Type a prompt and reveal its text or image result alongside it.",
+    "steps": [
+      "Array.from 截字配裁切，按帧号 × 1000 ÷ 30 计算毫秒。",
+      "横输入输出等宽。竖上输入下输出 4:6。方输入占上三分之一，结果居下。",
+      "enter 300 ms (easeOutCubic) · 出现输入框与模型名",
+      "hold 4000 ms (linear) · 0–45% 按 floor(字符数×局部进度) 截取码点，accent 光标跟随；45–65% 三个圆点依次点亮；65–85% 展开输出框，text 显示文字，image 显示山形路径与图注",
+      "exit 300 ms (easeInQuad) · 输入输出同时收窄。生成时长为示意。",
+      "Scale all three phases proportionally and preserve relative hold cues."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 4000,
+      "exitMs": 300,
+      "css_gsap": "Slice Unicode code points and animate the panel clip width."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Type a prompt and reveal its text or image result alongside it.",
+    "steps": [
+      "文本范围选择器加遮罩",
+      "横输入输出等宽。竖上输入下输出 4:6。方输入占上三分之一，结果居下。",
+      "enter 300 ms (easeOutCubic) · 出现输入框与模型名",
+      "hold 4000 ms (linear) · 0–45% 按 floor(字符数×局部进度) 截取码点，accent 光标跟随；45–65% 三个圆点依次点亮；65–85% 展开输出框，text 显示文字，image 显示山形路径与图注",
+      "exit 300 ms (easeInQuad) · 输入输出同时收窄。生成时长为示意。",
+      "Scale all three phases proportionally and preserve relative hold cues."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 4000,
+      "exitMs": 300,
+      "css_gsap": "Slice Unicode code points and animate the panel clip width."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Type a prompt and reveal its text or image result alongside it.",
+    "steps": [
+      "留出生成空拍后切出成品。",
+      "横输入输出等宽。竖上输入下输出 4:6。方输入占上三分之一，结果居下。",
+      "enter 300 ms (easeOutCubic) · 出现输入框与模型名",
+      "hold 4000 ms (linear) · 0–45% 按 floor(字符数×局部进度) 截取码点，accent 光标跟随；45–65% 三个圆点依次点亮；65–85% 展开输出框，text 显示文字，image 显示山形路径与图注",
+      "exit 300 ms (easeInQuad) · 输入输出同时收窄。生成时长为示意。",
+      "Scale all three phases proportionally and preserve relative hold cues."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 4000,
+      "exitMs": 300,
+      "css_gsap": "Slice Unicode code points and animate the panel clip width."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "fx11-supply-chain-breakdown",
+  "version": "1.0.0",
+  "name": "Supply Chain Breakdown",
+  "nameZh": "产业链上下游拆解图",
+  "category": "data-viz",
+  "summary": "Upstream, midstream and downstream tiers stack into an exploded chain.",
+  "summaryZh": "上游、中游与下游三层横向铺开，节点与规模条逐层拆解出产业链结构。",
+  "useCases": [
+    "拆解产业链环节与价值分布。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-explain",
+    "产业链",
+    "上下游",
+    "层级拆解",
+    "supply",
+    "chain",
+    "tier"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与三层底板框架淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "各层依次展开，节点块与规模条从内向外推入。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "层级框架收拢并淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "产业链三层拆解"
+    },
+    {
+      "key": "tiers",
+      "label": "Tiers",
+      "labelZh": "层级",
+      "description": "3 至 4 行，每行「层级,要点」，要点最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "上游,原料与设备",
+        "中游,制造与组装",
+        "下游,渠道与零售"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "产业链三层拆解",
+    "tiers": [
+      "上游,原料与设备",
+      "中游,制造与组装",
+      "下游,渠道与零售"
+    ]
+  },
+  "aiDescription": "Upstream, midstream and downstream tiers stack into an exploded chain. CSS/GSAP: Reveal each tier panel with a staggered translateX and scale the inner node chips with a short back ease."
+}

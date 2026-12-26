@@ -1,0 +1,28 @@
+{
+  "id": "st11-chapter-scroll-corner",
+  "group": "focus",
+  "nameZh": "章节卷轴角标",
+  "descriptionZh": "卷轴展开的章节角标",
+  "tags": [
+    "章节",
+    "卷轴",
+    "角标",
+    "过场"
+  ],
+  "family": "navigation",
+  "scenario": "故事章节开场、长视频段落角标",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "固定在画面上角，随章节出现",
+    "color": "取强调色或次级文字色"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

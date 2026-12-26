@@ -1,0 +1,21 @@
+{
+  "id": "ft2-golden-quote",
+  "group": "caption",
+  "nameZh": "金句引言",
+  "descriptionZh": "衬线金句大字引言",
+  "tags": ["金句", "引言", "衬线"],
+  "fontRole": "editorial",
+  "sample": "慢就是快",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 48,
+    "tracking": 2,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

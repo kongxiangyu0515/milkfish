@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A highlighter band sweeps a report table and locks onto one key row.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 报表标题、表头与数据行淡入。",
+      "438 ms (easeInOutCubic) — 荧光条自上而下扫过，停在关键行并把数值放大。",
+      "3622 ms (easeInQuad) — 荧光条与表格淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Move a translucent band down the table with a clipped group, then scale the landing row and hold the highlight."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A highlighter band sweeps a report table and locks onto one key row.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 报表标题、表头与数据行淡入。",
+      "438 ms (easeInOutCubic) — 荧光条自上而下扫过，停在关键行并把数值放大。",
+      "3622 ms (easeInQuad) — 荧光条与表格淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Move a translucent band down the table with a clipped group, then scale the landing row and hold the highlight."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A highlighter band sweeps a report table and locks onto one key row.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 报表标题、表头与数据行淡入。",
+      "438 ms (easeInOutCubic) — 荧光条自上而下扫过，停在关键行并把数值放大。",
+      "3622 ms (easeInQuad) — 荧光条与表格淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Move a translucent band down the table with a clipped group, then scale the landing row and hold the highlight."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A highlighter band sweeps a report table and locks onto one key row.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 报表标题、表头与数据行淡入。",
+      "438 ms (easeInOutCubic) — 荧光条自上而下扫过，停在关键行并把数值放大。",
+      "3622 ms (easeInQuad) — 荧光条与表格淡出。",
+      "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Move a translucent band down the table with a clipped group, then scale the landing row and hold the highlight."
+    }
+  }
+}

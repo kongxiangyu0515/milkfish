@@ -1,0 +1,35 @@
+{
+  "id": "ft11-book-quote-highlighter",
+  "group": "caption",
+  "nameZh": "名言书摘荧光字",
+  "descriptionZh": "荧光底色标记名言书摘金句",
+  "tags": [
+    "书摘",
+    "名言",
+    "荧光",
+    "高亮"
+  ],
+  "family": "evidence",
+  "scenario": "拆书金句摘录、名言原文荧光标注",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "书摘原句，最多十八字",
+    "source": "书名与作者，最多十二字",
+    "color": "取高亮色或强调色"
+  },
+  "fontRole": "editorial",
+  "sample": "阅读是一座随身避难所",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 500,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

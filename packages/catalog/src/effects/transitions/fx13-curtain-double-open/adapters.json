@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Close two folded curtains over the shot, then pull them apart to reveal the next one.",
+    "steps": [
+      "Stack both shots on adjacent tracks and keyframe the mask or transform on the incoming clip against the cue times.",
+      "0 ms (easeInOutCubic) — 左右两幅帷幕向中间合拢，褶皱收拢。",
+      "394 ms (linear) — 帷幕在最中间闭合，压边亮起一道强调色。",
+      "557 ms (easeInOutCubic) — 两幅帷幕向两侧拉开，露出后一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 160,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate the left and right panels from the frame edges toward the center, draw alternating fold rects, then reverse them on exit while keeping the valance fixed."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Close two folded curtains over the shot, then pull them apart to reveal the next one.",
+    "steps": [
+      "Build both shots as precomps, animate the mask or transform on the top layer, and match easing to the cue times.",
+      "0 ms (easeInOutCubic) — 左右两幅帷幕向中间合拢，褶皱收拢。",
+      "394 ms (linear) — 帷幕在最中间闭合，压边亮起一道强调色。",
+      "557 ms (easeInOutCubic) — 两幅帷幕向两侧拉开，露出后一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 160,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate the left and right panels from the frame edges toward the center, draw alternating fold rects, then reverse them on exit while keeping the valance fixed."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Close two folded curtains over the shot, then pull them apart to reveal the next one.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeInOutCubic) — 左右两幅帷幕向中间合拢，褶皱收拢。",
+      "394 ms (linear) — 帷幕在最中间闭合，压边亮起一道强调色。",
+      "557 ms (easeInOutCubic) — 两幅帷幕向两侧拉开，露出后一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 160,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate the left and right panels from the frame edges toward the center, draw alternating fold rects, then reverse them on exit while keeping the valance fixed."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Close two folded curtains over the shot, then pull them apart to reveal the next one.",
+    "steps": [
+      "Place the two shots on stacked tracks and trigger the mask or transform beat on the incoming clip at the matching phrase.",
+      "0 ms (easeInOutCubic) — 左右两幅帷幕向中间合拢，褶皱收拢。",
+      "394 ms (linear) — 帷幕在最中间闭合，压边亮起一道强调色。",
+      "557 ms (easeInOutCubic) — 两幅帷幕向两侧拉开，露出后一镜。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 160,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate the left and right panels from the frame edges toward the center, draw alternating fold rects, then reverse them on exit while keeping the valance fixed."
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "st2-spark-burst",
+  "group": "focus",
+  "nameZh": "光芒爆发",
+  "descriptionZh": "放射光芒强调中心",
+  "tags": ["光芒", "爆发", "强调"],
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 5,
+    "rotation": 12,
+    "scale": 1.1
+  }
+}

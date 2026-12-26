@@ -1,0 +1,27 @@
+{
+  "id": "st10-desk-favorite-tag",
+  "group": "focus",
+  "nameZh": "书桌好物签",
+  "descriptionZh": "标签签出书桌上出镜的好物",
+  "tags": [
+    "书桌",
+    "好物",
+    "标签"
+  ],
+  "family": "emotion",
+  "scenario": "书桌好物介绍镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "标签贴在物品右下角，尾端指向物品",
+    "shape": "吊牌标签"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accentAlt",
+    "highlight": "highlight",
+    "thickness": 5,
+    "rotation": 14,
+    "scale": 0.85
+  }
+}

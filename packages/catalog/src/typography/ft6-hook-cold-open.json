@@ -1,0 +1,25 @@
+{
+  "id": "ft6-hook-cold-open",
+  "nameZh": "冷开场钩子",
+  "descriptionZh": "冷开场一句话直给冲突",
+  "tags": [
+    "片头",
+    "开场",
+    "钩子"
+  ],
+  "group": "headline",
+  "fontRole": "sans",
+  "sample": "这事没那么简单",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

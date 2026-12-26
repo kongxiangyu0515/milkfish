@@ -1,0 +1,34 @@
+{
+  "id": "ft13-home-school-district",
+  "nameZh": "学区地段标签字",
+  "descriptionZh": "标签化标注学区与地段属性",
+  "tags": [
+    "房产",
+    "学区",
+    "地段",
+    "标签"
+  ],
+  "group": "headline",
+  "family": "emotion",
+  "scenario": "楼盘介绍的标签条",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "六到十字标签",
+    "color": "标签底取柔化强调色"
+  },
+  "fontRole": "sans",
+  "sample": "学区房 地铁口",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "accentSoft",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 2,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

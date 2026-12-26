@@ -1,0 +1,25 @@
+{
+  "id": "ft5-growth-checkin",
+  "group": "headline",
+  "nameZh": "成长打卡",
+  "descriptionZh": "每日成长打卡记录大字",
+  "tags": [
+    "成长",
+    "打卡",
+    "自律"
+  ],
+  "fontRole": "display",
+  "sample": "今天又打卡一次",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

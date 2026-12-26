@@ -1,0 +1,19 @@
+{
+  "id": "st4-emo-spotlight",
+  "group": "focus",
+  "nameZh": "情绪聚焦",
+  "descriptionZh": "情绪聚焦圆圈突出情绪词",
+  "tags": [
+    "情绪",
+    "聚焦",
+    "圈选"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "highlight",
+    "highlight": "inkPrimary",
+    "thickness": 8,
+    "rotation": -8,
+    "scale": 1.1
+  }
+}

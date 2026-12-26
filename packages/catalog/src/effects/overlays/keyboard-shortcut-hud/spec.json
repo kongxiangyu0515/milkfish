@@ -1,0 +1,85 @@
+{
+  "id": "keyboard-shortcut-hud",
+  "nameZh": "快捷键提示",
+  "name": "Keyboard Shortcut HUD",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 280,
+    "holdMs": 2200,
+    "exitMs": 280,
+    "defaultDurationMs": 2760,
+    "minDurationMs": 1400,
+    "maxDurationMs": 7500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 280 ms in and 280 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "编程、设计和 AI 教程用键帽下压演示快捷操作。",
+  "version": "1.0.0",
+  "summary": "Press a chord of two or three beveled keys above an action caption.",
+  "tags": ["scene-screen", "role-focus", "录屏与标注", "教程", "聚焦",
+    "keyboard",
+    "shortcut",
+    "tutorial"
+  ],
+  "useCases": [
+    "编程、设计和 AI 教程用键帽下压演示快捷操作。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "keys",
+      "label": "Keys",
+      "labelZh": "按键",
+      "type": "string-list",
+      "description": "Two or three keys, up to 10 characters each. Try Cmd, Ctrl, Alt or Shift.",
+      "defaultValue": [
+        "Cmd",
+        "Shift",
+        "P"
+      ]
+    },
+    {
+      "key": "action",
+      "label": "Action",
+      "labelZh": "操作",
+      "type": "string",
+      "description": "Single line, up to 32 Unicode code points.",
+      "defaultValue": "打开命令面板 / Command Palette"
+    }
+  ],
+  "defaultParams": {
+    "keys": [
+      "Cmd",
+      "Shift",
+      "P"
+    ],
+    "action": "打开命令面板 / Command Palette"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "键组和说明一起上浮",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.14,
+      "description": "首键在 20–30% 下压，50–62% 回弹，后续每键延迟 4%。底座固定，键面下移 18 单位并点亮。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89.86,
+      "description": "键组与说明下沉淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Press a chord of two or three beveled keys above an action caption. 画面下部居中排列键帽，修饰键显示符号，操作说明置于下方胶囊内。 键组和说明一起上浮 首键在 20–30% 下压，50–62% 回弹，后续每键延迟 4%。底座固定，键面下移 18 单位并点亮。 键组与说明下沉淡出 Keep 280 ms in and 280 ms out. Map hold cues to the remaining duration. CSS/GSAP: Stagger face translateY and accent opacity by 4% of hold."
+}

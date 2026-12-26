@@ -1,0 +1,46 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Animate a root label then fan out child labels along connector lines.",
+    "steps": [
+      "Place a root node near the top center and child nodes in a row below.",
+      "Drop in the root node first.",
+      "[700 ms] Draw connector lines and fan out child nodes in sequence.",
+      "[3100 ms] Fade the tree while children collapse toward the root."
+    ],
+    "keyParameters": { "enterMs": 700, "holdMs": 2400, "exitMs": 500 }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate connector line scale and child node positions with stagger.",
+    "steps": [
+      "Place a root node near the top center and child nodes in a row below.",
+      "Drop in the root node first.",
+      "[700 ms] Draw connector lines and fan out child nodes in sequence.",
+      "[3100 ms] Fade the tree while children collapse toward the root."
+    ],
+    "keyParameters": { "enterMs": 700, "holdMs": 2400, "exitMs": 500 }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Interpolate child positions and connector opacity from frame and fps.",
+    "steps": [
+      "Place a root node near the top center and child nodes in a row below.",
+      "Drop in the root node first.",
+      "[700 ms] Draw connector lines and fan out child nodes in sequence.",
+      "[3100 ms] Fade the tree while children collapse toward the root."
+    ],
+    "keyParameters": { "enterMs": 700, "holdMs": 2400, "exitMs": 500 }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Composite node cards and reveal connectors by keyframed opacity.",
+    "steps": [
+      "Place a root node near the top center and child nodes in a row below.",
+      "Drop in the root node first.",
+      "[700 ms] Draw connector lines and fan out child nodes in sequence.",
+      "[3100 ms] Fade the tree while children collapse toward the root."
+    ],
+    "keyParameters": { "enterMs": 700, "holdMs": 2400, "exitMs": 500 }
+  }
+}

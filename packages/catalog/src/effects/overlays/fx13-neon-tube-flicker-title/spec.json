@@ -1,0 +1,85 @@
+{
+  "id": "fx13-neon-tube-flicker-title",
+  "version": "1.0.0",
+  "name": "Neon Tube Flicker Title",
+  "nameZh": "霓虹灯管闪烁标题",
+  "category": "overlays",
+  "summary": "Light a hollow neon headline that flickers on, buzzes, and settles into a steady glow.",
+  "summaryZh": "空心灯管标题断续点亮，先抖几下电流，再稳定成持续辉光。",
+  "useCases": [
+    "夜间氛围开场。",
+    "娱乐内容片头。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-impact",
+    "slot-center",
+    "霓虹",
+    "灯管",
+    "闪烁",
+    "标题",
+    "neon",
+    "tube",
+    "flicker"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 500,
+    "holdMs": 3400,
+    "exitMs": 450,
+    "defaultDurationMs": 4350,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "灯管逐段通电，标题在闪烁中亮起。",
+      "easing": "linear"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 17,
+      "description": "电流抖动收小，外层辉光稳定下来。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "灯管由亮转暗，辉光一并收回。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "主标题",
+      "description": "最多十个字的主标题。",
+      "type": "string",
+      "defaultValue": "今夜开场"
+    },
+    {
+      "key": "tagline",
+      "label": "Tagline",
+      "labelZh": "副标语",
+      "description": "最多十二个字的副标语。",
+      "type": "string",
+      "defaultValue": "跟着光走"
+    }
+  ],
+  "defaultParams": {
+    "title": "今夜开场",
+    "tagline": "跟着光走"
+  },
+  "aiDescription": "Light a hollow neon headline that flickers on, buzzes, and settles into a steady glow. CSS/GSAP: stack a blurred stroke copy under a crisp stroke copy and modulate their opacity with an absolute-sine flicker envelope that decays across the entrance."
+}

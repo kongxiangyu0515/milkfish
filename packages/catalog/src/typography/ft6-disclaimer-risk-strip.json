@@ -1,0 +1,25 @@
+{
+  "id": "ft6-disclaimer-risk-strip",
+  "nameZh": "风险提示小字条",
+  "descriptionZh": "投资风险提示压缩成小字",
+  "tags": [
+    "免责",
+    "风险",
+    "小字"
+  ],
+  "group": "caption",
+  "fontRole": "sans",
+  "sample": "投资有风险请谨慎",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 400,
+    "fontSize": 22,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

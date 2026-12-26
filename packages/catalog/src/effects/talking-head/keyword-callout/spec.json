@@ -1,0 +1,109 @@
+{
+  "id": "keyword-callout",
+  "version": "1.0.0",
+  "name": "Keyword Callout",
+  "nameZh": "口播重点词高亮",
+  "category": "talking-head",
+  "summary": "A slanted marker sweeps behind a bouncing keyword and a bent pointer connects a note.",
+  "summaryZh": "斜面笔触扫过弹出的重点词，折线箭头连接旁注。",
+  "useCases": [
+    "Spoken emphasis",
+    "Term definition",
+    "Tutorial tip"
+  ],
+  "tags": ["scene-titles", "role-emphasis", "标题与字幕", "字幕", "开场",
+    "keyword",
+    "marker",
+    "annotation"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 480,
+    "holdMs": 1920,
+    "exitMs": 400,
+    "defaultDurationMs": 2800,
+    "minDurationMs": 1100,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the first 480 ms and final 400 ms fixed. Allocate remaining time to the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Center the lead above the keyword. Wipe a translucent highlight parallelogram left to right, scaling the word from 72% through overshoot to 100%.",
+      "easing": "easeOutBack + easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 17.14,
+      "description": "Finish drawing the accent elbow from the lower annotation to the marker. Keep the badge and lead fixed.",
+      "easing": "static"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 85.71,
+      "description": "Pull the marker back to the left while shrinking and fading the whole group.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "leadText",
+      "label": "Lead text",
+      "labelZh": "引导句",
+      "type": "string",
+      "description": "Context line directly above the emphasized word.",
+      "defaultValue": "The best cut is"
+    },
+    {
+      "key": "keyword",
+      "label": "Keyword",
+      "labelZh": "关键词",
+      "type": "string",
+      "description": "Short phrase over the highlighter stroke.",
+      "defaultValue": "invisible"
+    },
+    {
+      "key": "annotation",
+      "label": "Annotation",
+      "labelZh": "批注",
+      "type": "string",
+      "description": "Note attached to the arrow tail.",
+      "defaultValue": "Keep the rhythm"
+    },
+    {
+      "key": "badgeText",
+      "label": "Badge text",
+      "labelZh": "标签",
+      "type": "string",
+      "description": "Small category badge above the lead.",
+      "defaultValue": "EDIT TIP"
+    },
+    {
+      "key": "markerSkew",
+      "label": "Marker skew",
+      "labelZh": "笔触倾角",
+      "type": "number",
+      "description": "Signed marker shear in degrees.",
+      "defaultValue": -9,
+      "min": -20,
+      "max": 20,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "leadText": "The best cut is",
+    "keyword": "invisible",
+    "annotation": "Keep the rhythm",
+    "badgeText": "EDIT TIP",
+    "markerSkew": -9
+  },
+  "aiDescription": "Use a skewed marker, centered text and a separate elbow arrow on the palette bg with inkPrimary type. Size units relative to a 720-unit short edge. Center the lead above the keyword. Wipe a translucent highlight parallelogram left to right, scaling the word from 72% through overshoot to 100%. Finish drawing the accent elbow from the lower annotation to the marker. Keep the badge and lead fixed. Pull the marker back to the left while shrinking and fading the whole group. Keep the first 480 ms and final 400 ms fixed. Allocate remaining time to the hold."
+}

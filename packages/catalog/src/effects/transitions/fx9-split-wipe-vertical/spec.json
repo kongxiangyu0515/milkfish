@@ -1,0 +1,71 @@
+{
+  "id": "fx9-split-wipe-vertical",
+  "version": "1.0.0",
+  "name": "Split Door Wipe",
+  "nameZh": "纵向双门拉开",
+  "category": "transitions",
+  "summary": "Part two vertical doors from the seam and hand over to the next shot.",
+  "summaryZh": "两扇纵向门板从中缝向两侧拉开，交接到下一镜。",
+  "useCases": [
+    "章节切换、场景交接等过场。"
+  ],
+  "tags": ["scene-wipe", "role-transition", "拉门", "中缝", "遮罩",
+    "split",
+    "doors",
+    "wipe"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 140,
+    "exitMs": 350,
+    "defaultDurationMs": 840,
+    "minDurationMs": 500,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "两扇门板从画面外侧滑入，在中缝合拢盖住画面。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "中缝闪一条强调色光带，完成切点。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "门板向两侧拉开，露出下一镜。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "seam",
+      "label": "Seam",
+      "labelZh": "中缝位置",
+      "description": "中缝在画面宽度的百分比。",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 20,
+      "max": 80,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "seam": 50
+  },
+  "aiDescription": "Slide two door panels in from opposite sides until they meet at the seam, flash a highlight line at the cut, then pull both panels outward to reveal the next shot. CSS/GSAP: animate translateX on the two panels with easeInOutCubic, then reverse it on the exit phase."
+}

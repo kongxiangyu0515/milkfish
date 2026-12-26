@@ -1,0 +1,27 @@
+{
+  "id": "st8-bookmark-ribbon-tag",
+  "nameZh": "书签丝带标",
+  "descriptionZh": "垂坠丝带造型的书签标记",
+  "tags": [
+    "书签",
+    "丝带",
+    "阅读",
+    "标记"
+  ],
+  "group": "pointer",
+  "family": "navigation",
+  "scenario": "读书片段、章节标记与重点书摘",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "落在书页或段首旁，保持安全边距"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

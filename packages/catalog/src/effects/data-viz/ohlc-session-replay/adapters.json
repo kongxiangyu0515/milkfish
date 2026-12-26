@@ -1,0 +1,79 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Wipe each candle sticker from its open.",
+    "steps": [
+      "0 ms (easeOutCubic) — Set a shared low to high axis with 5% padding or ±1 for flat data.",
+      "Set the wipe origin separately for rising and falling bodies. Keep CN gains on danger and losses on success, reversing tokens for global.",
+      "400 ms (linear) — Draw wicks and bodies from open in sequence over 0–65%. Outline gains, fill losses and dash flats. Reveal the focus guide and OHLC readings over 65–80%.",
+      "3800 ms (easeInQuad) — Retract the guide and fade the chart.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Use a paused GSAP timeline. Stagger SVG wick endpoints and body heights from open across 65% of hold, then extend the focus line and fade readings by 80%."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Trim wick paths and anchor rectangle scaling at open.",
+    "steps": [
+      "0 ms (easeOutCubic) — Set a shared low to high axis with 5% padding or ±1 for flat data.",
+      "Parent the wick and body to one period null. Use a horizontal stroke for unchanged closes.",
+      "400 ms (linear) — Draw wicks and bodies from open in sequence over 0–65%. Outline gains, fill losses and dash flats. Reveal the focus guide and OHLC readings over 65–80%.",
+      "3800 ms (easeInQuad) — Retract the guide and fade the chart.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Use a paused GSAP timeline. Stagger SVG wick endpoints and body heights from open across 65% of hold, then extend the focus line and fade readings by 80%."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Map all four prices through one y scale per frame.",
+    "steps": [
+      "Use frame × 1000 / 30 for milliseconds.",
+      "Compute candle progress from its index. Reverse the gain and loss tokens for global, keeping gains hollow.",
+      "0 ms (easeOutCubic) — Set a shared low to high axis with 5% padding or ±1 for flat data.",
+      "400 ms (linear) — Draw wicks and bodies from open in sequence over 0–65%. Outline gains, fill losses and dash flats. Reveal the focus guide and OHLC readings over 65–80%.",
+      "3800 ms (easeInQuad) — Retract the guide and fade the chart.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Use a paused GSAP timeline. Stagger SVG wick endpoints and body heights from open across 65% of hold, then extend the focus line and fade readings by 80%."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Reveal trading periods in order and pause on the selected candle.",
+    "steps": [
+      "0 ms (easeOutCubic) — Set a shared low to high axis with 5% padding or ±1 for flat data.",
+      "Read open, high, low and close only after the guide reaches the selected period.",
+      "400 ms (linear) — Draw wicks and bodies from open in sequence over 0–65%. Outline gains, fill losses and dash flats. Reveal the focus guide and OHLC readings over 65–80%.",
+      "3800 ms (easeInQuad) — Retract the guide and fade the chart.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Use a paused GSAP timeline. Stagger SVG wick endpoints and body heights from open across 65% of hold, then extend the focus line and fade readings by 80%."
+    }
+  }
+}

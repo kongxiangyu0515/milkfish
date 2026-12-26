@@ -1,0 +1,34 @@
+{
+  "id": "ft12-rights-evidence-list",
+  "group": "headline",
+  "nameZh": "维权证据清单字",
+  "descriptionZh": "清单字列出维权要提前留好的证据",
+  "tags": [
+    "维权",
+    "证据",
+    "清单",
+    "法律"
+  ],
+  "family": "infographic",
+  "scenario": "维权证据清单、投诉材料准备",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "清单标题 ≤ 12 字，条目另起行",
+    "color": "序号取 accent，文字取 inkPrimary"
+  },
+  "fontRole": "display",
+  "sample": "这四样证据要留好",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

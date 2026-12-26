@@ -1,0 +1,34 @@
+{
+  "id": "ft14-itinerary-days-route",
+  "group": "headline",
+  "nameZh": "行程天数路线字",
+  "descriptionZh": "提示第几天与当天要走的路线",
+  "tags": [
+    "行程",
+    "天数",
+    "路线",
+    "攻略"
+  ],
+  "family": "navigation",
+  "scenario": "旅行攻略的行程分段与路线讲解",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "第几天加路线名，不超过十二字",
+    "color": "主字取 inkPrimary，标签角取 accent"
+  },
+  "fontRole": "sans",
+  "sample": "第二天 环岛东路",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

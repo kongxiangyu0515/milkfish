@@ -1,0 +1,27 @@
+{
+  "id": "st12-tip-pouch-corner",
+  "group": "focus",
+  "nameZh": "妙招锦囊角标",
+  "descriptionZh": "角标把一条生活妙招收进锦囊",
+  "tags": [
+    "妙招",
+    "锦囊",
+    "角标",
+    "生活"
+  ],
+  "family": "infographic",
+  "scenario": "生活妙招角标、干货补充",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "贴在画面角上，不遮挡主体"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": -6,
+    "scale": 0.85
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ft5-cost-anatomy",
+  "group": "headline",
+  "nameZh": "成本解剖",
+  "descriptionZh": "拆解成本结构与毛利",
+  "tags": [
+    "商业",
+    "成本",
+    "毛利"
+  ],
+  "fontRole": "sans",
+  "sample": "毛利被谁吃掉了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

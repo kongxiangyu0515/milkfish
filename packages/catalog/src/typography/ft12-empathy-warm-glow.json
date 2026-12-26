@@ -1,0 +1,34 @@
+{
+  "id": "ft12-empathy-warm-glow",
+  "group": "headline",
+  "nameZh": "心理共情暖光大字",
+  "descriptionZh": "暖光大字先接住观众此刻的情绪",
+  "tags": [
+    "心理",
+    "共情",
+    "暖光",
+    "情绪"
+  ],
+  "family": "emotion",
+  "scenario": "心理共情开场、情绪安抚",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3200,
+  "slots": {
+    "text": "共情短句 ≤ 14 字",
+    "color": "暖光取 accentAlt，文字取 inkPrimary"
+  },
+  "fontRole": "display",
+  "sample": "我懂你现在的难",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "st11-dialogue-speech-bubble",
+  "group": "pointer",
+  "nameZh": "人物对话气泡",
+  "descriptionZh": "标出人物对白方向的对话气泡",
+  "tags": [
+    "对话",
+    "气泡",
+    "人物",
+    "对白"
+  ],
+  "family": "emotion",
+  "scenario": "双人访谈对白指向、人物发言标注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "朝向说话人，避开字幕区",
+    "color": "取强调色或柔和强调色"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "stroke",
+    "highlight": "accentAlt",
+    "thickness": 5,
+    "rotation": -8,
+    "scale": 0.8
+  }
+}

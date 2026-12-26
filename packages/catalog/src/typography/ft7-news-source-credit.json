@@ -1,0 +1,33 @@
+{
+  "id": "ft7-news-source-credit",
+  "nameZh": "新闻出处标注字",
+  "descriptionZh": "标注新闻来源出处让信息更有依据",
+  "tags": [
+    "新闻",
+    "来源",
+    "出处"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "新闻来源出处标注",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "来源标注短句，最多十六字",
+    "color": "选用辅助强调色令牌"
+  },
+  "fontRole": "sans",
+  "sample": "消息来自官方通报",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

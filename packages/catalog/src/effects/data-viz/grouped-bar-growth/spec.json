@@ -1,0 +1,140 @@
+{
+  "id": "grouped-bar-growth",
+  "version": "1.0.0",
+  "name": "Grouped Bar Growth",
+  "nameZh": "分组并列柱状增长",
+  "category": "data-viz",
+  "summary": "Paired columns grow side by side per category against a dashed grid, with a two-color legend.",
+  "summaryZh": "每个类目下两根柱体并排升起，配双色图例与基线网格。",
+  "useCases": [
+    "Channel comparisons",
+    "Budget versus actual"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-compare",
+    "role-evidence",
+    "数字与占比",
+    "图表",
+    "对比",
+    "bars",
+    "grouped",
+    "comparison"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed at 400 ms each. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Grow both columns per category from the baseline in input order with overlapping ease-outs.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Hold final heights, accent the taller column per category and show the legend.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the entire plot while keeping bar heights fixed.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "图表标题",
+      "type": "string",
+      "description": "Heading above the grid",
+      "defaultValue": "Quarterly sales by channel"
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "labelZh": "单位",
+      "type": "string",
+      "description": "Suffix on each value",
+      "defaultValue": "k"
+    },
+    {
+      "key": "legendA",
+      "label": "Legend A",
+      "labelZh": "图例甲",
+      "type": "string",
+      "description": "Label for the first series",
+      "defaultValue": "Online"
+    },
+    {
+      "key": "legendB",
+      "label": "Legend B",
+      "labelZh": "图例乙",
+      "type": "string",
+      "description": "Label for the second series",
+      "defaultValue": "Store"
+    },
+    {
+      "key": "seriesA",
+      "label": "Series A",
+      "labelZh": "数据系列甲",
+      "type": "data-series",
+      "description": "First series with two to six category values",
+      "defaultValue": [
+        { "label": "Q1", "value": 34 },
+        { "label": "Q2", "value": 56 },
+        { "label": "Q3", "value": 48 },
+        { "label": "Q4", "value": 82 }
+      ]
+    },
+    {
+      "key": "seriesB",
+      "label": "Series B",
+      "labelZh": "数据系列乙",
+      "type": "data-series",
+      "description": "Second series, labels aligned with series A",
+      "defaultValue": [
+        { "label": "Q1", "value": 52 },
+        { "label": "Q2", "value": 48 },
+        { "label": "Q3", "value": 61 },
+        { "label": "Q4", "value": 70 }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "Quarterly sales by channel",
+    "unit": "k",
+    "legendA": "Online",
+    "legendB": "Store",
+    "seriesA": [
+      { "label": "Q1", "value": 34 },
+      { "label": "Q2", "value": 56 },
+      { "label": "Q3", "value": 48 },
+      { "label": "Q4", "value": 82 }
+    ],
+    "seriesB": [
+      { "label": "Q1", "value": 52 },
+      { "label": "Q2", "value": 48 },
+      { "label": "Q3", "value": 61 },
+      { "label": "Q4", "value": 70 }
+    ]
+  },
+  "aiDescription": "Divide the available width evenly across categories and draw two bars per category. Scale bar heights by value over the shared peak, using accentSoft for series A and accentAlt for series B, with the taller bar of each pair in accent. Grow columns from a common baseline in input order with overlapping cubic ease-outs, then hold and fade the whole plot. Keep entrance and exit lengths fixed and adjust the reading hold."
+}

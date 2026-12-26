@@ -1,0 +1,27 @@
+{
+  "id": "st12-gavel-authority-badge",
+  "group": "focus",
+  "nameZh": "法槌权威徽章",
+  "descriptionZh": "圆环徽章给法律结论加上权威感",
+  "tags": [
+    "法槌",
+    "权威",
+    "徽章",
+    "法律"
+  ],
+  "family": "impact",
+  "scenario": "法律结论强调、权威说法引用",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "环住法律结论，保持居中"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "inkPrimary",
+    "highlight": "accent",
+    "thickness": 9,
+    "rotation": 0,
+    "scale": 1.02
+  }
+}

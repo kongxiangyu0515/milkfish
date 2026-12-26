@@ -1,0 +1,111 @@
+{
+  "id": "fx6-pip-speaker-circle",
+  "version": "1.0.0",
+  "name": "Circular Speaker Picture-in-Picture",
+  "nameZh": "讲者圆形画中画",
+  "category": "overlays",
+  "summary": "Float a circular speaker window over the main slide with a pulsing on-air ring.",
+  "summaryZh": "主讲人以圆形小窗浮在主画面上，光环呼吸提示正在发言。",
+  "useCases": [
+    "Talking head explainers",
+    "Webinar recaps"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-speaker",
+    "口播构图",
+    "圆形画中画",
+    "讲者小窗",
+    "画中画",
+    "人物"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 2600,
+    "exitMs": 300,
+    "defaultDurationMs": 3220,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 320 ms entrance and 300 ms exit. Extend only the held speaker window."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Lay in the main slide, expand the clipped circular window from the chosen corner and unwind its accent ring.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.94,
+      "description": "Hold the speaker silhouette inside the circle while the on-air ring and live dot pulse.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.68,
+      "description": "Collapse the circular window back toward its corner and fade the name pill.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "speaker",
+      "label": "Speaker name",
+      "labelZh": "讲者名称",
+      "description": "Short name shown beside the circular window, up to 8 characters.",
+      "type": "string",
+      "defaultValue": "主讲"
+    },
+    {
+      "key": "corner",
+      "label": "Window corner",
+      "labelZh": "圆窗位置",
+      "description": "Corner where the circular speaker window docks.",
+      "type": "enum",
+      "defaultValue": "bottom-right",
+      "options": [
+        {
+          "value": "bottom-right",
+          "label": "Bottom right",
+          "labelZh": "右下"
+        },
+        {
+          "value": "bottom-left",
+          "label": "Bottom left",
+          "labelZh": "左下"
+        },
+        {
+          "value": "top-right",
+          "label": "Top right",
+          "labelZh": "右上"
+        }
+      ]
+    },
+    {
+      "key": "size",
+      "label": "Window radius",
+      "labelZh": "圆窗半径",
+      "description": "Radius of the circular window as a share of the short edge.",
+      "type": "number",
+      "defaultValue": 21,
+      "min": 14,
+      "max": 28,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "speaker": "主讲",
+    "corner": "bottom-right",
+    "size": 21
+  },
+  "aiDescription": "Lay in the main slide, expand the clipped circular window from the chosen corner and unwind its accent ring. Hold the speaker silhouette inside the circle while the on-air ring and live dot pulse. Collapse the circular window back toward its corner and fade the name pill. Keep the 320 ms entrance and 300 ms exit. Extend only the held speaker window. CSS/GSAP: Clip the duplicate speaker layer with a circle, scale the wrapper from zero at the corner and animate strokeDashoffset for the ring."
+}

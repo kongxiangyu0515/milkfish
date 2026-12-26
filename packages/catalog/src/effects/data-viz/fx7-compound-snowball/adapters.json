@@ -1,0 +1,75 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Animate a stroke-reveal path for the compound curve and a growing marker, with a dashed simple baseline.",
+    "steps": [
+      "Place a rounded surface card and a title at the top edge.",
+      "Draw a horizontal amount axis and a vertical year axis.",
+      "Reveal the compound curve left to right with a trim path over the hold.",
+      "Roll a marker along the endpoint whose radius grows with the accumulated amount.",
+      "Show an optional dashed simple-interest baseline for contrast.",
+      "Fade the card in and out while keeping the edges fixed."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 400,
+      "samples": 120,
+      "css_gsap": "hold the center curve and grow the marker"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Drive Trim Paths End on the growth path and link a null radius to the same progress slider.",
+    "steps": [
+      "Build the exponential path from a principal and annual-rate expression.",
+      "Animate Trim Paths End from zero to full across the hold.",
+      "Link a growing marker to the path endpoint via Trace Path.",
+      "Overlay a dashed simple-interest line when the toggle is on.",
+      "Fade the composition in and out with fixed edge durations."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 400,
+      "samples": 120,
+      "css_gsap": "hold the center curve and grow the marker"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Sample the curve from useCurrentFrame and clip the polyline to the revealed fraction.",
+    "steps": [
+      "Compute the compound value at each sample year.",
+      "Build a polyline and polygon from the revealed sample count.",
+      "Reveal more samples as the hold progress advances.",
+      "Scale the marker radius with the accumulated amount.",
+      "Render the dashed simple baseline when enabled."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 400,
+      "samples": 120,
+      "css_gsap": "hold the center curve and grow the marker"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a masked growth curve over a baseline and sync a number counter to the endpoint.",
+    "steps": [
+      "Place the card and title on the canvas.",
+      "Add the axis lines and the dashed baseline.",
+      "Reveal the curve and its soft area fill from left to right.",
+      "Attach a growing dot to the revealed endpoint.",
+      "Caption the result as a demonstration, not a promise."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 3400,
+      "exitMs": 400,
+      "samples": 120,
+      "css_gsap": "hold the center curve and grow the marker"
+    }
+  }
+}

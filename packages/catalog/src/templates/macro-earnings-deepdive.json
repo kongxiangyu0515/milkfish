@@ -1,0 +1,78 @@
+{
+  "id": "macro-earnings-deepdive",
+  "name": "Earnings Deep Dive",
+  "nameZh": "财报深读 · 毛利率归因",
+  "vertical": "finance",
+  "description": "Use sample quarterly margins to explain how pricing and input costs moved gross margin against a benchmark.",
+  "descriptionZh": "用示例季度数据拆解定价与原料成本对毛利率的影响，并与基准对照。",
+  "recommendedPaletteId": "finance-terminal",
+  "recommendedAspectRatio": "16:9",
+  "shots": [
+    {
+      "effectId": "kpi-counter-card",
+      "params": {
+        "label": "本季毛利率（示例）",
+        "prefix": "",
+        "startValue": 0,
+        "endValue": 32,
+        "suffix": "%"
+      },
+      "note": "先报本季毛利率，标明示例。 / Lead with this quarter’s illustrative gross margin."
+    },
+    {
+      "effectId": "bar-compare-chart",
+      "params": {
+        "title": "季度毛利率",
+        "unit": "%",
+        "series": [
+          {
+            "label": "Q1",
+            "value": 28
+          },
+          {
+            "label": "Q2",
+            "value": 29
+          },
+          {
+            "label": "Q3",
+            "value": 30
+          },
+          {
+            "label": "Q4",
+            "value": 32
+          }
+        ]
+      },
+      "note": "按相同口径回看四季。 / Compare four quarters on the same basis."
+    },
+    {
+      "effectId": "macro-contribution-bridge",
+      "params": {
+        "title": "毛利率变动",
+        "start": 30,
+        "changes": [
+          {
+            "label": "提价",
+            "value": 3
+          },
+          {
+            "label": "原料成本",
+            "value": -1
+          }
+        ],
+        "unit": "百分点"
+      },
+      "note": "拆解从三季度到四季度的两个百分点变化。 / Reconcile the two-point gain from Q3 to Q4."
+    },
+    {
+      "effectId": "metric-threshold-ruling",
+      "params": {
+        "metric": "毛利率",
+        "actual": 32,
+        "reference": 30,
+        "unit": "%"
+      },
+      "note": "对照三季度基准，区分百分点与百分比。 / Compare with Q3 and state the gain in percentage points."
+    }
+  ]
+}

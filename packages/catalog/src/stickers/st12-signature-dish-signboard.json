@@ -1,0 +1,27 @@
+{
+  "id": "st12-signature-dish-signboard",
+  "group": "focus",
+  "nameZh": "必点招牌灯牌",
+  "descriptionZh": "灯牌框住店里必点的那道招牌菜",
+  "tags": [
+    "必点",
+    "招牌",
+    "灯牌",
+    "探店"
+  ],
+  "family": "impact",
+  "scenario": "必点招牌展示、菜品推荐",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "vector": "框住菜名或菜品特写，保持外扩"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 1.05
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft15-live-price-slam",
+  "nameZh": "直播秒杀价格冲击字",
+  "descriptionZh": "直播间报出到手价的一刻，用冲击字把优惠砸实",
+  "tags": [
+    "直播",
+    "秒杀",
+    "价格",
+    "冲击"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "直播间报价格与优惠镜头",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "text": "价格标题不超过八字",
+    "price": "到手价写在数值位",
+    "strike": "原价加删除线"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 0,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "strike"
+  },
+  "sample": "今晚到手价"
+}

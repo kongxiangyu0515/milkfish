@@ -1,0 +1,82 @@
+{
+  "id": "segment-chapter-nav",
+  "version": "1.0.0",
+  "name": "Segment Chapter Nav",
+  "nameZh": "分段章节导航条",
+  "category": "overlays",
+  "summary": "A top segmented bar staggers its chapter pills in and highlights the active one.",
+  "summaryZh": "顶部分段导航条逐个弹入章节胶囊，并高亮当前段。",
+  "useCases": [
+    "多段式教程、产品结构与章节目录导航画面。"
+  ],
+  "tags": ["scene-structure", "role-progress", "slot-top", "章节与总结", "结构", "导航"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 1800,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 380 ms in and 320 ms out. Map the staggered pills to the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "导航条从顶部滑入，分段胶囊依次弹入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.74,
+      "description": "胶囊全部就位，当前段以强调色高亮。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.79,
+      "description": "导航条整体上滑淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "segments",
+      "label": "Segments",
+      "labelZh": "章节段",
+      "type": "string-list",
+      "description": "3 to 5 labels, up to 10 Unicode code points each.",
+      "defaultValue": [
+        "开场",
+        "拆解",
+        "演示",
+        "总结"
+      ]
+    },
+    {
+      "key": "activeIndex",
+      "label": "Active index",
+      "labelZh": "当前段",
+      "type": "number",
+      "description": "Zero-based position within the supplied segments.",
+      "defaultValue": 1,
+      "min": 0,
+      "max": 4,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "segments": [
+      "开场",
+      "拆解",
+      "演示",
+      "总结"
+    ],
+    "activeIndex": 1
+  },
+  "aiDescription": "A top segmented bar staggers its chapter pills in and highlights the active one. 导航条从顶部滑入，分段胶囊依次弹入。 胶囊全部就位，当前段以强调色高亮。 导航条整体上滑淡出 Keep 380 ms in and 320 ms out. Map the staggered pills to the remaining hold. CSS/GSAP: slide the bar down and stagger segment scale with easeOutBack, painting the active pill with accent."
+}

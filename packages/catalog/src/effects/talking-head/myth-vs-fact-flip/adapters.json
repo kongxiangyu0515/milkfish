@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Strike the misconception and flip the card to a verified correction.",
+    "steps": [
+      "拆分两面，用蒙版擦出删除线",
+      "横屏居右，其余画幅居下，卡片中心为翻转轴",
+      "enter 350 ms (easeOutCubic) · 带 danger 标签的误区卡上浮",
+      "hold 2900 ms (linear) · 10–30% 从左到右划掉误区，38–58% 水平压缩再展开，48% 换为 success 事实面",
+      "exit 350 ms (easeInQuad) · 事实卡下沉淡出",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 2900,
+      "exitMs": 350,
+      "css_gsap": "Animate scaleX around center and swap text at the fold."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Strike the misconception and flip the card to a verified correction.",
+    "steps": [
+      "用修剪路径画线，分离缩放维度",
+      "横屏居右，其余画幅居下，卡片中心为翻转轴",
+      "enter 350 ms (easeOutCubic) · 带 danger 标签的误区卡上浮",
+      "hold 2900 ms (linear) · 10–30% 从左到右划掉误区，38–58% 水平压缩再展开，48% 换为 success 事实面",
+      "exit 350 ms (easeInQuad) · 事实卡下沉淡出",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 2900,
+      "exitMs": 350,
+      "css_gsap": "Animate scaleX around center and swap text at the fold."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Strike the misconception and flip the card to a verified correction.",
+    "steps": [
+      "Switch faces at minimum scaleX",
+      "横屏居右，其余画幅居下，卡片中心为翻转轴",
+      "enter 350 ms (easeOutCubic) · 带 danger 标签的误区卡上浮",
+      "hold 2900 ms (linear) · 10–30% 从左到右划掉误区，38–58% 水平压缩再展开，48% 换为 success 事实面",
+      "exit 350 ms (easeInQuad) · 事实卡下沉淡出",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 2900,
+      "exitMs": 350,
+      "css_gsap": "Animate scaleX around center and swap text at the fold."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Strike the misconception and flip the card to a verified correction.",
+    "steps": [
+      "Cut from claim to correction at the fold",
+      "横屏居右，其余画幅居下，卡片中心为翻转轴",
+      "enter 350 ms (easeOutCubic) · 带 danger 标签的误区卡上浮",
+      "hold 2900 ms (linear) · 10–30% 从左到右划掉误区，38–58% 水平压缩再展开，48% 换为 success 事实面",
+      "exit 350 ms (easeInQuad) · 事实卡下沉淡出",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 2900,
+      "exitMs": 350,
+      "css_gsap": "Animate scaleX around center and swap text at the fold."
+    }
+  }
+}

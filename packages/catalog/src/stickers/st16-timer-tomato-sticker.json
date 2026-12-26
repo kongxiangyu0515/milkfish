@@ -1,0 +1,26 @@
+{
+  "id": "st16-timer-tomato-sticker",
+  "nameZh": "计时番茄钟贴纸",
+  "descriptionZh": "圈出专注计时的番茄钟刻度",
+  "tags": [
+    "计时",
+    "专注",
+    "效率"
+  ],
+  "group": "focus",
+  "family": "numeric",
+  "scenario": "专注计时番茄钟",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "套住计时数字外圈，露出刻度"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "danger",
+    "highlight": "accentSoft",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 0.95
+  }
+}

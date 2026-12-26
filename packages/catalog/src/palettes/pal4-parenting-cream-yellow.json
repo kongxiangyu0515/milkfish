@@ -1,0 +1,28 @@
+{
+  "id": "pal4-parenting-cream-yellow",
+  "name": "Parenting Cream Yellow",
+  "nameZh": "育儿温暖奶黄",
+  "description": "Milky cream yellow with soft amber accents for family content.",
+  "descriptionZh": "奶黄底色柔和不刺眼，暖橙点缀，适合亲子与育儿日常。",
+  "mode": "light",
+  "tags": [
+    "parenting",
+    "cream",
+    "gentle"
+  ],
+  "tokens": {
+    "bg": "#FEF8EC",
+    "surface": "#FFFDF7",
+    "surfaceAlt": "#F8E9C9",
+    "inkPrimary": "#2E2519",
+    "inkSecondary": "#4A3D2B",
+    "inkMuted": "#6E5D45",
+    "accent": "#D08A2E",
+    "accentAlt": "#E0B25B",
+    "accentSoft": "#FAE8C4",
+    "stroke": "#C6AE87",
+    "highlight": "#F2CE7A",
+    "danger": "#B25A48",
+    "success": "#6B8F4E"
+  }
+}

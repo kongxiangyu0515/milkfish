@@ -1,0 +1,33 @@
+{
+  "id": "ft7-opening-blast-big",
+  "nameZh": "前三秒炸场大字",
+  "descriptionZh": "开场三秒用大字直接炸出冲击力",
+  "tags": [
+    "开场",
+    "冲击",
+    "大字"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "短视频开场前三秒炸场",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "开场爆点短句，最多十二字",
+    "color": "选用警示红强调色令牌"
+  },
+  "fontRole": "display",
+  "sample": "先别划走，后面更炸",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 54,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

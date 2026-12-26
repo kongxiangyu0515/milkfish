@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-workplace-three-steps",
+  "group": "explain",
+  "nameZh": "职场效率三步法",
+  "descriptionZh": "痛点开场、三步流程拆解、核对清单、流程证据、关键点聚焦、方案对比与效率总结",
+  "tags": [
+    "职场",
+    "效率",
+    "步骤"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-step-title"
+        },
+        "sfxHint": "pop",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "step-flow-cards"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft6-dry-steps-title"
+        }
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "workflow-pipeline-card",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st6-keyword-box"
+        }
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "pros-cons-pk"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-step-tip"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "color-block-wipe",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

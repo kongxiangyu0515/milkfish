@@ -1,0 +1,107 @@
+{
+  "id": "timeline-milestone-track",
+  "version": "1.0.0",
+  "name": "Timeline Milestone Track",
+  "nameZh": "里程碑时间轴",
+  "category": "data-viz",
+  "summary": "Follow dated releases along a progress line.",
+  "summaryZh": "沿时间轴依次点亮日期并展示当前事件。",
+  "useCases": [
+    "Company history",
+    "Model releases"
+  ],
+  "tags": ["scene-structure", "role-list", "章节与总结", "结构", "清单",
+    "history",
+    "timeline",
+    "launch"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3400,
+    "exitMs": 350,
+    "defaultDurationMs": 4150,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade in the track and first milestone.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Advance evenly through 82% of hold. Update the card on arrival at each date. Use a vertical spine in portrait.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "Fade out the track and card.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "Chart title, up to 16 characters",
+      "type": "string",
+      "defaultValue": "产品发布历程"
+    },
+    {
+      "key": "dates",
+      "label": "Dates",
+      "labelZh": "日期",
+      "description": "3–5 increasing YYYY-MM dates",
+      "type": "string-list",
+      "defaultValue": [
+        "2024-03",
+        "2024-06",
+        "2024-11",
+        "2025-02"
+      ]
+    },
+    {
+      "key": "events",
+      "label": "Events",
+      "labelZh": "事件",
+      "description": "One event per date, up to 16 characters",
+      "type": "string-list",
+      "defaultValue": [
+        "项目立项",
+        "首轮内测",
+        "开放公测",
+        "正式发布"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "产品发布历程",
+    "dates": [
+      "2024-03",
+      "2024-06",
+      "2024-11",
+      "2025-02"
+    ],
+    "events": [
+      "项目立项",
+      "首轮内测",
+      "开放公测",
+      "正式发布"
+    ]
+  },
+  "aiDescription": "Fade in the track and first milestone. Advance evenly through 82% of hold. Update the card on arrival at each date. Use a vertical spine in portrait. Fade out the track and card. Scale all three phases proportionally."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "fx7-myth-vs-fact-card",
+  "version": "1.0.0",
+  "name": "Myth Fact Card",
+  "nameZh": "误区与真相双栏对照卡",
+  "category": "overlays",
+  "summary": "A two-column card contrasts a myth with the corrected fact.",
+  "summaryZh": "用双栏卡片并排对照误区与真相，分别用警示与肯定色标注。",
+  "useCases": [
+    "Misconception corrections",
+    "Debunking explainers",
+    "Consumer education"
+  ],
+  "tags": ["scene-analogy", "role-compare", "slot-center", "误区", "真相", "对照", "myth", "fact"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1500,
+    "maxDurationMs": 16000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Reveal both columns across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Reveal the myth column first, then the fact column beside it.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the card",
+      "defaultValue": "误区与真相"
+    },
+    {
+      "key": "myth",
+      "label": "Myth",
+      "labelZh": "误区内容",
+      "type": "string",
+      "description": "The misconception being corrected",
+      "defaultValue": "分红一定写进合同就能拿到"
+    },
+    {
+      "key": "fact",
+      "label": "Fact",
+      "labelZh": "真相内容",
+      "type": "string",
+      "description": "The corrected fact",
+      "defaultValue": "非保证分红属于演示假设，实际派发可能不同"
+    }
+  ],
+  "defaultParams": {
+    "title": "误区与真相",
+    "myth": "分红一定写进合同就能拿到",
+    "fact": "非保证分红属于演示假设，实际派发可能不同"
+  },
+  "aiDescription": "Draw two columns side by side, a danger-colored myth column with a cross mark and a success-colored fact column with a check mark. Reveal the myth first, then the fact. Keep the wording neutral and fact-based."
+}

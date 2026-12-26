@@ -1,0 +1,19 @@
+{
+  "id": "st4-stamp-verified",
+  "group": "focus",
+  "nameZh": "认证印章",
+  "descriptionZh": "认证印章圈出可信信息",
+  "tags": [
+    "印章",
+    "认证",
+    "可信"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "success",
+    "highlight": "accent",
+    "thickness": 9,
+    "rotation": 0,
+    "scale": 0.85
+  }
+}

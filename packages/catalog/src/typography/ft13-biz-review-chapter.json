@@ -1,0 +1,34 @@
+{
+  "id": "ft13-biz-review-chapter",
+  "nameZh": "商业复盘章节字",
+  "descriptionZh": "给商业复盘分章节并标明进度",
+  "tags": [
+    "商业",
+    "复盘",
+    "章节",
+    "导航"
+  ],
+  "group": "headline",
+  "family": "navigation",
+  "scenario": "商业复盘的分章过场",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "六到十字章节名",
+    "color": "序号取强调色"
+  },
+  "fontRole": "display",
+  "sample": "复盘第一步 拆收入",
+  "textStyle": {
+    "fill": "surface",
+    "background": "accent",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

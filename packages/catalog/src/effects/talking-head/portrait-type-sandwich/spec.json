@@ -1,0 +1,89 @@
+{
+  "id": "portrait-type-sandwich",
+  "name": "Behind the Host",
+  "nameZh": "人后大字",
+  "category": "talking-head",
+  "version": "1.0.0",
+  "summary": "Reveal a title between a portrait panel and the isolated speaker.",
+  "summaryZh": "竖框从中线展开，标题从讲者身后升起，人物始终留在前景。",
+  "useCases": [
+    "Host introduction",
+    "Topic reveal",
+    "Name opener"
+  ],
+  "tags": ["scene-titles", "role-hook", "标题与字幕", "字幕", "开场",
+    "portrait",
+    "mask",
+    "depth"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 1600,
+    "exitMs": 200,
+    "defaultDurationMs": 2200,
+    "minDurationMs": 1000,
+    "maxDurationMs": 6000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+  },
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "背层大字",
+      "description": "Short heading behind the face. Leave blank for the host alone.",
+      "defaultValue": "转化率",
+      "type": "string"
+    },
+    {
+      "key": "faceBox",
+      "label": "Face box",
+      "labelZh": "人脸框",
+      "description": "Center x and y as frame fractions, width and height as fractions of the short edge. Enter four numbers on separate lines.",
+      "defaultValue": [
+        0.5,
+        0.48,
+        0.28,
+        0.28
+      ],
+      "type": "string-list"
+    }
+  ],
+  "defaultParams": {
+    "title": "转化率",
+    "faceBox": [
+      0.5,
+      0.48,
+      0.28,
+      0.28
+    ]
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Open the vertical surface panel from its center. At 35% of entry raise the accent title by 8 short-edge units behind the face.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 18.18,
+      "description": "Hold the cutout above the type. Keep overlap below one fifth of the letter height at the crown.",
+      "easing": "static"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.91,
+      "description": "Lower and fade the title first, then contract the backdrop. Keep the speaker visible.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Use 100 units per short edge, bg canvas, surface panels, stroke outlines and inkPrimary text. Open the vertical surface panel from its center. At 35% of entry raise the accent title by 8 short-edge units behind the face. Hold the cutout above the type. Keep overlap below one fifth of the letter height at the crown. Lower and fade the title first, then contract the backdrop. Keep the speaker visible. Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose. CSS/GSAP: Tween panel scaleX from 0 with center origin. At 0.14 s tween the middle layer from y:8vmin and opacity:0. Keep the host above both."
+}

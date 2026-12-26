@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Loop a synthetic equalizer beneath the active speaker while tracking overall playback.",
+    "steps": [
+      "将波形和圆点合成循环片段，进度条独立打关键帧",
+      "底部居中停靠，顶部放发言人胶囊和直播圆点，中部放等距波形柱，下沿放进度条。",
+      "enter 300 ms (easeOutCubic) · 声波面板上浮",
+      "hold 3200 ms (linear) · 每 3200 ms 重复波形和圆点脉冲。令 a 为周期弧度，i 为从零开始的柱序号，柱高为 16 + 128 × (0.5 + 0.3 sin(3a + 0.71i) + 0.2 cos(7a − 1.37i))。进度条按全片时间推进。",
+      "exit 300 ms (easeInQuad) · 冻结最后一帧波形，面板下沉淡出，进度条走到终点",
+      "Keep 300 ms in and out. Repeat 3200 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "css_gsap": "Animate centered bar heights with a periodic function and scrub the playhead independently."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Loop a synthetic equalizer beneath the active speaker while tracking overall playback.",
+    "steps": [
+      "按柱序号写高度表达式，保持柱中心固定",
+      "底部居中停靠，顶部放发言人胶囊和直播圆点，中部放等距波形柱，下沿放进度条。",
+      "enter 300 ms (easeOutCubic) · 声波面板上浮",
+      "hold 3200 ms (linear) · 每 3200 ms 重复波形和圆点脉冲。令 a 为周期弧度，i 为从零开始的柱序号，柱高为 16 + 128 × (0.5 + 0.3 sin(3a + 0.71i) + 0.2 cos(7a − 1.37i))。进度条按全片时间推进。",
+      "exit 300 ms (easeInQuad) · 冻结最后一帧波形，面板下沉淡出，进度条走到终点",
+      "Keep 300 ms in and out. Repeat 3200 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "css_gsap": "Animate centered bar heights with a periodic function and scrub the playhead independently."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Loop a synthetic equalizer beneath the active speaker while tracking overall playback.",
+    "steps": [
+      "Use frame time modulo the cycle for the bars and absolute shot progress for the thumb.",
+      "底部居中停靠，顶部放发言人胶囊和直播圆点，中部放等距波形柱，下沿放进度条。",
+      "enter 300 ms (easeOutCubic) · 声波面板上浮",
+      "hold 3200 ms (linear) · 每 3200 ms 重复波形和圆点脉冲。令 a 为周期弧度，i 为从零开始的柱序号，柱高为 16 + 128 × (0.5 + 0.3 sin(3a + 0.71i) + 0.2 cos(7a − 1.37i))。进度条按全片时间推进。",
+      "exit 300 ms (easeInQuad) · 冻结最后一帧波形，面板下沉淡出，进度条走到终点",
+      "Keep 300 ms in and out. Repeat 3200 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "css_gsap": "Animate centered bar heights with a periodic function and scrub the playhead independently."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Loop a synthetic equalizer beneath the active speaker while tracking overall playback.",
+    "steps": [
+      "Loop the equalizer beneath the named speaker and trim the last cycle to the voiceover.",
+      "底部居中停靠，顶部放发言人胶囊和直播圆点，中部放等距波形柱，下沿放进度条。",
+      "enter 300 ms (easeOutCubic) · 声波面板上浮",
+      "hold 3200 ms (linear) · 每 3200 ms 重复波形和圆点脉冲。令 a 为周期弧度，i 为从零开始的柱序号，柱高为 16 + 128 × (0.5 + 0.3 sin(3a + 0.71i) + 0.2 cos(7a − 1.37i))。进度条按全片时间推进。",
+      "exit 300 ms (easeInQuad) · 冻结最后一帧波形，面板下沉淡出，进度条走到终点",
+      "Keep 300 ms in and out. Repeat 3200 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "css_gsap": "Animate centered bar heights with a periodic function and scrub the playhead independently."
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "funnel-dropoff-bars",
+  "version": "1.0.0",
+  "name": "Funnel Dropoff Bars",
+  "nameZh": "转化流失漏斗",
+  "category": "data-viz",
+  "summary": "Compare stage losses with overall conversion.",
+  "summaryZh": "逐级对比流失率，突出最终转化率。",
+  "useCases": [
+    "Trial conversion",
+    "Audience retention"
+  ],
+  "tags": ["scene-metrics", "role-evidence", "数字与占比", "图表", "数据",
+    "growth",
+    "funnel",
+    "retention"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3950,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed and resize the hold interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade in the title and first bar.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Grow centered bars in order through 72% of hold. Divide loss by the prior count, showing a dash for zero base. Reveal final / first at 72–88%.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "Fade out the entire funnel.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "Chart title, up to 16 characters",
+      "type": "string",
+      "defaultValue": "从访问到付费"
+    },
+    {
+      "key": "stages",
+      "label": "Stages",
+      "labelZh": "阶段人数",
+      "description": "3–5 unique labels (8 characters), non-increasing counts up to 999999999 starting above zero",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "访问",
+          "value": 12000
+        },
+        {
+          "label": "注册",
+          "value": 7800
+        },
+        {
+          "label": "试用",
+          "value": 3900
+        },
+        {
+          "label": "付费",
+          "value": 1560
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "从访问到付费",
+    "stages": [
+      {
+        "label": "访问",
+        "value": 12000
+      },
+      {
+        "label": "注册",
+        "value": 7800
+      },
+      {
+        "label": "试用",
+        "value": 3900
+      },
+      {
+        "label": "付费",
+        "value": 1560
+      }
+    ]
+  },
+  "aiDescription": "Fade in the title and first bar. Grow centered bars in order through 72% of hold. Divide loss by the prior count, showing a dash for zero base. Reveal final / first at 72–88%. Fade out the entire funnel. Keep entrance and exit fixed and resize the hold interval."
+}

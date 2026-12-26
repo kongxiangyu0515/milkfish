@@ -1,0 +1,25 @@
+{
+  "id": "ft3-tech-source-cite",
+  "group": "caption",
+  "nameZh": "数据来源标注",
+  "descriptionZh": "标注评测数据的官方出处",
+  "tags": [
+    "评测",
+    "来源",
+    "标注"
+  ],
+  "fontRole": "editorial",
+  "sample": "数据来源：官方文档",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 400,
+    "fontSize": 26,
+    "tracking": 1,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

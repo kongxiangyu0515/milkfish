@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A yellowed newspaper page peels over to reveal the next scene.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeInOutCubic) — 旧报纸页面与分栏文字立起。",
+      "289 ms (linear) — 页面沿折痕翻卷，背面阴影加深。",
+      "471 ms (easeInOutCubic) — 页面翻尽，新场景完全露出。",
+      "Scale all three phases proportionally and keep the cut at the hold midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 260,
+      "holdMs": 220,
+      "exitMs": 280,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Skew and scale one page group with a linear-gradient shading layer, then counter-rotate the crease highlight."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A yellowed newspaper page peels over to reveal the next scene.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeInOutCubic) — 旧报纸页面与分栏文字立起。",
+      "289 ms (linear) — 页面沿折痕翻卷，背面阴影加深。",
+      "471 ms (easeInOutCubic) — 页面翻尽，新场景完全露出。",
+      "Scale all three phases proportionally and keep the cut at the hold midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 260,
+      "holdMs": 220,
+      "exitMs": 280,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Skew and scale one page group with a linear-gradient shading layer, then counter-rotate the crease highlight."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A yellowed newspaper page peels over to reveal the next scene.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeInOutCubic) — 旧报纸页面与分栏文字立起。",
+      "289 ms (linear) — 页面沿折痕翻卷，背面阴影加深。",
+      "471 ms (easeInOutCubic) — 页面翻尽，新场景完全露出。",
+      "Scale all three phases proportionally and keep the cut at the hold midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 260,
+      "holdMs": 220,
+      "exitMs": 280,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Skew and scale one page group with a linear-gradient shading layer, then counter-rotate the crease highlight."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A yellowed newspaper page peels over to reveal the next scene.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeInOutCubic) — 旧报纸页面与分栏文字立起。",
+      "289 ms (linear) — 页面沿折痕翻卷，背面阴影加深。",
+      "471 ms (easeInOutCubic) — 页面翻尽，新场景完全露出。",
+      "Scale all three phases proportionally and keep the cut at the hold midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 260,
+      "holdMs": 220,
+      "exitMs": 280,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Skew and scale one page group with a linear-gradient shading layer, then counter-rotate the crease highlight."
+    }
+  }
+}

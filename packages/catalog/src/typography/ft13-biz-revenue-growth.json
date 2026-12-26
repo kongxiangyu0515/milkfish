@@ -1,0 +1,34 @@
+{
+  "id": "ft13-biz-revenue-growth",
+  "nameZh": "财报营收增速字",
+  "descriptionZh": "强调营收同比增速与变化幅度",
+  "tags": [
+    "财报",
+    "营收",
+    "增速",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "财报季解读的营收增速镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "十二字以内增速结论",
+    "color": "增速数字取表示向好的语义色"
+  },
+  "fontRole": "sans",
+  "sample": "营收同比增长三成",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

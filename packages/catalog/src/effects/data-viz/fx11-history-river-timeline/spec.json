@@ -1,0 +1,94 @@
+{
+  "id": "fx11-history-river-timeline",
+  "version": "1.0.0",
+  "name": "History River Timeline",
+  "nameZh": "历史大事件时间长河",
+  "category": "data-viz",
+  "summary": "A winding river carries milestone pins and their event cards.",
+  "summaryZh": "一条蜿蜒的历史长河横贯画面，事件插点与卡片沿河岸依次亮起。",
+  "useCases": [
+    "串讲历史大事与年代脉络。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-explain",
+    "历史长河",
+    "大事件",
+    "年代脉络",
+    "history",
+    "river",
+    "timeline"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与河道底纹淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "河水自左向右流出，插点逐个落下并展开事件卡片。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "河道与卡片逐渐淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "一条河看懂百年"
+    },
+    {
+      "key": "events",
+      "label": "Events",
+      "labelZh": "事件",
+      "description": "4 至 5 行，每行「年份,事件」，年份四位数，事件最多 10 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "1840,通商开埠",
+        "1911,制度更替",
+        "1978,改革开放",
+        "2001,加入世贸",
+        "2020,数字转型"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "一条河看懂百年",
+    "events": [
+      "1840,通商开埠",
+      "1911,制度更替",
+      "1978,改革开放",
+      "2001,加入世贸",
+      "2020,数字转型"
+    ]
+  },
+  "aiDescription": "A winding river carries milestone pins and their event cards. CSS/GSAP: Stroke-draw the river with a long dash offset, then drop each pin with a quick vertical spring and unfold its card."
+}

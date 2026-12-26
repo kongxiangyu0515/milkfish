@@ -1,0 +1,35 @@
+{
+  "id": "ft15-blind-buy-recommend-banner",
+  "nameZh": "闭眼入推荐横幅字",
+  "descriptionZh": "用横幅把放心入的推荐语推到眼前，收尾给足下单理由",
+  "tags": [
+    "推荐",
+    "横幅",
+    "放心入",
+    "种草"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "收尾推荐与下单引导镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "推荐语不超过十四字",
+    "badge": "推荐理由用短句补足",
+    "color": "底色取强调色，文字取画布底色"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "surface",
+    "background": "accent",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "stripe"
+  },
+  "sample": "闭眼入不踩雷"
+}

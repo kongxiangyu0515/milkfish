@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Close staggered louver slats over the frame, then open them onto the next scene.",
+    "steps": [
+      "把卡片与文字拆成独立图层，编组到一个复合片段，按提示时间打上位置、缩放与不透明度关键帧。",
+      "0 毫秒（easeInOutCubic）· 光栅条自上而下依次压平，条缝透出高光。",
+      "420 毫秒（linear）· 整幅画面被光栅完全盖住，切点在此时完成。",
+      "580 毫秒（easeInOutCubic）· 光栅条自下而上依次翻开，新场景逐条露出。",
+      "Scale all three phases proportionally and keep the cut centered at the midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale each slat vertically from its center on a stagger, then flip them open with the same stagger in reverse."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Close staggered louver slats over the frame, then open them onto the next scene.",
+    "steps": [
+      "每个元素各建一个形状图层，按行父级绑定到主卡片，再对变换与不透明度打关键帧。",
+      "0 毫秒（easeInOutCubic）· 光栅条自上而下依次压平，条缝透出高光。",
+      "420 毫秒（linear）· 整幅画面被光栅完全盖住，切点在此时完成。",
+      "580 毫秒（easeInOutCubic）· 光栅条自下而上依次翻开，新场景逐条露出。",
+      "Scale all three phases proportionally and keep the cut centered at the midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale each slat vertically from its center on a stagger, then flip them open with the same stagger in reverse."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Close staggered louver slats over the frame, then open them onto the next scene.",
+    "steps": [
+      "用 useCurrentFrame 与 fps 推导每一帧，通过 resolvePhaseProgress 保证任意时刻都能重放。",
+      "0 毫秒（easeInOutCubic）· 光栅条自上而下依次压平，条缝透出高光。",
+      "420 毫秒（linear）· 整幅画面被光栅完全盖住，切点在此时完成。",
+      "580 毫秒（easeInOutCubic）· 光栅条自下而上依次翻开，新场景逐条露出。",
+      "Scale all three phases proportionally and keep the cut centered at the midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale each slat vertically from its center on a stagger, then flip them open with the same stagger in reverse."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Close staggered louver slats over the frame, then open them onto the next scene.",
+    "steps": [
+      "把整组元素放在单独轨道上，按口播提示词触发每个节拍，保持入场与退场时长不变。",
+      "0 毫秒（easeInOutCubic）· 光栅条自上而下依次压平，条缝透出高光。",
+      "420 毫秒（linear）· 整幅画面被光栅完全盖住，切点在此时完成。",
+      "580 毫秒（easeInOutCubic）· 光栅条自下而上依次翻开，新场景逐条露出。",
+      "Scale all three phases proportionally and keep the cut centered at the midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale each slat vertically from its center on a stagger, then flip them open with the same stagger in reverse."
+    }
+  }
+}

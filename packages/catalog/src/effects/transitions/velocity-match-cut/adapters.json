@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Use two compound clips with matching subject anchors. Split at the center crossing and disable transition blending.",
+    "steps": [
+      "Keep both backgrounds stationary. Mirror all horizontal coordinates for reverse travel.",
+      "0 ms (easeInQuad) — Accelerate quadratically from 20% to 45% of width at a fixed height.",
+      "300 ms (linear) — Travel linearly to 55%. Switch A to B at 50% with identical subject centers and no dissolve.",
+      "400 ms (easeOutQuad) — Decelerate quadratically to rest at 80%.",
+      "Scale every stage together and preserve the midpoint cut."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 100,
+      "exitMs": 300,
+      "cutFraction": 0.5,
+      "startX": 0.2,
+      "endX": 0.8,
+      "css_gsap": "Tween x with power1.in, none, power1.out over 3:1:3. Use timeline.set to swap visibility exactly at half duration."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Parent both cutouts to one null. Trim source layers at the midpoint and disable frame blending.",
+    "steps": [
+      "Keep both backgrounds stationary. Mirror all horizontal coordinates for reverse travel.",
+      "0 ms (easeInQuad) — Accelerate quadratically from 20% to 45% of width at a fixed height.",
+      "300 ms (linear) — Travel linearly to 55%. Switch A to B at 50% with identical subject centers and no dissolve.",
+      "400 ms (easeOutQuad) — Decelerate quadratically to rest at 80%.",
+      "Scale every stage together and preserve the midpoint cut."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 100,
+      "exitMs": 300,
+      "cutFraction": 0.5,
+      "startX": 0.2,
+      "endX": 0.8,
+      "css_gsap": "Tween x with power1.in, none, power1.out over 3:1:3. Use timeline.set to swap visibility exactly at half duration."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Select one scene using frame / fps >= durationSeconds / 2. Compute both positions from one phase function.",
+    "steps": [
+      "Keep both backgrounds stationary. Mirror all horizontal coordinates for reverse travel.",
+      "0 ms (easeInQuad) — Accelerate quadratically from 20% to 45% of width at a fixed height.",
+      "300 ms (linear) — Travel linearly to 55%. Switch A to B at 50% with identical subject centers and no dissolve.",
+      "400 ms (easeOutQuad) — Decelerate quadratically to rest at 80%.",
+      "Scale every stage together and preserve the midpoint cut."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 100,
+      "exitMs": 300,
+      "cutFraction": 0.5,
+      "startX": 0.2,
+      "endX": 0.8,
+      "css_gsap": "Tween x with power1.in, none, power1.out over 3:1:3. Use timeline.set to swap visibility exactly at half duration."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Align the subject centers before trimming. Use a hard splice and match horizontal motion on both sides.",
+    "steps": [
+      "Keep both backgrounds stationary. Mirror all horizontal coordinates for reverse travel.",
+      "0 ms (easeInQuad) — Accelerate quadratically from 20% to 45% of width at a fixed height.",
+      "300 ms (linear) — Travel linearly to 55%. Switch A to B at 50% with identical subject centers and no dissolve.",
+      "400 ms (easeOutQuad) — Decelerate quadratically to rest at 80%.",
+      "Scale every stage together and preserve the midpoint cut."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 100,
+      "exitMs": 300,
+      "cutFraction": 0.5,
+      "startX": 0.2,
+      "endX": 0.8,
+      "css_gsap": "Tween x with power1.in, none, power1.out over 3:1:3. Use timeline.set to swap visibility exactly at half duration."
+    }
+  }
+}

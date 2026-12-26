@@ -1,0 +1,112 @@
+{
+  "id": "fx12-duo-interview-nameplate",
+  "version": "1.0.0",
+  "name": "Duo Interview Nameplates",
+  "nameZh": "双人访谈分屏名牌",
+  "category": "overlays",
+  "summary": "Split panels each lift a nameplate from the outer edge while a center divider holds the frame.",
+  "summaryZh": "左右分屏各浮出人物名牌，中缝竖线分隔并同步落下头衔。",
+  "useCases": [
+    "双人访谈、对谈节目等讲解。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-speaker",
+    "slot-lower-third",
+    "访谈",
+    "人物",
+    "interview",
+    "nameplate",
+    "duo"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 3200,
+    "exitMs": 360,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 360 ms in and 360 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "左右分屏与中缝先出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "两块名牌从外侧滑入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 46,
+      "description": "头衔小字随后落下。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 76,
+      "description": "中缝亮起强调色分隔。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "leftName",
+      "label": "Left name",
+      "labelZh": "左侧姓名",
+      "description": "单行，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "主持人"
+    },
+    {
+      "key": "leftTitle",
+      "label": "Left title",
+      "labelZh": "左侧头衔",
+      "description": "单行，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "内容主理人"
+    },
+    {
+      "key": "rightName",
+      "label": "Right name",
+      "labelZh": "右侧姓名",
+      "description": "单行，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "来宾"
+    },
+    {
+      "key": "rightTitle",
+      "label": "Right title",
+      "labelZh": "右侧头衔",
+      "description": "单行，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "一线实践者"
+    }
+  ],
+  "defaultParams": {
+    "leftName": "主持人",
+    "leftTitle": "内容主理人",
+    "rightName": "来宾",
+    "rightTitle": "一线实践者"
+  },
+  "aiDescription": "Split the frame into two panels with simple portrait silhouettes. Slide a nameplate in from each outer edge, drop the title line after it, and light a center divider. CSS/GSAP: stagger the plate translateX with easeOutCubic, then fade the titles in and widen the divider."
+}

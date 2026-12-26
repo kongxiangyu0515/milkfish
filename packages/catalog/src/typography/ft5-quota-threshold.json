@@ -1,0 +1,25 @@
+{
+  "id": "ft5-quota-threshold",
+  "group": "headline",
+  "nameZh": "资格门槛",
+  "descriptionZh": "购房资格与门槛标注",
+  "tags": [
+    "房产",
+    "资格",
+    "门槛"
+  ],
+  "fontRole": "sans",
+  "sample": "够不够资格一算便知",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

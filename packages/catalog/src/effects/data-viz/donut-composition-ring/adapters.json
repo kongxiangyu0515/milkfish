@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A multi-segment donut ring reveals each proportion with a center total and legend.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Sweep each segment clockwise from twelve o'clock, then show the center total.",
+      "[0 ms] Sweep segments clockwise in input order with overlapping ease-outs.",
+      "[500 ms] Hold the full ring, show the center total and dim non-focused segments.",
+      "[3300 ms] Fade the ring and legend while keeping the final angles.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the complete ring and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A multi-segment donut ring reveals each proportion with a center total and legend.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Sweep each segment clockwise from twelve o'clock, then show the center total.",
+      "[0 ms] Sweep segments clockwise in input order with overlapping ease-outs.",
+      "[500 ms] Hold the full ring, show the center total and dim non-focused segments.",
+      "[3300 ms] Fade the ring and legend while keeping the final angles.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the complete ring and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A multi-segment donut ring reveals each proportion with a center total and legend.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Sweep each segment clockwise from twelve o'clock, then show the center total.",
+      "[0 ms] Sweep segments clockwise in input order with overlapping ease-outs.",
+      "[500 ms] Hold the full ring, show the center total and dim non-focused segments.",
+      "[3300 ms] Fade the ring and legend while keeping the final angles.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the complete ring and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A multi-segment donut ring reveals each proportion with a center total and legend.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Sweep each segment clockwise from twelve o'clock, then show the center total.",
+      "[0 ms] Sweep segments clockwise in input order with overlapping ease-outs.",
+      "[500 ms] Hold the full ring, show the center total and dim non-focused segments.",
+      "[3300 ms] Fade the ring and legend while keeping the final angles.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the complete ring and fade out as one group"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "st7-bookmark-corner-mark",
+  "nameZh": "收藏夹角标",
+  "descriptionZh": "夹角标提醒观众收藏方便回看",
+  "tags": [
+    "收藏",
+    "夹角",
+    "引导"
+  ],
+  "group": "pointer",
+  "family": "navigation",
+  "scenario": "片尾收藏回看引导",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "压在片尾角落，顺着视线指向收藏位"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.82
+  }
+}

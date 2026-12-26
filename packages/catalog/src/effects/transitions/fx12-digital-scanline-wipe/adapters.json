@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Stacked scanlines sweep down the frame and reveal the next shot band by band.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (linear) — 上一镜压暗，扫描线自顶部亮起。",
+      "80 ms (easeInOutCubic) — 扫描线向下推进，所过之处露出下一镜。",
+      "520 ms (easeOutCubic) — 整屏切换完成，残留线继续下扫。",
+      "880 ms (easeOutCubic) — 扫描线与闪光收尾。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate each band's clip rect height on a small stagger and slide the accent scanline with a linear tween."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Stacked scanlines sweep down the frame and reveal the next shot band by band.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (linear) — 上一镜压暗，扫描线自顶部亮起。",
+      "80 ms (easeInOutCubic) — 扫描线向下推进，所过之处露出下一镜。",
+      "520 ms (easeOutCubic) — 整屏切换完成，残留线继续下扫。",
+      "880 ms (easeOutCubic) — 扫描线与闪光收尾。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate each band's clip rect height on a small stagger and slide the accent scanline with a linear tween."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Stacked scanlines sweep down the frame and reveal the next shot band by band.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (linear) — 上一镜压暗，扫描线自顶部亮起。",
+      "80 ms (easeInOutCubic) — 扫描线向下推进，所过之处露出下一镜。",
+      "520 ms (easeOutCubic) — 整屏切换完成，残留线继续下扫。",
+      "880 ms (easeOutCubic) — 扫描线与闪光收尾。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate each band's clip rect height on a small stagger and slide the accent scanline with a linear tween."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Stacked scanlines sweep down the frame and reveal the next shot band by band.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (linear) — 上一镜压暗，扫描线自顶部亮起。",
+      "80 ms (easeInOutCubic) — 扫描线向下推进，所过之处露出下一镜。",
+      "520 ms (easeOutCubic) — 整屏切换完成，残留线继续下扫。",
+      "880 ms (easeOutCubic) — 扫描线与闪光收尾。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "animate each band's clip rect height on a small stagger and slide the accent scanline with a linear tween."
+    }
+  }
+}

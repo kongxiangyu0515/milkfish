@@ -1,0 +1,26 @@
+{
+  "id": "st16-mindmap-node-mark",
+  "nameZh": "思维导图节点标",
+  "descriptionZh": "圈出导图里的核心节点",
+  "tags": [
+    "思维导图",
+    "节点",
+    "结构"
+  ],
+  "group": "focus",
+  "family": "infographic",
+  "scenario": "思维导图核心节点",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "套住核心节点文字，保持环形完整"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "accentSoft",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

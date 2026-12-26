@@ -1,0 +1,27 @@
+{
+  "id": "st14-heritage-cloud-corner",
+  "group": "pointer",
+  "nameZh": "非遗祥云角标",
+  "descriptionZh": "祥云角标点出画面里的纹样细节",
+  "tags": [
+    "祥云",
+    "角标",
+    "非遗",
+    "纹样"
+  ],
+  "family": "navigation",
+  "scenario": "非遗纹样、刺绣细节与器物特写",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "角标贴在纹样转角，避开绣线与刻痕"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accentAlt",
+    "highlight": "highlight",
+    "thickness": 5,
+    "rotation": -12,
+    "scale": 0.8
+  }
+}

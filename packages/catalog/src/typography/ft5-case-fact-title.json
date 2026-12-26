@@ -1,0 +1,25 @@
+{
+  "id": "ft5-case-fact-title",
+  "group": "headline",
+  "nameZh": "案例核心结论",
+  "descriptionZh": "商业案例拆解的核心结论大字",
+  "tags": [
+    "商业",
+    "案例",
+    "结论"
+  ],
+  "fontRole": "display",
+  "sample": "一个模式吃透全行业",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

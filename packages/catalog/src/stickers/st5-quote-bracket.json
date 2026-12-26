@@ -1,0 +1,19 @@
+{
+  "id": "st5-quote-bracket",
+  "group": "focus",
+  "nameZh": "对话引用",
+  "descriptionZh": "四角括线框住原话与引述",
+  "tags": [
+    "引用",
+    "对话",
+    "括线"
+  ],
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "inkSecondary",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

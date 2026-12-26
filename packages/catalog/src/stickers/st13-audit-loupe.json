@@ -1,0 +1,28 @@
+{
+  "id": "st13-audit-loupe",
+  "nameZh": "财务审计放大镜",
+  "descriptionZh": "放大镜圈出财报里的审计重点",
+  "tags": [
+    "财务",
+    "审计",
+    "放大镜",
+    "证据"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "财报审计重点核对",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "圈住审计数字，手柄朝右下",
+    "color": "镜圈取中性文字色"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "inkSecondary",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": 18,
+    "scale": 0.9
+  }
+}

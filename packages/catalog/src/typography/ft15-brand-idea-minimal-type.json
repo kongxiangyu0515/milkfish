@@ -1,0 +1,35 @@
+{
+  "id": "ft15-brand-idea-minimal-type",
+  "nameZh": "品牌理念极简大字",
+  "descriptionZh": "发布会主舞台只留一句理念，极简大字撑起品牌气质",
+  "tags": [
+    "品牌理念",
+    "极简",
+    "大字",
+    "发布会"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "品牌发布会主舞台定调镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3200,
+  "slots": {
+    "text": "理念语不超过十字",
+    "signature": "品牌名不超过六字",
+    "color": "保持单色，不叠加装饰色"
+  },
+  "fontRole": "editorial",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "bg",
+    "accent": "stroke",
+    "weight": 500,
+    "fontSize": 52,
+    "tracking": 4,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  },
+  "sample": "把日常做轻一点"
+}

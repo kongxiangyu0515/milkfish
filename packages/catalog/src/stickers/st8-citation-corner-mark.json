@@ -1,0 +1,27 @@
+{
+  "id": "st8-citation-corner-mark",
+  "nameZh": "引用文献角标",
+  "descriptionZh": "标注引用出处的四角文献符号",
+  "tags": [
+    "引用",
+    "文献",
+    "角标",
+    "出处"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "论文引用、资料出处与文献标注",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "框住引用文字或文献出处区域"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 4,
+    "rotation": 0,
+    "scale": 0.88
+  }
+}

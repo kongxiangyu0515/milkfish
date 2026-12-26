@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Build Checklist Reveal with a header, stacked row cards and separate tick paths.",
+    "steps": [
+      "Create a 30 fps sequence and stack the graphics on overlay tracks.",
+      "Center a surface panel with a bold heading. Lift rows 26 units with staggered starts spread over the first half of entry. Start with empty outlined boxes.",
+      "Offset row position keyframes and use two sequential linear masks on each tick during hold.",
+      "Split hold evenly across requested checks capped at row count. Tint each box with success and trace a short downstroke then a long rising stroke during the first 65% of its slot.",
+      "Keep completed marks visible while the panel slides down 32 units and fades.",
+      "Keep the first 500 ms and final 500 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 500,
+      "holdMs": 3000,
+      "exitMs": 500,
+      "stretchMode": "hold",
+      "rowLift": 26,
+      "drawFraction": 0.65
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Build Checklist Reveal with a header, stacked row cards and separate tick paths.",
+    "steps": [
+      "Create a 30 fps composition with shape and text layers linked to palette controls.",
+      "Center a surface panel with a bold heading. Lift rows 26 units with staggered starts spread over the first half of entry. Start with empty outlined boxes.",
+      "Put each check on a shape layer and animate Trim Paths End from 0 to 100 in its hold slot.",
+      "Split hold evenly across requested checks capped at row count. Tint each box with success and trace a short downstroke then a long rising stroke during the first 65% of its slot.",
+      "Keep completed marks visible while the panel slides down 32 units and fades.",
+      "Keep the first 500 ms and final 500 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 500,
+      "holdMs": 3000,
+      "exitMs": 500,
+      "stretchMode": "hold",
+      "rowLift": 26,
+      "drawFraction": 0.65
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Build Checklist Reveal with a header, stacked row cards and separate tick paths.",
+    "steps": [
+      "Read useCurrentFrame and fps, convert local frames to milliseconds and resolve phase progress.",
+      "Center a surface panel with a bold heading. Lift rows 26 units with staggered starts spread over the first half of entry. Start with empty outlined boxes.",
+      "Set pathLength to one and reduce strokeDashoffset from one to zero for each hold slot.",
+      "Split hold evenly across requested checks capped at row count. Tint each box with success and trace a short downstroke then a long rising stroke during the first 65% of its slot.",
+      "Keep completed marks visible while the panel slides down 32 units and fades.",
+      "Keep the first 500 ms and final 500 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 500,
+      "holdMs": 3000,
+      "exitMs": 500,
+      "stretchMode": "hold",
+      "rowLift": 26,
+      "drawFraction": 0.65
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Build Checklist Reveal with a header, stacked row cards and separate tick paths.",
+    "steps": [
+      "Create a timed overlay group at shot start with separate graphic and caption layers.",
+      "Center a surface panel with a bold heading. Lift rows 26 units with staggered starts spread over the first half of entry. Start with empty outlined boxes.",
+      "Sequence the rows first. Schedule checks only for the requested leading rows after the title settles.",
+      "Split hold evenly across requested checks capped at row count. Tint each box with success and trace a short downstroke then a long rising stroke during the first 65% of its slot.",
+      "Keep completed marks visible while the panel slides down 32 units and fades.",
+      "Keep the first 500 ms and final 500 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 500,
+      "holdMs": 3000,
+      "exitMs": 500,
+      "stretchMode": "hold",
+      "rowLift": 26,
+      "drawFraction": 0.65
+    }
+  }
+}

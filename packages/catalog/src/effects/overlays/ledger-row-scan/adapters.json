@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A financial table reveals rows one at a time while a focus bar scans downward.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Reveal each row in order, then slide a highlight bar over the selected row.",
+      "[0 ms] Reveal table rows from top to bottom with a staggered fade.",
+      "[400 ms] Slide the highlight bar to the selected row and enlarge its cells.",
+      "[3200 ms] Fade the table while keeping the highlight bar position.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the selected row and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A financial table reveals rows one at a time while a focus bar scans downward.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Reveal each row in order, then slide a highlight bar over the selected row.",
+      "[0 ms] Reveal table rows from top to bottom with a staggered fade.",
+      "[400 ms] Slide the highlight bar to the selected row and enlarge its cells.",
+      "[3200 ms] Fade the table while keeping the highlight bar position.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the selected row and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A financial table reveals rows one at a time while a focus bar scans downward.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Reveal each row in order, then slide a highlight bar over the selected row.",
+      "[0 ms] Reveal table rows from top to bottom with a staggered fade.",
+      "[400 ms] Slide the highlight bar to the selected row and enlarge its cells.",
+      "[3200 ms] Fade the table while keeping the highlight bar position.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the selected row and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A financial table reveals rows one at a time while a focus bar scans downward.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Reveal each row in order, then slide a highlight bar over the selected row.",
+      "[0 ms] Reveal table rows from top to bottom with a staggered fade.",
+      "[400 ms] Slide the highlight bar to the selected row and enlarge its cells.",
+      "[3200 ms] Fade the table while keeping the highlight bar position.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the selected row and fade out as one group"
+    }
+  }
+}

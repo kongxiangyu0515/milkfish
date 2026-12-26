@@ -1,0 +1,25 @@
+{
+  "id": "ft4-minus-number",
+  "group": "headline",
+  "nameZh": "下跌数字",
+  "descriptionZh": "下跌方向数字花字，标示负向变化",
+  "tags": [
+    "涨跌",
+    "数字",
+    "下跌"
+  ],
+  "fontRole": "display",
+  "sample": "下跌",
+  "textStyle": {
+    "fill": "danger",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 54,
+    "tracking": 0,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "fx7-compound-snowball",
+  "version": "1.0.0",
+  "name": "Compound Snowball Curve",
+  "nameZh": "复利滚雪球曲线",
+  "category": "data-viz",
+  "summary": "A growth curve compounds a starting amount year by year against an optional simple-interest baseline.",
+  "summaryZh": "本金按年化利率逐年复利滚动，可叠加单利基准线作对照。",
+  "useCases": [
+    "Long-term saving explainers",
+    "Retirement accumulation stories",
+    "Wealth compounding lessons"
+  ],
+  "tags": ["scene-finance", "role-metric", "复利", "滚雪球", "长期储蓄", "增长曲线", "compound", "growth", "curve"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 500,
+    "holdMs": 3400,
+    "exitMs": 400,
+    "defaultDurationMs": 4300,
+    "minDurationMs": 1800,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Draw the curve across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle its frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "Draw the compound curve left to right and roll a snowball marker that grows as the amount rises.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the chart",
+      "defaultValue": "复利滚雪球演示"
+    },
+    {
+      "key": "principal",
+      "label": "Principal",
+      "labelZh": "起始本金",
+      "type": "number",
+      "description": "Starting amount in currency units",
+      "defaultValue": 10000,
+      "min": 0,
+      "max": 100000000,
+      "step": 1000
+    },
+    {
+      "key": "ratePct",
+      "label": "Annual rate percent",
+      "labelZh": "年化利率",
+      "type": "number",
+      "description": "Annual compound rate in percent",
+      "defaultValue": 8,
+      "min": 0,
+      "max": 30,
+      "step": 0.1
+    },
+    {
+      "key": "years",
+      "label": "Years",
+      "labelZh": "年限",
+      "type": "number",
+      "description": "Horizon of the growth curve",
+      "defaultValue": 30,
+      "min": 2,
+      "max": 60,
+      "step": 1
+    },
+    {
+      "key": "showSimple",
+      "label": "Show simple baseline",
+      "labelZh": "显示单利基准",
+      "type": "boolean",
+      "description": "Overlay a straight simple-interest baseline for comparison",
+      "defaultValue": true
+    }
+  ],
+  "defaultParams": {
+    "title": "复利滚雪球演示",
+    "principal": 10000,
+    "ratePct": 8,
+    "years": 30,
+    "showSimple": true
+  },
+  "aiDescription": "Plot an exponential curve that compounds a principal at an annual rate, with an optional straight simple-interest baseline. Draw the curve left to right and roll a marker that grows with the accumulated amount. Label the axis in years and amount. Always caption the figure as a demonstration that is not a return promise."
+}

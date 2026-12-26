@@ -1,0 +1,35 @@
+{
+  "id": "ft15-unbox-first-impression",
+  "nameZh": "开箱第一印象字",
+  "descriptionZh": "撕开包装的瞬间给出第一句感受，把情绪先递给观众",
+  "tags": [
+    "开箱",
+    "第一印象",
+    "情绪",
+    "种草"
+  ],
+  "group": "headline",
+  "family": "emotion",
+  "scenario": "开箱上手的第一眼镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "text": "第一印象不超过八字",
+    "emojiHint": "情绪强度分三档",
+    "color": "柔色作气泡底"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentSoft",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 2,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "bubble"
+  },
+  "sample": "开箱就惊艳"
+}

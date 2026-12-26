@@ -1,0 +1,35 @@
+{
+  "id": "ft11-interview-big-question",
+  "group": "headline",
+  "nameZh": "访谈提问大字",
+  "descriptionZh": "访谈节目里抛给嘉宾的提问大字",
+  "tags": [
+    "访谈",
+    "提问",
+    "对话",
+    "问句"
+  ],
+  "family": "impact",
+  "scenario": "深度访谈提问环节、主持人抛出核心问题",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "提问短句，最多十四字",
+    "guest": "嘉宾称谓，最多八字",
+    "color": "取强调色"
+  },
+  "fontRole": "sans",
+  "sample": "那一刻你在想什么",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "torn"
+  }
+}

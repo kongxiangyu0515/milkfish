@@ -1,0 +1,34 @@
+{
+  "id": "ft8-marginal-manuscript-note",
+  "nameZh": "书页边栏手记",
+  "descriptionZh": "书页边栏式小字手记与旁批",
+  "tags": [
+    "边栏",
+    "手记",
+    "旁批",
+    "书页"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "读书笔记、人物旁白与书摘批注",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "旁批不超过十四字",
+    "color": "取次要墨色"
+  },
+  "fontRole": "editorial",
+  "sample": "此处值得重读",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 400,
+    "fontSize": 28,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

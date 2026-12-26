@@ -1,0 +1,78 @@
+{
+  "id": "fx13-curtain-double-open",
+  "version": "1.0.0",
+  "name": "Curtain Double Open",
+  "nameZh": "双开帷幕拉启",
+  "category": "transitions",
+  "summary": "Close two folded curtains over the shot, then pull them apart to reveal the next one.",
+  "summaryZh": "两幅带褶皱的帷幕先合拢盖住画面，再向两侧拉开露出下一镜。",
+  "useCases": [
+    "舞台感开场转场。",
+    "节目段落切换。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "帷幕",
+    "拉启",
+    "双开",
+    "舞台",
+    "curtain",
+    "open",
+    "reveal"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 160,
+    "exitMs": 400,
+    "defaultDurationMs": 960,
+    "minDurationMs": 600,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "左右两幅帷幕向中间合拢，褶皱收拢。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 41,
+      "description": "帷幕在最中间闭合，压边亮起一道强调色。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "两幅帷幕向两侧拉开，露出后一镜。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "folds",
+      "label": "Folds",
+      "labelZh": "褶皱数量",
+      "description": "单侧帷幕的褶皱数量。",
+      "type": "number",
+      "defaultValue": 7,
+      "min": 4,
+      "max": 10,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "folds": 7
+  },
+  "aiDescription": "Close two folded curtains over the shot, then pull them apart to reveal the next one. CSS/GSAP: translate the left and right panels from the frame edges toward the center, draw alternating fold rects, then reverse them on exit while keeping the valance fixed."
+}

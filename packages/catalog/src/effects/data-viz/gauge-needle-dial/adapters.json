@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A semicircular gauge with tick marks swings a needle to the target value.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Sweep the needle from the rest position to the target angle with an ease-out.",
+      "[0 ms] Swing the needle from zero to the target angle and reveal the reading.",
+      "[500 ms] Hold the needle at the target, emphasize the value and band label.",
+      "[3300 ms] Fade the dial while keeping the needle angle fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the needle at the target and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A semicircular gauge with tick marks swings a needle to the target value.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Sweep the needle from the rest position to the target angle with an ease-out.",
+      "[0 ms] Swing the needle from zero to the target angle and reveal the reading.",
+      "[500 ms] Hold the needle at the target, emphasize the value and band label.",
+      "[3300 ms] Fade the dial while keeping the needle angle fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the needle at the target and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A semicircular gauge with tick marks swings a needle to the target value.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Sweep the needle from the rest position to the target angle with an ease-out.",
+      "[0 ms] Swing the needle from zero to the target angle and reveal the reading.",
+      "[500 ms] Hold the needle at the target, emphasize the value and band label.",
+      "[3300 ms] Fade the dial while keeping the needle angle fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the needle at the target and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A semicircular gauge with tick marks swings a needle to the target value.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Sweep the needle from the rest position to the target angle with an ease-out.",
+      "[0 ms] Swing the needle from zero to the target angle and reveal the reading.",
+      "[500 ms] Hold the needle at the target, emphasize the value and band label.",
+      "[3300 ms] Fade the dial while keeping the needle angle fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the needle at the target and fade out as one group"
+    }
+  }
+}

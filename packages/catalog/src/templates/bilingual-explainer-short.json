@@ -1,0 +1,50 @@
+{
+  "id": "bilingual-explainer-short",
+  "name": "Bilingual Explainer · Why Does a Straw Look Bent?",
+  "nameZh": "双语科普 · 吸管为什么弯了？",
+  "vertical": "general",
+  "description": "Use a glass of water to teach refraction in a vertical science short. Pair the narration with bilingual captions, then recap the experiment in three steps. #Science #Bilingual #Refraction",
+  "descriptionZh": "适合竖屏科普短视频。用一杯水演示光的折射，配中英双语字幕讲解，再用三步回顾实验。#科普 #双语 #折射",
+  "recommendedPaletteId": "editorial-cream",
+  "recommendedAspectRatio": "9:16",
+  "shots": [
+    {
+      "effectId": "hook-title-card",
+      "durationMs": 3100,
+      "params": {
+        "kicker": "光学 / OPTICS",
+        "headline": "吸管为什么弯了？",
+        "subheadline": "Why does the straw look bent?",
+        "align": "center",
+        "showGuides": false
+      },
+      "note": "从侧面拍摄水杯，让吸管的错位清晰可见。 / Film the glass from the side to show the offset at the waterline."
+    },
+    {
+      "effectId": "bilingual-subtitle-bar",
+      "durationMs": 4500,
+      "params": {
+        "words": ["光从水中", "斜射入空气时，", "会改变方向。"],
+        "translation": "Light bends as it passes from water into air at an angle.",
+        "speaker": "解说 / VO"
+      },
+      "note": "在水面处画出光线的转折，跟随旁白逐段高亮。 / Trace the bend at the waterline and highlight each spoken phrase."
+    },
+    {
+      "effectId": "three-point-takeaway",
+      "durationMs": 5900,
+      "params": {
+        "heading": "动手试试 / Try it",
+        "badge": "三步 / 3 steps",
+        "items": ["放入吸管 / Add a straw", "加水至半杯 / Fill halfway", "从侧面看 / Look from the side"]
+      },
+      "note": "每出现一步就演示对应动作。 / Demonstrate each step as it appears."
+    },
+    {
+      "effectId": "film-flash-cut",
+      "durationMs": 500,
+      "params": { "intensity": 0.7 },
+      "note": "在闪光峰值切回开场的水杯特写。 / Cut back to the opening close-up at peak exposure."
+    }
+  ]
+}

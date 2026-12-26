@@ -1,0 +1,25 @@
+{
+  "id": "ft4-pitfall-alert",
+  "group": "headline",
+  "nameZh": "避坑警告",
+  "descriptionZh": "醒目警告花字，提醒观众避开常见误区",
+  "tags": [
+    "避坑",
+    "警告",
+    "口播"
+  ],
+  "fontRole": "display",
+  "sample": "千万别踩",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "id": "fx6-paper-tear-wipe",
+  "version": "1.0.0",
+  "name": "Paper Tear Wipe",
+  "nameZh": "手撕纸张过场",
+  "category": "transitions",
+  "summary": "Sweep a rough-edged torn paper sheet across the frame to reveal the next scene.",
+  "summaryZh": "毛边撕纸横扫画面，露出下一镜头。",
+  "useCases": [
+    "Documentary chapters",
+    "Storytime cuts"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "转场",
+    "撕纸",
+    "纸张",
+    "擦除",
+    "过场"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 180,
+    "exitMs": 380,
+    "defaultDurationMs": 940,
+    "minDurationMs": 520,
+    "maxDurationMs": 2400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally. Keep the paper sheet covering the full frame during hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide a jagged torn paper sheet across the frame from the entry edge until it covers the whole stage.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 40.43,
+      "description": "Hold the paper sheet fully covering the frame while fibers and a deckle shadow breathe gently.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 59.57,
+      "description": "Continue the paper sheet off the opposite edge and reveal the incoming scene beneath its trailing tear.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "tilt",
+      "label": "Tear tilt",
+      "labelZh": "撕裂倾斜",
+      "description": "Slant of the torn paper seam in degrees.",
+      "type": "number",
+      "defaultValue": 5,
+      "min": -12,
+      "max": 12,
+      "step": 1
+    },
+    {
+      "key": "fiber",
+      "label": "Fiber strength",
+      "labelZh": "纸纹强度",
+      "description": "Opacity of the torn paper fiber texture.",
+      "type": "number",
+      "defaultValue": 0.6,
+      "min": 0.2,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "defaultParams": {
+    "tilt": 5,
+    "fiber": 0.6
+  },
+  "aiDescription": "Slide a jagged torn paper sheet across the frame from the entry edge until it covers the whole stage. Hold the paper sheet fully covering the frame while fibers and a deckle shadow breathe gently. Continue the paper sheet off the opposite edge and reveal the incoming scene beneath its trailing tear. Scale all three phases proportionally. Keep the paper sheet covering the full frame during hold. CSS/GSAP: Clip the incoming scene with a jagged polygon that follows the trailing tear edge while translating a paper sheet polygon with matching deckle points."
+}

@@ -1,0 +1,75 @@
+node_modules/
+.next/
+.next-build/
+out/
+dist/
+coverage/
+.turbo/
+*.tsbuildinfo
+.env*.local
+.DS_Store
+Thumbs.db
+
+# Source footage and rendered video/audio, at any depth.
+*.[mM][pP]4
+*.[mM][oO][vV]
+*.m4v
+*.[mM][kK][vV]
+*.[pP][nN][gG]
+*.webm
+*.avi
+*.wav
+*.pcm
+*.aac
+*.m4a
+*.mp3
+*.flac
+# The four short, synthesized cues are runtime source assets.
+!/assets/sfx/impact-boom.wav
+!/assets/sfx/pop.wav
+!/assets/sfx/ding.wav
+!/assets/sfx/whoosh.wav
+
+# Local production, research and coordination files
+/outputs/
+/tasks/
+/opencode.jsonc
+/docs/qa/
+/docs/research/
+/docs/WAVE_*
+/docs/tasks/
+/docs/AGENT_THREADS.md
+/docs/MORNING_REPORT.md
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.psd
+*.ai
+*.prproj
+
+# Intermediate frames, edit timelines, local source paths and partial media.
+.milkfish-*/
+.milkfish-media-index.json
+BROLL_MEMORY.md
+/apps/web/media/
+*.tmp
+*.part
+*.f32
+*.yuv
+
+# Commercial After Effects projects/templates and their fonts never enter the repo.
+*.aep
+*.aet
+*.aepx
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.eot
+
+# External local asset roots and exported drafts stay on the machine, not in git.
+.milkfish-previews/
+milkfish-templates/
+milkfish-drafts/

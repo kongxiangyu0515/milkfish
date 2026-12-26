@@ -1,0 +1,27 @@
+{
+  "id": "st10-keyboard-shortcut-cap",
+  "group": "focus",
+  "nameZh": "键盘快捷键帽",
+  "descriptionZh": "键帽形状强调要按下的那个键",
+  "tags": [
+    "键盘",
+    "快捷键",
+    "键帽"
+  ],
+  "family": "infographic",
+  "scenario": "快捷键操作演示镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "键帽贴合按键轮廓，重心稍偏右下",
+    "shape": "键帽方角"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "inkSecondary",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

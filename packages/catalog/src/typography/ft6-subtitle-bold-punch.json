@@ -1,0 +1,25 @@
+{
+  "id": "ft6-subtitle-bold-punch",
+  "nameZh": "主字幕加粗",
+  "descriptionZh": "主字幕加粗强调重点句",
+  "tags": [
+    "字幕",
+    "加粗",
+    "强调"
+  ],
+  "group": "headline",
+  "fontRole": "display",
+  "sample": "重点就这一句",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

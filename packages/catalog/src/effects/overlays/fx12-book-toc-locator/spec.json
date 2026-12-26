@@ -1,0 +1,115 @@
+{
+  "id": "fx12-book-toc-locator",
+  "version": "1.0.0",
+  "name": "Book Table Locator",
+  "nameZh": "书籍目录定位条",
+  "category": "overlays",
+  "summary": "Chapter rows stack along a vertical spine while a bookmark slides to the active chapter and its page.",
+  "summaryZh": "目录条目沿竖轴排列，书签滑到当前章节并高亮页码。",
+  "useCases": [
+    "书籍拆解、长文导航等讲解。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-progress",
+    "目录",
+    "导航",
+    "chapters",
+    "toc",
+    "bookmark"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 3000,
+    "exitMs": 340,
+    "defaultDurationMs": 3680,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "竖轴与目录条目淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "书签从顶部下滑。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 48,
+      "description": "书签停在当前章节，整行转为强调底色。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 76,
+      "description": "右侧页码同步翻到当前位置。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "book",
+      "label": "Book",
+      "labelZh": "书名",
+      "description": "单行，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "第七章"
+    },
+    {
+      "key": "chapters",
+      "label": "Chapters",
+      "labelZh": "章节",
+      "description": "3 至 6 条，每条最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "开篇",
+        "方法",
+        "案例",
+        "复盘"
+      ]
+    },
+    {
+      "key": "current",
+      "label": "Current chapter",
+      "labelZh": "当前章节",
+      "description": "1 至 6，表示定位到第几条。",
+      "type": "number",
+      "defaultValue": 3,
+      "min": 1,
+      "max": 6,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "book": "第七章",
+    "chapters": [
+      "开篇",
+      "方法",
+      "案例",
+      "复盘"
+    ],
+    "current": 3
+  },
+  "aiDescription": "Draw a vertical spine with chapter rows and page numbers on the right. Slide a bookmark ribbon to the active chapter, highlight the row, and flip the page number. CSS/GSAP: tween the ribbon translateY, then pop the row fill and count the page number."
+}

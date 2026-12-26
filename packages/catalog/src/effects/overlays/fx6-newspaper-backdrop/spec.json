@@ -1,0 +1,85 @@
+{
+  "id": "fx6-newspaper-backdrop",
+  "version": "1.0.0",
+  "name": "Vintage Newspaper Backdrop",
+  "nameZh": "复古报刊纹理底板",
+  "category": "overlays",
+  "summary": "Lay out a vintage newspaper spread with masthead rules, columns and halftone photo.",
+  "summaryZh": "复古报纸版面展开，报头、分栏与网点照片依次浮现。",
+  "useCases": [
+    "History explainers",
+    "Editorial monologues"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-overview",
+    "底纹",
+    "报刊",
+    "复古",
+    "排版",
+    "纸张"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 2800,
+    "exitMs": 320,
+    "defaultDurationMs": 3500,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 380 ms entrance and 320 ms exit. Stretch only the held newspaper spread."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Raise the newspaper sheet, draw the double masthead rules and set the masthead title.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.86,
+      "description": "Stagger the body columns and halftone photo block while an accent reading rule glides down the lead column.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.86,
+      "description": "Lower the sheet, fade the columns and settle the backdrop.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "masthead",
+      "label": "Masthead title",
+      "labelZh": "报头文字",
+      "description": "Title printed across the newspaper masthead, up to 22 characters.",
+      "type": "string",
+      "defaultValue": "THE DAILY LEDGER"
+    },
+    {
+      "key": "columns",
+      "label": "Column count",
+      "labelZh": "分栏数量",
+      "description": "Number of body text columns across the newspaper spread.",
+      "type": "number",
+      "defaultValue": 3,
+      "min": 2,
+      "max": 4,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "masthead": "THE DAILY LEDGER",
+    "columns": 3
+  },
+  "aiDescription": "Raise the newspaper sheet, draw the double masthead rules and set the masthead title. Stagger the body columns and halftone photo block while an accent reading rule glides down the lead column. Lower the sheet, fade the columns and settle the backdrop. Keep the 380 ms entrance and 320 ms exit. Stretch only the held newspaper spread. CSS/GSAP: Lay out the spread as a CSS grid of paper columns, animate the masthead letter spacing and translate a reading rule down the lead column."
+}

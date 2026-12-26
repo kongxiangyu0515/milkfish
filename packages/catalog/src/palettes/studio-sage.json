@@ -1,0 +1,27 @@
+{
+  "id": "studio-sage",
+  "name": "Studio Sage",
+  "nameZh": "森绿陶土",
+  "description": "Botanical neutrals with forest ink and fired clay.",
+  "descriptionZh": "植物灰绿衬托森林墨色与陶土红。",
+  "mode": "light",
+  "tags": [
+    "botanical",
+    "calm"
+  ],
+  "tokens": {
+    "bg": "#EFF3EA",
+    "surface": "#FCFFF8",
+    "surfaceAlt": "#DFE9DC",
+    "inkPrimary": "#142F24",
+    "inkSecondary": "#334F41",
+    "inkMuted": "#4B6155",
+    "accent": "#17563F",
+    "accentAlt": "#9D4029",
+    "accentSoft": "#C8E1CE",
+    "stroke": "#779783",
+    "highlight": "#ECD388",
+    "danger": "#A82F32",
+    "success": "#216137"
+  }
+}

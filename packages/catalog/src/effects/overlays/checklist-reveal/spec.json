@@ -1,0 +1,101 @@
+{
+  "id": "checklist-reveal",
+  "version": "1.0.0",
+  "name": "Checklist Reveal",
+  "nameZh": "要点逐条勾选清单",
+  "category": "overlays",
+  "summary": "Stacked cards settle in sequence before success checks draw down the list.",
+  "summaryZh": "清单卡片依次落位，停留阶段逐项描出勾号。",
+  "useCases": [
+    "Lesson recap",
+    "Preflight checklist",
+    "Step summary"
+  ],
+  "tags": ["scene-structure", "role-list", "章节与总结", "结构", "清单",
+    "checklist",
+    "summary",
+    "steps"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 500,
+    "holdMs": 3000,
+    "exitMs": 500,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1800,
+    "maxDurationMs": 15000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the first 500 ms and final 500 ms fixed. Allocate remaining time to the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Center a surface panel with a bold heading. Lift rows 26 units with staggered starts spread over the first half of entry. Start with empty outlined boxes.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12.5,
+      "description": "Split hold evenly across requested checks capped at row count. Tint each box with success and trace a short downstroke then a long rising stroke during the first 65% of its slot.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 87.5,
+      "description": "Keep completed marks visible while the panel slides down 32 units and fades.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "清单标题",
+      "type": "string",
+      "description": "Heading above the task rows.",
+      "defaultValue": "Before export"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "要点",
+      "type": "string-list",
+      "description": "Three to five rows in completion order.",
+      "defaultValue": [
+        "Lock the edit",
+        "Balance audio",
+        "Review captions",
+        "Check framing"
+      ]
+    },
+    {
+      "key": "checkedCount",
+      "label": "Checked count",
+      "labelZh": "勾选数量",
+      "type": "number",
+      "description": "Number of leading rows to complete, capped at list length.",
+      "defaultValue": 4,
+      "min": 0,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "Before export",
+    "items": [
+      "Lock the edit",
+      "Balance audio",
+      "Review captions",
+      "Check framing"
+    ],
+    "checkedCount": 4
+  },
+  "aiDescription": "Use a header, stacked row cards and separate tick paths on the palette bg with inkPrimary type. Size units relative to a 720-unit short edge. Center a surface panel with a bold heading. Lift rows 26 units with staggered starts spread over the first half of entry. Start with empty outlined boxes. Split hold evenly across requested checks capped at row count. Tint each box with success and trace a short downstroke then a long rising stroke during the first 65% of its slot. Keep completed marks visible while the panel slides down 32 units and fades. Keep the first 500 ms and final 500 ms fixed. Allocate remaining time to the hold."
+}

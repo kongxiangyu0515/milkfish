@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-food-explore-list",
+  "group": "demo",
+  "nameZh": "探店攻略清单",
+  "descriptionZh": "探店开场、路线拆解、价位证据、优缺点对比、手绘圈选聚焦、打卡清单、榜单总结与推镜快切",
+  "tags": [
+    "探店",
+    "攻略",
+    "清单"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft6-hook-cold-open"
+        },
+        "sfxHint": "pop",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "metro-line-progress"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx9-pricing-tier-cards",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "pros-cons-pk"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st6-hand-double-circle"
+        }
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft4-step-guide"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft4-rank-top-three"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "fx6-zoom-punch-cut",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

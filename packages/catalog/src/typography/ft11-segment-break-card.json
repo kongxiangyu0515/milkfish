@@ -1,0 +1,35 @@
+{
+  "id": "ft11-segment-break-card",
+  "group": "headline",
+  "nameZh": "环节转场卡字",
+  "descriptionZh": "综艺环节切换时出现的转场卡字",
+  "tags": [
+    "环节",
+    "转场",
+    "切换",
+    "综艺"
+  ],
+  "family": "navigation",
+  "scenario": "综艺环节切换、节目段落之间的转场卡",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "text": "环节名称，最多十字",
+    "round": "环节序号，最多四字",
+    "color": "取强调色"
+  },
+  "fontRole": "display",
+  "sample": "进入第二轮挑战",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 3,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

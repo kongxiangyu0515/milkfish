@@ -1,0 +1,89 @@
+{
+  "id": "proof-loupe",
+  "name": "Proof Loupe",
+  "nameZh": "局部放大镜",
+  "category": "overlays",
+  "version": "1.0.0",
+  "summary": "Connect a precise source location to a circular magnified copy.",
+  "summaryZh": "浏览器证据窗擦亮原位，连线至 1.28× 圆形放大镜。",
+  "useCases": [
+    "Fine print",
+    "Source verification",
+    "Interface tutorial"
+  ],
+  "tags": ["scene-screen", "role-focus", "录屏与标注", "教程", "聚焦",
+    "magnifier",
+    "proof",
+    "detail",
+    "browser-evidence", "手绘荧光笔"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 1800,
+    "exitMs": 200,
+    "defaultDurationMs": 2400,
+    "minDurationMs": 1100,
+    "maxDurationMs": 6500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+  },
+  "paramFields": [
+    {
+      "key": "target",
+      "label": "Target",
+      "labelZh": "放大位置",
+      "description": "Normalized x and y inside the source document, one coordinate per line.",
+      "defaultValue": [
+        0.38,
+        0.48
+      ],
+      "type": "string-list"
+    },
+    {
+      "key": "zoom",
+      "label": "Zoom",
+      "labelZh": "放大倍率",
+      "description": "Magnification of the duplicate around the target.",
+      "defaultValue": 1.28,
+      "type": "number",
+      "min": 1,
+      "max": 3,
+      "step": 0.1
+    }
+  ],
+  "defaultParams": {
+    "target": [
+      0.38,
+      0.48
+    ],
+    "zoom": 1.28
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Brush a rough highlight across the browser window and expand an accent ring at the target. Draw a connector toward the free side and open a circular lens there. Stack the lens below the source in portrait.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 16.67,
+      "description": "Duplicate the same source under a circular crop. Keep the target pixel at the lens center and use the requested zoom, default 1.28×.",
+      "easing": "static"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.67,
+      "description": "Move the shrinking lens back to the target and erase the connector from the lens end.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Use 100 units per short edge, bg canvas, surface panels, stroke outlines and inkPrimary text. Brush a rough highlight across the browser window and expand an accent ring at the target. Draw a connector toward the free side and open a circular lens there. Stack the lens below the source in portrait. Duplicate the same source under a circular crop. Keep the target pixel at the lens center and use the requested zoom, default 1.28×. Move the shrinking lens back to the target and erase the connector from the lens end. Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose. CSS/GSAP: Use a circular overflow:hidden wrapper. Offset a scaled source copy by the negative target coordinates and tween the wrapper center and strokeDashoffset together."
+}

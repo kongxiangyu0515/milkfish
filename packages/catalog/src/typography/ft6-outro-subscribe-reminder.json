@@ -1,0 +1,25 @@
+{
+  "id": "ft6-outro-subscribe-reminder",
+  "nameZh": "片尾订阅提醒",
+  "descriptionZh": "提醒订阅并开启提醒",
+  "tags": [
+    "片尾",
+    "订阅",
+    "提醒"
+  ],
+  "group": "headline",
+  "fontRole": "sans",
+  "sample": "订阅后第一时间看到",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

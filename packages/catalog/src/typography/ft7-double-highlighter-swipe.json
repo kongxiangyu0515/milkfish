@@ -1,0 +1,33 @@
+{
+  "id": "ft7-double-highlighter-swipe",
+  "nameZh": "荧光笔双层高亮",
+  "descriptionZh": "两层荧光笔叠划标出原文重点句",
+  "tags": [
+    "高亮",
+    "划重点",
+    "原文"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "原文重点双层荧光标记",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "原文重点短句，最多十六字",
+    "color": "选用荧光笔高亮令牌"
+  },
+  "fontRole": "sans",
+  "sample": "重点就在这一句",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "fx10-rednote-gallery-card",
+  "version": "1.0.0",
+  "name": "Rednote Gallery Card",
+  "nameZh": "小红书图文卡弹入",
+  "category": "overlays",
+  "summary": "Pop a rounded gallery card in with a cover block, then reveal title, caption and like count.",
+  "summaryZh": "圆角图文卡片带着封面色块弹入，标题、说明与点赞数依次浮现。",
+  "useCases": [
+    "探店笔记开场",
+    "图文种草封面",
+    "好物分享卡片"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-hook",
+    "笔记",
+    "图文",
+    "种草"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "封面卡片带着轻微倾斜与回弹弹入，封面色块与标签同时亮起。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "标题与说明按行浮现，作者头像、点赞数与收藏飘带依次落位。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "整张卡片向下漂移淡出，只留一层浅色底纹。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "卡片标题，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "周末探店笔记"
+    },
+    {
+      "key": "caption",
+      "label": "Caption",
+      "labelZh": "说明",
+      "description": "卡片说明，最多 28 个字。",
+      "type": "string",
+      "defaultValue": "藏在巷子里的宝藏小店"
+    },
+    {
+      "key": "likes",
+      "label": "Likes",
+      "labelZh": "点赞数",
+      "description": "展示的点赞数量，上限 99999。",
+      "type": "number",
+      "defaultValue": 2860,
+      "min": 0,
+      "max": 99999,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "周末探店笔记",
+    "caption": "藏在巷子里的宝藏小店",
+    "likes": 2860
+  },
+  "aiDescription": "Pop the cover card in with a slight tilt and overshoot while the cover block and tag light up. Reveal the title and caption line by line, then settle the author avatar, like count and save ribbon. Drift the whole card down and fade it out, leaving only a soft plate behind. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Scale and rotate the card from 0.82 with easeOutBack, then stagger title, caption and the like counter."
+}

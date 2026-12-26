@@ -1,0 +1,33 @@
+{
+  "id": "punch-line",
+  "group": "headline",
+  "nameZh": "重锤金句",
+  "descriptionZh": "荧光底衬与弹性落点打出记忆点",
+  "tags": [
+    "金句",
+    "重锤",
+    "记忆点"
+  ],
+  "family": "impact",
+  "scenario": "记忆点金句重锤",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "记忆点短句 ≤ 18 字",
+    "color": "highlight"
+  },
+  "fontRole": "display",
+  "sample": "一句话记住它",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "highlight",
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pal4-early-winter-cedar-grey",
+  "name": "Early Winter Cedar Grey",
+  "nameZh": "初冬雪松灰",
+  "description": "Cedar green and snow grey for calm seasonal product stories.",
+  "descriptionZh": "雪松绿配落雪灰，冷静克制，适合初冬季节感的产品叙事。",
+  "mode": "light",
+  "tags": [
+    "winter",
+    "cedar",
+    "calm"
+  ],
+  "tokens": {
+    "bg": "#F1F3F2",
+    "surface": "#FCFDFC",
+    "surfaceAlt": "#DDE3E0",
+    "inkPrimary": "#1C2422",
+    "inkSecondary": "#35443F",
+    "inkMuted": "#586A63",
+    "accent": "#3B5B50",
+    "accentAlt": "#5E7F72",
+    "accentSoft": "#CFDCD6",
+    "stroke": "#94A9A0",
+    "highlight": "#A9C7B6",
+    "danger": "#A64A44",
+    "success": "#3D6B53"
+  }
+}

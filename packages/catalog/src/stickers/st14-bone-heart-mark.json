@@ -1,0 +1,27 @@
+{
+  "id": "st14-bone-heart-mark",
+  "group": "focus",
+  "nameZh": "骨头爱心标",
+  "descriptionZh": "骨头爱心角标圈住毛孩子的最爱",
+  "tags": [
+    "骨头",
+    "爱心",
+    "萌宠",
+    "标注"
+  ],
+  "family": "emotion",
+  "scenario": "宠物零食、玩具与喜爱瞬间",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "角标贴在零食或玩具旁，避开花字"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 5,
+    "rotation": 8,
+    "scale": 0.8
+  }
+}

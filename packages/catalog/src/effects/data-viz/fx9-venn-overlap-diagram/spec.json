@@ -1,0 +1,95 @@
+{
+  "id": "fx9-venn-overlap-diagram",
+  "version": "1.0.0",
+  "name": "Venn Overlap Diagram",
+  "nameZh": "双圆交集关系图",
+  "category": "data-viz",
+  "summary": "Slide two labeled rings together and bloom their shared middle.",
+  "summaryZh": "两个带标签的圆环相向合拢，交集中的共同点最后亮起。",
+  "useCases": [
+    "两个概念的共同点与差异讲解。"
+  ],
+  "tags": ["scene-compare", "role-explain", "交集", "关系", "对照",
+    "venn",
+    "overlap",
+    "sets"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 350,
+    "defaultDurationMs": 3750,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题淡入，两个圆环从左右两侧滑入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "圆环合拢到位后交集区域亮起，共同点标签最后浮现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "两种说法的交集"
+    },
+    {
+      "key": "left",
+      "label": "Left Set",
+      "labelZh": "左侧集合",
+      "description": "最多 8 个字。",
+      "type": "string",
+      "defaultValue": "长期收益"
+    },
+    {
+      "key": "right",
+      "label": "Right Set",
+      "labelZh": "右侧集合",
+      "description": "最多 8 个字。",
+      "type": "string",
+      "defaultValue": "短期波动"
+    },
+    {
+      "key": "middle",
+      "label": "Shared",
+      "labelZh": "共同点",
+      "description": "最多 8 个字。",
+      "type": "string",
+      "defaultValue": "风险同源"
+    }
+  ],
+  "defaultParams": {
+    "title": "两种说法的交集",
+    "left": "长期收益",
+    "right": "短期波动",
+    "middle": "风险同源"
+  },
+  "aiDescription": "Slide two labeled rings in from opposite sides until they overlap, then bloom the lens-shaped intersection and reveal the shared label. CSS/GSAP: animate the two ring groups with translateX and easeOutCubic, then fade the lens path from 0 to full opacity."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pal4-racing-carbon-red",
+  "name": "Racing Carbon Red",
+  "nameZh": "赛车竞速炭黑红",
+  "description": "Carbon black with racing red and amber telemetry marks.",
+  "descriptionZh": "炭黑底盘配竞速红与琥珀遥测标记，速度感直接拉满。",
+  "mode": "dark",
+  "tags": [
+    "racing",
+    "carbon",
+    "red"
+  ],
+  "tokens": {
+    "bg": "#0B0B0C",
+    "surface": "#141416",
+    "surfaceAlt": "#1F1F22",
+    "inkPrimary": "#F2F2F4",
+    "inkSecondary": "#CFCFD4",
+    "inkMuted": "#A0A0A8",
+    "accent": "#D7262E",
+    "accentAlt": "#E8A03C",
+    "accentSoft": "#2A1214",
+    "stroke": "#6E6E76",
+    "highlight": "#FF7A70",
+    "danger": "#E23A34",
+    "success": "#6FC08C"
+  }
+}

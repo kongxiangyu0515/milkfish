@@ -1,0 +1,81 @@
+{
+  "id": "fx7-policy-term-matrix",
+  "version": "1.0.0",
+  "name": "Policy Term Matrix",
+  "nameZh": "保单条款核心维度矩阵",
+  "category": "data-viz",
+  "summary": "A row matrix lists each policy dimension with its content and a rating badge.",
+  "summaryZh": "用矩阵逐行列出保单核心维度、具体内容与评级标签。",
+  "useCases": [
+    "Policy term walkthroughs",
+    "Insurance due diligence",
+    "Contract explainers"
+  ],
+  "tags": ["scene-insurance", "role-analysis", "保单", "条款", "维度", "矩阵", "policy", "terms"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3300,
+    "exitMs": 400,
+    "defaultDurationMs": 4150,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Reveal rows across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Reveal each dimension row top to bottom with its content and rating badge.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the matrix",
+      "defaultValue": "保单核心维度"
+    },
+    {
+      "key": "rows",
+      "label": "Rows",
+      "labelZh": "维度行",
+      "type": "string-list",
+      "description": "One dimension,content,rating triple per row, comma separated",
+      "defaultValue": [
+        "保障期限,终身保障,长",
+        "缴费方式,分期或趸交,可选",
+        "现金价值,逐年累积,中",
+        "分红性质,非保证演示,需关注"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "保单核心维度",
+    "rows": [
+      "保障期限,终身保障,长",
+      "缴费方式,分期或趸交,可选",
+      "现金价值,逐年累积,中",
+      "分红性质,非保证演示,需关注"
+    ]
+  },
+  "aiDescription": "Render a matrix of policy dimensions as rows, each with a bold dimension name, a content description and a rating badge colored by sentiment. Reveal rows top to bottom and caption the matrix as an illustrative summary, not legal advice."
+}

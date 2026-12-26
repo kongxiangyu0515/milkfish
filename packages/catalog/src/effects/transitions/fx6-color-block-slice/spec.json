@@ -1,0 +1,88 @@
+{
+  "id": "fx6-color-block-slice",
+  "version": "1.0.0",
+  "name": "Color Block Slice",
+  "nameZh": "色块斜切过场",
+  "category": "transitions",
+  "summary": "Drive staggered slanted color blocks across the frame to slice from one scene to the next.",
+  "summaryZh": "多道斜切色块错峰掠过，把画面切成下一镜头。",
+  "useCases": [
+    "Fast paced explainers",
+    "Promo rhythm cuts"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "转场",
+    "色块",
+    "斜切",
+    "遮罩",
+    "节奏"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 160,
+    "exitMs": 320,
+    "defaultDurationMs": 800,
+    "minDurationMs": 450,
+    "maxDurationMs": 2000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally. Keep the blocks covering the frame during hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Drive staggered slanted color blocks in from the lead edge using palette accents until they cover the stage.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 40,
+      "description": "Hold the tiled color blocks with a slim highlight sheen sliding across their edges.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 60,
+      "description": "Continue the blocks off the trailing edge in the same order to uncover the incoming scene.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "blockCount",
+      "label": "Block count",
+      "labelZh": "色块数量",
+      "description": "Number of slanted color blocks that tile the frame at hold.",
+      "type": "number",
+      "defaultValue": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1
+    },
+    {
+      "key": "angle",
+      "label": "Slice angle",
+      "labelZh": "斜切角度",
+      "description": "Slant of each color block edge in degrees.",
+      "type": "number",
+      "defaultValue": 22,
+      "min": 10,
+      "max": 35,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "blockCount": 4,
+    "angle": 22
+  },
+  "aiDescription": "Drive staggered slanted color blocks in from the lead edge using palette accents until they cover the stage. Hold the tiled color blocks with a slim highlight sheen sliding across their edges. Continue the blocks off the trailing edge in the same order to uncover the incoming scene. Scale all three phases proportionally. Keep the blocks covering the frame during hold. CSS/GSAP: Use skewed parallelogram divs or SVG polygons translated across the frame with a staggered offset and alternating palette fills."
+}

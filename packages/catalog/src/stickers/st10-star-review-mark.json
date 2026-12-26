@@ -1,0 +1,27 @@
+{
+  "id": "st10-star-review-mark",
+  "group": "focus",
+  "nameZh": "星级实测标",
+  "descriptionZh": "星级环绕标出实测结论",
+  "tags": [
+    "星级",
+    "实测",
+    "评分"
+  ],
+  "family": "numeric",
+  "scenario": "实测评分展示镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "星环罩住评分数字，旋转保持正圆",
+    "shape": "圆形星环"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "highlight",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 1.05
+  }
+}

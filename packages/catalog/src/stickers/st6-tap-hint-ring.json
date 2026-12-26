@@ -1,0 +1,19 @@
+{
+  "id": "st6-tap-hint-ring",
+  "nameZh": "点击提示圈",
+  "descriptionZh": "圆圈提示可点击的控件",
+  "tags": [
+    "点击",
+    "提示",
+    "圈选"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "ring",
+    "stroke": "highlight",
+    "highlight": "inkPrimary",
+    "thickness": 5,
+    "rotation": 6,
+    "scale": 0.8
+  }
+}

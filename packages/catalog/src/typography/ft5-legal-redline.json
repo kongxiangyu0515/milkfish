@@ -1,0 +1,25 @@
+{
+  "id": "ft5-legal-redline",
+  "group": "headline",
+  "nameZh": "法律红线",
+  "descriptionZh": "法律风险红线警示",
+  "tags": [
+    "法律",
+    "红线",
+    "警示"
+  ],
+  "fontRole": "display",
+  "sample": "这条线碰不得",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

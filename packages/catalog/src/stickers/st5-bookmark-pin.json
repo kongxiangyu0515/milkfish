@@ -1,0 +1,19 @@
+{
+  "id": "st5-bookmark-pin",
+  "group": "pointer",
+  "nameZh": "收藏书签",
+  "descriptionZh": "斜向箭头标记值得收藏的位置",
+  "tags": [
+    "收藏",
+    "书签",
+    "标记"
+  ],
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 6,
+    "rotation": 135,
+    "scale": 0.8
+  }
+}

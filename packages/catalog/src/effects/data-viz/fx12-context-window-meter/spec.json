@@ -1,0 +1,102 @@
+{
+  "id": "fx12-context-window-meter",
+  "version": "1.0.0",
+  "name": "Context Window Meter",
+  "nameZh": "上下文容量进度条",
+  "category": "data-viz",
+  "summary": "A capacity gauge fills to the current usage and tints the overflow past the threshold.",
+  "summaryZh": "容量刻度尺从未占用填到当前占用，越过阈值的区段转为警示色。",
+  "useCases": [
+    "上下文容量、缓存占用等容量讲解。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-metric",
+    "进度",
+    "容量",
+    "meter",
+    "capacity",
+    "context"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 2800,
+    "exitMs": 320,
+    "defaultDurationMs": 3440,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与刻度尺淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "填充段从左侧推进到当前占用，数字同步累加。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 55,
+      "description": "越过阈值的区段转为警示色，阈值标记闪烁。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "上下文占用"
+    },
+    {
+      "key": "used",
+      "label": "Used percent",
+      "labelZh": "当前占用",
+      "description": "当前占用百分比。",
+      "type": "number",
+      "defaultValue": 68,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "threshold",
+      "label": "Threshold percent",
+      "labelZh": "预警阈值",
+      "description": "预警阈值百分比。",
+      "type": "number",
+      "defaultValue": 80,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "上下文占用",
+    "used": 68,
+    "threshold": 80
+  },
+  "aiDescription": "Draw a long rounded gauge with tick marks. Fill it to the usage value, tint the segment past the threshold, and count the percentage up while the fill grows. CSS/GSAP: tween the fill width and a numeric counter together, then blink the threshold marker once."
+}

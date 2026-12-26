@@ -1,0 +1,33 @@
+{
+  "id": "ft7-red-black-alert-ticker",
+  "nameZh": "红黑警报滚动条",
+  "descriptionZh": "红黑警示条横贯画面拉满紧急感",
+  "tags": [
+    "警告",
+    "红黑",
+    "横幅"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "紧急警报横条预警",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "警报短句，最多十二字",
+    "color": "选用红黑警示令牌"
+  },
+  "fontRole": "sans",
+  "sample": "全体注意，马上停手",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 38,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  }
+}

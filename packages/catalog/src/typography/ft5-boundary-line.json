@@ -1,0 +1,25 @@
+{
+  "id": "ft5-boundary-line",
+  "group": "caption",
+  "nameZh": "边界声明",
+  "descriptionZh": "拒绝与边界表达引语",
+  "tags": [
+    "职场",
+    "边界",
+    "引言"
+  ],
+  "fontRole": "editorial",
+  "sample": "这件事我不接",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 500,
+    "fontSize": 42,
+    "tracking": 3,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

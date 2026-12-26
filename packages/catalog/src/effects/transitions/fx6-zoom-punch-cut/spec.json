@@ -1,0 +1,97 @@
+{
+  "id": "fx6-zoom-punch-cut",
+  "version": "1.0.0",
+  "name": "Zoom Punch Cut",
+  "nameZh": "节奏推进缩放过场",
+  "category": "transitions",
+  "summary": "Punch into the outgoing shot and snap out of a beat flash on the incoming shot.",
+  "summaryZh": "旧镜头快速推进，在节拍闪光中切入新镜头并回弹。",
+  "useCases": [
+    "Beat synced edits",
+    "Short form hooks"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "转场",
+    "缩放",
+    "冲击",
+    "节拍",
+    "卡点"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 160,
+    "exitMs": 340,
+    "defaultDurationMs": 840,
+    "minDurationMs": 460,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally. Keep the beat flash centered on the midpoint cut."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Accelerate the outgoing scene toward the center with a stronger scale push and rising radial speed lines.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 40.48,
+      "description": "Hold the punch at the beat center with an impact ring and a brief bright flash for the cut.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 59.52,
+      "description": "Decelerate the incoming scene from the overshot scale back to rest while speed lines retract.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "punch",
+      "label": "Punch scale",
+      "labelZh": "冲击倍率",
+      "description": "Peak scale multiplier at the outgoing punch and incoming snap.",
+      "type": "number",
+      "defaultValue": 1.18,
+      "min": 1.05,
+      "max": 1.35,
+      "step": 0.01
+    },
+    {
+      "key": "lines",
+      "label": "Speed lines",
+      "labelZh": "速度线数量",
+      "description": "Number of radial speed lines around the frame edge.",
+      "type": "number",
+      "defaultValue": 32,
+      "min": 12,
+      "max": 48,
+      "step": 4
+    },
+    {
+      "key": "flash",
+      "label": "Beat flash",
+      "labelZh": "闪光开关",
+      "description": "Show the bright beat flash and impact ring around the cut.",
+      "type": "boolean",
+      "defaultValue": true
+    }
+  ],
+  "defaultParams": {
+    "punch": 1.18,
+    "lines": 32,
+    "flash": true
+  },
+  "aiDescription": "Accelerate the outgoing scene toward the center with a stronger scale push and rising radial speed lines. Hold the punch at the beat center with an impact ring and a brief bright flash for the cut. Decelerate the incoming scene from the overshot scale back to rest while speed lines retract. Scale all three phases proportionally. Keep the beat flash centered on the midpoint cut. CSS/GSAP: Animate scale on the scene wrapper with easeIn on entry and easeOut on exit, burst radial lines with opacity and flash a centered impact ring."
+}

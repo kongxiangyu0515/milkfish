@@ -1,0 +1,35 @@
+{
+  "id": "ft15-before-after-flip",
+  "nameZh": "使用前后翻牌对比字",
+  "descriptionZh": "使用前后各给一帧，翻牌后把结论压在对比正中",
+  "tags": [
+    "前后",
+    "对比",
+    "翻牌",
+    "效果"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "使用前后的效果翻牌镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "对比结论不超过十字",
+    "before": "使用前短句",
+    "after": "使用后短句"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 0,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  },
+  "sample": "用前用后差很多"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ink-ring",
+  "group": "focus",
+  "nameZh": "双笔圈选",
+  "descriptionZh": "两道错位椭圆圈出重点",
+  "tags": [
+    "标注",
+    "双笔圈选"
+  ],
+  "family": "evidence",
+  "scenario": "双笔椭圆圈出重点",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "圈出重点区域，可微旋转"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": -8,
+    "scale": 1.05
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "st6-keyword-box",
+  "nameZh": "关键词框选",
+  "descriptionZh": "方框圈住关键词与数字",
+  "tags": [
+    "框选",
+    "关键词",
+    "标注"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

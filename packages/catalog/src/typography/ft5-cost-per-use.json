@@ -1,0 +1,25 @@
+{
+  "id": "ft5-cost-per-use",
+  "group": "headline",
+  "nameZh": "单次成本",
+  "descriptionZh": "单次使用成本折算",
+  "tags": [
+    "消费",
+    "成本",
+    "数字"
+  ],
+  "fontRole": "display",
+  "sample": "用一次才花几块钱",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 900,
+    "fontSize": 44,
+    "tracking": 0,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

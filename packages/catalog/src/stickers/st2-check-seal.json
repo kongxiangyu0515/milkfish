@@ -1,0 +1,15 @@
+{
+  "id": "st2-check-seal",
+  "group": "focus",
+  "nameZh": "认证印章",
+  "descriptionZh": "打勾认证印章盖章",
+  "tags": ["认证", "印章", "打勾"],
+  "vector": {
+    "shape": "ring",
+    "stroke": "success",
+    "highlight": "success",
+    "thickness": 7,
+    "rotation": -6,
+    "scale": 0.85
+  }
+}

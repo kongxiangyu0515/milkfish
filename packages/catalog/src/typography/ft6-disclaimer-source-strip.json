@@ -1,0 +1,25 @@
+{
+  "id": "ft6-disclaimer-source-strip",
+  "nameZh": "来源标注小字条",
+  "descriptionZh": "标注数据来源的小字条",
+  "tags": [
+    "免责",
+    "来源",
+    "小字"
+  ],
+  "group": "caption",
+  "fontRole": "sans",
+  "sample": "数据来自公开年报",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surface",
+    "accent": "stroke",
+    "weight": 400,
+    "fontSize": 24,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

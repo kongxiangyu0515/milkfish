@@ -1,0 +1,116 @@
+{
+  "id": "fx10-retention-funnel-decay",
+  "version": "1.0.0",
+  "name": "Retention Funnel Decay",
+  "nameZh": "用户留存衰减漏斗",
+  "category": "data-viz",
+  "summary": "Stack four retention stages into a narrowing funnel, marking each drop and the decay curve.",
+  "summaryZh": "四个留存阶段堆成收窄漏斗，逐层衰减并标出流失比例与衰减曲线。",
+  "useCases": [
+    "留存分析演示",
+    "转化漏斗讲解",
+    "活跃度拆解"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-metric",
+    "留存",
+    "漏斗",
+    "衰减",
+    "转化"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3940,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "漏斗外框与标题淡入，首层底板先出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.66,
+      "description": "四层漏斗逐层落下收窄，流失比例与衰减曲线同步画出。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.88,
+      "description": "漏斗向上收拢并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "图表标题，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "用户留存漏斗"
+    },
+    {
+      "key": "stages",
+      "label": "Stages",
+      "labelZh": "留存阶段",
+      "description": "固定四个互不重复的阶段，数值为留存百分比。",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "首次打开",
+          "value": 100
+        },
+        {
+          "label": "次日留存",
+          "value": 62
+        },
+        {
+          "label": "七日留存",
+          "value": 41
+        },
+        {
+          "label": "三十日留存",
+          "value": 27
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "用户留存漏斗",
+    "stages": [
+      {
+        "label": "首次打开",
+        "value": 100
+      },
+      {
+        "label": "次日留存",
+        "value": 62
+      },
+      {
+        "label": "七日留存",
+        "value": 41
+      },
+      {
+        "label": "三十日留存",
+        "value": 27
+      }
+    ]
+  },
+  "aiDescription": "Fade in the funnel frame and title, then lay the first stage plate. Drop and narrow the four stages in order, drawing the drop labels and decay curve. Draw the funnel upward and fade it out. Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration. CSS/GSAP: Drop each funnel layer with a width tween, stagger the drop labels and trace the decay curve last."
+}

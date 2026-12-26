@@ -1,0 +1,28 @@
+{
+  "id": "pal4-cafe-caramel-brown",
+  "name": "Cafe Caramel Brown",
+  "nameZh": "咖啡馆焦糖棕",
+  "description": "Caramel browns and milky cream for cozy cafe storytelling.",
+  "descriptionZh": "焦糖棕配奶白表层，暖意松弛，适合咖啡馆与慢生活内容。",
+  "mode": "light",
+  "tags": [
+    "cafe",
+    "caramel",
+    "cozy"
+  ],
+  "tokens": {
+    "bg": "#FAF3EA",
+    "surface": "#FFFDF9",
+    "surfaceAlt": "#EFE0CE",
+    "inkPrimary": "#2A1D14",
+    "inkSecondary": "#463325",
+    "inkMuted": "#6A533F",
+    "accent": "#8A5A32",
+    "accentAlt": "#B98A54",
+    "accentSoft": "#F0DCC6",
+    "stroke": "#B39B80",
+    "highlight": "#D9A96A",
+    "danger": "#A64A3A",
+    "success": "#5C7A4A"
+  }
+}

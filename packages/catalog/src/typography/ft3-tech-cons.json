@@ -1,0 +1,25 @@
+{
+  "id": "ft3-tech-cons",
+  "group": "headline",
+  "nameZh": "短板提示",
+  "descriptionZh": "点出产品的价格与生态短板",
+  "tags": [
+    "评测",
+    "短板",
+    "价格"
+  ],
+  "fontRole": "display",
+  "sample": "短板价格与生态",
+  "textStyle": {
+    "fill": "danger",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

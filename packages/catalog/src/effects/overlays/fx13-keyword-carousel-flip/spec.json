@@ -1,0 +1,93 @@
+{
+  "id": "fx13-keyword-carousel-flip",
+  "version": "1.0.0",
+  "name": "Keyword Carousel Flip",
+  "nameZh": "关键词轮播翻转条",
+  "category": "overlays",
+  "summary": "Flip three keywords through a slim band one after another on a continuous loop.",
+  "summaryZh": "细条窗口里三个关键词依次翻转轮播，停留阶段持续循环不停。",
+  "useCases": [
+    "卖点轮播展示。",
+    "教程要点切换。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-list",
+    "slot-lower-third",
+    "关键词",
+    "轮播",
+    "翻转",
+    "标签",
+    "keyword",
+    "carousel",
+    "flip"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3600,
+    "exitMs": 400,
+    "defaultDurationMs": 4450,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "loop",
+    "stretchNote": "Loop the keyword carousel inside the hold when the clip gets longer."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "条带自左侧展开，首词随之翻入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "关键词按序翻转轮播，每轮带一次短促落定。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "条带收合，关键词归中淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "条带标签",
+      "description": "最多十个字的条带标签。",
+      "type": "string",
+      "defaultValue": "本集看点"
+    },
+    {
+      "key": "words",
+      "label": "Keywords",
+      "labelZh": "关键词组",
+      "description": "两到四个关键词，每个最多八个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "效率",
+        "清晰",
+        "可复用"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "label": "本集看点",
+    "words": [
+      "效率",
+      "清晰",
+      "可复用"
+    ]
+  },
+  "aiDescription": "Flip three keywords through a slim band one after another on a continuous loop. CSS/GSAP: flip the active word by scaling its group scaleY from 1 to 0 and back, and cycle the index off the looped hold progress."
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ft7-counter-intuition-question",
+  "nameZh": "反常识灵魂发问",
+  "descriptionZh": "先抛反常识问题再逼观众停下来思考",
+  "tags": [
+    "反问",
+    "悬念",
+    "开场"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "反常识提问开场留人",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "反常识提问短句，最多十四字",
+    "color": "选用荧光高亮色令牌"
+  },
+  "fontRole": "display",
+  "sample": "为什么越努力越穷",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stamp"
+  }
+}

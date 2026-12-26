@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Reveal three numbered takeaways beside the presenter and track the current point.",
+    "steps": [
+      "按要点拆分复合片段，错开入场并移动高亮条",
+      "横屏左侧、其余画幅上方放置总结卡，主持人位于剩余空间。",
+      "enter 380 ms (easeOutCubic) · 标题、徽章与卡片一起上浮",
+      "hold 3200 ms (linear) · 在 0%、30%、60% 依次滑入 01、02、03，每次用 12% 移动高亮条并显现新行。进度胶囊显示当前序号，保留已讲要点。",
+      "exit 350 ms (easeInQuad) · 卡片整体下沉淡出",
+      "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "css_gsap": "Stagger rows by 30% of hold and tween the rail over 12%."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Reveal three numbered takeaways beside the presenter and track the current point.",
+    "steps": [
+      "用空对象控制高亮条，序号文本设置保持关键帧",
+      "横屏左侧、其余画幅上方放置总结卡，主持人位于剩余空间。",
+      "enter 380 ms (easeOutCubic) · 标题、徽章与卡片一起上浮",
+      "hold 3200 ms (linear) · 在 0%、30%、60% 依次滑入 01、02、03，每次用 12% 移动高亮条并显现新行。进度胶囊显示当前序号，保留已讲要点。",
+      "exit 350 ms (easeInQuad) · 卡片整体下沉淡出",
+      "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "css_gsap": "Stagger rows by 30% of hold and tween the rail over 12%."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Reveal three numbered takeaways beside the presenter and track the current point.",
+    "steps": [
+      "Derive each row opacity and the active rail position from normalized hold time.",
+      "横屏左侧、其余画幅上方放置总结卡，主持人位于剩余空间。",
+      "enter 380 ms (easeOutCubic) · 标题、徽章与卡片一起上浮",
+      "hold 3200 ms (linear) · 在 0%、30%、60% 依次滑入 01、02、03，每次用 12% 移动高亮条并显现新行。进度胶囊显示当前序号，保留已讲要点。",
+      "exit 350 ms (easeInQuad) · 卡片整体下沉淡出",
+      "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "css_gsap": "Stagger rows by 30% of hold and tween the rail over 12%."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Reveal three numbered takeaways beside the presenter and track the current point.",
+    "steps": [
+      "Align the three numbered reveals with the spoken recap.",
+      "横屏左侧、其余画幅上方放置总结卡，主持人位于剩余空间。",
+      "enter 380 ms (easeOutCubic) · 标题、徽章与卡片一起上浮",
+      "hold 3200 ms (linear) · 在 0%、30%、60% 依次滑入 01、02、03，每次用 12% 移动高亮条并显现新行。进度胶囊显示当前序号，保留已讲要点。",
+      "exit 350 ms (easeInQuad) · 卡片整体下沉淡出",
+      "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 380,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "css_gsap": "Stagger rows by 30% of hold and tween the rail over 12%."
+    }
+  }
+}

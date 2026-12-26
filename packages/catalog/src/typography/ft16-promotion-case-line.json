@@ -1,0 +1,33 @@
+{
+  "id": "ft16-promotion-case-line",
+  "nameZh": "晋升答辩案例字",
+  "descriptionZh": "用一个案例讲清岗位价值",
+  "tags": [
+    "晋升",
+    "答辩",
+    "职场"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "晋升答辩举证案例",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "案例短句，最多十八字",
+    "color": "取 highlight 划出价值点"
+  },
+  "fontRole": "sans",
+  "sample": "用一个案例讲清价值",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

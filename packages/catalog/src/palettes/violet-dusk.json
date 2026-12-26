@@ -1,0 +1,27 @@
+{
+  "id": "violet-dusk",
+  "name": "Violet Dusk",
+  "nameZh": "暮紫夜幕",
+  "description": "Lavender and cyan distinguish two speakers against midnight blue.",
+  "descriptionZh": "午夜蓝背景上以淡紫与青色区分两位访谈者。",
+  "mode": "dark",
+  "tags": [
+    "interview",
+    "night"
+  ],
+  "tokens": {
+    "bg": "#11132A",
+    "surface": "#1C203D",
+    "surfaceAlt": "#30365B",
+    "inkPrimary": "#FAF8FF",
+    "inkSecondary": "#DFDCF9",
+    "inkMuted": "#B6B9D7",
+    "accent": "#C5A0FF",
+    "accentAlt": "#74E0F6",
+    "accentSoft": "#453166",
+    "stroke": "#797FAC",
+    "highlight": "#FDE18B",
+    "danger": "#FF889A",
+    "success": "#65EDB7"
+  }
+}

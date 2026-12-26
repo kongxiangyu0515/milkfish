@@ -1,0 +1,152 @@
+{
+  "id": "kpi-counter-card",
+  "version": "1.0.0",
+  "name": "KPI Counter Card",
+  "nameZh": "核心数字滚动指标卡",
+  "category": "data-viz",
+  "summary": "Fixed digit slots with a tilted double-frame stamp for supplied positive changes.",
+  "summaryZh": "逐位滚轮定格巨字，正向变化加双框斜章，风险数字平稳显现。",
+  "useCases": [
+    "Quarterly revenue recap",
+    "Subscriber milestones"
+  ],
+  "tags": ["scene-metrics", "role-evidence", "数字与占比", "图表", "数据",
+    "counter",
+    "metric",
+    "3:1",
+    "kpi-stamp", "逐位滚轮"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 900,
+    "holdMs": 2100,
+    "exitMs": 450,
+    "defaultDurationMs": 3450,
+    "minDurationMs": 1400,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Lift the card 32 units while counting with cubic ease-out. Roll each digit independently in its own slot.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 26,
+      "description": "Lock the formatted value. Use a tilted double outline for positive deltas and quiet text for risks.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 87,
+      "description": "Fade the card and lift another 24 units.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "指标名称",
+      "type": "string",
+      "description": "Heading above the value",
+      "defaultValue": "Monthly revenue"
+    },
+    {
+      "key": "prefix",
+      "label": "Prefix",
+      "labelZh": "前缀",
+      "type": "string",
+      "description": "Currency or leading symbol",
+      "defaultValue": "$"
+    },
+    {
+      "key": "startValue",
+      "label": "Start value",
+      "labelZh": "起始值",
+      "type": "number",
+      "description": "Initial reading",
+      "defaultValue": 0,
+      "min": -999999999,
+      "max": 999999999,
+      "step": 0.01
+    },
+    {
+      "key": "endValue",
+      "label": "End value",
+      "labelZh": "终值",
+      "type": "number",
+      "description": "Final reading",
+      "defaultValue": 84620,
+      "min": -999999999,
+      "max": 999999999,
+      "step": 0.01
+    },
+    {
+      "key": "suffix",
+      "label": "Suffix",
+      "labelZh": "后缀",
+      "type": "string",
+      "description": "Unit after value",
+      "defaultValue": ""
+    },
+    {
+      "key": "decimals",
+      "label": "Decimals",
+      "labelZh": "小数位",
+      "type": "number",
+      "description": "Fixed fractional digits",
+      "defaultValue": 0,
+      "min": 0,
+      "max": 4,
+      "step": 1
+    },
+    {
+      "key": "deltaText",
+      "label": "Delta text",
+      "labelZh": "变动",
+      "type": "string",
+      "description": "Signed change shown verbatim",
+      "defaultValue": "+18.6%"
+    },
+    {
+      "key": "trend",
+      "label": "Trend",
+      "labelZh": "趋势",
+      "type": "enum",
+      "description": "Delta emphasis",
+      "defaultValue": "up",
+      "options": [
+        {
+          "value": "up",
+          "label": "up"
+        },
+        {
+          "value": "down",
+          "label": "down"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "label": "Monthly revenue",
+    "prefix": "$",
+    "startValue": 0,
+    "endValue": 84620,
+    "suffix": "",
+    "decimals": 0,
+    "deltaText": "+18.6%",
+    "trend": "up"
+  },
+  "aiDescription": "Place label and delta on separate rows above a full-width reading. Keep units one third the size of digits. Lift the card 32 units while counting with cubic ease-out. Roll each digit independently in its own slot. Lock the formatted value. Use a tilted double outline for positive deltas and quiet text for risks. Fade the card and lift another 24 units. Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+}

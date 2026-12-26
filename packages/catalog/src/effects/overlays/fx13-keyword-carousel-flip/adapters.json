@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Flip three keywords through a slim band one after another on a continuous loop.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 条带自左侧展开，首词随之翻入。",
+      "534 ms (easeInOutCubic) — 关键词按序翻转轮播，每轮带一次短促落定。",
+      "4005 ms (easeInCubic) — 条带收合，关键词归中淡出。",
+      "Loop the keyword carousel inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "flip the active word by scaling its group scaleY from 1 to 0 and back, and cycle the index off the looped hold progress."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Flip three keywords through a slim band one after another on a continuous loop.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 条带自左侧展开，首词随之翻入。",
+      "534 ms (easeInOutCubic) — 关键词按序翻转轮播，每轮带一次短促落定。",
+      "4005 ms (easeInCubic) — 条带收合，关键词归中淡出。",
+      "Loop the keyword carousel inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "flip the active word by scaling its group scaleY from 1 to 0 and back, and cycle the index off the looped hold progress."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Flip three keywords through a slim band one after another on a continuous loop.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 条带自左侧展开，首词随之翻入。",
+      "534 ms (easeInOutCubic) — 关键词按序翻转轮播，每轮带一次短促落定。",
+      "4005 ms (easeInCubic) — 条带收合，关键词归中淡出。",
+      "Loop the keyword carousel inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "flip the active word by scaling its group scaleY from 1 to 0 and back, and cycle the index off the looped hold progress."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Flip three keywords through a slim band one after another on a continuous loop.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 条带自左侧展开，首词随之翻入。",
+      "534 ms (easeInOutCubic) — 关键词按序翻转轮播，每轮带一次短促落定。",
+      "4005 ms (easeInCubic) — 条带收合，关键词归中淡出。",
+      "Loop the keyword carousel inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "flip the active word by scaling its group scaleY from 1 to 0 and back, and cycle the index off the looped hold progress."
+    }
+  }
+}

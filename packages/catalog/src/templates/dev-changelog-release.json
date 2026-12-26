@@ -1,0 +1,43 @@
+{
+  "id": "dev-changelog-release",
+  "name": "Developer Changelog · Detailed AI Summaries",
+  "nameZh": "开发者更新日志 · AI 详细摘要上线",
+  "vertical": "ai-creator",
+  "description": "Show the one-line change that makes detailed summaries the default, trace its rollout and cut to a live demo.",
+  "descriptionZh": "展示将 AI 摘要默认切换为详细模式的一行代码，回顾从内测到上线的过程，再切入实机演示。",
+  "recommendedPaletteId": "blueprint-cobalt",
+  "recommendedAspectRatio": "16:9",
+  "shots": [
+    {
+      "effectId": "chapter-agenda-rail",
+      "params": {
+        "heading": "AI 摘要更新",
+        "items": ["默认设置", "上线时间", "实机演示"],
+        "activeIndex": 0
+      },
+      "note": "高亮第一章，提问新版摘要为何更详细。 / Highlight the first chapter and ask why the new summaries are longer."
+    },
+    {
+      "effectId": "code-diff-spotlight",
+      "params": {
+        "filename": "summary.ts",
+        "removed": "detail: 'brief',",
+        "added": "detail: 'full',"
+      },
+      "note": "先划去 brief，再停在 full，说明默认值的变化。 / Cross out brief and hold on full to explain the new default."
+    },
+    {
+      "effectId": "timeline-milestone-track",
+      "params": {
+        "title": "详细摘要上线历程（示例）",
+        "dates": ["2026-03", "2026-04", "2026-05"],
+        "events": ["团队内测", "开放试用", "默认开启"]
+      },
+      "note": "沿时间线回顾试用过程，停在五月默认开启的节点。 / Trace the beta rollout and pause in May when detailed summaries became the default."
+    },
+    {
+      "effectId": "split-shutter-reveal",
+      "note": "幕片分开时，展示同一段录音生成的新旧摘要。 / As the shutters part, compare both summaries of the same recording."
+    }
+  ]
+}

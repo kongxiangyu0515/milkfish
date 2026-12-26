@@ -1,0 +1,25 @@
+{
+  "id": "ft3-step-tip",
+  "group": "caption",
+  "nameZh": "干货贴士",
+  "descriptionZh": "补充一个可记住的小技巧",
+  "tags": [
+    "干货",
+    "技巧",
+    "贴士"
+  ],
+  "fontRole": "sans",
+  "sample": "小技巧记住这个口诀",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 28,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

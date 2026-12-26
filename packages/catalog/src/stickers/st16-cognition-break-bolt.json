@@ -1,0 +1,26 @@
+{
+  "id": "st16-cognition-break-bolt",
+  "nameZh": "认知破圈闪电标",
+  "descriptionZh": "闪电箭头划开旧认知的圈",
+  "tags": [
+    "认知",
+    "破圈",
+    "闪电"
+  ],
+  "group": "pointer",
+  "family": "impact",
+  "scenario": "认知破圈冲击标",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "从旧认知圈外斜劈进来，箭头指向新观点"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "danger",
+    "highlight": "highlight",
+    "thickness": 8,
+    "rotation": -60,
+    "scale": 1.05
+  }
+}

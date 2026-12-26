@@ -1,0 +1,28 @@
+{
+  "id": "st13-test-seal",
+  "nameZh": "实测认证印章",
+  "descriptionZh": "圆形印章标注实测通过认证",
+  "tags": [
+    "实测",
+    "认证",
+    "印章",
+    "证据"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "实测数据通过验证的画面",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "压在实测数据角落，略微倾斜",
+    "color": "印章取向好语义色"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "success",
+    "highlight": "accent",
+    "thickness": 7,
+    "rotation": -12,
+    "scale": 0.85
+  }
+}

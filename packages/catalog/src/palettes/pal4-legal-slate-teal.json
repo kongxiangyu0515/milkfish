@@ -1,0 +1,28 @@
+{
+  "id": "pal4-legal-slate-teal",
+  "name": "Legal Slate Teal",
+  "nameZh": "法律铁面青灰",
+  "description": "Slate grey and deep teal for impartial legal explainers.",
+  "descriptionZh": "石板灰压住青绿冷调，克制严谨，适合法律条文与维权讲解。",
+  "mode": "light",
+  "tags": [
+    "legal",
+    "slate",
+    "teal"
+  ],
+  "tokens": {
+    "bg": "#F2F4F5",
+    "surface": "#FBFCFD",
+    "surfaceAlt": "#DEE4E7",
+    "inkPrimary": "#171E22",
+    "inkSecondary": "#2E3A40",
+    "inkMuted": "#4F5F66",
+    "accent": "#2F5866",
+    "accentAlt": "#4E7885",
+    "accentSoft": "#D2E0E4",
+    "stroke": "#93A6AE",
+    "highlight": "#7FA3AE",
+    "danger": "#A03A3A",
+    "success": "#3F6B57"
+  }
+}

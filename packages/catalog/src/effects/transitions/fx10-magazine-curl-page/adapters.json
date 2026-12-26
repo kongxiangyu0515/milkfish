@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Curl the magazine page from its bottom-right corner and reveal the next spread beneath.",
+    "steps": [
+      "把卡片与文字拆成独立图层，编组到一个复合片段，按提示时间打上位置、缩放与不透明度关键帧。",
+      "0 毫秒（easeInOutCubic）· 当前内页稳住，右下角先浮起一道卷边阴影。",
+      "420 毫秒（easeInOutCubic）· 纸页沿对角卷起翻过中线，下一页跨页在下方显形。",
+      "580 毫秒（easeOutCubic）· 卷角松开摊平，下一页完全落定。",
+      "Scale all three phases proportionally and keep the cut centered at the midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Bend the page edge along a quadratic curve, mask the spread with a clipPath and lift a curl shadow."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Curl the magazine page from its bottom-right corner and reveal the next spread beneath.",
+    "steps": [
+      "每个元素各建一个形状图层，按行父级绑定到主卡片，再对变换与不透明度打关键帧。",
+      "0 毫秒（easeInOutCubic）· 当前内页稳住，右下角先浮起一道卷边阴影。",
+      "420 毫秒（easeInOutCubic）· 纸页沿对角卷起翻过中线，下一页跨页在下方显形。",
+      "580 毫秒（easeOutCubic）· 卷角松开摊平，下一页完全落定。",
+      "Scale all three phases proportionally and keep the cut centered at the midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Bend the page edge along a quadratic curve, mask the spread with a clipPath and lift a curl shadow."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Curl the magazine page from its bottom-right corner and reveal the next spread beneath.",
+    "steps": [
+      "用 useCurrentFrame 与 fps 推导每一帧，通过 resolvePhaseProgress 保证任意时刻都能重放。",
+      "0 毫秒（easeInOutCubic）· 当前内页稳住，右下角先浮起一道卷边阴影。",
+      "420 毫秒（easeInOutCubic）· 纸页沿对角卷起翻过中线，下一页跨页在下方显形。",
+      "580 毫秒（easeOutCubic）· 卷角松开摊平，下一页完全落定。",
+      "Scale all three phases proportionally and keep the cut centered at the midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Bend the page edge along a quadratic curve, mask the spread with a clipPath and lift a curl shadow."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Curl the magazine page from its bottom-right corner and reveal the next spread beneath.",
+    "steps": [
+      "把整组元素放在单独轨道上，按口播提示词触发每个节拍，保持入场与退场时长不变。",
+      "0 毫秒（easeInOutCubic）· 当前内页稳住，右下角先浮起一道卷边阴影。",
+      "420 毫秒（easeInOutCubic）· 纸页沿对角卷起翻过中线，下一页跨页在下方显形。",
+      "580 毫秒（easeOutCubic）· 卷角松开摊平，下一页完全落定。",
+      "Scale all three phases proportionally and keep the cut centered at the midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Bend the page edge along a quadratic curve, mask the spread with a clipPath and lift a curl shadow."
+    }
+  }
+}

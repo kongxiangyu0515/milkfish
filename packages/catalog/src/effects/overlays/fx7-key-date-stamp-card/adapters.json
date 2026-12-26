@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Stamp a year ring down and reveal an event headline and note.",
+    "steps": [
+      "Place a rounded card.",
+      "Stamp a dashed circular year ring down with a spring.",
+      "Reveal the event headline beside the ring.",
+      "Add a divider and a takeaway note.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the stamp card at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate a stamp scale and reveal the event text.",
+    "steps": [
+      "Create the card and the dashed year ring.",
+      "Animate the ring scale with an overshoot.",
+      "Reveal the event headline and note after.",
+      "Add a divider line.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the stamp card at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive the stamp scale and text reveal from hold progress.",
+    "steps": [
+      "Compute the stamp pop with a spring ease.",
+      "Render the dashed year ring.",
+      "Reveal the event title and note.",
+      "Fade the card at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the stamp card at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a stamp card and sync the ring and event text.",
+    "steps": [
+      "Add the card and dashed ring.",
+      "Stamp the year down.",
+      "Reveal the event headline and note."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the stamp card at the center"
+    }
+  }
+}

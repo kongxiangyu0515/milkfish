@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Raise the note card, then swipe two staggered highlighter bands across the phrase while the marker tip follows the leading edge.",
+      "340 ms (linear) — Hold the phrase with the ink glow settling and a small tick mark popping at the end of the stroke.",
+      "2640 ms (easeInCubic) — Lift the marker tip and lower the note card out of view.",
+      "Keep the 340 ms entrance and 280 ms exit. Stretch only the held highlighted phrase."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2300,
+      "exitMs": 280,
+      "stretchMode": "hold",
+      "phrase": "KEY TAKEAWAY",
+      "slant": -3,
+      "css_gsap": "Place two skewed rounded rects behind the text and animate their scaleX from zero with staggered easing; translate a marker nib at each leading edge."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Raise the note card, then swipe two staggered highlighter bands across the phrase while the marker tip follows the leading edge.",
+      "340 ms (linear) — Hold the phrase with the ink glow settling and a small tick mark popping at the end of the stroke.",
+      "2640 ms (easeInCubic) — Lift the marker tip and lower the note card out of view.",
+      "Keep the 340 ms entrance and 280 ms exit. Stretch only the held highlighted phrase."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2300,
+      "exitMs": 280,
+      "stretchMode": "hold",
+      "phrase": "KEY TAKEAWAY",
+      "slant": -3,
+      "css_gsap": "Place two skewed rounded rects behind the text and animate their scaleX from zero with staggered easing; translate a marker nib at each leading edge."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Raise the note card, then swipe two staggered highlighter bands across the phrase while the marker tip follows the leading edge.",
+      "340 ms (linear) — Hold the phrase with the ink glow settling and a small tick mark popping at the end of the stroke.",
+      "2640 ms (easeInCubic) — Lift the marker tip and lower the note card out of view.",
+      "Keep the 340 ms entrance and 280 ms exit. Stretch only the held highlighted phrase."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2300,
+      "exitMs": 280,
+      "stretchMode": "hold",
+      "phrase": "KEY TAKEAWAY",
+      "slant": -3,
+      "css_gsap": "Place two skewed rounded rects behind the text and animate their scaleX from zero with staggered easing; translate a marker nib at each leading edge."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Raise the note card, then swipe two staggered highlighter bands across the phrase while the marker tip follows the leading edge.",
+      "340 ms (linear) — Hold the phrase with the ink glow settling and a small tick mark popping at the end of the stroke.",
+      "2640 ms (easeInCubic) — Lift the marker tip and lower the note card out of view.",
+      "Keep the 340 ms entrance and 280 ms exit. Stretch only the held highlighted phrase."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 2300,
+      "exitMs": 280,
+      "stretchMode": "hold",
+      "phrase": "KEY TAKEAWAY",
+      "slant": -3,
+      "css_gsap": "Place two skewed rounded rects behind the text and animate their scaleX from zero with staggered easing; translate a marker nib at each leading edge."
+    }
+  }
+}

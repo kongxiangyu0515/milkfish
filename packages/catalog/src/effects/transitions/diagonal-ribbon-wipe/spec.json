@@ -1,0 +1,93 @@
+{
+  "id": "diagonal-ribbon-wipe",
+  "version": "1.0.0",
+  "name": "Diagonal Ribbon Wipe",
+  "nameZh": "斜向飘带转场",
+  "category": "transitions",
+  "summary": "Hide a scene cut beneath three moving diagonal bands.",
+  "summaryZh": "三条斜带扫过画面，在遮挡中换镜。",
+  "useCases": [
+    "Editorial transitions",
+    "Product reveals"
+  ],
+  "tags": ["scene-wipe", "role-transition", "遮罩转场", "擦除", "遮罩",
+    "ribbon",
+    "wipe",
+    "transition"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 160,
+    "exitMs": 320,
+    "defaultDurationMs": 800,
+    "minDurationMs": 450,
+    "maxDurationMs": 2000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Sweep a surface panel with an accent leading edge and ink tail across A at the chosen tilt. Mirror for leftward travel.",
+      "easing": "easeInQuad"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 40,
+      "description": "Slide the bands across the fully covered viewport and switch scenes at center.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 60,
+      "description": "Continue in the same direction until the ink tail leaves B fully visible.",
+      "easing": "easeOutQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "direction",
+      "label": "Sweep direction",
+      "labelZh": "扫动方向",
+      "description": "Horizontal travel of the diagonal bands",
+      "type": "enum",
+      "defaultValue": "left-to-right",
+      "options": [
+        {
+          "value": "left-to-right",
+          "label": "Left to right",
+          "labelZh": "向右"
+        },
+        {
+          "value": "right-to-left",
+          "label": "Right to left",
+          "labelZh": "向左"
+        }
+      ]
+    },
+    {
+      "key": "angle",
+      "label": "Angle",
+      "labelZh": "倾角",
+      "description": "Degrees from vertical",
+      "type": "number",
+      "defaultValue": 22,
+      "min": 10,
+      "max": 40,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "direction": "left-to-right",
+    "angle": 22
+  },
+  "aiDescription": "Sweep a surface panel with an accent leading edge and ink tail across A at the chosen tilt. Mirror for leftward travel. Slide the bands across the fully covered viewport and switch scenes at center. Continue in the same direction until the ink tail leaves B fully visible. Scale all three phases proportionally."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pal2-sage-desk",
+  "name": "Sage Desk",
+  "nameZh": "苔藓绿办公",
+  "description": "Muted sage green light with a warm terracotta counterpoint.",
+  "descriptionZh": "柔和的苔藓绿底色配暖砖红辅色，营造沉稳办公气息。",
+  "mode": "light",
+  "tags": [
+    "sage",
+    "office",
+    "green"
+  ],
+  "tokens": {
+    "bg": "#EFF1E6",
+    "surface": "#FBFCF5",
+    "surfaceAlt": "#DEE2CE",
+    "inkPrimary": "#1C241A",
+    "inkSecondary": "#3F4A3A",
+    "inkMuted": "#63705C",
+    "accent": "#4A7C59",
+    "accentAlt": "#B04A2E",
+    "accentSoft": "#D6E4CE",
+    "stroke": "#8A9878",
+    "highlight": "#E4C25A",
+    "danger": "#B83A32",
+    "success": "#3E7D55"
+  }
+}

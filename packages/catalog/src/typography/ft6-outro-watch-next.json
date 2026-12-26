@@ -1,0 +1,25 @@
+{
+  "id": "ft6-outro-watch-next",
+  "nameZh": "片尾续看引导",
+  "descriptionZh": "引导观众继续看下一条",
+  "tags": [
+    "片尾",
+    "续看",
+    "引导"
+  ],
+  "group": "caption",
+  "fontRole": "sans",
+  "sample": "下一条讲得更细",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 32,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

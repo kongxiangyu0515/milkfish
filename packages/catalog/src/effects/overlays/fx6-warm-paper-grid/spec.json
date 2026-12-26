@@ -1,0 +1,85 @@
+{
+  "id": "fx6-warm-paper-grid",
+  "version": "1.0.0",
+  "name": "Warm Paper Coordinate Grid",
+  "nameZh": "暖纸坐标网格底纹",
+  "category": "overlays",
+  "summary": "Unfold a warm paper sheet ruled with precision coordinate grid lines and a traveling marker.",
+  "summaryZh": "暖纸底板展开，坐标网格从中心铺开并带游标移动。",
+  "useCases": [
+    "Finance explainers",
+    "Study notes overlays"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-explain",
+    "底纹",
+    "坐标网格",
+    "纸张",
+    "手账",
+    "背景"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 2800,
+    "exitMs": 320,
+    "defaultDurationMs": 3480,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 360 ms entrance and 320 ms exit. Stretch only the held grid."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Unfold the warm paper sheet and grow the grid lines outward from the center with fading tick labels.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.34,
+      "description": "Hold the grid while the accent marker travels a gentle diagonal path with crosshair guides.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.8,
+      "description": "Fold the sheet back down and fade the grid toward the center.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "cell",
+      "label": "Grid spacing",
+      "labelZh": "网格间距",
+      "description": "Spacing between minor grid lines in stage units.",
+      "type": "number",
+      "defaultValue": 64,
+      "min": 40,
+      "max": 96,
+      "step": 4
+    },
+    {
+      "key": "markers",
+      "label": "Show marker",
+      "labelZh": "显示游标",
+      "description": "Show the traveling accent marker and crosshair guides.",
+      "type": "boolean",
+      "defaultValue": true
+    }
+  ],
+  "defaultParams": {
+    "cell": 64,
+    "markers": true
+  },
+  "aiDescription": "Unfold the warm paper sheet and grow the grid lines outward from the center with fading tick labels. Hold the grid while the accent marker travels a gentle diagonal path with crosshair guides. Fold the sheet back down and fade the grid toward the center. Keep the 360 ms entrance and 320 ms exit. Stretch only the held grid. CSS/GSAP: Clip the ruled grid to the paper sheet, scale the line group from the center and animate the marker with a sine path."
+}

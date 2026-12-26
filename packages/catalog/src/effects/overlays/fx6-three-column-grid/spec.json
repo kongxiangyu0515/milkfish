@@ -1,0 +1,85 @@
+{
+  "id": "fx6-three-column-grid",
+  "version": "1.0.0",
+  "name": "Three-Column Storyboard Grid",
+  "nameZh": "三栏杂志分镜框",
+  "category": "overlays",
+  "summary": "Raise three magazine storyboard columns in sequence and spotlight one panel.",
+  "summaryZh": "三栏分镜依次升起，聚焦栏以强调描边与抬升突出。",
+  "useCases": [
+    "Three step breakdowns",
+    "Product feature boards"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-overview",
+    "口播构图",
+    "三栏分镜",
+    "杂志排版",
+    "分镜",
+    "网格"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 2500,
+    "exitMs": 300,
+    "defaultDurationMs": 3140,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 340 ms entrance and 300 ms exit. Stretch only the held storyboard."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Draw the heading rule and raise the three columns in a staggered rise with clipped inner illustrations.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.83,
+      "description": "Hold the three columns while the focused column lifts and shows its accent border and index badge.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.45,
+      "description": "Drop the columns away in reverse stagger and fade the heading.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "highlight",
+      "label": "Focus column",
+      "labelZh": "聚焦栏序",
+      "description": "Column index from one to three that receives the emphasis border.",
+      "type": "number",
+      "defaultValue": 2,
+      "min": 1,
+      "max": 3,
+      "step": 1
+    },
+    {
+      "key": "heading",
+      "label": "Board heading",
+      "labelZh": "栏目标题",
+      "description": "Heading printed above the three columns, up to 18 characters.",
+      "type": "string",
+      "defaultValue": "STORYBOARD"
+    }
+  ],
+  "defaultParams": {
+    "highlight": 2,
+    "heading": "STORYBOARD"
+  },
+  "aiDescription": "Draw the heading rule and raise the three columns in a staggered rise with clipped inner illustrations. Hold the three columns while the focused column lifts and shows its accent border and index badge. Drop the columns away in reverse stagger and fade the heading. Keep the 340 ms entrance and 300 ms exit. Stretch only the held storyboard. CSS/GSAP: Give each column its own overflow hidden wrapper and translateY entrance with a staggered delay; scale the focused column slightly."
+}

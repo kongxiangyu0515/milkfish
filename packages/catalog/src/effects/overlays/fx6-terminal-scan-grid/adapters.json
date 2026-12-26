@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Boot the terminal window, stagger the market tiles in and fade up the header status line.",
+      "320 ms (linear) — Hold the board while a glowing scan beam sweeps across the columns and lights each visited cell and sparkline.",
+      "3120 ms (easeInCubic) — Dim the tiles and collapse the terminal window out of frame.",
+      "Keep the 320 ms entrance and 300 ms exit. Stretch only the held terminal board."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "columns": 8,
+      "rows": 6,
+      "css_gsap": "Render a CSS grid of tiles with overflow hidden, translate a gradient beam across the columns and flip tile opacity by distance."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Boot the terminal window, stagger the market tiles in and fade up the header status line.",
+      "320 ms (linear) — Hold the board while a glowing scan beam sweeps across the columns and lights each visited cell and sparkline.",
+      "3120 ms (easeInCubic) — Dim the tiles and collapse the terminal window out of frame.",
+      "Keep the 320 ms entrance and 300 ms exit. Stretch only the held terminal board."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "columns": 8,
+      "rows": 6,
+      "css_gsap": "Render a CSS grid of tiles with overflow hidden, translate a gradient beam across the columns and flip tile opacity by distance."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Boot the terminal window, stagger the market tiles in and fade up the header status line.",
+      "320 ms (linear) — Hold the board while a glowing scan beam sweeps across the columns and lights each visited cell and sparkline.",
+      "3120 ms (easeInCubic) — Dim the tiles and collapse the terminal window out of frame.",
+      "Keep the 320 ms entrance and 300 ms exit. Stretch only the held terminal board."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "columns": 8,
+      "rows": 6,
+      "css_gsap": "Render a CSS grid of tiles with overflow hidden, translate a gradient beam across the columns and flip tile opacity by distance."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Boot the terminal window, stagger the market tiles in and fade up the header status line.",
+      "320 ms (linear) — Hold the board while a glowing scan beam sweeps across the columns and lights each visited cell and sparkline.",
+      "3120 ms (easeInCubic) — Dim the tiles and collapse the terminal window out of frame.",
+      "Keep the 320 ms entrance and 300 ms exit. Stretch only the held terminal board."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "columns": 8,
+      "rows": 6,
+      "css_gsap": "Render a CSS grid of tiles with overflow hidden, translate a gradient beam across the columns and flip tile opacity by distance."
+    }
+  }
+}

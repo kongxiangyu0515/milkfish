@@ -1,0 +1,87 @@
+{
+  "id": "fx9-workflow-pipeline-nodes",
+  "version": "1.0.0",
+  "name": "Workflow Pipeline Nodes",
+  "nameZh": "流水线节点推进图",
+  "category": "data-viz",
+  "summary": "Advance a pulse through connected pipeline nodes and tick each stage.",
+  "summaryZh": "脉冲沿连线依次经过各节点，走完一站即打勾。",
+  "useCases": [
+    "自动化流程、审核链路等分步讲解。"
+  ],
+  "tags": ["scene-structure", "role-explain", "流程", "节点", "推进",
+    "workflow",
+    "pipeline",
+    "steps"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 350,
+    "defaultDurationMs": 3750,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与轨道底线淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "脉冲沿连线推进，节点被点亮后依次打勾，已走过的连线转为强调色。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "交付流水线"
+    },
+    {
+      "key": "nodes",
+      "label": "Nodes",
+      "labelZh": "节点",
+      "description": "3 至 5 个节点，每个最多 8 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "提交",
+        "审核",
+        "构建",
+        "发布"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "交付流水线",
+    "nodes": [
+      "提交",
+      "审核",
+      "构建",
+      "发布"
+    ]
+  },
+  "aiDescription": "Draw the pipeline track, then move a pulse dot along it. Light each node as the pulse arrives, flip its number to a check, and tint the travelled track in the accent color. CSS/GSAP: animate the dot along the track with a linear tween, then trigger a scale pop and a check draw per node."
+}

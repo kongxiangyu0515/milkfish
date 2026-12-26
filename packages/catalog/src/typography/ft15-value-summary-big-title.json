@@ -1,0 +1,35 @@
+{
+  "id": "ft15-value-summary-big-title",
+  "nameZh": "性价比总结大标",
+  "descriptionZh": "把配置与价格放在一起算总账，用大标题给出性价比判断",
+  "tags": [
+    "性价比",
+    "总结",
+    "大标",
+    "价格"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "价格与配置总结镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "总结语不超过十二字",
+    "price": "到手价写在数值位",
+    "saving": "节省金额写在副行"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "underline"
+  },
+  "sample": "同价位配置最强"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft15-ingredient-safety-highlight",
+  "nameZh": "成分安全安心标注",
+  "descriptionZh": "成分表与检测结论一并标注，用安心色替观众先做筛查",
+  "tags": [
+    "成分",
+    "安全",
+    "标注",
+    "放心"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "成分表与检测报告镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "成分名不超过十字",
+    "source": "检测报告写出处",
+    "color": "安心色取成功色"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 700,
+    "fontSize": 32,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  },
+  "sample": "成分温和不刺激"
+}

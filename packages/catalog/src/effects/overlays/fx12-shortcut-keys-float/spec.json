@@ -1,0 +1,101 @@
+{
+  "id": "fx12-shortcut-keys-float",
+  "version": "1.0.0",
+  "name": "Shortcut Keys Float",
+  "nameZh": "快捷键组合浮窗",
+  "category": "overlays",
+  "summary": "A floating cluster of keycaps lifts in from the corner and presses in sequence with an action hint.",
+  "summaryZh": "一组按键从角落浮出并依次按下，浮窗提示对应操作。",
+  "useCases": [
+    "软件快捷操作、剪辑技巧等讲解。"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-hook",
+    "教程",
+    "快捷键",
+    "shortcut",
+    "keys",
+    "hud"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 2800,
+    "exitMs": 320,
+    "defaultDurationMs": 3440,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "浮窗与操作提示先淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "按键逐个弹起落位。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 40,
+      "description": "按键依次下压，底色加深。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 72,
+      "description": "整组按键亮起，提示保持。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "浮窗淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "action",
+      "label": "Action",
+      "labelZh": "操作",
+      "description": "单行，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "快速保存"
+    },
+    {
+      "key": "keys",
+      "label": "Keys",
+      "labelZh": "按键",
+      "description": "2 至 4 个，每个最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "控制",
+        "换挡",
+        "回车"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "action": "快速保存",
+    "keys": [
+      "控制",
+      "换挡",
+      "回车"
+    ]
+  },
+  "aiDescription": "Float a compact keycap cluster with an action label above it. Pop each keycap into place, then press them one by one with a short vertical dip and a tint change. CSS/GSAP: stagger keycard scale and translateY, and press each cap with a quick easeOutCubic dip."
+}

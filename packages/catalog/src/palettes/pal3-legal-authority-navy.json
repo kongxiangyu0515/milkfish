@@ -1,0 +1,28 @@
+{
+  "id": "pal3-legal-authority-navy",
+  "name": "Legal Authority Deep Navy",
+  "nameZh": "法律权威深藏青",
+  "description": "Authoritative midnight navy with ivory columns, antique gold rules, and formal burgundy.",
+  "descriptionZh": "庄重午夜藏青配象牙白文字、古典金线与正式酒红，适合法律解读与权威发布。",
+  "mode": "dark",
+  "tags": [
+    "legal",
+    "navy",
+    "authority"
+  ],
+  "tokens": {
+    "bg": "#0A1424",
+    "surface": "#111F35",
+    "surfaceAlt": "#1A2D4A",
+    "inkPrimary": "#F7F3E8",
+    "inkSecondary": "#D5CDB8",
+    "inkMuted": "#ABA38D",
+    "accent": "#D6A84B",
+    "accentAlt": "#C77878",
+    "accentSoft": "#263652",
+    "stroke": "#647A96",
+    "highlight": "#F0D48A",
+    "danger": "#FF8A7E",
+    "success": "#6FD0A0"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "swoop-arrow",
+  "group": "pointer",
+  "nameZh": "弧形引导箭头",
+  "descriptionZh": "弯曲箭身指向右上方证据",
+  "tags": [
+    "标注",
+    "弧形引导箭头"
+  ],
+  "family": "emotion",
+  "scenario": "弧形箭头指向证据或结论",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "指向右上方证据，选择角度"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 9,
+    "rotation": -12,
+    "scale": 1
+  }
+}

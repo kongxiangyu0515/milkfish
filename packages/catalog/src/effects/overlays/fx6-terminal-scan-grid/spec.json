@@ -1,0 +1,88 @@
+{
+  "id": "fx6-terminal-scan-grid",
+  "version": "1.0.0",
+  "name": "Finance Terminal Scan Grid",
+  "nameZh": "金融终端扫描网格",
+  "category": "overlays",
+  "summary": "Scan a matrix of market tiles with a glowing beam that highlights each cell.",
+  "summaryZh": "金融终端矩阵亮起，扫描光束逐列掠过行情磁贴。",
+  "useCases": [
+    "Market updates",
+    "Macro data recaps"
+  ],
+  "tags": [
+    "scene-finance",
+    "role-metric",
+    "底纹",
+    "终端",
+    "行情网格",
+    "金融",
+    "扫描"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 2800,
+    "exitMs": 300,
+    "defaultDurationMs": 3420,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 320 ms entrance and 300 ms exit. Stretch only the held terminal board."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Boot the terminal window, stagger the market tiles in and fade up the header status line.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.36,
+      "description": "Hold the board while a glowing scan beam sweeps across the columns and lights each visited cell and sparkline.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.23,
+      "description": "Dim the tiles and collapse the terminal window out of frame.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "columns",
+      "label": "Grid columns",
+      "labelZh": "网格列数",
+      "description": "Number of market tiles across the terminal board.",
+      "type": "number",
+      "defaultValue": 8,
+      "min": 4,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "key": "rows",
+      "label": "Grid rows",
+      "labelZh": "网格行数",
+      "description": "Number of market tile rows in the terminal board.",
+      "type": "number",
+      "defaultValue": 6,
+      "min": 3,
+      "max": 8,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "columns": 8,
+    "rows": 6
+  },
+  "aiDescription": "Boot the terminal window, stagger the market tiles in and fade up the header status line. Hold the board while a glowing scan beam sweeps across the columns and lights each visited cell and sparkline. Dim the tiles and collapse the terminal window out of frame. Keep the 320 ms entrance and 300 ms exit. Stretch only the held terminal board. CSS/GSAP: Render a CSS grid of tiles with overflow hidden, translate a gradient beam across the columns and flip tile opacity by distance."
+}

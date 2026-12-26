@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Pan a ruler of eras sideways as each milestone card slides into focus.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题与横向标尺淡入。",
+      "440 ms (easeInOutCubic) — 标尺整体向左推移，年代节点逐个进入焦点并亮起卡片。",
+      "4000 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "translate the ruler group with easeInOutCubic, then stagger each card with a short scale and opacity tween."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Pan a ruler of eras sideways as each milestone card slides into focus.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题与横向标尺淡入。",
+      "440 ms (easeInOutCubic) — 标尺整体向左推移，年代节点逐个进入焦点并亮起卡片。",
+      "4000 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "translate the ruler group with easeInOutCubic, then stagger each card with a short scale and opacity tween."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Pan a ruler of eras sideways as each milestone card slides into focus.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题与横向标尺淡入。",
+      "440 ms (easeInOutCubic) — 标尺整体向左推移，年代节点逐个进入焦点并亮起卡片。",
+      "4000 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "translate the ruler group with easeInOutCubic, then stagger each card with a short scale and opacity tween."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Pan a ruler of eras sideways as each milestone card slides into focus.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题与横向标尺淡入。",
+      "440 ms (easeInOutCubic) — 标尺整体向左推移，年代节点逐个进入焦点并亮起卡片。",
+      "4000 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "translate the ruler group with easeInOutCubic, then stagger each card with a short scale and opacity tween."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ft12-night-company-line",
+  "group": "caption",
+  "nameZh": "深夜陪伴温柔字",
+  "descriptionZh": "深夜口播用温柔小字陪伴观众",
+  "tags": [
+    "深夜",
+    "陪伴",
+    "温柔",
+    "情绪"
+  ],
+  "family": "emotion",
+  "scenario": "深夜陪伴口播、睡前情绪收尾",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3400,
+  "slots": {
+    "text": "陪伴短句 ≤ 14 字",
+    "color": "文字取 inkSecondary，下划线取 accentSoft"
+  },
+  "fontRole": "editorial",
+  "sample": "今晚也有人在陪你",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

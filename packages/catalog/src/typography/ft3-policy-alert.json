@@ -1,0 +1,25 @@
+{
+  "id": "ft3-policy-alert",
+  "group": "headline",
+  "nameZh": "免责提示",
+  "descriptionZh": "醒目标出免责与除外责任",
+  "tags": [
+    "保险",
+    "风险",
+    "免责"
+  ],
+  "fontRole": "display",
+  "sample": "免责条款务必看清",
+  "textStyle": {
+    "fill": "danger",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 2,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

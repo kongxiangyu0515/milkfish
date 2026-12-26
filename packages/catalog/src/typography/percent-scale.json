@@ -1,0 +1,35 @@
+{
+  "id": "percent-scale",
+  "group": "headline",
+  "nameZh": "百分比放大标尺",
+  "descriptionZh": "描边巨字放大关键百分比",
+  "tags": [
+    "数字",
+    "百分比",
+    "标尺",
+    "放大"
+  ],
+  "family": "numeric",
+  "scenario": "百分比指标、占比放大强调",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "百分比数字",
+    "number": "0-100 百分比",
+    "color": "accent 或 highlight"
+  },
+  "fontRole": "display",
+  "sample": "38.2%",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 54,
+    "tracking": 1,
+    "decoration": "outline",
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st12-avoid-warning-pin",
+  "group": "pointer",
+  "nameZh": "避雷针警示标",
+  "descriptionZh": "警示针箭头指向清单里要避开的一项",
+  "tags": [
+    "避雷",
+    "警示",
+    "指针",
+    "清单"
+  ],
+  "family": "impact",
+  "scenario": "避雷清单指向、风险条目提示",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "箭头对准要避开的条目，可微倾斜"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "danger",
+    "highlight": "highlight",
+    "thickness": 7,
+    "rotation": -18,
+    "scale": 0.95
+  }
+}

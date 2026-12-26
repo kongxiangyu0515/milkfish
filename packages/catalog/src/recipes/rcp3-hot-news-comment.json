@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-hot-news-comment",
+  "group": "explain",
+  "nameZh": "热点新闻速评",
+  "descriptionZh": "突发开场、事件时间线、原文证据、多方观点对照、细节聚焦、新闻引语、要点总结与故障快切",
+  "tags": [
+    "新闻",
+    "热点",
+    "速评"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-policy-alert"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "timeline-milestone-track"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "article-highlight",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "viewpoint-label-duel"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st2-bracket-callout"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "news-pull-quote",
+        "overlay": {
+          "typographyId": "ft3-source-author"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-macro-verdict"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "fx6-signal-glitch-cut",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

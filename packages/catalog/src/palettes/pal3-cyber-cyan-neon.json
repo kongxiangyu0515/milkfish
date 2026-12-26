@@ -1,0 +1,28 @@
+{
+  "id": "pal3-cyber-cyan-neon",
+  "name": "Cyber Cyan Neon",
+  "nameZh": "科技赛博青霓",
+  "description": "Obsidian grids lit by electric cyan and magenta neon for futuristic tech demos.",
+  "descriptionZh": "曜石网格配电光青与霓虹紫红，适合未来感科技演示与硬件解析。",
+  "mode": "dark",
+  "tags": [
+    "cyber",
+    "neon",
+    "tech"
+  ],
+  "tokens": {
+    "bg": "#080B14",
+    "surface": "#101625",
+    "surfaceAlt": "#1A2338",
+    "inkPrimary": "#ECF8FF",
+    "inkSecondary": "#B8D9EA",
+    "inkMuted": "#8FAFC2",
+    "accent": "#22E6FF",
+    "accentAlt": "#FF5CC8",
+    "accentSoft": "#113A4A",
+    "stroke": "#4F6C8C",
+    "highlight": "#F9E36B",
+    "danger": "#FF6B81",
+    "success": "#39E6A5"
+  }
+}

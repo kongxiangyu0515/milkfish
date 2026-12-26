@@ -1,0 +1,35 @@
+{
+  "id": "ft15-price-anatomy-split",
+  "nameZh": "到手价拆解大字",
+  "descriptionZh": "原价补贴与优惠逐项列出，到手价怎么来的算给观众看",
+  "tags": [
+    "到手价",
+    "拆解",
+    "价格",
+    "算账"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "优惠叠加与到手价算账镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "标题不超过八字",
+    "formula": "减免步骤按行写",
+    "total": "到手价写在数值位"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  },
+  "sample": "到手价怎么算"
+}

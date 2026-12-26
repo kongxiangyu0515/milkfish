@@ -1,0 +1,61 @@
+.workflowRibbon, .companionBanner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  margin-block: 8px;
+  font-size: 12px;
+}
+.workflowRibbon ol:not([hidden]) {
+  display: flex;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+.workflowRibbon li { flex: 1 0 auto; padding: 3px; }
+.workflowRibbon li > * {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  gap: 7px;
+  width: 100%;
+  padding: 6px 10px;
+  min-height: 34px;
+}
+.workflowRibbon b {
+  background: var(--accent-soft);
+  color: var(--accent-solid);
+  border-radius: 50%;
+  width: 20px;
+  line-height: 20px;
+  text-align: center;
+}
+.workflowRibbon > button {
+  flex: none;
+  color: var(--ink-secondary);
+  border-color: transparent;
+  background: transparent;
+}
+.companionBanner {
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  padding: 6px 12px;
+  background: var(--accent-soft);
+  border-radius: 8px;
+}
+.companionBanner a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent-solid);
+  text-underline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .workflowRibbon ol:not([hidden]) { scroll-snap-type: x proximity; }
+  .workflowRibbon li { scroll-snap-align: start; }
+  .companionBanner strong { width: 100%; }
+}

@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-annual-report-read",
+  "group": "explain",
+  "nameZh": "行业年报解读",
+  "descriptionZh": "论点开场、层级拆解、环形数据证据、柱状对比、数据聚焦、来源引用、结论总结与网格转场",
+  "tags": [
+    "年报",
+    "行业",
+    "解读"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-macro-thesis"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "pyramid-tier-breakdown"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "donut-metric-ring",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "grouped-bar-growth"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st5-loupe-ring"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-source-line"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-macro-verdict"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "fx9-grid-tile-mosaic",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Pop a metric card in and count its number up to the target.",
+    "steps": [
+      "Place a compact card with a top accent line.",
+      "Type the metric label.",
+      "Count the number up to its target.",
+      "Append the unit suffix.",
+      "Pop the card in and fade it out."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the metric counter at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate a number counter with a pop entrance and pulse.",
+    "steps": [
+      "Create the card and label layers.",
+      "Animate a number counter from zero to target.",
+      "Add a soft scale pulse near the target.",
+      "Append the unit suffix.",
+      "Pop the card in and fade it out."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the metric counter at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive the counter and pulse from phase progress.",
+    "steps": [
+      "Compute the shown value with an ease-out count.",
+      "Render the label and suffix.",
+      "Pulse the number scale near the target.",
+      "Pop and fade the card."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the metric counter at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a metric counter card and sync the number.",
+    "steps": [
+      "Add the card, label and suffix.",
+      "Count the number up to the target.",
+      "Pop the card in and fade it out."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the metric counter at the center"
+    }
+  }
+}

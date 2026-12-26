@@ -1,0 +1,26 @@
+{
+  "id": "st7-hot-comment-frame",
+  "nameZh": "高赞热评框",
+  "descriptionZh": "框出高赞热评评论放大观众共鸣",
+  "tags": [
+    "热评",
+    "高赞",
+    "金句"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "高赞评论热评框选",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "贴住热评四边，保持安全边距"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.95
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st9-must-see-highlighter-tag",
+  "group": "focus",
+  "nameZh": "重点必看荧光签",
+  "descriptionZh": "荧光标签标出必看重点",
+  "tags": [
+    "重点",
+    "荧光",
+    "标签",
+    "必看"
+  ],
+  "family": "evidence",
+  "scenario": "重点段落荧光签标注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1900,
+  "slots": {
+    "vector": "贴在必看重点段落左侧或上方"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "highlight",
+    "highlight": "accent",
+    "thickness": 7,
+    "rotation": -4,
+    "scale": 0.95
+  }
+}

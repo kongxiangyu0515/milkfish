@@ -1,0 +1,57 @@
+{
+  "id": "ai-model-radar-brief",
+  "name": "AI Model Brief · Five-Axis Radar",
+  "nameZh": "AI 模型简报 · 五维雷达对比",
+  "vertical": "product-spec",
+  "description": "Compare two models on five sample tasks and explain why the choice changes between coding and retrieval.",
+  "descriptionZh": "用五项示例评分对比两个模型，解释为什么写代码和做检索时会选用不同的模型。",
+  "recommendedPaletteId": "tech-obsidian",
+  "recommendedAspectRatio": "16:9",
+  "shots": [
+    {
+      "effectId": "hook-title-card",
+      "params": {
+        "kicker": "AI MODEL BRIEF",
+        "headline": "代码更强，检索也更强？",
+        "subheadline": "基线模型与候选模型的五项示例评分"
+      },
+      "note": "用代码与检索的反差提问，说明分数仅作示例。 / Ask whether coding strength carries over to retrieval. Label the scores as illustrative."
+    },
+    {
+      "effectId": "radar-capability-web",
+      "durationMs": 5770,
+      "params": {
+        "title": "模型能力对比（示例）",
+        "baseline": [
+          { "label": "推理", "value": 71 },
+          { "label": "代码", "value": 58 },
+          { "label": "检索", "value": 82 },
+          { "label": "写作", "value": 68 },
+          { "label": "效率", "value": 90 }
+        ],
+        "candidate": [
+          { "label": "推理", "value": 92 },
+          { "label": "代码", "value": 89 },
+          { "label": "检索", "value": 62 },
+          { "label": "写作", "value": 83 },
+          { "label": "效率", "value": 78 }
+        ]
+      },
+      "note": "跟随高亮轴，先读代码的 58 对 89，再读检索的 82 对 62。 / Follow the highlighted axes from coding at 58 versus 89 to retrieval at 82 versus 62."
+    },
+    {
+      "effectId": "three-point-takeaway",
+      "params": {
+        "heading": "按任务选模型",
+        "badge": "RECAP",
+        "items": ["代码：候选领先 31 分", "检索：基线领先 20 分", "用自己的任务复测"]
+      },
+      "note": "归纳两项分差，建议观众用实际任务复测。 / Recap the two margins and invite viewers to retest with their own tasks."
+    },
+    {
+      "effectId": "grid-mosaic-wipe",
+      "params": { "direction": "bottom-right" },
+      "note": "从右下角合拢拼片，切入同题实测。 / Sweep from the bottom right into a side-by-side trial of the same task."
+    }
+  ]
+}

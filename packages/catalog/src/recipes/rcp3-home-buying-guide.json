@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-home-buying-guide",
+  "group": "explain",
+  "nameZh": "房产决策指南",
+  "descriptionZh": "价值开场、现金流拆解、预算证据、风险收益对比、位置聚焦、决策清单与购房总结",
+  "tags": [
+    "房产",
+    "决策",
+    "指南"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft5-value-price"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "fx7-cashflow-in-out"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "budget-score-frontier",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "fx7-risk-reward-meter"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st5-coordinate-pin"
+        }
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft4-step-guide"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-case-takeaway"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "split-shutter-reveal",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

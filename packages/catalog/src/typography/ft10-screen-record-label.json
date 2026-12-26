@@ -1,0 +1,33 @@
+{
+  "id": "ft10-screen-record-label",
+  "group": "headline",
+  "nameZh": "录屏画面标注",
+  "descriptionZh": "录屏画面上标出要点击的位置",
+  "tags": [
+    "录屏",
+    "标注",
+    "操作"
+  ],
+  "family": "evidence",
+  "scenario": "屏幕录制操作镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "操作提示短句",
+    "color": "取 highlight 或 danger 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "这里点一下",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

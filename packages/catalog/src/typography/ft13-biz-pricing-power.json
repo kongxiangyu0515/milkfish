@@ -1,0 +1,34 @@
+{
+  "id": "ft13-biz-pricing-power",
+  "nameZh": "定价权判定字",
+  "descriptionZh": "判定企业是否具备定价权",
+  "tags": [
+    "商业",
+    "定价权",
+    "判断",
+    "结论"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "商业模式拆解的结论定格",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "八到十二字判断句",
+    "color": "底块取警示语义色"
+  },
+  "fontRole": "display",
+  "sample": "有没有定价权",
+  "textStyle": {
+    "fill": "surface",
+    "background": "danger",
+    "accent": "accentAlt",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 3,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "stamp"
+  }
+}

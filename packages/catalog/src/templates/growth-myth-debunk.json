@@ -1,0 +1,43 @@
+{
+  "id": "growth-myth-debunk",
+  "name": "Growth Myth · Does More Traffic Raise Conversion Rates?",
+  "nameZh": "增长误区 · 访客翻倍，付费率也翻倍？",
+  "vertical": "general",
+  "description": "Answer a viewer’s question with a sample funnel showing how paying customers can double while the conversion rate stays at 5%.",
+  "descriptionZh": "用示例漏斗回答观众提问，解释为什么付费人数翻倍，付费率却仍是 5%。",
+  "recommendedPaletteId": "matcha-editorial",
+  "recommendedAspectRatio": "9:16",
+  "shots": [
+    {
+      "effectId": "social-comment-pin",
+      "params": {
+        "quote": "上周 1000 人访问，50 人付费。这周访客翻倍，付费率也会翻倍吗？"
+      },
+      "note": "置顶提问，点出上周的付费率是 5%。 / Pin the question and establish last week’s 5% conversion rate."
+    },
+    {
+      "effectId": "myth-vs-fact-flip",
+      "params": {
+        "myth": "访客翻倍，付费率就翻倍",
+        "fact": "付费率 = 付费人数 ÷ 访客人数"
+      },
+      "note": "划掉误区，翻面后依次读出分子和分母。 / Strike out the myth, flip the card and read out both parts of the ratio."
+    },
+    {
+      "effectId": "funnel-dropoff-bars",
+      "params": {
+        "title": "本周付费漏斗（示例）",
+        "stages": [
+          { "label": "访问", "value": 2000 },
+          { "label": "注册", "value": 500 },
+          { "label": "付费", "value": 100 }
+        ]
+      },
+      "note": "对照上周，100 人付费、2000 人访问，两项都翻倍，付费率仍为 5%。 / Compare 100 paying customers out of 2,000 visitors with last week. Both counts doubled and the rate stayed at 5%."
+    },
+    {
+      "effectId": "iris-focus-wipe",
+      "note": "光圈收拢后切回口播，追问注册后有多少人付费。 / Close the iris and cut back to the host to ask what share of signups paid."
+    }
+  ]
+}

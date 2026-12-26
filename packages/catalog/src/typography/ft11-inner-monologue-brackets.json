@@ -1,0 +1,34 @@
+{
+  "id": "ft11-inner-monologue-brackets",
+  "group": "caption",
+  "nameZh": "内心独白括号小字",
+  "descriptionZh": "括号里的小字悄悄说出真实心声",
+  "tags": [
+    "内心",
+    "独白",
+    "括号",
+    "小字"
+  ],
+  "family": "emotion",
+  "scenario": "综艺访谈内心吐槽、口是心非的心声",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "text": "心声短句，最多十四字",
+    "color": "取次级文字色或柔和强调色"
+  },
+  "fontRole": "editorial",
+  "sample": "（其实我不想加班）",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accentSoft",
+    "weight": 400,
+    "fontSize": 24,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "bubble"
+  }
+}

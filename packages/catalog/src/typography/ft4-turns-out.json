@@ -1,0 +1,25 @@
+{
+  "id": "ft4-turns-out",
+  "group": "headline",
+  "nameZh": "恍然大悟",
+  "descriptionZh": "顿悟句式花字，揭示被忽略的真相",
+  "tags": [
+    "顿悟",
+    "反差",
+    "情绪"
+  ],
+  "fontRole": "display",
+  "sample": "原来如此",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

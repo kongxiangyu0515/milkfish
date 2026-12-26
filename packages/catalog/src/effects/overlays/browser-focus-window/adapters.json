@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Point to a page control while keeping the address bar visible.",
+    "steps": [
+      "矩形反选蒙版加指针",
+      "横完整侧栏与主区。竖侧栏折为图标、地址中部省略。方缩窄侧栏，标签移到标题栏下。目标始终按新内容区换算。",
+      "enter 300 ms (easeOutCubic) · 绘窗体三圆点、地址栏和页面骨架",
+      "hold 2600 ms (linear) · 0–35% 指针从内容区左下移至目标中心，35–50% 内容区叠 65% 不透明度 bg 遮片，目标矩形挖空，accent 描边，标签放在剩余空间最大的一侧",
+      "exit 300 ms (easeInQuad) · 先退遮片。全程不放大页面。",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "css_gsap": "Use an evenodd SVG overlay and translate the pointer."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Point to a page control while keeping the address bar visible.",
+    "steps": [
+      "evenodd 路径，按帧号 × 1000 ÷ 30 计算毫秒。",
+      "横完整侧栏与主区。竖侧栏折为图标、地址中部省略。方缩窄侧栏，标签移到标题栏下。目标始终按新内容区换算。",
+      "enter 300 ms (easeOutCubic) · 绘窗体三圆点、地址栏和页面骨架",
+      "hold 2600 ms (linear) · 0–35% 指针从内容区左下移至目标中心，35–50% 内容区叠 65% 不透明度 bg 遮片，目标矩形挖空，accent 描边，标签放在剩余空间最大的一侧",
+      "exit 300 ms (easeInQuad) · 先退遮片。全程不放大页面。",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "css_gsap": "Use an evenodd SVG overlay and translate the pointer."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Point to a page control while keeping the address bar visible.",
+    "steps": [
+      "形状减去矩形配位置关键帧",
+      "横完整侧栏与主区。竖侧栏折为图标、地址中部省略。方缩窄侧栏，标签移到标题栏下。目标始终按新内容区换算。",
+      "enter 300 ms (easeOutCubic) · 绘窗体三圆点、地址栏和页面骨架",
+      "hold 2600 ms (linear) · 0–35% 指针从内容区左下移至目标中心，35–50% 内容区叠 65% 不透明度 bg 遮片，目标矩形挖空，accent 描边，标签放在剩余空间最大的一侧",
+      "exit 300 ms (easeInQuad) · 先退遮片。全程不放大页面。",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "css_gsap": "Use an evenodd SVG overlay and translate the pointer."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Point to a page control while keeping the address bar visible.",
+    "steps": [
+      "保留网址并压暗非目标区。",
+      "横完整侧栏与主区。竖侧栏折为图标、地址中部省略。方缩窄侧栏，标签移到标题栏下。目标始终按新内容区换算。",
+      "enter 300 ms (easeOutCubic) · 绘窗体三圆点、地址栏和页面骨架",
+      "hold 2600 ms (linear) · 0–35% 指针从内容区左下移至目标中心，35–50% 内容区叠 65% 不透明度 bg 遮片，目标矩形挖空，accent 描边，标签放在剩余空间最大的一侧",
+      "exit 300 ms (easeInQuad) · 先退遮片。全程不放大页面。",
+      "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 300,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "css_gsap": "Use an evenodd SVG overlay and translate the pointer."
+    }
+  }
+}

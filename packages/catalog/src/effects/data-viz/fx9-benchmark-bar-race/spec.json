@@ -1,0 +1,85 @@
+{
+  "id": "fx9-benchmark-bar-race",
+  "version": "1.0.0",
+  "name": "Benchmark Bar Race",
+  "nameZh": "性能横向对比条",
+  "category": "data-viz",
+  "summary": "Race horizontal bars to length and crown the top performer.",
+  "summaryZh": "横条依次冲线，并为跑分最高的项目加冕。",
+  "useCases": [
+    "手机跑分、显卡性能等横向对比讲解。"
+  ],
+  "tags": ["scene-metrics", "role-compare", "评测与对比", "图表", "数据",
+    "benchmark",
+    "bars",
+    "race"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 300,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题淡入，底轴刻度先行铺开。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "横条依次冲到各自分数对应的长度，最高的加冕星标。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整卡淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 20 个字。",
+      "type": "string",
+      "defaultValue": "跑分横向对比"
+    },
+    {
+      "key": "bars",
+      "label": "Bars",
+      "labelZh": "对比项",
+      "description": "3–5 项，每项「名称,分数」。",
+      "type": "string-list",
+      "defaultValue": [
+        "甲型号,9800",
+        "乙型号,8600",
+        "丙型号,7200"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "跑分横向对比",
+    "bars": [
+      "甲型号,9800",
+      "乙型号,8600",
+      "丙型号,7200"
+    ]
+  },
+  "aiDescription": "Race horizontal bars to length and crown the top performer. 标题淡入，底轴刻度先行铺开。 横条依次冲到各自分数对应的长度，最高的加冕星标。 整卡淡出。 Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration. CSS/GSAP: scale bar widths by normalized score with a stagger and a spring on the leader."
+}

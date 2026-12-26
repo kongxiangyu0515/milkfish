@@ -1,0 +1,34 @@
+{
+  "id": "ft13-biz-margin-highlight",
+  "nameZh": "毛利率对比高亮字",
+  "descriptionZh": "高亮对比两家公司的毛利率差距",
+  "tags": [
+    "商业",
+    "毛利率",
+    "对比",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "财报拆解里的毛利率对比镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "十二字以内结论",
+    "color": "高亮底取荧光色"
+  },
+  "fontRole": "sans",
+  "sample": "毛利率高出十二个点",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

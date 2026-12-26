@@ -1,0 +1,58 @@
+{
+  "id": "rcp2-policy-read",
+  "group": "explain",
+  "nameZh": "保险条款解读",
+  "descriptionZh": "风险开场、条款讲解、保证与非保证拆分演示、提取清单、总结与免责引述",
+  "tags": [
+    "保险",
+    "条款",
+    "风险"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-policy-alert"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "step-flow-cards"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "guaranteed-split-bar",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "withdrawal-summary-table"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-policy-clause"
+        }
+      }
+    }
+  ]
+}

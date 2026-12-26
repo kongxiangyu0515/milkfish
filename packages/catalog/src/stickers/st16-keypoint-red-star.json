@@ -1,0 +1,26 @@
+{
+  "id": "st16-keypoint-red-star",
+  "nameZh": "高频考点红星标",
+  "descriptionZh": "红星圈住年年必考的高频考点",
+  "tags": [
+    "考点",
+    "星标",
+    "高亮"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "高频考点醒目星标",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "圈住考点位置，避开字幕安全区"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "danger",
+    "highlight": "highlight",
+    "thickness": 6,
+    "rotation": -8,
+    "scale": 0.9
+  }
+}

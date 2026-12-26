@@ -1,0 +1,35 @@
+{
+  "id": "ft11-book-keypoint-numbered",
+  "group": "headline",
+  "nameZh": "拆书要点编号字",
+  "descriptionZh": "拆书笔记里带编号的要点标题字",
+  "tags": [
+    "拆书",
+    "要点",
+    "编号",
+    "清单"
+  ],
+  "family": "infographic",
+  "scenario": "深度拆书要点梳理、知识干货编号讲解",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "index": "要点编号，最多四字",
+    "text": "要点标题，最多十二字",
+    "color": "取强调色"
+  },
+  "fontRole": "sans",
+  "sample": "要点一 先立框架",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

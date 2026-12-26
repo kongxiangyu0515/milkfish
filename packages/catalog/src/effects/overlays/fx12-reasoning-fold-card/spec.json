@@ -1,0 +1,110 @@
+{
+  "id": "fx12-reasoning-fold-card",
+  "version": "1.0.0",
+  "name": "Reasoning Fold Card",
+  "nameZh": "深度思考过程折叠卡",
+  "category": "overlays",
+  "summary": "Thinking steps type in one by one, then fold upward and leave only the conclusion in front.",
+  "summaryZh": "思考步骤逐条键入，随后向上折叠收拢，只留结论行停在最前。",
+  "useCases": [
+    "智能体思考过程、推理复盘等讲解。"
+  ],
+  "tags": [
+    "scene-ai",
+    "role-explain",
+    "智能体",
+    "思考",
+    "reasoning",
+    "fold",
+    "steps"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3860,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 340 ms in and 320 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片与标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8,
+      "description": "思考步骤逐条向上堆叠。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 58,
+      "description": "步骤依次向上折叠收拢，透明度递减。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 76,
+      "description": "结论行滑到最前并加粗强调。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 94,
+      "description": "整卡淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "思考过程"
+    },
+    {
+      "key": "steps",
+      "label": "Steps",
+      "labelZh": "思考步骤",
+      "description": "3 至 5 条，每条最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "拆解问题",
+        "列出可行方案",
+        "比较代价"
+      ]
+    },
+    {
+      "key": "conclusion",
+      "label": "Conclusion",
+      "labelZh": "结论",
+      "description": "单行，最多 24 个字。",
+      "type": "string",
+      "defaultValue": "先跑通最小闭环再扩展"
+    }
+  ],
+  "defaultParams": {
+    "title": "思考过程",
+    "steps": [
+      "拆解问题",
+      "列出可行方案",
+      "比较代价"
+    ],
+    "conclusion": "先跑通最小闭环再扩展"
+  },
+  "aiDescription": "Stack each thinking step as a row, reveal them in order, then fold the stack upward and shrink opacity until only the conclusion card remains at the top. CSS/GSAP: stagger row reveals, then tween each row's translateY and scaleY toward the folded stack."
+}

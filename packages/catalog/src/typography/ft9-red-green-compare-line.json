@@ -1,0 +1,35 @@
+{
+  "id": "ft9-red-green-compare-line",
+  "group": "headline",
+  "nameZh": "左右红绿优劣对比字",
+  "descriptionZh": "左右分列红绿优劣对照结论",
+  "tags": [
+    "对比",
+    "红绿",
+    "优劣",
+    "左右"
+  ],
+  "family": "infographic",
+  "scenario": "产品优劣左右对照口播",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "对照短句不超过十二字",
+    "number": "两侧对比数值",
+    "color": "左侧取警示色右侧取强调色"
+  },
+  "fontRole": "display",
+  "sample": "左看劣势 右看优势",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

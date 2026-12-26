@@ -1,0 +1,103 @@
+{
+  "id": "fx12-practice-steps-checklist",
+  "version": "1.0.0",
+  "name": "Practice Steps Checklist",
+  "nameZh": "实操步骤进度清单",
+  "category": "overlays",
+  "summary": "Practice steps tick off one by one while a progress ring on the right tracks completion.",
+  "summaryZh": "实操清单逐项勾选，右侧进度环同步推进到当前步骤。",
+  "useCases": [
+    "实操教学、步骤清单等讲解。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-list",
+    "清单",
+    "步骤",
+    "checklist",
+    "steps",
+    "progress"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 3000,
+    "exitMs": 340,
+    "defaultDurationMs": 3680,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "清单卡片与进度环淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "步骤逐条勾选，圆点连线点亮。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 62,
+      "description": "进度环弧线推进到当前完成数。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 82,
+      "description": "完成数同步跳动。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "实操清单"
+    },
+    {
+      "key": "steps",
+      "label": "Steps",
+      "labelZh": "步骤",
+      "description": "3 至 6 条，每条最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "备份原始素材",
+        "建立工程目录",
+        "设定三段节奏",
+        "导出预览复核"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "实操清单",
+    "steps": [
+      "备份原始素材",
+      "建立工程目录",
+      "设定三段节奏",
+      "导出预览复核"
+    ]
+  },
+  "aiDescription": "Draw a checklist with a connector rail and a circular ring on the right. Tick each row in order, light the rail behind it, and drive the ring arc from the completion ratio. CSS/GSAP: stagger row ticks and tween the ring dashoffset with the same ratio."
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st10-toolbox-label",
+  "group": "focus",
+  "nameZh": "工具箱标签",
+  "descriptionZh": "标签框住本期工具箱推荐",
+  "tags": [
+    "工具箱",
+    "标签",
+    "推荐"
+  ],
+  "family": "infographic",
+  "scenario": "工具箱清单展示镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "标签框住工具箱标题，右侧留出角标位置",
+    "shape": "标签方框"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accent",
+    "highlight": "accentSoft",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

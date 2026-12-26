@@ -1,0 +1,124 @@
+{
+  "id": "fx10-age-profile-columns",
+  "version": "1.0.0",
+  "name": "Age Profile Columns",
+  "nameZh": "人群年龄画像柱图",
+  "category": "data-viz",
+  "summary": "Grow five audience age columns in turn and spotlight the largest share.",
+  "summaryZh": "五组观众年龄柱状图依次长高，标出占比并高亮人数最多的一组。",
+  "useCases": [
+    "观众画像说明",
+    "人群结构拆解",
+    "受众分析汇报"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-metric",
+    "人群",
+    "年龄",
+    "画像",
+    "柱图"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3940,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "横向轴线与标题淡入，五条柱槽排开。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.66,
+      "description": "五根年龄柱按顺序长高，占比数字与最高柱高亮同步出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.88,
+      "description": "柱子回落并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "图表标题，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "观众年龄画像"
+    },
+    {
+      "key": "groups",
+      "label": "Groups",
+      "labelZh": "年龄分组",
+      "description": "固定五个互不重复的年龄段，数值为百分比。",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "十八以下",
+          "value": 8
+        },
+        {
+          "label": "十八至二四",
+          "value": 34
+        },
+        {
+          "label": "二五至三十",
+          "value": 29
+        },
+        {
+          "label": "三一至四十",
+          "value": 19
+        },
+        {
+          "label": "四十以上",
+          "value": 10
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "观众年龄画像",
+    "groups": [
+      {
+        "label": "十八以下",
+        "value": 8
+      },
+      {
+        "label": "十八至二四",
+        "value": 34
+      },
+      {
+        "label": "二五至三十",
+        "value": 29
+      },
+      {
+        "label": "三一至四十",
+        "value": 19
+      },
+      {
+        "label": "四十以上",
+        "value": 10
+      }
+    ]
+  },
+  "aiDescription": "Fade in the baseline and title, then lay out the five column slots. Grow the five age columns in order and reveal the share labels with the tallest bar ringed. Settle the columns back down and fade out. Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration. CSS/GSAP: Grow each column with scaleY from the baseline, stagger the share labels and ring the tallest bar."
+}

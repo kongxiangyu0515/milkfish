@@ -1,0 +1,33 @@
+{
+  "id": "ft10-city-geo-coordinate",
+  "group": "caption",
+  "nameZh": "城市地理坐标",
+  "descriptionZh": "用经纬坐标标注城市外景的真实位置",
+  "tags": [
+    "城市",
+    "坐标",
+    "外景"
+  ],
+  "family": "navigation",
+  "scenario": "城市外景定位镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "城市名与坐标短句",
+    "color": "取 accentAlt 或 stroke 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "北纬三十度",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 32,
+    "tracking": 3,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

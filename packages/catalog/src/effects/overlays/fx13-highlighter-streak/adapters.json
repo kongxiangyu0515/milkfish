@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Sweep a translucent marker stroke behind the key phrase one line at a time.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 荧光带自行首划到行尾，笔头带轻微起伏。",
+      "648 ms (easeOutCubic) — 第二行再接一笔，句尾补一条细下划。",
+      "3686 ms (easeInQuad) — 荧光带与文字同时淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 650,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate a skewed rounded rect width from 0 to full per line with a stagger, keep fillOpacity near 0.35, then draw the underline with scaleX."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Sweep a translucent marker stroke behind the key phrase one line at a time.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 荧光带自行首划到行尾，笔头带轻微起伏。",
+      "648 ms (easeOutCubic) — 第二行再接一笔，句尾补一条细下划。",
+      "3686 ms (easeInQuad) — 荧光带与文字同时淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 650,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate a skewed rounded rect width from 0 to full per line with a stagger, keep fillOpacity near 0.35, then draw the underline with scaleX."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Sweep a translucent marker stroke behind the key phrase one line at a time.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 荧光带自行首划到行尾，笔头带轻微起伏。",
+      "648 ms (easeOutCubic) — 第二行再接一笔，句尾补一条细下划。",
+      "3686 ms (easeInQuad) — 荧光带与文字同时淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 650,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate a skewed rounded rect width from 0 to full per line with a stagger, keep fillOpacity near 0.35, then draw the underline with scaleX."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Sweep a translucent marker stroke behind the key phrase one line at a time.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 荧光带自行首划到行尾，笔头带轻微起伏。",
+      "648 ms (easeOutCubic) — 第二行再接一笔，句尾补一条细下划。",
+      "3686 ms (easeInQuad) — 荧光带与文字同时淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 650,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate a skewed rounded rect width from 0 to full per line with a stagger, keep fillOpacity near 0.35, then draw the underline with scaleX."
+    }
+  }
+}

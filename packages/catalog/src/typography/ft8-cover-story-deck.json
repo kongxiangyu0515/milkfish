@@ -1,0 +1,34 @@
+{
+  "id": "ft8-cover-story-deck",
+  "nameZh": "封面故事导语条",
+  "descriptionZh": "封面故事下方的细字导语条",
+  "tags": [
+    "封面故事",
+    "导语",
+    "副标",
+    "杂志"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "杂志封面故事、专题导语与副标题",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "导语不超过十六字",
+    "color": "取浅色作底条"
+  },
+  "fontRole": "editorial",
+  "sample": "在小城看见大时代",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 30,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

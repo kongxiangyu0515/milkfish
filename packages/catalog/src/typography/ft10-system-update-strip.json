@@ -1,0 +1,33 @@
+{
+  "id": "ft10-system-update-strip",
+  "group": "caption",
+  "nameZh": "系统版本更新条",
+  "descriptionZh": "底部细条播报系统版本更新",
+  "tags": [
+    "系统",
+    "版本",
+    "更新"
+  ],
+  "family": "navigation",
+  "scenario": "系统更新提示镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "更新提示短句",
+    "color": "取 accentAlt 或 success 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "新版本已推送",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 28,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  }
+}

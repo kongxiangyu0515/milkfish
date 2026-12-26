@@ -1,0 +1,92 @@
+{
+  "id": "fx9-ribbon-banner-sweep",
+  "version": "1.0.0",
+  "name": "Ribbon Banner Sweep",
+  "nameZh": "色带横扫过场",
+  "category": "transitions",
+  "summary": "Sweep stacked color ribbons sideways in a staggered wave and reveal the next shot.",
+  "summaryZh": "多条色带自左向右错峰横扫，露出下一镜。",
+  "useCases": [
+    "片头片尾、章节切换等过场。"
+  ],
+  "tags": ["scene-wipe", "role-transition", "色带", "横扫", "错峰",
+    "ribbon",
+    "sweep",
+    "bands"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 140,
+    "exitMs": 350,
+    "defaultDurationMs": 840,
+    "minDurationMs": 500,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "多条色带错峰自左向右扫入，逐层盖住画面。",
+      "easing": "easeOutQuart"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "色带满屏停一瞬，前沿亮带最亮。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "色带继续向右扫出，露出下一镜。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "direction",
+      "label": "Direction",
+      "labelZh": "横扫方向",
+      "description": "色带推进方向。",
+      "type": "enum",
+      "defaultValue": "left-to-right",
+      "options": [
+        {
+          "value": "left-to-right",
+          "label": "Left to right",
+          "labelZh": "自左向右"
+        },
+        {
+          "value": "right-to-left",
+          "label": "Right to left",
+          "labelZh": "自右向左"
+        }
+      ]
+    },
+    {
+      "key": "bands",
+      "label": "Bands",
+      "labelZh": "色带数量",
+      "description": "3 至 6 条横向色带。",
+      "type": "number",
+      "defaultValue": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "direction": "left-to-right",
+    "bands": 4
+  },
+  "aiDescription": "Send stacked horizontal ribbons across the frame with a staggered offset, each band covering its slice until the frame is sealed, then let them exit the opposite side to reveal the next shot. CSS/GSAP: animate translateX per band with an index-based delay and easeOutQuart on entry, easeInQuad on exit."
+}

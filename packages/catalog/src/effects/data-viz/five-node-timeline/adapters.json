@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Five circular nodes connect along a horizontal spine, lighting one at a time.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Draw the spine left to right, then light each node in sequence.",
+      "[0 ms] Draw the connecting spine from the first node.",
+      "[400 ms] Light each node in sequence and reveal its label below the spine.",
+      "[3200 ms] Fade the timeline while keeping the node positions fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the lit nodes and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Five circular nodes connect along a horizontal spine, lighting one at a time.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Draw the spine left to right, then light each node in sequence.",
+      "[0 ms] Draw the connecting spine from the first node.",
+      "[400 ms] Light each node in sequence and reveal its label below the spine.",
+      "[3200 ms] Fade the timeline while keeping the node positions fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the lit nodes and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Five circular nodes connect along a horizontal spine, lighting one at a time.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Draw the spine left to right, then light each node in sequence.",
+      "[0 ms] Draw the connecting spine from the first node.",
+      "[400 ms] Light each node in sequence and reveal its label below the spine.",
+      "[3200 ms] Fade the timeline while keeping the node positions fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the lit nodes and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Five circular nodes connect along a horizontal spine, lighting one at a time.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Draw the spine left to right, then light each node in sequence.",
+      "[0 ms] Draw the connecting spine from the first node.",
+      "[400 ms] Light each node in sequence and reveal its label below the spine.",
+      "[3200 ms] Fade the timeline while keeping the node positions fixed.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the lit nodes and fade out as one group"
+    }
+  }
+}

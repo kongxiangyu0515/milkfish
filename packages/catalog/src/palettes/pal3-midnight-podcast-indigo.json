@@ -1,0 +1,28 @@
+{
+  "id": "pal3-midnight-podcast-indigo",
+  "name": "Midnight Podcast Deep Indigo",
+  "nameZh": "深夜播客深靛",
+  "description": "Deep indigo studio tones with warm coral waves and soft gold marks for late night talk.",
+  "descriptionZh": "深靛录音棚底色配暖珊瑚声波与柔金标记，适合深夜播客与长谈切片。",
+  "mode": "dark",
+  "tags": [
+    "podcast",
+    "indigo",
+    "night"
+  ],
+  "tokens": {
+    "bg": "#0D0E22",
+    "surface": "#161831",
+    "surfaceAlt": "#22254A",
+    "inkPrimary": "#F4F2FF",
+    "inkSecondary": "#CFCBF2",
+    "inkMuted": "#A5A2CE",
+    "accent": "#FF8A6B",
+    "accentAlt": "#EBC56F",
+    "accentSoft": "#32264F",
+    "stroke": "#6C6A9C",
+    "highlight": "#FFD88A",
+    "danger": "#FF7C92",
+    "success": "#74E0B8"
+  }
+}

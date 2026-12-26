@@ -1,0 +1,33 @@
+{
+  "id": "ft10-podcast-guest-intro",
+  "group": "headline",
+  "nameZh": "播客嘉宾介绍",
+  "descriptionZh": "对谈开场介绍本期嘉宾身份",
+  "tags": [
+    "播客",
+    "嘉宾",
+    "开场"
+  ],
+  "family": "navigation",
+  "scenario": "播客开场介绍镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "嘉宾身份短句",
+    "color": "取 accent 或 highlight 语义色"
+  },
+  "fontRole": "sans",
+  "sample": "本期对谈老朋友",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

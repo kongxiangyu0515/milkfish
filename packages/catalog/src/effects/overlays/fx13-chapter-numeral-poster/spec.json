@@ -1,0 +1,85 @@
+{
+  "id": "fx13-chapter-numeral-poster",
+  "version": "1.0.0",
+  "name": "Chapter Numeral Poster",
+  "nameZh": "章节序号大字报",
+  "category": "overlays",
+  "summary": "Raise an oversized outlined numeral behind a chapter label like a printed poster.",
+  "summaryZh": "超大空心序号从上方压入，章节标题横向压在上面，像一张印刷海报。",
+  "useCases": [
+    "章节转场标题。",
+    "系列课分段说明。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-overview",
+    "slot-center",
+    "章节",
+    "序号",
+    "大字报",
+    "海报",
+    "chapter",
+    "numeral",
+    "poster"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 600,
+    "holdMs": 3000,
+    "exitMs": 450,
+    "defaultDurationMs": 4050,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "巨型序号自上而下压入画面，空心描边先出现。",
+      "easing": "easeOutExpo"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 15,
+      "description": "序号下半部被实色填充，章节标题横向滑入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "序号与标题一同缩退淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "number",
+      "label": "Number",
+      "labelZh": "章节序号",
+      "description": "最多三个字符的序号。",
+      "type": "string",
+      "defaultValue": "03"
+    },
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "章节标题",
+      "description": "最多十二个字的章节标题。",
+      "type": "string",
+      "defaultValue": "把结构讲清楚"
+    }
+  ],
+  "defaultParams": {
+    "number": "03",
+    "label": "把结构讲清楚"
+  },
+  "aiDescription": "Raise an oversized outlined numeral behind a chapter label like a printed poster. CSS/GSAP: stroke the numeral with a transparent fill, then clip a solid copy from the baseline upward with a growing clipPath rect and slide the label in from the right."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "spotlight-frame",
+  "group": "focus",
+  "nameZh": "聚光方框",
+  "descriptionZh": "略倾斜方框突出屏幕局部",
+  "tags": [
+    "圈选",
+    "聚光",
+    "录屏"
+  ],
+  "family": "evidence",
+  "scenario": "屏幕局部聚光",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "框定屏幕局部"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "highlight",
+    "highlight": "accent",
+    "thickness": 8,
+    "rotation": 4,
+    "scale": 0.92
+  }
+}

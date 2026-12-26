@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A bladed aperture closes then opens and pulls focus from soft to sharp on the next shot.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeInOutCubic) — 上一镜压暗，光圈叶片从边缘收拢。",
+      "118 ms (easeInOutCubic) — 光圈合拢成小孔。",
+      "392 ms (easeOutCubic) — 叶片张开，下一镜从焦点向外清晰。",
+      "725 ms (easeOutCubic) — 焦点环收束，景深虚边消失。",
+      "902 ms (easeInQuad) — 光圈淡出交棒。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 140,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "tween the aperture radius with easeInOutCubic and animate a focus ring fading outward."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A bladed aperture closes then opens and pulls focus from soft to sharp on the next shot.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeInOutCubic) — 上一镜压暗，光圈叶片从边缘收拢。",
+      "118 ms (easeInOutCubic) — 光圈合拢成小孔。",
+      "392 ms (easeOutCubic) — 叶片张开，下一镜从焦点向外清晰。",
+      "725 ms (easeOutCubic) — 焦点环收束，景深虚边消失。",
+      "902 ms (easeInQuad) — 光圈淡出交棒。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 140,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "tween the aperture radius with easeInOutCubic and animate a focus ring fading outward."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A bladed aperture closes then opens and pulls focus from soft to sharp on the next shot.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeInOutCubic) — 上一镜压暗，光圈叶片从边缘收拢。",
+      "118 ms (easeInOutCubic) — 光圈合拢成小孔。",
+      "392 ms (easeOutCubic) — 叶片张开，下一镜从焦点向外清晰。",
+      "725 ms (easeOutCubic) — 焦点环收束，景深虚边消失。",
+      "902 ms (easeInQuad) — 光圈淡出交棒。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 140,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "tween the aperture radius with easeInOutCubic and animate a focus ring fading outward."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A bladed aperture closes then opens and pulls focus from soft to sharp on the next shot.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeInOutCubic) — 上一镜压暗，光圈叶片从边缘收拢。",
+      "118 ms (easeInOutCubic) — 光圈合拢成小孔。",
+      "392 ms (easeOutCubic) — 叶片张开，下一镜从焦点向外清晰。",
+      "725 ms (easeOutCubic) — 焦点环收束，景深虚边消失。",
+      "902 ms (easeInQuad) — 光圈淡出交棒。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 140,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "tween the aperture radius with easeInOutCubic and animate a focus ring fading outward."
+    }
+  }
+}

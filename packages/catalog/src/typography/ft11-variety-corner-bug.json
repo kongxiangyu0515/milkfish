@@ -1,0 +1,35 @@
+{
+  "id": "ft11-variety-corner-bug",
+  "group": "caption",
+  "nameZh": "节目花字角标",
+  "descriptionZh": "固定在画面角落的综艺花字角标",
+  "tags": [
+    "节目",
+    "角标",
+    "花字",
+    "品牌"
+  ],
+  "family": "emotion",
+  "scenario": "综艺常驻角标、栏目品牌花字露出",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "栏目标语，最多八字",
+    "episode": "期数信息，最多八字",
+    "color": "取强调色"
+  },
+  "fontRole": "sans",
+  "sample": "每周五晚见",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "accentSoft",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

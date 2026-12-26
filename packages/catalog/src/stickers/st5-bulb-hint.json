@@ -1,0 +1,19 @@
+{
+  "id": "st5-bulb-hint",
+  "group": "pointer",
+  "nameZh": "灵感提示",
+  "descriptionZh": "角标轻点引出新想法与巧思",
+  "tags": [
+    "灵感",
+    "提示",
+    "想法"
+  ],
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

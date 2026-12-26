@@ -1,0 +1,25 @@
+{
+  "id": "ft5-revenue-pillar",
+  "group": "headline",
+  "nameZh": "营收支柱",
+  "descriptionZh": "突出营收来源与规模",
+  "tags": [
+    "商业",
+    "营收",
+    "数字"
+  ],
+  "fontRole": "display",
+  "sample": "八成的钱从这里来",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 0,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

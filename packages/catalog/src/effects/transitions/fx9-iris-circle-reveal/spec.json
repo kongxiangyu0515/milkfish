@@ -1,0 +1,83 @@
+{
+  "id": "fx9-iris-circle-reveal",
+  "version": "1.0.0",
+  "name": "Circle Iris Reveal",
+  "nameZh": "圆形虹膜聚焦过场",
+  "category": "transitions",
+  "summary": "Open a clean circular iris from a chosen point and land on the next shot.",
+  "summaryZh": "圆形虹膜从指定焦点向外张开，铺满画面后落到下一镜。",
+  "useCases": [
+    "重点揭示、镜头切换等过场。"
+  ],
+  "tags": ["scene-wipe", "role-transition", "虹膜", "圆形", "揭示",
+    "iris",
+    "circle",
+    "reveal"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 140,
+    "exitMs": 350,
+    "defaultDurationMs": 840,
+    "minDurationMs": 500,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "圆形裁切从焦点向外张开，把下一镜放大揭出。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "圆形铺满画面，边缘光环收束消失。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "外层光环向外扩散淡出，画面停在下一镜。",
+      "easing": "easeOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "anchorX",
+      "label": "Anchor X",
+      "labelZh": "横向焦点",
+      "description": "焦点在画面宽度的百分比。",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "anchorY",
+      "label": "Anchor Y",
+      "labelZh": "纵向焦点",
+      "description": "焦点在画面高度的百分比。",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "anchorX": 50,
+    "anchorY": 50
+  },
+  "aiDescription": "Clip the incoming shot to a circle that grows from the chosen anchor until it covers the frame, with a focus ring riding its edge, then let the ring expand and fade. CSS/GSAP: animate a clip-path circle() radius with easeInOutCubic and tween the ring scale and opacity on exit."
+}

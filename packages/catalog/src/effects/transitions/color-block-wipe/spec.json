@@ -1,0 +1,125 @@
+{
+  "id": "color-block-wipe",
+  "version": "1.0.0",
+  "name": "Color Block Wipe",
+  "nameZh": "多色块阶梯擦除转场",
+  "category": "transitions",
+  "summary": "Staggered palette strips cover the outgoing shot and uncover the incoming one.",
+  "summaryZh": "错峰色带完全遮住前景，再沿同方向揭开下一幕。",
+  "useCases": [
+    "Chapter changes",
+    "Brand interstitials"
+  ],
+  "tags": ["scene-wipe", "role-transition", "遮罩转场", "擦除", "遮罩",
+    "wipe",
+    "bands",
+    "diagonal"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 120,
+    "exitMs": 460,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 500,
+    "maxDurationMs": 2500,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three stages proportionally, preserving the covered cut interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Send staggered strips from the chosen edge until every lane covers A.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "Cut to B under full coverage. Maintain lane colors and slanted edges.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 54,
+      "description": "Continue strips in the same direction until B is clear.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "sceneALabel",
+      "label": "Scene a label",
+      "labelZh": "前一幕",
+      "type": "string",
+      "description": "Outgoing shot caption",
+      "defaultValue": "SCENE A"
+    },
+    {
+      "key": "sceneBLabel",
+      "label": "Scene b label",
+      "labelZh": "后一幕",
+      "type": "string",
+      "description": "Incoming shot caption",
+      "defaultValue": "SCENE B"
+    },
+    {
+      "key": "direction",
+      "label": "Direction",
+      "labelZh": "方向",
+      "type": "enum",
+      "description": "Travel of the leading edge",
+      "defaultValue": "left-to-right",
+      "options": [
+        {
+          "value": "left-to-right",
+          "label": "left to right"
+        },
+        {
+          "value": "right-to-left",
+          "label": "right to left"
+        },
+        {
+          "value": "bottom-to-top",
+          "label": "bottom to top"
+        }
+      ]
+    },
+    {
+      "key": "bandCount",
+      "label": "Band count",
+      "labelZh": "色带数量",
+      "type": "number",
+      "description": "Parallel lanes",
+      "defaultValue": 4,
+      "min": 3,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "key": "skewDeg",
+      "label": "Skew deg",
+      "labelZh": "倾斜角",
+      "type": "number",
+      "description": "Slant across each strip in degrees",
+      "defaultValue": 10,
+      "min": 0,
+      "max": 18,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "sceneALabel": "SCENE A",
+    "sceneBLabel": "SCENE B",
+    "direction": "left-to-right",
+    "bandCount": 4,
+    "skewDeg": 10
+  },
+  "aiDescription": "Stack horizontal lanes for lateral motion or vertical lanes for upward motion. Use accent, accentAlt, highlight, surface and optional accentSoft. Overscan skewed corners. Send staggered strips from the chosen edge until every lane covers A. Cut to B under full coverage. Maintain lane colors and slanted edges. Continue strips in the same direction until B is clear. Scale all three stages proportionally, preserving the covered cut interval."
+}

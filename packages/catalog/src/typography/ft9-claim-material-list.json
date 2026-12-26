@@ -1,0 +1,35 @@
+{
+  "id": "ft9-claim-material-list",
+  "group": "headline",
+  "nameZh": "理赔材料清单字",
+  "descriptionZh": "列明理赔所需材料与注意事项",
+  "tags": [
+    "理赔",
+    "材料",
+    "清单",
+    "保险"
+  ],
+  "family": "evidence",
+  "scenario": "保险理赔材料清单逐项列明",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "材料清单不超过十八字",
+    "number": "材料份数或时限",
+    "color": "取强调色划出重点"
+  },
+  "fontRole": "sans",
+  "sample": "理赔材料 诊断证明",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 0,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

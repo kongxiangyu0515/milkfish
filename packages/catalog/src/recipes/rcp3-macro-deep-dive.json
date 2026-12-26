@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-macro-deep-dive",
+  "group": "explain",
+  "nameZh": "宏观财经深拆",
+  "descriptionZh": "论点开场、传导链条拆解、贡献度证据、周期对照、聚焦数据、结论复盘、来源引用与节奏转场",
+  "tags": [
+    "财经",
+    "宏观",
+    "深度"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-macro-thesis"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "macro-transmission-fork"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "macro-contribution-bridge",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "trend-knee-pin"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st5-money-tag"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-macro-verdict"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-source-line"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "iris-focus-wipe",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

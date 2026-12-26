@@ -1,0 +1,34 @@
+{
+  "id": "ft13-auto-spec-crush",
+  "nameZh": "参数配置碾压字",
+  "descriptionZh": "用对比句突出参数配置优势",
+  "tags": [
+    "新能源",
+    "参数",
+    "配置",
+    "横评"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "车型横评的参数对比结论",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "十字以内对比结论",
+    "color": "底块取强调色"
+  },
+  "fontRole": "display",
+  "sample": "同价位配置碾压",
+  "textStyle": {
+    "fill": "surface",
+    "background": "accent",
+    "accent": "accentAlt",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 2,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

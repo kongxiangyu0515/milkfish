@@ -1,0 +1,44 @@
+{
+  "id": "product-pricing-launch",
+  "name": "Pricing Launch · Choosing a Team Plan",
+  "nameZh": "定价发布 · 团队方案怎么选",
+  "vertical": "product-comparison",
+  "description": "Compare three monthly plans, show where shared review becomes available and open the team trial.",
+  "descriptionZh": "对比三档月费，说明哪一档支持协作审片，再定位团队版试用入口。",
+  "recommendedPaletteId": "cyber-graphite",
+  "recommendedAspectRatio": "16:9",
+  "shots": [
+    {
+      "effectId": "hook-title-card",
+      "params": {
+        "kicker": "PLAN GUIDE",
+        "headline": "一起审片，选哪一档？",
+        "subheadline": "个人版、团队版与企业版月费对比"
+      },
+      "note": "用协作审片的需求引出三档方案。 / Open with a team that needs to review cuts together."
+    },
+    {
+      "effectId": "tier-pricing-matrix",
+      "durationMs": 5650,
+      "params": {
+        "title": "剪辑工作台 · 每月费用",
+        "tiers": ["个人版", "团队版", "企业版"],
+        "prices": ["¥0", "¥69", "¥199"],
+        "features": ["视频导出", "协作审片", "专属支持"],
+        "included": ["100", "110", "111"],
+        "recommended": 2
+      },
+      "note": "突出每月 69 元的团队版，这是包含协作审片的最低档。 / Highlight the ¥69 monthly team plan as the first tier with shared review."
+    },
+    {
+      "effectId": "browser-focus-window",
+      "params": { "url": "studio.example/pricing", "label": "试用团队版", "x": 0.38, "y": 0.65, "w": 0.24, "h": 0.14 },
+      "note": "聚焦定价页中间一栏的试用按钮。 / Focus on the trial button in the middle pricing column."
+    },
+    {
+      "effectId": "diagonal-ribbon-wipe",
+      "params": { "direction": "left-to-right", "angle": 26 },
+      "note": "斜带完全覆盖画面时切入首次审片演示。 / Switch to the first review demo when the ribbons cover the frame."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft11-chapter-story-transition",
+  "group": "headline",
+  "nameZh": "故事章节过场字",
+  "descriptionZh": "故事章节切换时的过场标题字",
+  "tags": [
+    "章节",
+    "过场",
+    "故事",
+    "转场"
+  ],
+  "family": "navigation",
+  "scenario": "故事章节切换、长视频段落过场",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "chapter": "章节序号，最多四字",
+    "text": "章节标题，最多十二字",
+    "color": "取强调色"
+  },
+  "fontRole": "display",
+  "sample": "第二章 雨夜来客",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 3,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "marker-flash",
+  "group": "headline",
+  "nameZh": "荧光划重点",
+  "descriptionZh": "荧光笔刷底高亮关键词",
+  "tags": [
+    "重点",
+    "荧光笔",
+    "划重点"
+  ],
+  "family": "emotion",
+  "scenario": "荧光笔划重点",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "关键词短句 ≤ 18 字",
+    "color": "highlight"
+  },
+  "fontRole": "sans",
+  "sample": "记住这个公式",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "decoration": "highlight",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

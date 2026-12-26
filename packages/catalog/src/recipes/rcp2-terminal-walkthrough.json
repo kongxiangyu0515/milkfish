@@ -1,0 +1,56 @@
+{
+  "id": "rcp2-terminal-walkthrough",
+  "group": "demo",
+  "nameZh": "界面演示讲解",
+  "descriptionZh": "开场、窗口聚焦、放大镜、代码差异、总结与设备切换",
+  "tags": [
+    "教程",
+    "演示",
+    "界面"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "browser-focus-window"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "swoop-arrow"
+        }
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "code-diff-spotlight"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft3-chapter-now"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "device-anchor-handoff",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

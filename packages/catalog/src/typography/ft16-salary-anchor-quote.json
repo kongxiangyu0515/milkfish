@@ -1,0 +1,33 @@
+{
+  "id": "ft16-salary-anchor-quote",
+  "nameZh": "谈薪锚点报价字",
+  "descriptionZh": "面谈薪资先给区间再谈细节",
+  "tags": [
+    "谈薪",
+    "报价",
+    "面试"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "面试谈薪报出区间",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "报价区间短句，最多十八字",
+    "color": "取 accentAlt 强调区间数字"
+  },
+  "fontRole": "sans",
+  "sample": "先报区间再谈细节",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

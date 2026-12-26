@@ -1,0 +1,125 @@
+{
+  "id": "agent-join-trace",
+  "nameZh": "智能体汇流",
+  "name": "Agent Fork and Join",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3600,
+    "exitMs": 400,
+    "defaultDurationMs": 4400,
+    "minDurationMs": 2400,
+    "maxDurationMs": 11000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and preserve relative hold cues."
+  },
+  "summaryZh": "工作流录屏叠加执行状态，解释哪条并行任务阻塞交付。",
+  "version": "1.0.0",
+  "summary": "Follow parallel tasks and unlock delivery only after every task succeeds.",
+  "tags": ["scene-ai", "role-demo", "AI与代码", "编程", "智能体",
+    "agents",
+    "workflow",
+    "dependencies"
+  ],
+  "useCases": [
+    "工作流录屏叠加执行状态，解释哪条并行任务阻塞交付"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "start",
+      "label": "Start",
+      "labelZh": "输入",
+      "type": "string",
+      "description": "Start, up to 10 Unicode code points.",
+      "defaultValue": "需求"
+    },
+    {
+      "key": "workers",
+      "label": "Workers",
+      "labelZh": "并行任务",
+      "type": "string-list",
+      "description": "Enter two or three distinct labels, one per line.",
+      "defaultValue": [
+        "检索",
+        "核验"
+      ]
+    },
+    {
+      "key": "finish",
+      "label": "Finish",
+      "labelZh": "输出",
+      "type": "string",
+      "description": "Finish, up to 10 Unicode code points.",
+      "defaultValue": "汇总"
+    },
+    {
+      "key": "slowIndex",
+      "label": "Slow index",
+      "labelZh": "慢任务序号",
+      "type": "number",
+      "description": "Zero-based worker index.",
+      "defaultValue": 1,
+      "min": 0,
+      "max": 2,
+      "step": 1
+    },
+    {
+      "key": "status",
+      "label": "Status",
+      "labelZh": "状态",
+      "type": "enum",
+      "description": "Choose done or blocked.",
+      "defaultValue": "done",
+      "options": [
+        {
+          "value": "done",
+          "label": "done",
+          "labelZh": "完成"
+        },
+        {
+          "value": "blocked",
+          "label": "blocked",
+          "labelZh": "阻塞"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "start": "需求",
+    "workers": [
+      "检索",
+      "核验"
+    ],
+    "finish": "汇总",
+    "slowIndex": 1,
+    "status": "done"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "完整有向图淡入",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.09,
+      "description": "0–20% accent 圆点从输入分流，20–45% 普通节点打勾，慢节点至 65% 完成；65–80% 仅在全部完成时沿边汇入终点。blocked 时慢节点显示 danger 叉，汇总锁定，其他结果保留",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.91,
+      "description": "隐去状态再退图。这里有执行屏障，01 仅表达因果。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Follow parallel tasks and unlock delivery only after every task succeeds. Use 1000 units per short edge and 6% margins. 横左入右出、中间纵列。竖上入下出、中间横排。方上下端点居中，工人节点等宽换行。 完整有向图淡入 0–20% accent 圆点从输入分流，20–45% 普通节点打勾，慢节点至 65% 完成；65–80% 仅在全部完成时沿边汇入终点。blocked 时慢节点显示 danger 叉，汇总锁定，其他结果保留 隐去状态再退图。这里有执行屏障，01 仅表达因果。 Scale all three phases proportionally and preserve relative hold cues. CSS/GSAP: Interpolate edge positions only for eligible tasks."
+}

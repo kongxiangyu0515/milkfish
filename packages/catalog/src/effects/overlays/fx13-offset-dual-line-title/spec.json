@@ -1,0 +1,85 @@
+{
+  "id": "fx13-offset-dual-line-title",
+  "version": "1.0.0",
+  "name": "Offset Dual Line Title",
+  "nameZh": "双行错位滑入标题",
+  "category": "overlays",
+  "summary": "Slide two headline lines in from opposite sides and lock them off-center with a color block.",
+  "summaryZh": "两行标题从左右两侧错位滑入，色块随手压住行尾，排出街拍式版面。",
+  "useCases": [
+    "访谈开场标题。",
+    "双句口号排版。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-hook",
+    "slot-center",
+    "双行",
+    "错位",
+    "滑入",
+    "标题",
+    "offset",
+    "dual-line",
+    "stagger"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 600,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4200,
+    "minDurationMs": 2000,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "第一行自左侧带入，第二行自右侧反向滑入。",
+      "easing": "easeOutExpo"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 14,
+      "description": "两行错位锁定，行尾色块与序号标记补上。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "两行沿各自方向退出画面。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "top",
+      "label": "Top line",
+      "labelZh": "上行标题",
+      "description": "最多十二个字的上行。",
+      "type": "string",
+      "defaultValue": "先说结论"
+    },
+    {
+      "key": "bottom",
+      "label": "Bottom line",
+      "labelZh": "下行标题",
+      "description": "最多十四个字的下行。",
+      "type": "string",
+      "defaultValue": "再看证据链"
+    }
+  ],
+  "defaultParams": {
+    "top": "先说结论",
+    "bottom": "再看证据链"
+  },
+  "aiDescription": "Slide two headline lines in from opposite sides and lock them off-center with a color block. CSS/GSAP: translate the top line from minus 30 percent of the width and the bottom line from plus 30 percent, then settle both with easeOutExpo and grow the color block with scaleX."
+}

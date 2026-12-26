@@ -1,0 +1,26 @@
+{
+  "id": "st16-career-ladder-mark",
+  "nameZh": "职场进阶阶梯标",
+  "descriptionZh": "用阶梯箭头标出职级上升路线",
+  "tags": [
+    "职场",
+    "进阶",
+    "阶梯"
+  ],
+  "group": "pointer",
+  "family": "navigation",
+  "scenario": "职级晋升路线指引",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "沿职级逐层向上指引，末端留安全边距"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 9,
+    "rotation": -35,
+    "scale": 1
+  }
+}

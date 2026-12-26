@@ -1,0 +1,33 @@
+{
+  "id": "ft16-first-principle-breakdown",
+  "nameZh": "第一性原理拆解字",
+  "descriptionZh": "一路拆到不能再拆的基本事实",
+  "tags": [
+    "第一性原理",
+    "拆解",
+    "思考"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "第一性原理逐层拆解",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "拆解短句，最多十八字",
+    "color": "取 accent 与 accentAlt 分层标记"
+  },
+  "fontRole": "sans",
+  "sample": "拆到不能再拆",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

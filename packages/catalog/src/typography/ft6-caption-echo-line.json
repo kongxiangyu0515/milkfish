@@ -1,0 +1,25 @@
+{
+  "id": "ft6-caption-echo-line",
+  "nameZh": "口播回扣句",
+  "descriptionZh": "回扣前面说过的结论",
+  "tags": [
+    "字幕",
+    "回扣",
+    "总结"
+  ],
+  "group": "caption",
+  "fontRole": "editorial",
+  "sample": "前面说的就是这个",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 32,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

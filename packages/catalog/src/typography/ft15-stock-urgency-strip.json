@@ -1,0 +1,35 @@
+{
+  "id": "ft15-stock-urgency-strip",
+  "nameZh": "库存告急催促条",
+  "descriptionZh": "库存余量一闪而过，催促条只负责把紧迫感推到峰值",
+  "tags": [
+    "库存",
+    "告急",
+    "催促",
+    "转化"
+  ],
+  "group": "caption",
+  "family": "impact",
+  "scenario": "库存告急与下单催促镜头",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "text": "催促语不超过十二字",
+    "remain": "剩余数量写在数值位",
+    "color": "催促色取警示色"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "shake",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  },
+  "sample": "库存只剩最后一批"
+}

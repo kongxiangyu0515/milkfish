@@ -1,0 +1,33 @@
+{
+  "id": "ft7-golden-quote-spotlight",
+  "nameZh": "金句高光引述",
+  "descriptionZh": "高光金句搭配引号做成观点摘录",
+  "tags": [
+    "金句",
+    "引语",
+    "高光"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "观点金句引述高光",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "观点金句，最多十六字",
+    "color": "选用柔和高光令牌"
+  },
+  "fontRole": "editorial",
+  "sample": "真正的自由是敢说不",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

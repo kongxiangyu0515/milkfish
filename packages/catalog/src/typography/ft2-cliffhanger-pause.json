@@ -1,0 +1,21 @@
+{
+  "id": "ft2-cliffhanger-pause",
+  "group": "headline",
+  "nameZh": "悬念停顿",
+  "descriptionZh": "留白悬念引导继续观看",
+  "tags": ["悬念", "停顿", "引导"],
+  "fontRole": "display",
+  "sample": "答案在最后",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

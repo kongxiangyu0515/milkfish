@@ -1,0 +1,34 @@
+{
+  "id": "ft14-pet-parent-rant",
+  "group": "headline",
+  "nameZh": "铲屎官崩溃吐槽字",
+  "descriptionZh": "撕纸样式放大铲屎官的崩溃吐槽",
+  "tags": [
+    "铲屎官",
+    "吐槽",
+    "崩溃",
+    "日常"
+  ],
+  "family": "emotion",
+  "scenario": "铲屎官日常吐槽、翻车现场与搞笑复盘",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "吐槽短句，不超过十四字",
+    "color": "纸面取 surface，主字取 inkPrimary"
+  },
+  "fontRole": "display",
+  "sample": "又把猫砂刨满地",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "shake",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "torn"
+  }
+}

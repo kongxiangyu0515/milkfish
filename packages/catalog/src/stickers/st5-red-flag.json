@@ -1,0 +1,19 @@
+{
+  "id": "st5-red-flag",
+  "group": "focus",
+  "nameZh": "红牌警告",
+  "descriptionZh": "粗角标打出强烈禁止与风险提示",
+  "tags": [
+    "警告",
+    "禁止",
+    "风险"
+  ],
+  "vector": {
+    "shape": "corners",
+    "stroke": "danger",
+    "highlight": "danger",
+    "thickness": 12,
+    "rotation": 0,
+    "scale": 1
+  }
+}

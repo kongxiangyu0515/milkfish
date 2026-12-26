@@ -1,0 +1,34 @@
+{
+  "id": "ft8-paperback-epigraph",
+  "nameZh": "文库本卷首题辞",
+  "descriptionZh": "文库本扉页题辞与卷首小引",
+  "tags": [
+    "文库本",
+    "题辞",
+    "卷首",
+    "书卷"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "读书视频、开卷题辞与篇章引语",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "题辞不超过十六字",
+    "color": "取暖色作底衬"
+  },
+  "fontRole": "editorial",
+  "sample": "献给仍在提问的人",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "accentSoft",
+    "accent": "accentAlt",
+    "weight": 400,
+    "fontSize": 32,
+    "tracking": 3,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "id": "news-tear-reveal",
+  "version": "1.0.0",
+  "name": "News Tear Reveal",
+  "nameZh": "新闻截图撕纸弹入",
+  "category": "overlays",
+  "summary": "A screenshot tears into the frame with a jagged rip edge and a paper shadow.",
+  "summaryZh": "新闻截图以撕纸锯齿边沿弹入，带纸张投影与图说字幕。",
+  "useCases": [
+    "Screenshot reveal",
+    "News post"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-hook",
+    "新闻与头条",
+    "撕纸",
+    "截图",
+    "弹入",
+    "tear",
+    "reveal"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 2700,
+    "exitMs": 400,
+    "defaultDurationMs": 3550,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Pop the torn screenshot in with a slight overshoot and settle.",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 13,
+      "description": "Hold the screenshot with its rip edge and caption stable.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the screenshot out while keeping the torn edge shape.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "headline",
+      "label": "Headline",
+      "labelZh": "截图标题",
+      "type": "string",
+      "description": "Headline inside the screenshot",
+      "defaultValue": "Breaking: deal closes"
+    },
+    {
+      "key": "caption",
+      "label": "Caption",
+      "labelZh": "图说字幕",
+      "type": "string",
+      "description": "Caption below the screenshot",
+      "defaultValue": "Announced this morning"
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "labelZh": "来源",
+      "type": "string",
+      "description": "Source label on the screenshot",
+      "defaultValue": "NEWS"
+    }
+  ],
+  "defaultParams": {
+    "headline": "Breaking: deal closes",
+    "caption": "Announced this morning",
+    "source": "NEWS"
+  },
+  "aiDescription": "Draw a screenshot card with a jagged torn top edge, a paper shadow and a source tag. Pop it into the frame with a slight overshoot, then settle and show the caption. Keep entrance and exit fixed and adjust the reading hold."
+}

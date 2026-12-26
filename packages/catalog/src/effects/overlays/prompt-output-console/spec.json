@@ -1,0 +1,107 @@
+{
+  "id": "prompt-output-console",
+  "nameZh": "提示词生成台",
+  "name": "Prompt to Output",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 4000,
+    "exitMs": 300,
+    "defaultDurationMs": 4600,
+    "minDurationMs": 2600,
+    "maxDurationMs": 12000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and preserve relative hold cues."
+  },
+  "summaryZh": "AI 创作者展示短提示词如何对应成品，输入始终可回看。",
+  "version": "1.0.0",
+  "summary": "Type a prompt and reveal its text or image result alongside it.",
+  "tags": ["scene-ai", "role-demo", "AI与代码", "编程", "智能体",
+    "AI",
+    "generation",
+    "prompt"
+  ],
+  "useCases": [
+    "AI 创作者展示短提示词如何对应成品，输入始终可回看"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "prompt",
+      "label": "Prompt",
+      "labelZh": "提示词",
+      "type": "string",
+      "description": "Prompt, up to 48 Unicode code points.",
+      "defaultValue": "写一段产品开场"
+    },
+    {
+      "key": "output",
+      "label": "Output",
+      "labelZh": "输出",
+      "type": "string",
+      "description": "Output, up to 24 Unicode code points.",
+      "defaultValue": "从一个问题开始"
+    },
+    {
+      "key": "kind",
+      "label": "Kind",
+      "labelZh": "类型",
+      "type": "enum",
+      "description": "Choose text or image.",
+      "defaultValue": "text",
+      "options": [
+        {
+          "value": "text",
+          "label": "text",
+          "labelZh": "文字"
+        },
+        {
+          "value": "image",
+          "label": "image",
+          "labelZh": "图像"
+        }
+      ]
+    },
+    {
+      "key": "model",
+      "label": "Model",
+      "labelZh": "模型",
+      "type": "string",
+      "description": "Model, up to 12 Unicode code points.",
+      "defaultValue": "模型A"
+    }
+  ],
+  "defaultParams": {
+    "prompt": "写一段产品开场",
+    "output": "从一个问题开始",
+    "kind": "text",
+    "model": "模型A"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "出现输入框与模型名",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 6.52,
+      "description": "0–45% 按 floor(字符数×局部进度) 截取码点，accent 光标跟随；45–65% 三个圆点依次点亮；65–85% 展开输出框，text 显示文字，image 显示山形路径与图注",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93.48,
+      "description": "输入输出同时收窄。生成时长为示意。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Type a prompt and reveal its text or image result alongside it. Use 1000 units per short edge and 6% margins. 横输入输出等宽。竖上输入下输出 4:6。方输入占上三分之一，结果居下。 出现输入框与模型名 0–45% 按 floor(字符数×局部进度) 截取码点，accent 光标跟随；45–65% 三个圆点依次点亮；65–85% 展开输出框，text 显示文字，image 显示山形路径与图注 输入输出同时收窄。生成时长为示意。 Scale all three phases proportionally and preserve relative hold cues. CSS/GSAP: Slice Unicode code points and animate the panel clip width."
+}

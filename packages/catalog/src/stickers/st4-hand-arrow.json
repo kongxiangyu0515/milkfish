@@ -1,0 +1,19 @@
+{
+  "id": "st4-hand-arrow",
+  "group": "pointer",
+  "nameZh": "手绘箭头",
+  "descriptionZh": "手绘箭头指向画面证据",
+  "tags": [
+    "手绘",
+    "箭头",
+    "指向"
+  ],
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 8,
+    "rotation": -14,
+    "scale": 0.95
+  }
+}

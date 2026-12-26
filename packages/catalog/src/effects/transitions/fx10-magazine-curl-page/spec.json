@@ -1,0 +1,85 @@
+{
+  "id": "fx10-magazine-curl-page",
+  "version": "1.0.0",
+  "name": "Magazine Curl Page",
+  "nameZh": "杂志翻页卷角转场",
+  "category": "transitions",
+  "summary": "Curl the magazine page from its bottom-right corner and reveal the next spread beneath.",
+  "summaryZh": "杂志内页从右下角卷起折翻，露出压在下方的下一跨页。",
+  "useCases": [
+    "杂志排版翻页",
+    "画册浏览过渡",
+    "专题章节切换"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "杂志",
+    "翻页",
+    "卷角",
+    "纸感"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 160,
+    "exitMs": 420,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 500,
+    "maxDurationMs": 2600,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and keep the cut centered at the midpoint."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "当前内页稳住，右下角先浮起一道卷边阴影。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "纸页沿对角卷起翻过中线，下一页跨页在下方显形。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "卷角松开摊平，下一页完全落定。",
+      "easing": "easeOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "pageLabel",
+      "label": "Page Label",
+      "labelZh": "页码标签",
+      "description": "页码标签，最多 4 个字符。",
+      "type": "string",
+      "defaultValue": "024"
+    },
+    {
+      "key": "curlSize",
+      "label": "Curl Size",
+      "labelZh": "卷角尺寸",
+      "description": "卷角占画面对角线的比例，介于 0.12 与 0.36 之间。",
+      "type": "number",
+      "defaultValue": 0.24,
+      "min": 0.12,
+      "max": 0.36,
+      "step": 0.01
+    }
+  ],
+  "defaultParams": {
+    "pageLabel": "024",
+    "curlSize": 0.24
+  },
+  "aiDescription": "Hold the current spread steady while a curl shadow lifts at the bottom-right corner. Bend the page diagonally over the center line and reveal the next spread beneath it. Release the curl and settle the next spread flat. Scale all three phases proportionally and keep the cut centered at the midpoint. CSS/GSAP: Bend the page edge along a quadratic curve, mask the spread with a clipPath and lift a curl shadow."
+}

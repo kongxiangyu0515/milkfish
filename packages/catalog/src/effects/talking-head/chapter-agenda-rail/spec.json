@@ -1,0 +1,99 @@
+{
+  "id": "chapter-agenda-rail",
+  "nameZh": "章节导览",
+  "name": "Chapter Agenda Rail",
+  "category": "talking-head",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 2800,
+    "exitMs": 350,
+    "defaultDurationMs": 3500,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "课程与长视频按章节高亮当前主题，淡化已讲和待讲内容。",
+  "version": "1.0.0",
+  "summary": "Track one active chapter on a numbered outline beside the presenter.",
+  "tags": ["scene-structure", "role-list", "章节与总结", "结构", "清单",
+    "chapter",
+    "course",
+    "explainer"
+  ],
+  "useCases": [
+    "课程与长视频按章节高亮当前主题，淡化已讲和待讲内容。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Single line, up to 28 Unicode code points.",
+      "defaultValue": "本期目录 / Agenda"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "章节",
+      "type": "string-list",
+      "description": "Three to five chapter labels, up to 28 characters each.",
+      "defaultValue": [
+        "背景 / Context",
+        "方法 / Method",
+        "结果 / Results",
+        "复盘 / Review"
+      ]
+    },
+    {
+      "key": "activeIndex",
+      "label": "Active index",
+      "labelZh": "当前索引",
+      "type": "number",
+      "description": "Zero-based position within the chapter list.",
+      "defaultValue": 1,
+      "min": 0,
+      "max": 4,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "heading": "本期目录 / Agenda",
+    "items": [
+      "背景 / Context",
+      "方法 / Method",
+      "结果 / Results",
+      "复盘 / Review"
+    ],
+    "activeIndex": 1
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "导览从左滑入",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "前 30% 轨道延伸到当前章，点亮当前行。已讲项打勾，待讲项保留编号",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "导览向左淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Track one active chapter on a numbered outline beside the presenter. 横屏左侧、竖屏与方屏上方排列三至五章 导览从左滑入 前 30% 轨道延伸到当前章，点亮当前行。已讲项打勾，待讲项保留编号 导览向左淡出 Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: Animate rail height and active fill."
+}

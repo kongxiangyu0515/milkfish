@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Draw a staircase path left to right and mark the current bracket position.",
+    "steps": [
+      "Place a rounded card with a title and axes.",
+      "Build a step-function path from the bracket list.",
+      "Reveal the staircase left to right with a trim path.",
+      "Drop a dashed marker at the current amount.",
+      "Caption the figure as a demonstration."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the staircase at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate Trim Paths End on a step-function path and a current marker.",
+    "steps": [
+      "Create the step-function shape from the bracket list.",
+      "Animate Trim Paths End from zero to full.",
+      "Add a dashed current-amount marker.",
+      "Label the bracket boundaries on the axis.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the staircase at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Build the staircase polyline and reveal it with a normalized dash offset.",
+    "steps": [
+      "Compute x and y from bracket caps and rates.",
+      "Build the staircase points and set pathLength to one.",
+      "Animate the dash offset with the hold progress.",
+      "Render the current-amount marker and labels."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the staircase at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a staircase path over the card and sync the current marker.",
+    "steps": [
+      "Add the card, title and axes.",
+      "Reveal the staircase left to right.",
+      "Show the current amount marker and bracket labels."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the staircase at the center"
+    }
+  }
+}

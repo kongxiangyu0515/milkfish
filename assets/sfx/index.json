@@ -1,0 +1,6 @@
+{
+  "impact-boom": { "file": "impact-boom.wav", "durationMs": 650, "gain": 0.42, "fadeInMs": 2, "fadeOutMs": 110 },
+  "ding": { "file": "ding.wav", "durationMs": 740, "gain": 0.24, "fadeInMs": 4, "fadeOutMs": 125 },
+  "whoosh": { "file": "whoosh.wav", "durationMs": 540, "gain": 0.48, "fadeInMs": 40, "fadeOutMs": 110 },
+  "pop": { "file": "pop.wav", "durationMs": 260, "gain": 0.33, "fadeInMs": 2, "fadeOutMs": 50 }
+}

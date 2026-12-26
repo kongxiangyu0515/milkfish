@@ -1,0 +1,28 @@
+{
+  "id": "st11-melon-watch-tag",
+  "group": "pointer",
+  "nameZh": "吃瓜看戏标签",
+  "descriptionZh": "吃瓜看戏时的围观标签",
+  "tags": [
+    "吃瓜",
+    "看戏",
+    "围观",
+    "综艺"
+  ],
+  "family": "emotion",
+  "scenario": "综艺冲突围观、八卦情节看戏标注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "贴在画面边角，不抢主体",
+    "color": "取柔和强调色或高亮色"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 4,
+    "rotation": 6,
+    "scale": 0.8
+  }
+}

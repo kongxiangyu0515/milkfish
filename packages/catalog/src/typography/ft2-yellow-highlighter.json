@@ -1,0 +1,21 @@
+{
+  "id": "ft2-yellow-highlighter",
+  "group": "headline",
+  "nameZh": "荧光笔划重点",
+  "descriptionZh": "荧光黄底标记核心词",
+  "tags": ["划重点", "荧光", "强调"],
+  "fontRole": "sans",
+  "sample": "重点来了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

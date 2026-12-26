@@ -1,0 +1,97 @@
+{
+  "id": "fx10-price-anchor-strike",
+  "version": "1.0.0",
+  "name": "Price Anchor Strike",
+  "nameZh": "价格锚点划线对比标",
+  "category": "overlays",
+  "summary": "Strike the anchor price through, then drop the deal price and pop a saving badge.",
+  "summaryZh": "原价被划线锚定，到手价随后放大落下并弹出节省金额徽章。",
+  "useCases": [
+    "促销价对比",
+    "优惠幅度说明",
+    "到手价展示"
+  ],
+  "tags": [
+    "scene-compare",
+    "role-metric",
+    "价格",
+    "划线",
+    "优惠",
+    "到手价"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "价格牌从上往下压入，原价与现价同时浮现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "划线从左到右穿透原价，现价放大跳起并弹出差价徽章。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "价格牌缩小并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "价格标签",
+      "description": "现价上方的标签，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "限时到手价"
+    },
+    {
+      "key": "originalPrice",
+      "label": "Original Price",
+      "labelZh": "原价",
+      "description": "被划掉的原价，上限 99999。",
+      "type": "number",
+      "defaultValue": 299,
+      "min": 0,
+      "max": 99999,
+      "step": 1
+    },
+    {
+      "key": "currentPrice",
+      "label": "Current Price",
+      "labelZh": "现价",
+      "description": "当前展示的价格，上限 99999。",
+      "type": "number",
+      "defaultValue": 199,
+      "min": 0,
+      "max": 99999,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "label": "限时到手价",
+    "originalPrice": 299,
+    "currentPrice": 199
+  },
+  "aiDescription": "Press the price plate down into frame and show the anchor price with the deal price. Sweep the strike line across the anchor price, bounce the deal price up and pop the saving badge. Shrink the price plate and fade it out. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Draw the strike line with scaleX, then bounce the current price up and pop the saving badge."
+}

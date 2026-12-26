@@ -1,0 +1,33 @@
+{
+  "id": "label-tag",
+  "group": "caption",
+  "nameZh": "眉标标签",
+  "descriptionZh": "右上折角眉标给内容分类",
+  "tags": [
+    "标签",
+    "分类",
+    "眉标"
+  ],
+  "family": "emotion",
+  "scenario": "内容眉标分类",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "分类标签 ≤ 6 字",
+    "color": "accent"
+  },
+  "fontRole": "sans",
+  "sample": "避坑指南",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 2,
+    "decoration": "tag",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

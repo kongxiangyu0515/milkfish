@@ -1,0 +1,59 @@
+{
+  "id": "rcp4-ingredient-science",
+  "group": "explain",
+  "nameZh": "医疗成分科普",
+  "descriptionZh": "疑问开场、机理链路、成分占比、使用清单、来源引用与风险提示。",
+  "tags": [
+    "医疗",
+    "成分",
+    "科普"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft6-hook-question-big"
+        }
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "fx9-workflow-pipeline-nodes"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "donut-composition-ring",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-source-line"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft6-disclaimer-risk-strip"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Split panels each lift a nameplate from the outer edge while a center divider holds the frame.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 左右分屏与中缝先出现。",
+      "392 ms (easeOutCubic) — 两块名牌从外侧滑入。",
+      "1803 ms (easeInOutCubic) — 头衔小字随后落下。",
+      "2979 ms (easeOutCubic) — 中缝亮起强调色分隔。",
+      "3606 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 360 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 360,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger the plate translateX with easeOutCubic, then fade the titles in and widen the divider."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Split panels each lift a nameplate from the outer edge while a center divider holds the frame.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 左右分屏与中缝先出现。",
+      "392 ms (easeOutCubic) — 两块名牌从外侧滑入。",
+      "1803 ms (easeInOutCubic) — 头衔小字随后落下。",
+      "2979 ms (easeOutCubic) — 中缝亮起强调色分隔。",
+      "3606 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 360 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 360,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger the plate translateX with easeOutCubic, then fade the titles in and widen the divider."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Split panels each lift a nameplate from the outer edge while a center divider holds the frame.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 左右分屏与中缝先出现。",
+      "392 ms (easeOutCubic) — 两块名牌从外侧滑入。",
+      "1803 ms (easeInOutCubic) — 头衔小字随后落下。",
+      "2979 ms (easeOutCubic) — 中缝亮起强调色分隔。",
+      "3606 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 360 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 360,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger the plate translateX with easeOutCubic, then fade the titles in and widen the divider."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Split panels each lift a nameplate from the outer edge while a center divider holds the frame.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 左右分屏与中缝先出现。",
+      "392 ms (easeOutCubic) — 两块名牌从外侧滑入。",
+      "1803 ms (easeInOutCubic) — 头衔小字随后落下。",
+      "2979 ms (easeOutCubic) — 中缝亮起强调色分隔。",
+      "3606 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 360 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 360,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger the plate translateX with easeOutCubic, then fade the titles in and widen the divider."
+    }
+  }
+}

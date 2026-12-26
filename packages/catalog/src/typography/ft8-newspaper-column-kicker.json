@@ -1,0 +1,34 @@
+{
+  "id": "ft8-newspaper-column-kicker",
+  "nameZh": "报纸专栏眉批条",
+  "descriptionZh": "报头式窄条标注专栏名称与期号",
+  "tags": [
+    "报纸",
+    "专栏",
+    "眉批",
+    "眉标"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "报纸专栏、社论眉标与期号提示",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "专栏名不超过八字",
+    "color": "取墨色作底条"
+  },
+  "fontRole": "editorial",
+  "sample": "观察者手记",
+  "textStyle": {
+    "fill": "surface",
+    "background": "inkPrimary",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 30,
+    "tracking": 4,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st9-follow-subscribe-capsule",
+  "group": "focus",
+  "nameZh": "关注订阅胶囊标",
+  "descriptionZh": "胶囊标牌引导关注与订阅操作",
+  "tags": [
+    "关注",
+    "订阅",
+    "胶囊",
+    "引导"
+  ],
+  "family": "navigation",
+  "scenario": "片尾关注订阅按钮提示",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "套住关注订阅按钮并留出内边距"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 8,
+    "rotation": 0,
+    "scale": 1.05
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft15-upgrade-highlight-neon-strip",
+  "nameZh": "升级亮点荧光条",
+  "descriptionZh": "荧光条压住升级点，新旧对照时观众不会漏看改进",
+  "tags": [
+    "升级",
+    "亮点",
+    "荧光",
+    "条幅"
+  ],
+  "group": "caption",
+  "family": "impact",
+  "scenario": "新旧版本对照的升级说明镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "升级点不超过十二字",
+    "glow": "荧光条取次强调色",
+    "color": "文字保持主文字色"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 38,
+    "tracking": 2,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  },
+  "sample": "升级后更耐用"
+}

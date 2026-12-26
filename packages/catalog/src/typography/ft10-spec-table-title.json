@@ -1,0 +1,34 @@
+{
+  "id": "ft10-spec-table-title",
+  "group": "headline",
+  "nameZh": "产品参数对照标题",
+  "descriptionZh": "三款产品参数对照表的标题行",
+  "tags": [
+    "产品",
+    "参数",
+    "对照"
+  ],
+  "family": "infographic",
+  "scenario": "产品参数对照镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "对照标题",
+    "number": "参与对照的产品数量",
+    "color": "取 accentAlt 或 accent 语义色"
+  },
+  "fontRole": "display",
+  "sample": "三款一次比完",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

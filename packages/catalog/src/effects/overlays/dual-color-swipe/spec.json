@@ -1,0 +1,90 @@
+{
+  "id": "dual-color-swipe",
+  "version": "1.0.0",
+  "name": "Dual Color Swipe",
+  "nameZh": "双色荧光笔涂抹",
+  "category": "overlays",
+  "summary": "Two highlighter colors sweep across a paragraph sentence by sentence.",
+  "summaryZh": "两种荧光笔颜色按句交替涂抹段落，逐句扫过强调重点。",
+  "useCases": [
+    "Quote emphasis",
+    "Reading guide"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-emphasis",
+    "文档与段落",
+    "荧光笔",
+    "涂抹",
+    "highlight",
+    "swipe"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed at 400 ms each. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Sweep the first highlighter across the first sentence.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Alternate highlighters across the remaining sentences in reading order.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the paragraph while keeping the final highlight strokes.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "段落标题",
+      "type": "string",
+      "description": "Heading above the paragraph",
+      "defaultValue": "Key takeaway"
+    },
+    {
+      "key": "sentences",
+      "label": "Sentences",
+      "labelZh": "句子列表",
+      "type": "string-list",
+      "description": "Two to six short sentences to highlight",
+      "defaultValue": [
+        "Revenue grew 12% year over year.",
+        "Margins expanded on lower input costs.",
+        "Cash flow reached a new high."
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "Key takeaway",
+    "sentences": [
+      "Revenue grew 12% year over year.",
+      "Margins expanded on lower input costs.",
+      "Cash flow reached a new high."
+    ]
+  },
+  "aiDescription": "Render each sentence as a line of text with a highlighter bar behind it. Sweep the highlighters from zero width in reading order, alternating accent and highlight colors, and keep the text readable above the stroke. Keep entrance and exit fixed and adjust the reading hold."
+}

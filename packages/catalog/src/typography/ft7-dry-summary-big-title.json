@@ -1,0 +1,33 @@
+{
+  "id": "ft7-dry-summary-big-title",
+  "nameZh": "干货总结大标题",
+  "descriptionZh": "大标题收束全文干货要点便于收藏",
+  "tags": [
+    "总结",
+    "干货",
+    "标题"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "干货复盘总结收尾",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "总结大标题，最多十二字",
+    "color": "选用主题强调色令牌"
+  },
+  "fontRole": "display",
+  "sample": "记住这四条就够了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

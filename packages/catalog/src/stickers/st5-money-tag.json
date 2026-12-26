@@ -1,0 +1,19 @@
+{
+  "id": "st5-money-tag",
+  "group": "focus",
+  "nameZh": "钱袋角标",
+  "descriptionZh": "四角标线框住金额与收益数字",
+  "tags": [
+    "商业",
+    "金额",
+    "角标"
+  ],
+  "vector": {
+    "shape": "corners",
+    "stroke": "success",
+    "highlight": "accent",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 0.85
+  }
+}

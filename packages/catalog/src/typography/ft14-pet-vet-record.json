@@ -1,0 +1,34 @@
+{
+  "id": "ft14-pet-vet-record",
+  "group": "caption",
+  "nameZh": "体检记录标注字",
+  "descriptionZh": "体检时标注体重与检查结果",
+  "tags": [
+    "体检",
+    "记录",
+    "健康",
+    "萌宠"
+  ],
+  "family": "evidence",
+  "scenario": "宠物健康、体检记录与就医复盘",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "记录文本，不超过十六字",
+    "color": "主字取 inkSecondary，下划线取 highlight"
+  },
+  "fontRole": "sans",
+  "sample": "体重三点二公斤",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 500,
+    "fontSize": 32,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

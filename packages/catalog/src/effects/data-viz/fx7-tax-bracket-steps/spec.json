@@ -1,0 +1,93 @@
+{
+  "id": "fx7-tax-bracket-steps",
+  "version": "1.0.0",
+  "name": "Tax Bracket Steps",
+  "nameZh": "阶梯费率台阶图",
+  "category": "data-viz",
+  "summary": "A step-function staircase plots marginal rates against income brackets and marks the current position.",
+  "summaryZh": "用台阶状阶梯画出各收入区间的费率，并标出当前所处位置。",
+  "useCases": [
+    "Tax and fee tier explainers",
+    "Progressive rate lessons",
+    "Cost structure briefings"
+  ],
+  "tags": ["scene-finance", "role-analysis", "阶梯费率", "台阶", "区间", "税率", "bracket", "steps"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3300,
+    "exitMs": 400,
+    "defaultDurationMs": 4150,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Draw the staircase across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the axes.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Draw the staircase left to right and drop a marker at the current income.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the chart",
+      "defaultValue": "阶梯费率演示"
+    },
+    {
+      "key": "brackets",
+      "label": "Brackets",
+      "labelZh": "费率区间",
+      "type": "string-list",
+      "description": "One cumulative-upper-bound,marginal-rate pair per bracket, comma separated",
+      "defaultValue": [
+        "30000,3",
+        "90000,10",
+        "300000,20",
+        "600000,30"
+      ]
+    },
+    {
+      "key": "current",
+      "label": "Current amount",
+      "labelZh": "当前金额",
+      "type": "number",
+      "description": "Current income or amount to highlight",
+      "defaultValue": 150000,
+      "min": 0,
+      "max": 100000000,
+      "step": 1000
+    }
+  ],
+  "defaultParams": {
+    "title": "阶梯费率演示",
+    "brackets": [
+      "30000,3",
+      "90000,10",
+      "300000,20",
+      "600000,30"
+    ],
+    "current": 150000
+  },
+  "aiDescription": "Draw a step-function staircase where each horizontal segment is a marginal rate and each vertical riser jumps to the next bracket. Reveal the staircase left to right and drop a marker at the current amount. Caption the figure as a demonstration."
+}

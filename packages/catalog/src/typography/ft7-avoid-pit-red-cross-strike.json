@@ -1,0 +1,33 @@
+{
+  "id": "ft7-avoid-pit-red-cross-strike",
+  "nameZh": "避坑红叉划掉字",
+  "descriptionZh": "红叉划掉错误做法提醒观众避坑",
+  "tags": [
+    "避坑",
+    "红叉",
+    "错误"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "错误做法避坑提醒",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "错误做法短句，最多十二字",
+    "color": "选用警示红划线令牌"
+  },
+  "fontRole": "sans",
+  "sample": "千万别再这样做了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "strike"
+  }
+}

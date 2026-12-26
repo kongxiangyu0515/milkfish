@@ -1,0 +1,27 @@
+{
+  "id": "st12-medical-red-cross-badge",
+  "group": "focus",
+  "nameZh": "医疗红十字科普章",
+  "descriptionZh": "方框科普章给健康知识盖章确认",
+  "tags": [
+    "医疗",
+    "科普",
+    "印章",
+    "健康"
+  ],
+  "family": "evidence",
+  "scenario": "医疗科普盖章、健康结论确认",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "框住科普结论，保持安全边距"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accent",
+    "highlight": "danger",
+    "thickness": 8,
+    "rotation": 0,
+    "scale": 0.92
+  }
+}

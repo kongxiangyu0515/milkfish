@@ -1,0 +1,35 @@
+{
+  "id": "ft9-formula-equation",
+  "group": "headline",
+  "nameZh": "核心公式等式拆解字",
+  "descriptionZh": "拆解核心公式的完整等式结构",
+  "tags": [
+    "公式",
+    "等式",
+    "拆解",
+    "数字"
+  ],
+  "family": "numeric",
+  "scenario": "复利公式与估值等式拆解",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "公式等式不超过十八字",
+    "number": "代入数值与结果",
+    "color": "取强调色标注等号两侧"
+  },
+  "fontRole": "sans",
+  "sample": "终值=本金×利率×时间",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 0,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

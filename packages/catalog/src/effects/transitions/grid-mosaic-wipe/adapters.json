@@ -1,0 +1,75 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Duplicate a centered rectangle overlay into twelve cells and offset keyframes per diagonal.",
+    "steps": [
+      "0 ms (easeInOutCubic) — Divide the frame into 4 columns by 3 rows (3 by 4 in portrait). Delay each diagonal by 11% of entrance from the chosen corner. Scale tiles and opacity from zero to full over 45%, flashing the leading corner.",
+      "350 ms (linear) — Keep all tiles opaque with overlapping edges and switch A to B at center.",
+      "500 ms (easeInOutCubic) — Repeat the diagonal delays over exit, shrinking and fading each tile to reveal B.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Stagger centered scale and opacity by diagonal, keeping full coverage throughout hold."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Offset shape-layer scale and opacity by row plus column from the starting corner.",
+    "steps": [
+      "0 ms (easeInOutCubic) — Divide the frame into 4 columns by 3 rows (3 by 4 in portrait). Delay each diagonal by 11% of entrance from the chosen corner. Scale tiles and opacity from zero to full over 45%, flashing the leading corner.",
+      "350 ms (linear) — Keep all tiles opaque with overlapping edges and switch A to B at center.",
+      "500 ms (easeInOutCubic) — Repeat the diagonal delays over exit, shrinking and fading each tile to reveal B.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Stagger centered scale and opacity by diagonal, keeping full coverage throughout hold."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Clamp local progress per tile before cubic easing, using frame time for the scene cut.",
+    "steps": [
+      "Convert frame to milliseconds at 30 fps.",
+      "0 ms (easeInOutCubic) — Divide the frame into 4 columns by 3 rows (3 by 4 in portrait). Delay each diagonal by 11% of entrance from the chosen corner. Scale tiles and opacity from zero to full over 45%, flashing the leading corner.",
+      "350 ms (linear) — Keep all tiles opaque with overlapping edges and switch A to B at center.",
+      "500 ms (easeInOutCubic) — Repeat the diagonal delays over exit, shrinking and fading each tile to reveal B.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Stagger centered scale and opacity by diagonal, keeping full coverage throughout hold."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Align the scene edit with the fully covered midpoint of the tile sweep.",
+    "steps": [
+      "0 ms (easeInOutCubic) — Divide the frame into 4 columns by 3 rows (3 by 4 in portrait). Delay each diagonal by 11% of entrance from the chosen corner. Scale tiles and opacity from zero to full over 45%, flashing the leading corner.",
+      "350 ms (linear) — Keep all tiles opaque with overlapping edges and switch A to B at center.",
+      "500 ms (easeInOutCubic) — Repeat the diagonal delays over exit, shrinking and fading each tile to reveal B.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Stagger centered scale and opacity by diagonal, keeping full coverage throughout hold."
+    }
+  }
+}

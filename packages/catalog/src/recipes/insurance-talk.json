@@ -1,0 +1,53 @@
+{
+  "id": "insurance-talk",
+  "group": "explain",
+  "nameZh": "保险口播",
+  "descriptionZh": "爆点开场、单个数字、收益总览、分红类比",
+  "tags": [
+    "金融",
+    "保险",
+    "收益",
+    "类比"
+  ],
+  "rules": [
+    {
+      "intent": "impact",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "impact-stripe"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "metric",
+      "binding": {
+        "effectId": "host-evidence-dock",
+        "overlay": {
+          "typographyId": "signal-line",
+          "anchor": "beside-right"
+        },
+        "sfxHint": "ding",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "overview",
+      "binding": {
+        "effectId": "insurance-metrics",
+        "layoutMode": "full-card",
+        "sfxHint": "whoosh"
+      }
+    },
+    {
+      "intent": "analogy",
+      "binding": {
+        "effectId": "analogy-columns",
+        "layoutMode": "pip-br",
+        "sfxHint": "pop"
+      }
+    }
+  ]
+}

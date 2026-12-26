@@ -1,0 +1,27 @@
+{
+  "id": "st14-checkin-done-seal",
+  "group": "focus",
+  "nameZh": "打卡完成印章",
+  "descriptionZh": "双线印章确认今日打卡已完成",
+  "tags": [
+    "打卡",
+    "完成",
+    "印章",
+    "坚持"
+  ],
+  "family": "navigation",
+  "scenario": "打卡结算、阶段目标与习惯养成记录",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "印章压在画面右下角，避开字幕区"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 9,
+    "rotation": -6,
+    "scale": 1
+  }
+}

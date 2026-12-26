@@ -1,0 +1,33 @@
+{
+  "id": "ft16-system-loop-note",
+  "nameZh": "系统循环关系字",
+  "descriptionZh": "把因果绕成一圈看清回路",
+  "tags": [
+    "系统思考",
+    "循环",
+    "因果"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "系统循环因果回路",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "回路短句，最多十八字",
+    "color": "取 accent 勾出因果环"
+  },
+  "fontRole": "sans",
+  "sample": "因果绕成一圈",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "circle"
+  }
+}

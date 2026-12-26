@@ -1,0 +1,25 @@
+{
+  "id": "ft3-case-takeaway",
+  "group": "headline",
+  "nameZh": "案例结论",
+  "descriptionZh": "提炼可复用的经验要点",
+  "tags": [
+    "案例",
+    "结论",
+    "经验"
+  ],
+  "fontRole": "display",
+  "sample": "三条可复制的经验",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

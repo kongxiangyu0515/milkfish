@@ -1,0 +1,141 @@
+{
+  "id": "fx12-page-focus-highlight",
+  "version": "1.0.0",
+  "name": "Page Focus Highlight",
+  "nameZh": "页面重点框选高亮",
+  "category": "overlays",
+  "summary": "Corner brackets close in on the key region, dim the rest of the page, and float a short note.",
+  "summaryZh": "四角框选线收拢到重点区域，其余部分压暗并浮出批注。",
+  "useCases": [
+    "录屏讲解、页面指认等聚焦讲解。"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-focus",
+    "录屏",
+    "聚焦",
+    "focus",
+    "highlight",
+    "frame"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 2800,
+    "exitMs": 320,
+    "defaultDurationMs": 3440,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "页面底色与暗层先淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8,
+      "description": "四角框选线从外向内收拢。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 52,
+      "description": "框选区亮起，边线转为强调色。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 76,
+      "description": "批注标签浮到框选区上方。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "重点区域"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "labelZh": "批注",
+      "description": "单行，最多 20 个字。",
+      "type": "string",
+      "defaultValue": "这一块是本轮改动"
+    },
+    {
+      "key": "x",
+      "label": "Left percent",
+      "labelZh": "左侧位置",
+      "description": "框选区左侧百分比。",
+      "type": "number",
+      "defaultValue": 26,
+      "min": 0,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "key": "y",
+      "label": "Top percent",
+      "labelZh": "顶部位置",
+      "description": "框选区顶部百分比。",
+      "type": "number",
+      "defaultValue": 24,
+      "min": 0,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "key": "width",
+      "label": "Width percent",
+      "labelZh": "宽度",
+      "description": "框选区宽度百分比。",
+      "type": "number",
+      "defaultValue": 46,
+      "min": 8,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "height",
+      "label": "Height percent",
+      "labelZh": "高度",
+      "description": "框选区高度百分比。",
+      "type": "number",
+      "defaultValue": 34,
+      "min": 8,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "重点区域",
+    "note": "这一块是本轮改动",
+    "x": 26,
+    "y": 24,
+    "width": 46,
+    "height": 34
+  },
+  "aiDescription": "Dim the page except for a rectangular focus area, close four corner brackets onto it, and float a note pill above. CSS/GSAP: tween bracket offset inward with easeInOutCubic, then pop the note and tint the frame border."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "st13-award-trophy",
+  "nameZh": "横评冠军奖杯标",
+  "descriptionZh": "冠军奖杯标记横评第一名",
+  "tags": [
+    "横评",
+    "冠军",
+    "奖杯",
+    "荣誉"
+  ],
+  "group": "focus",
+  "family": "impact",
+  "scenario": "多款横评揭晓冠军",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "竖屏置顶右侧，奖杯朝上",
+    "color": "杯身取强调色，光环取高亮色"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 8,
+    "rotation": -4,
+    "scale": 0.95
+  }
+}

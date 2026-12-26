@@ -1,0 +1,25 @@
+{
+  "id": "ft6-duo-highlight-keyword",
+  "nameZh": "双色高亮词",
+  "descriptionZh": "关键词换色并加底线",
+  "tags": [
+    "字幕",
+    "高亮",
+    "重点"
+  ],
+  "group": "caption",
+  "fontRole": "sans",
+  "sample": "这里藏着关键差别",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 38,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

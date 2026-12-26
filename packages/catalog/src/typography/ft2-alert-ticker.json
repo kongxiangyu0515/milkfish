@@ -1,0 +1,21 @@
+{
+  "id": "ft2-alert-ticker",
+  "group": "headline",
+  "nameZh": "警报滚动条",
+  "descriptionZh": "跑马灯式警报提示",
+  "tags": ["警报", "滚动", "提示"],
+  "fontRole": "sans",
+  "sample": "注意风险",
+  "textStyle": {
+    "fill": "surface",
+    "background": "danger",
+    "accent": "inkPrimary",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 2,
+    "decoration": "stripe",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

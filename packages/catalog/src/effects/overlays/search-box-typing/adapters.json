@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Types a query into a search field, then highlights it on enter.",
+    "steps": [
+      "将搜索框、放大镜图标、文字与光标分层，为文字设置逐字显现",
+      "enter 300 ms (easeOutCubic) · 搜索框淡入并轻微放大",
+      "hold 2800 ms (linear) · 字符按顺序逐个敲入，回车后边框高亮并回弹",
+      "exit 300 ms (easeInCubic) · 搜索框淡出",
+      "Keep 300 ms in and 300 ms out. Map typing cues to the remaining duration."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 300, "holdMs": 2800, "exitMs": 300, "css_gsap": "Reveal characters with hold progress, pulse the border on enter." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Types a query into a search field, then highlights it on enter.",
+    "steps": [
+      "使用文字动画或源文本逐字显现，为边框设置回弹关键帧",
+      "enter 300 ms (easeOutCubic) · 搜索框淡入并轻微放大",
+      "hold 2800 ms (linear) · 字符按顺序逐个敲入，回车后边框高亮并回弹",
+      "exit 300 ms (easeInCubic) · 搜索框淡出",
+      "Keep 300 ms in and 300 ms out. Map typing cues to the remaining duration."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 300, "holdMs": 2800, "exitMs": 300, "css_gsap": "Reveal characters with hold progress, pulse the border on enter." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Types a query into a search field, then highlights it on enter.",
+    "steps": [
+      "Slice the query string by hold progress and render the caret after the last char",
+      "enter 300 ms (easeOutCubic) · 搜索框淡入并轻微放大",
+      "hold 2800 ms (linear) · 字符按顺序逐个敲入，回车后边框高亮并回弹",
+      "exit 300 ms (easeInCubic) · 搜索框淡出",
+      "Keep 300 ms in and 300 ms out. Map typing cues to the remaining duration."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 300, "holdMs": 2800, "exitMs": 300, "css_gsap": "Reveal characters with hold progress, pulse the border on enter." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Types a query into a search field, then highlights it on enter.",
+    "steps": [
+      "对齐逐字敲入与旁白语速，设置文字显现和边框高亮",
+      "enter 300 ms (easeOutCubic) · 搜索框淡入并轻微放大",
+      "hold 2800 ms (linear) · 字符按顺序逐个敲入，回车后边框高亮并回弹",
+      "exit 300 ms (easeInCubic) · 搜索框淡出",
+      "Keep 300 ms in and 300 ms out. Map typing cues to the remaining duration."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 300, "holdMs": 2800, "exitMs": 300, "css_gsap": "Reveal characters with hold progress, pulse the border on enter." }
+  }
+}

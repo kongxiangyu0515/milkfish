@@ -1,0 +1,25 @@
+{
+  "id": "ft6-flip-second-thought",
+  "nameZh": "弹幕补刀句",
+  "descriptionZh": "追一句弹幕式吐槽补刀",
+  "tags": [
+    "弹幕",
+    "吐槽",
+    "反转"
+  ],
+  "group": "caption",
+  "fontRole": "sans",
+  "sample": "等等 好像不对",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

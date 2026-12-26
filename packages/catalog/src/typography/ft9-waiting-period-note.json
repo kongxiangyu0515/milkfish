@@ -1,0 +1,35 @@
+{
+  "id": "ft9-waiting-period-note",
+  "group": "headline",
+  "nameZh": "等待期提示字",
+  "descriptionZh": "标明等待期起算与期限要点",
+  "tags": [
+    "等待期",
+    "期限",
+    "保险",
+    "提示"
+  ],
+  "family": "evidence",
+  "scenario": "医疗险等待期期限提醒",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "等待期短句不超过十二字",
+    "number": "等待期天数",
+    "color": "取强调色标注起算日"
+  },
+  "fontRole": "sans",
+  "sample": "等待期 九十天",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

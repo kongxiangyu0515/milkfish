@@ -1,0 +1,35 @@
+{
+  "id": "ft15-usage-instruction-step",
+  "nameZh": "使用步骤图解字",
+  "descriptionZh": "使用步骤配序号一步一步讲，复杂操作也能看懂",
+  "tags": [
+    "使用步骤",
+    "图解",
+    "教程",
+    "流程"
+  ],
+  "group": "caption",
+  "family": "infographic",
+  "scenario": "使用步骤演示镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "步骤不超过十二字",
+    "step": "步骤序号写在角标",
+    "tip": "提示不超过十字"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 1.5,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  },
+  "sample": "第一步先装卡扣"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ft6-hook-teaser-line",
+  "nameZh": "预告悬念条",
+  "descriptionZh": "预告下一段的悬念钩子",
+  "tags": [
+    "片头",
+    "预告",
+    "悬念"
+  ],
+  "group": "caption",
+  "fontRole": "sans",
+  "sample": "先别急着下结论",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

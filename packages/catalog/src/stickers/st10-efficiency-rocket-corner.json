@@ -1,0 +1,27 @@
+{
+  "id": "st10-efficiency-rocket-corner",
+  "group": "pointer",
+  "nameZh": "效率火箭角标",
+  "descriptionZh": "上升箭头像火箭一样标出效率提升",
+  "tags": [
+    "效率",
+    "火箭",
+    "角标"
+  ],
+  "family": "impact",
+  "scenario": "效率提升对比镜头",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "箭头沿右上角斜向上升，避开标题字",
+    "shape": "上升箭头"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "danger",
+    "thickness": 7,
+    "rotation": -45,
+    "scale": 0.95
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Opposing red and blue stance labels slam in from both sides around a versus badge.",
+    "steps": [
+      "将左红右蓝两个标签与中间的对决徽标分层，设置水平位置与透明度关键帧",
+      "enter 360 ms (easeOutBack) · 红蓝标签从左右两侧撞入并轻微回弹定格",
+      "hold 2600 ms (linear) · 标签保持静止，中间的对决徽标浮现",
+      "exit 320 ms (easeInCubic) · 标签分别向两侧退场并淡出",
+      "Keep 360 ms in and 320 ms out. Map the versus hold to the remaining time."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Translate both pills toward center with easeOutBack; left uses danger, right uses accent." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Opposing red and blue stance labels slam in from both sides around a versus badge.",
+    "steps": [
+      "为两个标签图层设置 Position 与 Opacity 关键帧，锚点置于各自中心",
+      "enter 360 ms (easeOutBack) · 红蓝标签从左右两侧撞入并轻微回弹定格",
+      "hold 2600 ms (linear) · 标签保持静止，中间的对决徽标浮现",
+      "exit 320 ms (easeInCubic) · 标签分别向两侧退场并淡出",
+      "Keep 360 ms in and 320 ms out. Map the versus hold to the remaining time."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Translate both pills toward center with easeOutBack; left uses danger, right uses accent." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Opposing red and blue stance labels slam in from both sides around a versus badge.",
+    "steps": [
+      "Interpolate each pill x-position from frame time and apply an opacity ramp on exit",
+      "enter 360 ms (easeOutBack) · 红蓝标签从左右两侧撞入并轻微回弹定格",
+      "hold 2600 ms (linear) · 标签保持静止，中间的对决徽标浮现",
+      "exit 320 ms (easeInCubic) · 标签分别向两侧退场并淡出",
+      "Keep 360 ms in and 320 ms out. Map the versus hold to the remaining time."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Translate both pills toward center with easeOutBack; left uses danger, right uses accent." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Opposing red and blue stance labels slam in from both sides around a versus badge.",
+    "steps": [
+      "对齐正反观点与旁白时机，设置左右标签位移和透明度轨道",
+      "enter 360 ms (easeOutBack) · 红蓝标签从左右两侧撞入并轻微回弹定格",
+      "hold 2600 ms (linear) · 标签保持静止，中间的对决徽标浮现",
+      "exit 320 ms (easeInCubic) · 标签分别向两侧退场并淡出",
+      "Keep 360 ms in and 320 ms out. Map the versus hold to the remaining time."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 360, "holdMs": 2600, "exitMs": 320, "css_gsap": "Translate both pills toward center with easeOutBack; left uses danger, right uses accent." }
+  }
+}

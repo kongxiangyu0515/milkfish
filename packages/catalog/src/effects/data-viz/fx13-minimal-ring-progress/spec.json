@@ -1,0 +1,97 @@
+{
+  "id": "fx13-minimal-ring-progress",
+  "version": "1.0.0",
+  "name": "Minimal Ring Progress",
+  "nameZh": "极简百分比环形进度",
+  "category": "data-viz",
+  "summary": "Draw a slim ring up to a percentage and count the number inside it.",
+  "summaryZh": "细环按百分比扫过，环心的数字同步跳到目标值。",
+  "useCases": [
+    "完成度与达成情况展示。",
+    "课程进度说明。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-metric",
+    "slot-center",
+    "环形",
+    "进度",
+    "百分比",
+    "刻度",
+    "ring",
+    "progress",
+    "percent"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 500,
+    "holdMs": 3400,
+    "exitMs": 450,
+    "defaultDurationMs": 4350,
+    "minDurationMs": 1800,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "底环与刻度先画出，标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "强调弧从起点扫到目标值，环心数字同步跳动。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "环与数字整体淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "最多十二个字的标题。",
+      "type": "string",
+      "defaultValue": "本期完成度"
+    },
+    {
+      "key": "value",
+      "label": "Value",
+      "labelZh": "百分比",
+      "description": "环形的目标百分比。",
+      "type": "number",
+      "defaultValue": 68,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "labelZh": "单位",
+      "description": "环心数字后的单位。",
+      "type": "string",
+      "defaultValue": "％"
+    }
+  ],
+  "defaultParams": {
+    "title": "本期完成度",
+    "value": 68,
+    "unit": "％"
+  },
+  "aiDescription": "Draw a slim ring up to a percentage and count the number inside it. CSS/GSAP: draw the ring with a circle and pathLength 1000 plus strokeDasharray, sweep the dash offset from the hold progress, and interpolate the center number."
+}

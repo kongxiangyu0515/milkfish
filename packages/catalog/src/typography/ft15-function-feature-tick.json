@@ -1,0 +1,35 @@
+{
+  "id": "ft15-function-feature-tick",
+  "nameZh": "功能亮点逐条勾选字",
+  "descriptionZh": "功能演示一条条勾选，看完就知道哪些点真的用得上",
+  "tags": [
+    "功能",
+    "亮点",
+    "勾选",
+    "清单"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "功能逐项演示与勾选镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "功能名不超过十字",
+    "rows": "最多三条",
+    "tick": "勾选颜色取成功色"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 700,
+    "fontSize": 32,
+    "tracking": 1.5,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  },
+  "sample": "功能逐条勾选"
+}

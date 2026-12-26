@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Agents orbit a shared task while a pulse hands work around the ring.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题与中心任务节点先淡入。",
+      "390 ms (linear) — 脉冲沿连线依次走向各个智能体，走过的连线转为强调色。",
+      "2418 ms (easeOutCubic) — 全部智能体点亮，中心节点泛起一圈光环。",
+      "3588 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate a pulse dot along each connector with a linear tween, tint the travelled line, and scale-pop every agent node on arrival."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Agents orbit a shared task while a pulse hands work around the ring.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题与中心任务节点先淡入。",
+      "390 ms (linear) — 脉冲沿连线依次走向各个智能体，走过的连线转为强调色。",
+      "2418 ms (easeOutCubic) — 全部智能体点亮，中心节点泛起一圈光环。",
+      "3588 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate a pulse dot along each connector with a linear tween, tint the travelled line, and scale-pop every agent node on arrival."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Agents orbit a shared task while a pulse hands work around the ring.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题与中心任务节点先淡入。",
+      "390 ms (linear) — 脉冲沿连线依次走向各个智能体，走过的连线转为强调色。",
+      "2418 ms (easeOutCubic) — 全部智能体点亮，中心节点泛起一圈光环。",
+      "3588 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate a pulse dot along each connector with a linear tween, tint the travelled line, and scale-pop every agent node on arrival."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Agents orbit a shared task while a pulse hands work around the ring.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题与中心任务节点先淡入。",
+      "390 ms (linear) — 脉冲沿连线依次走向各个智能体，走过的连线转为强调色。",
+      "2418 ms (easeOutCubic) — 全部智能体点亮，中心节点泛起一圈光环。",
+      "3588 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate a pulse dot along each connector with a linear tween, tint the travelled line, and scale-pop every agent node on arrival."
+    }
+  }
+}

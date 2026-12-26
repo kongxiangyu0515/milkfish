@@ -1,0 +1,25 @@
+{
+  "id": "ft3-step-num",
+  "group": "headline",
+  "nameZh": "步骤数字",
+  "descriptionZh": "突出总共几步与进度",
+  "tags": [
+    "干货",
+    "步骤",
+    "数字"
+  ],
+  "fontRole": "sans",
+  "sample": "共三步逐步拆解",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "inkPrimary",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 0,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

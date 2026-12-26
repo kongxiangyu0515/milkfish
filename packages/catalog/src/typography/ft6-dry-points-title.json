@@ -1,0 +1,25 @@
+{
+  "id": "ft6-dry-points-title",
+  "nameZh": "要点总数标题",
+  "descriptionZh": "先报要点的数量与结论",
+  "tags": [
+    "干货",
+    "要点",
+    "标题"
+  ],
+  "group": "headline",
+  "fontRole": "display",
+  "sample": "五个要点一次讲完",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 900,
+    "fontSize": 42,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

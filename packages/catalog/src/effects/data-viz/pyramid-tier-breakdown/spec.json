@@ -1,0 +1,92 @@
+{
+  "id": "pyramid-tier-breakdown",
+  "version": "1.0.0",
+  "name": "Pyramid Tier Breakdown",
+  "nameZh": "金字塔层级拆解图",
+  "category": "data-viz",
+  "summary": "A stacked pyramid reveals tiers from base to apex with side labels.",
+  "summaryZh": "金字塔自底层向上逐级展开，各层配侧边标签说明层级。",
+  "useCases": [
+    "Hierarchy",
+    "Segmentation"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-overview",
+    "金字塔",
+    "层级",
+    "拆解",
+    "pyramid",
+    "hierarchy"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed at 400 ms each. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Reveal the base tier of the pyramid.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Reveal each higher tier upward and label the tiers on the side.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the pyramid while keeping the tier geometry fixed.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "层级标题",
+      "type": "string",
+      "description": "Heading above the pyramid",
+      "defaultValue": "Customer tiers"
+    },
+    {
+      "key": "tiers",
+      "label": "Tiers",
+      "labelZh": "层级标签",
+      "type": "string-list",
+      "description": "Three to five tier labels from base to apex",
+      "defaultValue": [
+        "All users",
+        "Active users",
+        "Paying users",
+        "Power users"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "Customer tiers",
+    "tiers": [
+      "All users",
+      "Active users",
+      "Paying users",
+      "Power users"
+    ]
+  },
+  "aiDescription": "Draw a stacked pyramid with the widest tier at the base and the apex at the top. Reveal tiers from the base upward in order, label each tier on its side, and keep entrance and exit fixed while adjusting the reading hold."
+}

@@ -1,0 +1,117 @@
+{
+  "id": "fx11-debate-versus-card",
+  "version": "1.0.0",
+  "name": "Debate Versus Card",
+  "nameZh": "红蓝阵营观点对垒卡",
+  "category": "overlays",
+  "summary": "Two opposing argument columns face off around a versus medallion.",
+  "summaryZh": "左右两列观点以对比色分庭抗礼，中间的对垒徽章旋转落位。",
+  "useCases": [
+    "呈现正反双方观点与争议。"
+  ],
+  "tags": [
+    "scene-compare",
+    "role-compare",
+    "slot-center",
+    "观点对垒",
+    "阵营",
+    "正反方",
+    "debate",
+    "versus",
+    "arguments"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "左右两块底板与中间徽章淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "两侧论点依次弹入，徽章旋转对正并短暂放大。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "leftTitle",
+      "label": "Left title",
+      "labelZh": "左侧标题",
+      "description": "最多 8 个字。",
+      "type": "string",
+      "defaultValue": "乐观一方"
+    },
+    {
+      "key": "rightTitle",
+      "label": "Right title",
+      "labelZh": "右侧标题",
+      "description": "最多 8 个字。",
+      "type": "string",
+      "defaultValue": "谨慎一方"
+    },
+    {
+      "key": "leftPoints",
+      "label": "Left points",
+      "labelZh": "左侧论点",
+      "description": "2 至 3 条，每条最多 14 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "需求仍在扩张",
+        "成本正在下降",
+        "现金流改善"
+      ]
+    },
+    {
+      "key": "rightPoints",
+      "label": "Right points",
+      "labelZh": "右侧论点",
+      "description": "2 至 3 条，每条最多 14 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "价格战未结束",
+        "库存仍在高位",
+        "外部需求走弱"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "leftTitle": "乐观一方",
+    "rightTitle": "谨慎一方",
+    "leftPoints": [
+      "需求仍在扩张",
+      "成本正在下降",
+      "现金流改善"
+    ],
+    "rightPoints": [
+      "价格战未结束",
+      "库存仍在高位",
+      "外部需求走弱"
+    ]
+  },
+  "aiDescription": "Two opposing argument columns face off around a versus medallion. CSS/GSAP: Split the card diagonally, pop each point from its own side, then rotate the versus medallion into place."
+}

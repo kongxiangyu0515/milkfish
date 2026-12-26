@@ -1,0 +1,33 @@
+{
+  "id": "ft16-report-conclusion-first",
+  "nameZh": "汇报结论先行大标",
+  "descriptionZh": "汇报开场先给结论再补过程",
+  "tags": [
+    "汇报",
+    "结论",
+    "职场"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "工作汇报结论先行",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "结论短句，最多十二字",
+    "color": "取 danger 压住结论重音"
+  },
+  "fontRole": "sans",
+  "sample": "结论先说结果后补",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "stripe"
+  }
+}

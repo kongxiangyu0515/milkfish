@@ -1,0 +1,21 @@
+{
+  "id": "ft2-magazine-pullquote",
+  "group": "caption",
+  "nameZh": "杂志金句",
+  "descriptionZh": "杂志大号金句引语排版",
+  "tags": ["金句", "杂志", "引言"],
+  "fontRole": "editorial",
+  "sample": "数据会撒谎",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 50,
+    "tracking": 2,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

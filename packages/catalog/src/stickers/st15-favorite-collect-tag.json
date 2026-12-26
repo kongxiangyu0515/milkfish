@@ -1,0 +1,27 @@
+{
+  "id": "st15-favorite-collect-tag",
+  "nameZh": "好物收藏标签",
+  "descriptionZh": "标签指向收藏按钮，好物值得先存下再慢慢挑",
+  "tags": [
+    "收藏",
+    "标签",
+    "关注",
+    "引导"
+  ],
+  "group": "pointer",
+  "family": "navigation",
+  "scenario": "收藏与关注引导镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1600,
+  "slots": {
+    "vector": "指向收藏按钮，箭头朝右下"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 5,
+    "rotation": -6,
+    "scale": 0.8
+  }
+}

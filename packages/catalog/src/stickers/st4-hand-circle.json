@@ -1,0 +1,19 @@
+{
+  "id": "st4-hand-circle",
+  "group": "focus",
+  "nameZh": "手绘圈选",
+  "descriptionZh": "手绘感圆圈圈出重点区域",
+  "tags": [
+    "手绘",
+    "圈选",
+    "强调"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": -6,
+    "scale": 1
+  }
+}

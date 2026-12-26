@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Grow a radial field of diamonds from one point until they cut the next shot in.",
+    "steps": [
+      "Stack both shots on adjacent tracks and keyframe the mask or transform on the incoming clip against the cue times.",
+      "0 ms (easeInOutCubic) — 菱形自定点向外放射放大，缝隙里透出后一镜。",
+      "377 ms (linear) — 菱形铺满画面，接缝亮起一圈强调线。",
+      "543 ms (easeInOutCubic) — 菱形继续放大并退出画面边缘。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 160,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "build a clipPath of rotated square rects that scale up in a radial stagger, then keep scaling past the frame corner on exit."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Grow a radial field of diamonds from one point until they cut the next shot in.",
+    "steps": [
+      "Build both shots as precomps, animate the mask or transform on the top layer, and match easing to the cue times.",
+      "0 ms (easeInOutCubic) — 菱形自定点向外放射放大，缝隙里透出后一镜。",
+      "377 ms (linear) — 菱形铺满画面，接缝亮起一圈强调线。",
+      "543 ms (easeInOutCubic) — 菱形继续放大并退出画面边缘。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 160,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "build a clipPath of rotated square rects that scale up in a radial stagger, then keep scaling past the frame corner on exit."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Grow a radial field of diamonds from one point until they cut the next shot in.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeInOutCubic) — 菱形自定点向外放射放大，缝隙里透出后一镜。",
+      "377 ms (linear) — 菱形铺满画面，接缝亮起一圈强调线。",
+      "543 ms (easeInOutCubic) — 菱形继续放大并退出画面边缘。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 160,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "build a clipPath of rotated square rects that scale up in a radial stagger, then keep scaling past the frame corner on exit."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Grow a radial field of diamonds from one point until they cut the next shot in.",
+    "steps": [
+      "Place the two shots on stacked tracks and trigger the mask or transform beat on the incoming clip at the matching phrase.",
+      "0 ms (easeInOutCubic) — 菱形自定点向外放射放大，缝隙里透出后一镜。",
+      "377 ms (linear) — 菱形铺满画面，接缝亮起一圈强调线。",
+      "543 ms (easeInOutCubic) — 菱形继续放大并退出画面边缘。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 160,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "build a clipPath of rotated square rects that scale up in a radial stagger, then keep scaling past the frame corner on exit."
+    }
+  }
+}

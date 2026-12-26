@@ -1,0 +1,28 @@
+{
+  "id": "pal4-dunhuang-azurite-ochre",
+  "name": "Dunhuang Azurite Ochre",
+  "nameZh": "敦煌石青赭石",
+  "description": "Mural azurite blues grounded by ochre earth and faded cave-paper warmth.",
+  "descriptionZh": "壁画石青沉稳落地，赭石土色与洞窟旧纸暖调相衬。",
+  "mode": "light",
+  "tags": [
+    "guofeng",
+    "mural",
+    "mineral"
+  ],
+  "tokens": {
+    "bg": "#F6EEDF",
+    "surface": "#FDF8EF",
+    "surfaceAlt": "#E8D9BF",
+    "inkPrimary": "#26201A",
+    "inkSecondary": "#443A2E",
+    "inkMuted": "#6B5D4A",
+    "accent": "#2E6E8E",
+    "accentAlt": "#A85A2A",
+    "accentSoft": "#CBE0E6",
+    "stroke": "#A08B6C",
+    "highlight": "#D9A63C",
+    "danger": "#8C2F2A",
+    "success": "#4A6B4B"
+  }
+}

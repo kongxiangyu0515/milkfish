@@ -1,0 +1,94 @@
+{
+  "id": "blur-whip-transition",
+  "version": "1.0.0",
+  "name": "Blur Whip Transition",
+  "nameZh": "动态模糊甩镜转场",
+  "category": "transitions",
+  "summary": "The scene whips sideways through directional motion blur and settles on the next.",
+  "summaryZh": "画面沿水平方向甩出，拖着动态模糊速度线接入下一幕。",
+  "useCases": [
+    "快节奏甩镜、动作衔接与方向性转场。"
+  ],
+  "tags": ["scene-cut", "role-transition", "镜头接切", "运镜", "切换", "blur", "whip", "speed"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 80,
+    "exitMs": 440,
+    "defaultDurationMs": 900,
+    "minDurationMs": 450,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three stages proportionally, preserving the covered blur interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "当前画面沿方向加速甩出，横向速度线渐强。",
+      "easing": "easeInCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42.22,
+      "description": "模糊达到峰值，画面被速度线覆盖。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 51.11,
+      "description": "下一幕从反方向甩入并落位。",
+      "easing": "easeOutBack"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "sceneALabel",
+      "label": "Scene a label",
+      "labelZh": "前一幕",
+      "type": "string",
+      "description": "Outgoing shot caption",
+      "defaultValue": "SCENE A"
+    },
+    {
+      "key": "sceneBLabel",
+      "label": "Scene b label",
+      "labelZh": "后一幕",
+      "type": "string",
+      "description": "Incoming shot caption",
+      "defaultValue": "SCENE B"
+    },
+    {
+      "key": "direction",
+      "label": "Direction",
+      "labelZh": "方向",
+      "type": "enum",
+      "description": "Whip axis for the outgoing scene",
+      "defaultValue": "left",
+      "options": [
+        { "value": "left", "label": "left" },
+        { "value": "right", "label": "right" }
+      ]
+    },
+    {
+      "key": "intensity",
+      "label": "Intensity",
+      "labelZh": "强度",
+      "type": "number",
+      "description": "Blur streak and whip multiplier",
+      "defaultValue": 1,
+      "min": 0.5,
+      "max": 2,
+      "step": 0.1
+    }
+  ],
+  "defaultParams": {
+    "sceneALabel": "SCENE A",
+    "sceneBLabel": "SCENE B",
+    "direction": "left",
+    "intensity": 1
+  },
+  "aiDescription": "The scene whips sideways through directional motion blur and settles on the next. 当前画面沿方向加速甩出，横向速度线渐强。 模糊达到峰值，画面被速度线覆盖。 下一幕从反方向甩入并落位 Scale all three stages proportionally, preserving the covered blur interval. CSS/GSAP: translate the scene sideways with easeInCubic and fade horizontal streak lines."
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft15-repurchase-list-number",
+  "nameZh": "回购清单编号字",
+  "descriptionZh": "回购清单逐条编号，配上勾选标记，老客的信任看得见",
+  "tags": [
+    "回购",
+    "清单",
+    "编号",
+    "步骤"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "回购清单逐条勾选镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "条目不超过十二字",
+    "index": "编号从一到九",
+    "tick": "勾选标记取成功色"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 700,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  },
+  "sample": "第二次回购清单"
+}

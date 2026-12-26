@@ -1,0 +1,35 @@
+{
+  "id": "ft9-cash-value-columns",
+  "group": "headline",
+  "nameZh": "现金价值三列对照字",
+  "descriptionZh": "三列并排演示现金价值档位",
+  "tags": [
+    "数字",
+    "现金价值",
+    "对比",
+    "演示"
+  ],
+  "family": "numeric",
+  "scenario": "保单现金价值三档演示",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "对照短语不超过十二字",
+    "number": "三档年份与对应数值",
+    "color": "取强调色与高亮色区分档位"
+  },
+  "fontRole": "sans",
+  "sample": "现金价值分三档演示",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 0,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "browser-focus-window",
+  "nameZh": "网页聚光窗",
+  "name": "Browser Focus Window",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 2600,
+    "exitMs": 300,
+    "defaultDurationMs": 3200,
+    "minDurationMs": 1500,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "SaaS 教程指明网页入口，地址栏与网页比例保持稳定。",
+  "version": "1.0.0",
+  "summary": "Point to a page control while keeping the address bar visible.",
+  "tags": ["scene-screen", "role-explain", "role-focus", "录屏与标注", "教程", "聚焦",
+    "browser",
+    "SaaS",
+    "spotlight"
+  ],
+  "useCases": [
+    "SaaS 教程指明网页入口，地址栏与网页比例保持稳定"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "url",
+      "label": "URL",
+      "labelZh": "地址",
+      "type": "string",
+      "description": "URL, up to 48 Unicode code points.",
+      "defaultValue": "demo.example/settings"
+    },
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "标签",
+      "type": "string",
+      "description": "Label, up to 12 Unicode code points.",
+      "defaultValue": "导出"
+    },
+    {
+      "key": "x",
+      "label": "X",
+      "labelZh": "左边距",
+      "type": "number",
+      "description": "X (0–0.9), relative to page content.",
+      "defaultValue": 0.55,
+      "min": 0,
+      "max": 0.9,
+      "step": 0.01
+    },
+    {
+      "key": "y",
+      "label": "Y",
+      "labelZh": "上边距",
+      "type": "number",
+      "description": "Y (0–0.9), relative to page content.",
+      "defaultValue": 0.3,
+      "min": 0,
+      "max": 0.9,
+      "step": 0.01
+    },
+    {
+      "key": "w",
+      "label": "Width",
+      "labelZh": "宽度",
+      "type": "number",
+      "description": "Width (0.1–1), relative to page content.",
+      "defaultValue": 0.3,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.01
+    },
+    {
+      "key": "h",
+      "label": "Height",
+      "labelZh": "高度",
+      "type": "number",
+      "description": "Height (0.1–1), relative to page content.",
+      "defaultValue": 0.2,
+      "min": 0.1,
+      "max": 1,
+      "step": 0.01
+    }
+  ],
+  "defaultParams": {
+    "url": "demo.example/settings",
+    "label": "导出",
+    "x": 0.55,
+    "y": 0.3,
+    "w": 0.3,
+    "h": 0.2
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "绘窗体三圆点、地址栏和页面骨架",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.38,
+      "description": "0–35% 指针从内容区左下移至目标中心，35–50% 内容区叠 65% 不透明度 bg 遮片，目标矩形挖空，accent 描边，标签放在剩余空间最大的一侧",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.63,
+      "description": "先退遮片。全程不放大页面。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Point to a page control while keeping the address bar visible. Use 1000 units per short edge and 6% margins. 横完整侧栏与主区。竖侧栏折为图标、地址中部省略。方缩窄侧栏，标签移到标题栏下。目标始终按新内容区换算。 绘窗体三圆点、地址栏和页面骨架 0–35% 指针从内容区左下移至目标中心，35–50% 内容区叠 65% 不透明度 bg 遮片，目标矩形挖空，accent 描边，标签放在剩余空间最大的一侧 先退遮片。全程不放大页面。 Keep 300 ms in and 300 ms out. Map hold cues to the remaining duration. CSS/GSAP: Use an evenodd SVG overlay and translate the pointer."
+}

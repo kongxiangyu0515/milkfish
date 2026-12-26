@@ -1,0 +1,24 @@
+{
+  "id": "ft5-model-one-line",
+  "group": "headline",
+  "nameZh": "一句话模式",
+  "descriptionZh": "用一句话概括商业模式",
+  "tags": [
+    "商业",
+    "模式"
+  ],
+  "fontRole": "sans",
+  "sample": "羊毛出在谁身上",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

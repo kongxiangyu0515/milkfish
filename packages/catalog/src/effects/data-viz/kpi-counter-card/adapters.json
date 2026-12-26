@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Reveal the line with a linear mask and overlay timed text samples of the count.",
+    "steps": [
+      "Place label and delta on separate rows above a full-width reading. Keep units one third the size of digits.",
+      "Reveal the line with a linear mask and overlay timed text samples of the count.",
+      "[0 ms] Lift the card 32 units while counting with cubic ease-out. Roll each digit independently in its own slot.",
+      "[900 ms] Lock the formatted value. Use a tilted double outline for positive deltas and quiet text for risks.",
+      "[3000 ms] Fade the card and lift another 24 units.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 900,
+      "holdMs": 2100,
+      "exitMs": 450,
+      "rise": 32,
+      "traceSamples": 12
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Link Source Text to a Slider Control using toFixed(decimals). Animate Trim Paths End on the trace.",
+    "steps": [
+      "Place label and delta on separate rows above a full-width reading. Keep units one third the size of digits.",
+      "Link Source Text to a Slider Control using toFixed(decimals). Animate Trim Paths End on the trace.",
+      "[0 ms] Lift the card 32 units while counting with cubic ease-out. Roll each digit independently in its own slot.",
+      "[900 ms] Lock the formatted value. Use a tilted double outline for positive deltas and quiet text for risks.",
+      "[3000 ms] Fade the card and lift another 24 units.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 900,
+      "holdMs": 2100,
+      "exitMs": 450,
+      "rise": 32,
+      "traceSamples": 12
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Interpolate the value before formatting and drive dash offset on a path of unit length.",
+    "steps": [
+      "Place label and delta on separate rows above a full-width reading. Keep units one third the size of digits.",
+      "Interpolate the value before formatting and drive dash offset on a path of unit length.",
+      "[0 ms] Lift the card 32 units while counting with cubic ease-out. Roll each digit independently in its own slot.",
+      "[900 ms] Lock the formatted value. Use a tilted double outline for positive deltas and quiet text for risks.",
+      "[3000 ms] Fade the card and lift another 24 units.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 900,
+      "holdMs": 2100,
+      "exitMs": 450,
+      "rise": 32,
+      "traceSamples": 12
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Composite a sampled number sequence above a left-to-right line reveal. Keep the delta independent of the counter.",
+    "steps": [
+      "Place label and delta on separate rows above a full-width reading. Keep units one third the size of digits.",
+      "Composite a sampled number sequence above a left-to-right line reveal. Keep the delta independent of the counter.",
+      "[0 ms] Lift the card 32 units while counting with cubic ease-out. Roll each digit independently in its own slot.",
+      "[900 ms] Lock the formatted value. Use a tilted double outline for positive deltas and quiet text for risks.",
+      "[3000 ms] Fade the card and lift another 24 units.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 900,
+      "holdMs": 2100,
+      "exitMs": 450,
+      "rise": 32,
+      "traceSamples": 12
+    }
+  }
+}

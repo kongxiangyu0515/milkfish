@@ -1,0 +1,97 @@
+{
+  "id": "fx9-pricing-tier-cards",
+  "version": "1.0.0",
+  "name": "Pricing Tier Cards",
+  "nameZh": "三档方案定价对比卡",
+  "category": "data-viz",
+  "summary": "Lift three priced plans in sequence and ring the recommended tier.",
+  "summaryZh": "三档方案依次抬升，把推荐档位用描边与小旗标出。",
+  "useCases": [
+    "会员、软件订阅等定价方案讲解。"
+  ],
+  "tags": ["scene-compare", "role-compare", "定价", "方案", "对比",
+    "pricing",
+    "tiers",
+    "plans"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3950,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与三张空卡底淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "三张方案卡依次抬升，价格与要点随后浮现，推荐档位多抬一档并亮起描边。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组卡片下沉淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "三档会员方案"
+    },
+    {
+      "key": "tiers",
+      "label": "Tiers",
+      "labelZh": "档位",
+      "description": "三行，每行「名称,价格,要点」，名称最多 6 个字，价格与要点各最多 10 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "基础版,每月九元,单台设备",
+        "标准版,每月十九元,四台设备",
+        "尊享版,每月三十九元,全家共享"
+      ]
+    },
+    {
+      "key": "highlight",
+      "label": "Recommended",
+      "labelZh": "推荐档位",
+      "description": "推荐第几档，从 1 开始。",
+      "type": "number",
+      "defaultValue": 2,
+      "min": 1,
+      "max": 3,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "三档会员方案",
+    "tiers": [
+      "基础版,每月九元,单台设备",
+      "标准版,每月十九元,四台设备",
+      "尊享版,每月三十九元,全家共享"
+    ],
+    "highlight": 2
+  },
+  "aiDescription": "Raise each plan card with a short stagger, then fade in the price and its single highlight line. The recommended card rises an extra step and gains an accent stroke plus a small flag. CSS/GSAP: stagger translateY with easeOutCubic, then animate opacity and a stroke draw on the recommended card."
+}

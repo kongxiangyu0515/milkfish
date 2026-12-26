@@ -1,0 +1,15 @@
+{
+  "id": "st2-corner-focus",
+  "group": "focus",
+  "nameZh": "四角聚焦",
+  "descriptionZh": "四角短线聚焦目标",
+  "tags": ["角标", "聚焦", "取景"],
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

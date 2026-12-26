@@ -1,0 +1,34 @@
+{
+  "id": "ft14-craft-material-list",
+  "group": "caption",
+  "nameZh": "手作材料清单字",
+  "descriptionZh": "开工前把要用的材料逐项列出",
+  "tags": [
+    "手作",
+    "材料",
+    "清单",
+    "教程"
+  ],
+  "family": "infographic",
+  "scenario": "手作教程的材料准备、工具清点与开箱",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "三到五种材料，不超过十八字",
+    "color": "主字取 inkPrimary，下划线取 accentAlt"
+  },
+  "fontRole": "sans",
+  "sample": "棉线 竹篾 米浆",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

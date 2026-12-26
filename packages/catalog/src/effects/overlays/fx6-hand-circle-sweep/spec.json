@@ -1,0 +1,86 @@
+{
+  "id": "fx6-hand-circle-sweep",
+  "version": "1.0.0",
+  "name": "Hand-drawn Circle Sweep",
+  "nameZh": "手绘红圈动态圈选",
+  "category": "overlays",
+  "summary": "Draw a rough hand-drawn red circle around a key figure with a moving pen nib.",
+  "summaryZh": "笔尖沿手绘轨迹圈出关键数字，红圈一气呵成。",
+  "useCases": [
+    "Finance highlights",
+    "Tutorial callouts"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-focus",
+    "role-emphasis",
+    "聚焦强调",
+    "手绘圈选",
+    "红圈",
+    "强调",
+    "批注"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 2400,
+    "exitMs": 300,
+    "defaultDurationMs": 3060,
+    "minDurationMs": 1500,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 360 ms entrance and 300 ms exit. Stretch only the held circled result."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide the callout card up, then draw the rough red circle around the phrase while the pen nib tracks the stroke tip.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11.76,
+      "description": "Hold the finished circle with a gentle wobble and accent tick marks around the phrase.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.2,
+      "description": "Unwind the circle stroke back toward its start and lower the card.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "keyword",
+      "label": "Circled text",
+      "labelZh": "圈选文字",
+      "description": "Short phrase inside the callout card, up to 14 characters.",
+      "type": "string",
+      "defaultValue": "KEY FIGURE"
+    },
+    {
+      "key": "thickness",
+      "label": "Stroke weight",
+      "labelZh": "笔触粗细",
+      "description": "Stroke width of the hand-drawn circle in stage units.",
+      "type": "number",
+      "defaultValue": 7,
+      "min": 4,
+      "max": 12,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "keyword": "KEY FIGURE",
+    "thickness": 7
+  },
+  "aiDescription": "Slide the callout card up, then draw the rough red circle around the phrase while the pen nib tracks the stroke tip. Hold the finished circle with a gentle wobble and accent tick marks around the phrase. Unwind the circle stroke back toward its start and lower the card. Keep the 360 ms entrance and 300 ms exit. Stretch only the held circled result. CSS/GSAP: Use an SVG path with pathLength one, animate strokeDashoffset from one to zero and place a pen nib at the parametrized ellipse tip."
+}

@@ -1,0 +1,92 @@
+{
+  "id": "fx11-macro-cycle-wave",
+  "version": "1.0.0",
+  "name": "Macro Cycle Wave Chart",
+  "nameZh": "宏观经济周期波浪图",
+  "category": "data-viz",
+  "summary": "A macro cycle wave rolls across four phases while a marker reads the current stage.",
+  "summaryZh": "一条宏观周期波浪线横贯画面，标记依次走过复苏、繁荣、放缓与衰退四个阶段。",
+  "useCases": [
+    "讲解经济周期与阶段特征。"
+  ],
+  "tags": [
+    "scene-finance",
+    "role-explain",
+    "宏观周期",
+    "经济波浪",
+    "阶段轮转",
+    "macro",
+    "cycle",
+    "wave"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题、坐标轴与四条阶段分隔带淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "波浪线自左向右延展，阶段标签逐个点亮并显示当前读数。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组元素随标记离场淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "四个阶段的宏观周期"
+    },
+    {
+      "key": "stages",
+      "label": "Stages",
+      "labelZh": "阶段",
+      "description": "4 个阶段，每个最多 6 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "复苏",
+        "繁荣",
+        "放缓",
+        "衰退"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "四个阶段的宏观周期",
+    "stages": [
+      "复苏",
+      "繁荣",
+      "放缓",
+      "衰退"
+    ]
+  },
+  "aiDescription": "A macro cycle wave rolls across four phases while a marker reads the current stage. CSS/GSAP: Draw the wave with a pathLength dash offset, then move the reader dot on a steeper easing and light each phase label when the dot passes it."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ft4-risk-warning",
+  "group": "headline",
+  "nameZh": "风险提示",
+  "descriptionZh": "风险警示花字，强调需要留意的隐患",
+  "tags": [
+    "风险",
+    "警告",
+    "提示"
+  ],
+  "fontRole": "display",
+  "sample": "风险提示",
+  "textStyle": {
+    "fill": "danger",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 2,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

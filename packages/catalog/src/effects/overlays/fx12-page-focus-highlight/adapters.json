@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Corner brackets close in on the key region, dim the rest of the page, and float a short note.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 页面底色与暗层先淡入。",
+      "275 ms (easeInOutCubic) — 四角框选线从外向内收拢。",
+      "1789 ms (easeOutCubic) — 框选区亮起，边线转为强调色。",
+      "2614 ms (easeOutBack) — 批注标签浮到框选区上方。",
+      "3165 ms (easeInQuad) — 整组淡出。",
+      "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween bracket offset inward with easeInOutCubic, then pop the note and tint the frame border."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Corner brackets close in on the key region, dim the rest of the page, and float a short note.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 页面底色与暗层先淡入。",
+      "275 ms (easeInOutCubic) — 四角框选线从外向内收拢。",
+      "1789 ms (easeOutCubic) — 框选区亮起，边线转为强调色。",
+      "2614 ms (easeOutBack) — 批注标签浮到框选区上方。",
+      "3165 ms (easeInQuad) — 整组淡出。",
+      "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween bracket offset inward with easeInOutCubic, then pop the note and tint the frame border."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Corner brackets close in on the key region, dim the rest of the page, and float a short note.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 页面底色与暗层先淡入。",
+      "275 ms (easeInOutCubic) — 四角框选线从外向内收拢。",
+      "1789 ms (easeOutCubic) — 框选区亮起，边线转为强调色。",
+      "2614 ms (easeOutBack) — 批注标签浮到框选区上方。",
+      "3165 ms (easeInQuad) — 整组淡出。",
+      "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween bracket offset inward with easeInOutCubic, then pop the note and tint the frame border."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Corner brackets close in on the key region, dim the rest of the page, and float a short note.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 页面底色与暗层先淡入。",
+      "275 ms (easeInOutCubic) — 四角框选线从外向内收拢。",
+      "1789 ms (easeOutCubic) — 框选区亮起，边线转为强调色。",
+      "2614 ms (easeOutBack) — 批注标签浮到框选区上方。",
+      "3165 ms (easeInQuad) — 整组淡出。",
+      "Keep 320 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 320,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween bracket offset inward with easeInOutCubic, then pop the note and tint the frame border."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ft13-home-avoid-pit",
+  "nameZh": "买房避坑警示字",
+  "descriptionZh": "警示三类需要避开的房源",
+  "tags": [
+    "房产",
+    "避坑",
+    "警示",
+    "风险"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "买房避坑清单的警示定格",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "十字以内警示句",
+    "color": "警示底取危险语义色"
+  },
+  "fontRole": "display",
+  "sample": "这三类房别碰",
+  "textStyle": {
+    "fill": "surface",
+    "background": "danger",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 3,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "alert"
+  }
+}

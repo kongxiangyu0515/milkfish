@@ -1,0 +1,34 @@
+{
+  "id": "ft8-essay-drop-cap",
+  "nameZh": "专栏首字下沉标题",
+  "descriptionZh": "首字放大下沉的专栏开篇标题",
+  "tags": [
+    "专栏",
+    "首字下沉",
+    "开篇",
+    "版式"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "专栏开篇、散文首段与特稿导语",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "开篇短句不超过十字",
+    "color": "取强调色作首字"
+  },
+  "fontRole": "editorial",
+  "sample": "风从海上来",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 50,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

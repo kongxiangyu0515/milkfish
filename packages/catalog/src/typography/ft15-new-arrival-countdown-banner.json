@@ -1,0 +1,35 @@
+{
+  "id": "ft15-new-arrival-countdown-banner",
+  "nameZh": "新品首发倒计时横幅",
+  "descriptionZh": "新品首发用横幅加倒计时制造期待，开场即进入发售节奏",
+  "tags": [
+    "新品",
+    "首发",
+    "倒计时",
+    "横幅"
+  ],
+  "group": "headline",
+  "family": "navigation",
+  "scenario": "新品首发预热与开场镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "首发语不超过十字",
+    "countdown": "剩余时间写在数值位",
+    "color": "临近发售换警示色"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  },
+  "sample": "首发倒计时三天"
+}

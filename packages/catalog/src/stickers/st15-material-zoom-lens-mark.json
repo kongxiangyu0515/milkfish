@@ -1,0 +1,27 @@
+{
+  "id": "st15-material-zoom-lens-mark",
+  "nameZh": "材质放大镜标",
+  "descriptionZh": "圆环圈住材质纹理，配合放大标注讲清用料",
+  "tags": [
+    "材质",
+    "放大",
+    "圆环",
+    "细节"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "材质纹理放大镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1600,
+  "slots": {
+    "vector": "以圆环圈住纹理中心，避免遮挡纹理走向"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "inkSecondary",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": 4,
+    "scale": 0.9
+  }
+}

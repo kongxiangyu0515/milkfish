@@ -1,0 +1,25 @@
+{
+  "id": "ft3-policy-clause",
+  "group": "caption",
+  "nameZh": "条款引述",
+  "descriptionZh": "引述保单具体条款原文",
+  "tags": [
+    "保险",
+    "条款",
+    "引述"
+  ],
+  "fontRole": "editorial",
+  "sample": "保单第三条第款约定",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 28,
+    "tracking": 2,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

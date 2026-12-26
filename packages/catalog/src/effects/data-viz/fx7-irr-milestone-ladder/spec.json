@@ -1,0 +1,105 @@
+{
+  "id": "fx7-irr-milestone-ladder",
+  "version": "1.0.0",
+  "name": "Internal Return Milestone Ladder",
+  "nameZh": "内部收益率关键年份阶梯",
+  "category": "data-viz",
+  "summary": "An ascending ladder plots the accumulated value at key years and flags the doubling milestone.",
+  "summaryZh": "把关键年份的累计价值画成逐级上升的阶梯，并标出翻倍年份。",
+  "useCases": [
+    "Long-term return projections",
+    "Milestone planning",
+    "Accumulation explainers"
+  ],
+  "tags": ["scene-finance", "role-metric", "内部收益率", "关键年份", "阶梯", "翻倍", "milestone", "ladder"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3300,
+    "exitMs": 400,
+    "defaultDurationMs": 4150,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Build the ladder across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Raise each rung of the ladder in year order and flag the doubling milestone.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the ladder",
+      "defaultValue": "关键年份收益阶梯"
+    },
+    {
+      "key": "principal",
+      "label": "Principal",
+      "labelZh": "本金",
+      "type": "number",
+      "description": "Starting amount",
+      "defaultValue": 10000,
+      "min": 0,
+      "max": 100000000,
+      "step": 1000
+    },
+    {
+      "key": "ratePct",
+      "label": "Internal rate percent",
+      "labelZh": "内部收益率",
+      "type": "number",
+      "description": "Assumed annual internal rate in percent",
+      "defaultValue": 8,
+      "min": 0,
+      "max": 30,
+      "step": 0.1
+    },
+    {
+      "key": "years",
+      "label": "Years",
+      "labelZh": "关键年份",
+      "type": "string-list",
+      "description": "Ascending integer years to mark on the ladder",
+      "defaultValue": [
+        "5",
+        "10",
+        "20",
+        "30"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "关键年份收益阶梯",
+    "principal": 10000,
+    "ratePct": 8,
+    "years": [
+      "5",
+      "10",
+      "20",
+      "30"
+    ]
+  },
+  "aiDescription": "Plot the accumulated value at ascending key years as a rising ladder. Raise each rung in order, label each with its year and value, and flag the first year where value doubles the principal. Caption the projection as a demonstration."
+}

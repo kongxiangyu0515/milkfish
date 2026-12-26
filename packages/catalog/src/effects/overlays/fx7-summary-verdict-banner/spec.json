@@ -1,0 +1,71 @@
+{
+  "id": "fx7-summary-verdict-banner",
+  "version": "1.0.0",
+  "name": "Summary Verdict Banner",
+  "nameZh": "片尾一句话总结横幅",
+  "category": "overlays",
+  "summary": "A closing banner carries a one-line verdict with a tag.",
+  "summaryZh": "片尾横幅用一句话总结收束全片，并配一个结论标签。",
+  "useCases": [
+    "Closing verdicts",
+    "End-of-video summaries",
+    "Call-to-action endings"
+  ],
+  "tags": ["scene-structure", "role-summary", "slot-lower-third", "总结", "横幅", "结论", "verdict", "banner"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1500,
+    "maxDurationMs": 16000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Hold the banner across the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide the banner up from the bottom and fade in.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Hold the verdict banner fully opaque.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Slide the banner back down and fade out.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "text",
+      "label": "Summary",
+      "labelZh": "总结内容",
+      "type": "string",
+      "description": "The one-line closing verdict",
+      "defaultValue": "先看清条款，再决定是否长期持有"
+    },
+    {
+      "key": "tag",
+      "label": "Tag",
+      "labelZh": "结论标签",
+      "type": "string",
+      "description": "Short label shown before the summary",
+      "defaultValue": "一句话总结"
+    }
+  ],
+  "defaultParams": {
+    "text": "先看清条款，再决定是否长期持有",
+    "tag": "一句话总结"
+  },
+  "aiDescription": "Draw a full-width banner near the bottom with a tag pill and a one-line verdict. Slide the banner up from the bottom and back down on exit."
+}

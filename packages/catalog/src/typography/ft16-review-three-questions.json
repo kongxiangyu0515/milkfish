@@ -1,0 +1,33 @@
+{
+  "id": "ft16-review-three-questions",
+  "nameZh": "复盘三问模板字",
+  "descriptionZh": "哪里好哪里差下次怎么改",
+  "tags": [
+    "复盘",
+    "模板",
+    "成长"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "复盘三问模板",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "三问短句，最多十八字",
+    "color": "取 accentAlt 串联三问"
+  },
+  "fontRole": "sans",
+  "sample": "哪里好哪里差怎么改",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

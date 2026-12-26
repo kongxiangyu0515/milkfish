@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Input rows flow through a center processor into matched output rows with lights following each arrow.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 两侧清单与中心处理节点淡入。",
+      "390 ms (easeOutCubic) — 输入箭头先点亮，处理节点转动。",
+      "1755 ms (easeOutCubic) — 输出箭头依次点亮，右侧结果逐条落位。",
+      "3588 ms (easeInQuad) — 整组淡出。",
+      "Keep 380 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween each arrow's stroke-dashoffset and rotate the processor once per beat."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Input rows flow through a center processor into matched output rows with lights following each arrow.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 两侧清单与中心处理节点淡入。",
+      "390 ms (easeOutCubic) — 输入箭头先点亮，处理节点转动。",
+      "1755 ms (easeOutCubic) — 输出箭头依次点亮，右侧结果逐条落位。",
+      "3588 ms (easeInQuad) — 整组淡出。",
+      "Keep 380 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween each arrow's stroke-dashoffset and rotate the processor once per beat."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Input rows flow through a center processor into matched output rows with lights following each arrow.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 两侧清单与中心处理节点淡入。",
+      "390 ms (easeOutCubic) — 输入箭头先点亮，处理节点转动。",
+      "1755 ms (easeOutCubic) — 输出箭头依次点亮，右侧结果逐条落位。",
+      "3588 ms (easeInQuad) — 整组淡出。",
+      "Keep 380 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween each arrow's stroke-dashoffset and rotate the processor once per beat."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Input rows flow through a center processor into matched output rows with lights following each arrow.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 两侧清单与中心处理节点淡入。",
+      "390 ms (easeOutCubic) — 输入箭头先点亮，处理节点转动。",
+      "1755 ms (easeOutCubic) — 输出箭头依次点亮，右侧结果逐条落位。",
+      "3588 ms (easeInQuad) — 整组淡出。",
+      "Keep 380 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween each arrow's stroke-dashoffset and rotate the processor once per beat."
+    }
+  }
+}

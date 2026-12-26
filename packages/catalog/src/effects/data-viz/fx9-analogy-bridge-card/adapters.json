@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Bridge an abstract term to an everyday scene with a drawn connecting span.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题与左右两块卡片向中间收拢淡入。",
+      "380 ms (easeOutCubic) — 桥接圆点弹出，虚线向两端生长，最后亮起类比词。",
+      "3200 ms (easeInQuad) — 整组下沉淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger translateX on the two cards, scale the bridge node with back.out(2), and animate stroke-dashoffset on both connectors."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Bridge an abstract term to an everyday scene with a drawn connecting span.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题与左右两块卡片向中间收拢淡入。",
+      "380 ms (easeOutCubic) — 桥接圆点弹出，虚线向两端生长，最后亮起类比词。",
+      "3200 ms (easeInQuad) — 整组下沉淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger translateX on the two cards, scale the bridge node with back.out(2), and animate stroke-dashoffset on both connectors."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Bridge an abstract term to an everyday scene with a drawn connecting span.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题与左右两块卡片向中间收拢淡入。",
+      "380 ms (easeOutCubic) — 桥接圆点弹出，虚线向两端生长，最后亮起类比词。",
+      "3200 ms (easeInQuad) — 整组下沉淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger translateX on the two cards, scale the bridge node with back.out(2), and animate stroke-dashoffset on both connectors."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Bridge an abstract term to an everyday scene with a drawn connecting span.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题与左右两块卡片向中间收拢淡入。",
+      "380 ms (easeOutCubic) — 桥接圆点弹出，虚线向两端生长，最后亮起类比词。",
+      "3200 ms (easeInQuad) — 整组下沉淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger translateX on the two cards, scale the bridge node with back.out(2), and animate stroke-dashoffset on both connectors."
+    }
+  }
+}

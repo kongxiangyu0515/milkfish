@@ -1,0 +1,25 @@
+{
+  "id": "ft5-outro-cta",
+  "group": "headline",
+  "nameZh": "片尾号召",
+  "descriptionZh": "片尾行动号召与下期预告",
+  "tags": [
+    "片尾",
+    "收尾",
+    "行动"
+  ],
+  "fontRole": "sans",
+  "sample": "关注下期继续拆解",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

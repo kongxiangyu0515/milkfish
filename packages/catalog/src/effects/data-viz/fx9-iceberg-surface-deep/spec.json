@@ -1,0 +1,94 @@
+{
+  "id": "fx9-iceberg-surface-deep",
+  "version": "1.0.0",
+  "name": "Iceberg Surface And Depth",
+  "nameZh": "冰山模型表象与底层",
+  "category": "data-viz",
+  "summary": "Float a small tip above the waterline and stack hidden causes beneath it.",
+  "summaryZh": "水面之上只露一角，水下逐条列出真正的原因。",
+  "useCases": [
+    "解释表象与深层原因、可见与隐藏成本等科普讲解。"
+  ],
+  "tags": ["scene-analogy", "role-explain", "表象", "深层", "模型",
+    "iceberg",
+    "depth",
+    "surface"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3300,
+    "exitMs": 350,
+    "defaultDurationMs": 4050,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与水面之上的小尖角淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "水面线向两侧拉开，水下主体浮现，深层原因自下而上依次列出。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "冰山模型"
+    },
+    {
+      "key": "tip",
+      "label": "Surface",
+      "labelZh": "表象",
+      "description": "水面之上的一角，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "看得见的现象"
+    },
+    {
+      "key": "depth",
+      "label": "Depth",
+      "labelZh": "深层原因",
+      "description": "2 至 4 条，每条最多 10 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "流程缺口",
+        "激励错位",
+        "信息延迟"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "冰山模型",
+    "tip": "看得见的现象",
+    "depth": [
+      "流程缺口",
+      "激励错位",
+      "信息延迟"
+    ]
+  },
+  "aiDescription": "Show only the small tip above the waterline first, then stretch the waterline outward and fade in the submerged body with staggered cause rows from bottom to top. CSS/GSAP: scale the waterline on the X axis, fade the body from 0 to 100 percent opacity, then stagger the cause rows upward by 90 ms."
+}

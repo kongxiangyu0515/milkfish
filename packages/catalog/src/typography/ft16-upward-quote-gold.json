@@ -1,0 +1,33 @@
+{
+  "id": "ft16-upward-quote-gold",
+  "nameZh": "向上管理金句字",
+  "descriptionZh": "把功劳与进度说给上级听",
+  "tags": [
+    "向上管理",
+    "金句",
+    "职场"
+  ],
+  "group": "headline",
+  "family": "emotion",
+  "scenario": "职场向上沟通金句",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "沟通金句，最多十八字",
+    "color": "取 highlight 点亮关键词"
+  },
+  "fontRole": "sans",
+  "sample": "把功劳说给领导听",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "fx13-glitch-split-title",
+  "version": "1.0.0",
+  "name": "Glitch Split Title",
+  "nameZh": "故障切分动态标题",
+  "category": "overlays",
+  "summary": "Slice the headline into bands and offset them in a deterministic glitch burst that settles clean.",
+  "summaryZh": "把标题横向切成条带，用可复现的故障抖动错位，再收拢成完整字形。",
+  "useCases": [
+    "科技话题开场。",
+    "反转结论强调。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-impact",
+    "slot-center",
+    "故障",
+    "切分",
+    "抖动",
+    "标题",
+    "glitch",
+    "split",
+    "bands"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 2600,
+    "exitMs": 400,
+    "defaultDurationMs": 3450,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "条带从两端撕开，标题在错位中显现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 15,
+      "description": "条带抖动逐渐收敛，双色残影对齐主字。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "条带再次撕开并整体淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "主标题",
+      "description": "最多十二个字的主标题。",
+      "type": "string",
+      "defaultValue": "信号中断"
+    },
+    {
+      "key": "intensity",
+      "label": "Intensity",
+      "labelZh": "抖动强度",
+      "description": "条带错位的最大幅度。",
+      "type": "enum",
+      "defaultValue": "hard",
+      "options": [
+        {
+          "value": "soft",
+          "label": "Soft",
+          "labelZh": "轻抖"
+        },
+        {
+          "value": "hard",
+          "label": "Hard",
+          "labelZh": "重抖"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "信号中断",
+    "intensity": "hard"
+  },
+  "aiDescription": "Slice the headline into bands and offset them in a deterministic glitch burst that settles clean. CSS/GSAP: clip the headline into horizontal bands with clipPath and offset each band with translateX driven by absolute sine waves, then settle every band to zero offset."
+}

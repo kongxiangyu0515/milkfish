@@ -1,0 +1,121 @@
+{
+  "id": "chapter-progress-bar",
+  "version": "1.0.0",
+  "name": "Chapter Progress Bar",
+  "nameZh": "多章节进度条",
+  "category": "overlays",
+  "summary": "An edge HUD fills equal chapter tracks continuously and marks the active label.",
+  "summaryZh": "边缘分段轨道连续填充，滑动章标与时间读数同步更新。",
+  "useCases": [
+    "Course navigation",
+    "Process overview",
+    "Long-form recap"
+  ],
+  "tags": ["scene-structure", "role-progress", "slot-top", "章节与总结", "结构", "清单",
+    "chapters",
+    "progress",
+    "hud",
+    "chapter-rail", "分段胶囊"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 4200,
+    "exitMs": 400,
+    "defaultDurationMs": 5000,
+    "minDurationMs": 1500,
+    "maxDurationMs": 30000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale the entrance, fill timeline and exit together in the ratio 8:84:8."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide a rounded surface strip 32 units inward from the selected edge and fade up. Divide its width evenly among three to five labels.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8,
+      "description": "Use total elapsed fraction including fades. Fill each accent track by clamp(progress × count − index). Move the accentSoft pill at each boundary and update elapsed seconds and percent.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "Continue the fill to completion while fading and sliding back to the edge.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "chapters",
+      "label": "Chapters",
+      "labelZh": "章节",
+      "type": "string-list",
+      "description": "Three to five ordered labels of equal duration.",
+      "defaultValue": [
+        "Brief",
+        "Rough cut",
+        "Sound",
+        "Delivery"
+      ]
+    },
+    {
+      "key": "placement",
+      "label": "Placement",
+      "labelZh": "停靠位置",
+      "type": "enum",
+      "description": "Pin the HUD near the top or bottom safe edge.",
+      "defaultValue": "top",
+      "options": [
+        {
+          "value": "top",
+          "label": "top"
+        },
+        {
+          "value": "bottom",
+          "label": "bottom"
+        }
+      ]
+    },
+    {
+      "key": "activeProgressOverride",
+      "label": "Active progress override",
+      "labelZh": "进度覆盖",
+      "type": "number",
+      "description": "Use -1 for elapsed progress or pin the HUD to 0–100 percent.",
+      "defaultValue": -1,
+      "min": -1,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "showPercent",
+      "label": "Show percent",
+      "labelZh": "显示百分比",
+      "type": "boolean",
+      "description": "Include percent alongside elapsed seconds.",
+      "defaultValue": true
+    }
+  ],
+  "defaultParams": {
+    "chapters": [
+      "Brief",
+      "Rough cut",
+      "Sound",
+      "Delivery"
+    ],
+    "placement": "top",
+    "activeProgressOverride": -1,
+    "showPercent": true
+  },
+  "aiDescription": "Use equal track segments, one movable pill and a counter on the palette bg with inkPrimary type. Size units relative to a 720-unit short edge. Slide a rounded surface strip 32 units inward from the selected edge and fade up. Divide its width evenly among three to five labels. Use total elapsed fraction including fades. Fill each accent track by clamp(progress × count − index). Move the accentSoft pill at each boundary and update elapsed seconds and percent. Continue the fill to completion while fading and sliding back to the edge. Scale the entrance, fill timeline and exit together in the ratio 8:84:8."
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ft4-quote-slow",
+  "group": "caption",
+  "nameZh": "回味金句",
+  "descriptionZh": "回味金句花字，放缓节奏细细品读",
+  "tags": [
+    "金句",
+    "引言",
+    "回味"
+  ],
+  "fontRole": "editorial",
+  "sample": "慢慢品",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 38,
+    "tracking": 3,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

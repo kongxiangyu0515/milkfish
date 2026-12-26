@@ -1,0 +1,34 @@
+{
+  "id": "ft10-workflow-before-after",
+  "group": "headline",
+  "nameZh": "工作流前后对照",
+  "descriptionZh": "同一工作流改前改后的耗时对照",
+  "tags": [
+    "工作流",
+    "前后",
+    "对照"
+  ],
+  "family": "infographic",
+  "scenario": "效率工作流改造镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "前后对照短句",
+    "number": "改造前后耗时",
+    "color": "取 accentAlt 与 inkMuted 双色语义"
+  },
+  "fontRole": "display",
+  "sample": "以前两小时现在十分钟",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

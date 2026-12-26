@@ -1,0 +1,34 @@
+{
+  "id": "ft12-health-myth-busting",
+  "group": "headline",
+  "nameZh": "医学谣言辟谣条",
+  "descriptionZh": "警报条先拦住谣言再讲清楚原因",
+  "tags": [
+    "谣言",
+    "辟谣",
+    "警报",
+    "科普"
+  ],
+  "family": "impact",
+  "scenario": "医学谣言辟谣、错误说法纠正",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "辟谣短句 ≤ 18 字",
+    "color": "警报条底色取 danger，文字取 surface"
+  },
+  "fontRole": "display",
+  "sample": "这条谣言别再信了",
+  "textStyle": {
+    "fill": "surface",
+    "background": "danger",
+    "accent": "inkPrimary",
+    "weight": 800,
+    "fontSize": 36,
+    "tracking": 2,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  }
+}

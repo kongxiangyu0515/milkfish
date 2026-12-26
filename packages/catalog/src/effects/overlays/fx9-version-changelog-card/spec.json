@@ -1,0 +1,94 @@
+{
+  "id": "fx9-version-changelog-card",
+  "version": "1.0.0",
+  "name": "Version Changelog Card",
+  "nameZh": "版本更新要点卡",
+  "category": "overlays",
+  "summary": "Stack release notes on a rail and tick each shipped item in order.",
+  "summaryZh": "在竖轴上依次列出更新要点，逐条点亮并打勾。",
+  "useCases": [
+    "系统升级、版本发布等更新说明口播。"
+  ],
+  "tags": ["scene-structure", "role-explain", "版本更新", "要点", "清单",
+    "release",
+    "changelog",
+    "notes"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 350,
+    "defaultDurationMs": 3750,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片上浮淡入，版本标签先行出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "竖轴自上而下生长，各条要点依次弹入并亮起对勾。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整卡下沉淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "本次更新要点"
+    },
+    {
+      "key": "version",
+      "label": "Version",
+      "labelZh": "版本号",
+      "description": "最多 6 个字符。",
+      "type": "string",
+      "defaultValue": "2.0"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "更新要点",
+      "description": "3 至 5 条，每条最多 22 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "新增一键导出",
+        "修复导出卡顿",
+        "整体提速三成"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "本次更新要点",
+    "version": "2.0",
+    "items": [
+      "新增一键导出",
+      "修复导出卡顿",
+      "整体提速三成"
+    ]
+  },
+  "aiDescription": "Lift the card into frame, then grow the rail downward while each note pops in with a check tick. Sink and fade the whole card on exit. CSS/GSAP: scale the rail with a scaleY tween, delay each row by 90 ms, and pop ticks with back.out(2)."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pal3-swiss-minimal-red-white",
+  "name": "Swiss Minimal Red White",
+  "nameZh": "瑞士极简红白",
+  "description": "Strict white grids, black grotesque type, and one signal red for crisp editorial clarity.",
+  "descriptionZh": "严格白底网格、纯黑文字只用一抹信号红，呈现克制利落的极简秩序。",
+  "mode": "light",
+  "tags": [
+    "swiss",
+    "minimal",
+    "red"
+  ],
+  "tokens": {
+    "bg": "#F7F7F5",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#E8E8E4",
+    "inkPrimary": "#111111",
+    "inkSecondary": "#333333",
+    "inkMuted": "#555555",
+    "accent": "#D31F26",
+    "accentAlt": "#1F4E8C",
+    "accentSoft": "#F7D6D6",
+    "stroke": "#9B9B97",
+    "highlight": "#F2D544",
+    "danger": "#B3141B",
+    "success": "#1C6B46"
+  }
+}

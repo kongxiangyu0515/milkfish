@@ -1,0 +1,94 @@
+{
+  "id": "fx10-shortvideo-pinned-comment",
+  "version": "1.0.0",
+  "name": "Short Video Pinned Comment",
+  "nameZh": "短视频评论置顶卡",
+  "category": "overlays",
+  "summary": "Pin a comment card to the bottom of a short video and wake its avatar, likes and reply dots.",
+  "summaryZh": "短视频评论卡片贴底置顶，头像、点赞数与回复光点依次亮起。",
+  "useCases": [
+    "评论置顶展示",
+    "热评互动还原",
+    "短视频留言讲解"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-quote",
+    "评论",
+    "置顶",
+    "短视频",
+    "热评"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "评论区底板贴底滑入，置顶标签先亮起。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "头像与昵称浮现，评论文字逐行展开，点赞数与回复光点依次亮起。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "整条评论向下收进底板并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "author",
+      "label": "Author",
+      "labelZh": "评论人",
+      "description": "评论人昵称，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "小鹿同学"
+    },
+    {
+      "key": "comment",
+      "label": "Comment",
+      "labelZh": "评论内容",
+      "description": "评论正文，最多 36 个字。",
+      "type": "string",
+      "defaultValue": "求同款链接，已经收藏了"
+    },
+    {
+      "key": "likes",
+      "label": "Likes",
+      "labelZh": "点赞数",
+      "description": "评论点赞数，上限 99999。",
+      "type": "number",
+      "defaultValue": 362,
+      "min": 0,
+      "max": 99999,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "author": "小鹿同学",
+    "comment": "求同款链接，已经收藏了",
+    "likes": 362
+  },
+  "aiDescription": "Slide the comment dock up against the bottom edge and light the pinned tag. Reveal the avatar and nickname, unroll the comment text and wake the like count and reply dots. Draw the whole comment down into the dock and fade it out. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Slide the dock up from the bottom edge, then stagger avatar, copy, like counter and reply dots."
+}

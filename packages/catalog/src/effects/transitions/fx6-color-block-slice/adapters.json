@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeInOutCubic) — Drive staggered slanted color blocks in from the lead edge using palette accents until they cover the stage.",
+      "320 ms (linear) — Hold the tiled color blocks with a slim highlight sheen sliding across their edges.",
+      "480 ms (easeInOutCubic) — Continue the blocks off the trailing edge in the same order to uncover the incoming scene.",
+      "Scale all three phases proportionally. Keep the blocks covering the frame during hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 160,
+      "exitMs": 320,
+      "stretchMode": "scale",
+      "blockCount": 4,
+      "angle": 22,
+      "css_gsap": "Use skewed parallelogram divs or SVG polygons translated across the frame with a staggered offset and alternating palette fills."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeInOutCubic) — Drive staggered slanted color blocks in from the lead edge using palette accents until they cover the stage.",
+      "320 ms (linear) — Hold the tiled color blocks with a slim highlight sheen sliding across their edges.",
+      "480 ms (easeInOutCubic) — Continue the blocks off the trailing edge in the same order to uncover the incoming scene.",
+      "Scale all three phases proportionally. Keep the blocks covering the frame during hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 160,
+      "exitMs": 320,
+      "stretchMode": "scale",
+      "blockCount": 4,
+      "angle": 22,
+      "css_gsap": "Use skewed parallelogram divs or SVG polygons translated across the frame with a staggered offset and alternating palette fills."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeInOutCubic) — Drive staggered slanted color blocks in from the lead edge using palette accents until they cover the stage.",
+      "320 ms (linear) — Hold the tiled color blocks with a slim highlight sheen sliding across their edges.",
+      "480 ms (easeInOutCubic) — Continue the blocks off the trailing edge in the same order to uncover the incoming scene.",
+      "Scale all three phases proportionally. Keep the blocks covering the frame during hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 160,
+      "exitMs": 320,
+      "stretchMode": "scale",
+      "blockCount": 4,
+      "angle": 22,
+      "css_gsap": "Use skewed parallelogram divs or SVG polygons translated across the frame with a staggered offset and alternating palette fills."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeInOutCubic) — Drive staggered slanted color blocks in from the lead edge using palette accents until they cover the stage.",
+      "320 ms (linear) — Hold the tiled color blocks with a slim highlight sheen sliding across their edges.",
+      "480 ms (easeInOutCubic) — Continue the blocks off the trailing edge in the same order to uncover the incoming scene.",
+      "Scale all three phases proportionally. Keep the blocks covering the frame during hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 160,
+      "exitMs": 320,
+      "stretchMode": "scale",
+      "blockCount": 4,
+      "angle": 22,
+      "css_gsap": "Use skewed parallelogram divs or SVG polygons translated across the frame with a staggered offset and alternating palette fills."
+    }
+  }
+}

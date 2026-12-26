@@ -1,0 +1,33 @@
+{
+  "id": "shock-outline",
+  "group": "headline",
+  "nameZh": "描边震动大字",
+  "descriptionZh": "粗黑描边伴随震动登场，强化冲击",
+  "tags": [
+    "标题",
+    "震撼",
+    "描边"
+  ],
+  "family": "impact",
+  "scenario": "冲击型描边震动标题",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "标题短句 ≤ 12 字",
+    "color": "accent"
+  },
+  "fontRole": "display",
+  "sample": "全网首发",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 52,
+    "tracking": 2,
+    "decoration": "outline",
+    "enter": "shake",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

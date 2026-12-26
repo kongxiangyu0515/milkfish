@@ -1,0 +1,116 @@
+{
+  "id": "hook-title-card",
+  "version": "1.0.0",
+  "name": "Hook Title Card",
+  "nameZh": "开场爆点大字卡",
+  "category": "talking-head",
+  "summary": "A kicker introduces two rising lines of type and a sweeping underline.",
+  "summaryZh": "栏目胶囊引出两行上滑标题，强调线横扫后露出副标题。",
+  "useCases": [
+    "Cold open",
+    "Episode title",
+    "Section reset"
+  ],
+  "tags": ["role-impact", "slot-center", "scene-titles", "role-hook", "标题与字幕", "字幕", "开场",
+    "title",
+    "hook",
+    "typography"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 550,
+    "holdMs": 2100,
+    "exitMs": 450,
+    "defaultDurationMs": 3100,
+    "minDurationMs": 1200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the first 550 ms and final 450 ms fixed. Allocate remaining time to the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Frame the safe area with four crop marks. Pop the accentSoft kicker above two bold inkPrimary lines. Lift each line one line height through a fixed window, offset the second by 18% of entrance.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 17.74,
+      "description": "Sweep the accent rule from left to right from 55% of entrance, fade in the subheadline and lock all baselines.",
+      "easing": "static"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 85.48,
+      "description": "Raise the type group 36 units and fade it while contracting the rule to its origin.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "kicker",
+      "label": "Kicker",
+      "labelZh": "栏目标签",
+      "type": "string",
+      "description": "Short label above the title.",
+      "defaultValue": "FIELD NOTES   /   01"
+    },
+    {
+      "key": "headline",
+      "label": "Headline",
+      "labelZh": "两行标题",
+      "type": "string",
+      "description": "Use a newline for an explicit split or let the title balance automatically.",
+      "defaultValue": "Less noise.\nMore signal."
+    },
+    {
+      "key": "subheadline",
+      "label": "Subheadline",
+      "labelZh": "副标题",
+      "type": "string",
+      "description": "Supporting line below the rule. Leave empty to omit.",
+      "defaultValue": "A practical guide to editing for clarity."
+    },
+    {
+      "key": "align",
+      "label": "Align",
+      "labelZh": "对齐方式",
+      "type": "enum",
+      "description": "Anchor the title stack to the left margin or center axis.",
+      "defaultValue": "left",
+      "options": [
+        {
+          "value": "left",
+          "label": "left"
+        },
+        {
+          "value": "center",
+          "label": "center"
+        }
+      ]
+    },
+    {
+      "key": "showGuides",
+      "label": "Show guides",
+      "labelZh": "裁切标记",
+      "type": "boolean",
+      "description": "Display corner registration marks.",
+      "defaultValue": true
+    }
+  ],
+  "defaultParams": {
+    "kicker": "FIELD NOTES   /   01",
+    "headline": "Less noise.\nMore signal.",
+    "subheadline": "A practical guide to editing for clarity.",
+    "align": "left",
+    "showGuides": true
+  },
+  "aiDescription": "Use two independent text windows and a thin rule on the palette bg with inkPrimary type. Size units relative to a 720-unit short edge. Frame the safe area with four crop marks. Pop the accentSoft kicker above two bold inkPrimary lines. Lift each line one line height through a fixed window, offset the second by 18% of entrance. Sweep the accent rule from left to right from 55% of entrance, fade in the subheadline and lock all baselines. Raise the type group 36 units and fade it while contracting the rule to its origin. Keep the first 550 ms and final 450 ms fixed. Allocate remaining time to the hold."
+}

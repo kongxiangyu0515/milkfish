@@ -1,0 +1,46 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Reveal breadcrumb chips left to right with separators in between.",
+    "steps": [
+      "Place path chips in a horizontal trail with separators.",
+      "Reveal crumbs left to right with staggered starts.",
+      "[600 ms] Emphasize the current crumb with an accent tint.",
+      "[3000 ms] Fade the trail while sliding left."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2400, "exitMs": 450 }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate crumb opacity and position with stagger and tint the last crumb.",
+    "steps": [
+      "Place path chips in a horizontal trail with separators.",
+      "Reveal crumbs left to right with staggered starts.",
+      "[600 ms] Emphasize the current crumb with an accent tint.",
+      "[3000 ms] Fade the trail while sliding left."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2400, "exitMs": 450 }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive crumb reveal and separator opacity from frame and fps.",
+    "steps": [
+      "Place path chips in a horizontal trail with separators.",
+      "Reveal crumbs left to right with staggered starts.",
+      "[600 ms] Emphasize the current crumb with an accent tint.",
+      "[3000 ms] Fade the trail while sliding left."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2400, "exitMs": 450 }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Composite crumb chips and reveal them by keyframed opacity.",
+    "steps": [
+      "Place path chips in a horizontal trail with separators.",
+      "Reveal crumbs left to right with staggered starts.",
+      "[600 ms] Emphasize the current crumb with an accent tint.",
+      "[3000 ms] Fade the trail while sliding left."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2400, "exitMs": 450 }
+  }
+}

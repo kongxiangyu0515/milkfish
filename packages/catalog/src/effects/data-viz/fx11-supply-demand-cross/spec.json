@@ -1,0 +1,100 @@
+{
+  "id": "fx11-supply-demand-cross",
+  "version": "1.0.0",
+  "name": "Supply Demand Cross",
+  "nameZh": "供需交叉均衡曲线图",
+  "category": "data-viz",
+  "summary": "Demand and supply lines meet at a highlighted equilibrium point.",
+  "summaryZh": "需求线与供给线相向而行，在均衡点交汇并落下价格与数量的虚线标记。",
+  "useCases": [
+    "解释供需关系与均衡价格。"
+  ],
+  "tags": [
+    "scene-finance",
+    "role-explain",
+    "供需",
+    "均衡",
+    "曲线交叉",
+    "supply",
+    "demand",
+    "equilibrium"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题、坐标轴与网格淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "需求线与供给线从两侧画入，交点亮起并落下虚线标记。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "供需在哪里均衡"
+    },
+    {
+      "key": "priceLabel",
+      "label": "Price axis",
+      "labelZh": "价格轴",
+      "description": "纵轴名称，最多 6 个字。",
+      "type": "string",
+      "defaultValue": "价格"
+    },
+    {
+      "key": "quantityLabel",
+      "label": "Quantity axis",
+      "labelZh": "数量轴",
+      "description": "横轴名称，最多 6 个字。",
+      "type": "string",
+      "defaultValue": "数量"
+    },
+    {
+      "key": "note",
+      "label": "Equilibrium note",
+      "labelZh": "均衡说明",
+      "description": "交点旁的短说明，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "均衡点"
+    }
+  ],
+  "defaultParams": {
+    "title": "供需在哪里均衡",
+    "priceLabel": "价格",
+    "quantityLabel": "数量",
+    "note": "均衡点"
+  },
+  "aiDescription": "Demand and supply lines meet at a highlighted equilibrium point. CSS/GSAP: Draw both lines with dash offsets, then pop the intersection ring and fade the dashed guide lines in."
+}

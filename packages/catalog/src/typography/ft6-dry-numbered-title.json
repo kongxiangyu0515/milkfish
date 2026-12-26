@@ -1,0 +1,25 @@
+{
+  "id": "ft6-dry-numbered-title",
+  "nameZh": "干货编号标题",
+  "descriptionZh": "编号标题逐条列出干货",
+  "tags": [
+    "干货",
+    "编号",
+    "标题"
+  ],
+  "group": "headline",
+  "fontRole": "sans",
+  "sample": "第三个最关键",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

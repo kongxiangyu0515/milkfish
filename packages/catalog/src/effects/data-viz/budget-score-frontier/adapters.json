@@ -1,0 +1,79 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Key a vertical line and ring stickers.",
+    "steps": [
+      "0 ms (easeOutCubic) — Join by name and plot price against score, grouping identical points.",
+      "Group coincident tiers under one numbered sticker. Place a ring on every tied affordable leader.",
+      "400 ms (linear) — Move the threshold from zero through 50%, dim overspend to 35%, then ring all eligible leaders or show an empty state by 70%.",
+      "3000 ms (easeInQuad) — Withdraw the budget line and fade.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween the SVG budget line from zero to the threshold over half the hold. Dim points beyond it to 35%, then reveal all winning rings by 70%."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Drive point opacity and rings from a budget slider.",
+    "steps": [
+      "0 ms (easeOutCubic) — Join by name and plot price against score, grouping identical points.",
+      "Link line position and point opacity to a budget slider. Use a separate reveal control for the winning rings.",
+      "400 ms (linear) — Move the threshold from zero through 50%, dim overspend to 35%, then ring all eligible leaders or show an empty state by 70%.",
+      "3000 ms (easeInQuad) — Withdraw the budget line and fade.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween the SVG budget line from zero to the threshold over half the hold. Dim points beyond it to 35%, then reveal all winning rings by 70%."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Filter by price before comparing scores.",
+    "steps": [
+      "Use frame × 1000 / 30 for milliseconds.",
+      "Join scores to prices by label, filter inclusively, then compute the highest affordable score or show the empty state.",
+      "0 ms (easeOutCubic) — Join by name and plot price against score, grouping identical points.",
+      "400 ms (linear) — Move the threshold from zero through 50%, dim overspend to 35%, then ring all eligible leaders or show an empty state by 70%.",
+      "3000 ms (easeInQuad) — Withdraw the budget line and fade.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween the SVG budget line from zero to the threshold over half the hold. Dim points beyond it to 35%, then reveal all winning rings by 70%."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Announce the limit before highlighting the best affordable tiers.",
+    "steps": [
+      "0 ms (easeOutCubic) — Join by name and plot price against score, grouping identical points.",
+      "Read the budget first. If no tier qualifies, show the empty caption and omit the winner.",
+      "400 ms (linear) — Move the threshold from zero through 50%, dim overspend to 35%, then ring all eligible leaders or show an empty state by 70%.",
+      "3000 ms (easeInQuad) — Withdraw the budget line and fade.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2600,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween the SVG budget line from zero to the threshold over half the hold. Dim points beyond it to 35%, then reveal all winning rings by 70%."
+    }
+  }
+}

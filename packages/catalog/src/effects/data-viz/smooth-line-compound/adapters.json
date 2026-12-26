@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A smooth compound curve draws through points with an area fill and endpoint markers.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Reveal the curve left to right using a clip path, then float value labels above each point.",
+      "[0 ms] Draw the smooth path and its area fill from left to right.",
+      "[500 ms] Hold the full curve, accent the final point and show the total growth.",
+      "[3100 ms] Fade the plot while retaining the final curve shape.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2600,
+      "exitMs": 400,
+      "css_gsap": "hold the final curve and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A smooth compound curve draws through points with an area fill and endpoint markers.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Reveal the curve left to right using a clip path, then float value labels above each point.",
+      "[0 ms] Draw the smooth path and its area fill from left to right.",
+      "[500 ms] Hold the full curve, accent the final point and show the total growth.",
+      "[3100 ms] Fade the plot while retaining the final curve shape.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2600,
+      "exitMs": 400,
+      "css_gsap": "hold the final curve and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A smooth compound curve draws through points with an area fill and endpoint markers.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Reveal the curve left to right using a clip path, then float value labels above each point.",
+      "[0 ms] Draw the smooth path and its area fill from left to right.",
+      "[500 ms] Hold the full curve, accent the final point and show the total growth.",
+      "[3100 ms] Fade the plot while retaining the final curve shape.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2600,
+      "exitMs": 400,
+      "css_gsap": "hold the final curve and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A smooth compound curve draws through points with an area fill and endpoint markers.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Reveal the curve left to right using a clip path, then float value labels above each point.",
+      "[0 ms] Draw the smooth path and its area fill from left to right.",
+      "[500 ms] Hold the full curve, accent the final point and show the total growth.",
+      "[3100 ms] Fade the plot while retaining the final curve shape.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2600,
+      "exitMs": 400,
+      "css_gsap": "hold the final curve and fade out as one group"
+    }
+  }
+}

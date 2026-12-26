@@ -1,0 +1,79 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Move each compound row as one clip.",
+    "steps": [
+      "0 ms (easeOutCubic) — Show models in input order with the suite version.",
+      "Keep each model and its marks in one compound clip. Preserve input order among tied averages.",
+      "400 ms (linear) — Fill task columns to score percentages through 50%. Move rows by descending unrounded mean through 75%. Preserve tie order, share ranks and skip places. Star all leaders.",
+      "4400 ms (easeInQuad) — Fade the full table.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 4000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Animate score widths by task through 50% of hold. Tween whole row groups to stable rank positions by 75%, then reveal first-place stars."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Parent each row to a ranking null.",
+    "steps": [
+      "0 ms (easeOutCubic) — Show models in input order with the suite version.",
+      "Parent all cells in a row to one null and keyframe its vertical position from original to sorted index.",
+      "400 ms (linear) — Fill task columns to score percentages through 50%. Move rows by descending unrounded mean through 75%. Preserve tie order, share ranks and skip places. Star all leaders.",
+      "4400 ms (easeInQuad) — Fade the full table.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 4000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Animate score widths by task through 50% of hold. Tween whole row groups to stable rank positions by 75%, then reveal first-place stars."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Interpolate original and stable sorted indices.",
+    "steps": [
+      "Use frame × 1000 / 30 for milliseconds.",
+      "Sort by unrounded mean. Rank by the first matching mean index plus one and format the display to two decimals.",
+      "0 ms (easeOutCubic) — Show models in input order with the suite version.",
+      "400 ms (linear) — Fill task columns to score percentages through 50%. Move rows by descending unrounded mean through 75%. Preserve tie order, share ranks and skip places. Star all leaders.",
+      "4400 ms (easeInQuad) — Fade the full table.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 4000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Animate score widths by task through 50% of hold. Tween whole row groups to stable rank positions by 75%, then reveal first-place stars."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Reveal task scores before reordering.",
+    "steps": [
+      "0 ms (easeOutCubic) — Show models in input order with the suite version.",
+      "State the suite version and keep individual scores visible after sorting. Star every co-leader.",
+      "400 ms (linear) — Fill task columns to score percentages through 50%. Move rows by descending unrounded mean through 75%. Preserve tie order, share ranks and skip places. Star all leaders.",
+      "4400 ms (easeInQuad) — Fade the full table.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 4000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Animate score widths by task through 50% of hold. Tween whole row groups to stable rank positions by 75%, then reveal first-place stars."
+    }
+  }
+}

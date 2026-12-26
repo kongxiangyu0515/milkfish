@@ -1,0 +1,106 @@
+{
+  "id": "fx9-feedback-loop-ring",
+  "version": "1.0.0",
+  "name": "Feedback Loop Ring",
+  "nameZh": "正负反馈闭环循环图",
+  "category": "data-viz",
+  "summary": "Trace a looping arrow through stages and tag the loop as reinforcing or balancing.",
+  "summaryZh": "沿环形箭头依次点亮各环节，并标出回路是正反馈还是负反馈。",
+  "useCases": [
+    "解释正反馈、负反馈等循环机制。"
+  ],
+  "tags": ["scene-structure", "role-explain", "闭环", "反馈", "循环",
+    "loop",
+    "feedback",
+    "cycle"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3950,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与底环淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "强调色沿圆环推进，箭头走到每一站时该环节亮起，中心标签最后落定。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "反馈怎么转起来"
+    },
+    {
+      "key": "stages",
+      "label": "Stages",
+      "labelZh": "环节",
+      "description": "3 至 4 个环节，每个最多 8 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "触发",
+        "放大",
+        "回落"
+      ]
+    },
+    {
+      "key": "polarity",
+      "label": "Polarity",
+      "labelZh": "回路性质",
+      "description": "正反馈顺转，负反馈反转。",
+      "type": "enum",
+      "defaultValue": "positive",
+      "options": [
+        {
+          "value": "positive",
+          "label": "Reinforcing",
+          "labelZh": "正反馈"
+        },
+        {
+          "value": "negative",
+          "label": "Balancing",
+          "labelZh": "负反馈"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "反馈怎么转起来",
+    "stages": [
+      "触发",
+      "放大",
+      "回落"
+    ],
+    "polarity": "positive"
+  },
+  "aiDescription": "Draw a ring track, then sweep an accent arc with an arrowhead from one stage to the next. Each stage pops as the arrow reaches it and the center badge lands last with the loop polarity. CSS/GSAP: animate strokeDashoffset around the ring, rotate the arrowhead to the tangent, and stagger each stage with back.out(2)."
+}

@@ -1,0 +1,97 @@
+{
+  "id": "fx10-store-rating-stars",
+  "version": "1.0.0",
+  "name": "Store Rating Stars",
+  "nameZh": "门店评分星级牌",
+  "category": "overlays",
+  "summary": "Pop a store rating plate, light five stars in sequence and count the review total.",
+  "summaryZh": "门店评分铭牌弹出，五颗星依次点亮并显示高分与评价数量。",
+  "useCases": [
+    "门店评分展示",
+    "店铺口碑说明",
+    "探店结论收尾"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-metric",
+    "评分",
+    "星级",
+    "门店",
+    "口碑"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "评分铭牌带着回弹弹出，门店名称与评价数量先出现。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "五颗星按分数逐颗点亮，未达整数的那颗只填一半，分数数字跳到位。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "铭牌缩小并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "store",
+      "label": "Store",
+      "labelZh": "门店名称",
+      "description": "门店名称，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "山野咖啡馆"
+    },
+    {
+      "key": "score",
+      "label": "Score",
+      "labelZh": "门店评分",
+      "description": "评分介于 0 与 5 之间，可保留一位小数。",
+      "type": "number",
+      "defaultValue": 4.8,
+      "min": 0,
+      "max": 5,
+      "step": 0.1
+    },
+    {
+      "key": "reviews",
+      "label": "Reviews",
+      "labelZh": "评价数量",
+      "description": "评价条数，上限 99999。",
+      "type": "number",
+      "defaultValue": 2360,
+      "min": 0,
+      "max": 99999,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "store": "山野咖啡馆",
+    "score": 4.8,
+    "reviews": 2360
+  },
+  "aiDescription": "Pop the rating plate with an overshoot and reveal the store name and review total. Light the five stars up to the score, fill the half star and count the score into place. Shrink the plate and fade it out. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Pop the plate with easeOutBack, then fill stars with a staggered clip and count the score up."
+}

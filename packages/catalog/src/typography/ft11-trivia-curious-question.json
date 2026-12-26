@@ -1,0 +1,35 @@
+{
+  "id": "ft11-trivia-curious-question",
+  "group": "headline",
+  "nameZh": "冷知识趣味发问字",
+  "descriptionZh": "用俏皮语气抛出冷知识提问",
+  "tags": [
+    "冷知识",
+    "发问",
+    "趣味",
+    "提问"
+  ],
+  "family": "impact",
+  "scenario": "冷知识科普开场、趣味问答互动",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "提问短句，最多十四字",
+    "hint": "补充提示，最多八字",
+    "color": "取强调色"
+  },
+  "fontRole": "sans",
+  "sample": "你知道它为何这样吗",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "circle"
+  }
+}

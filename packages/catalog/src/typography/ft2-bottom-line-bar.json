@@ -1,0 +1,21 @@
+{
+  "id": "ft2-bottom-line-bar",
+  "group": "headline",
+  "nameZh": "底线总结",
+  "descriptionZh": "底部横线压轴结论",
+  "tags": ["总结", "结论", "压轴"],
+  "fontRole": "display",
+  "sample": "一句话总结",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

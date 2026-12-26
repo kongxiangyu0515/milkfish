@@ -1,0 +1,33 @@
+{
+  "id": "ft7-growth-fall-contrast",
+  "nameZh": "涨跌双色对比字",
+  "descriptionZh": "上涨下跌双色区分直观看清走势",
+  "tags": [
+    "涨跌",
+    "双色",
+    "行情"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "涨跌走势双色对照",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "涨跌短句，最多十二字",
+    "color": "选用涨跌双色令牌"
+  },
+  "fontRole": "display",
+  "sample": "一边猛涨，一边跳水",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

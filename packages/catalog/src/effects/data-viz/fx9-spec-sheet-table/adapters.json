@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Stagger the table rows and keyframe a highlight bar.",
+    "steps": [
+      "把每一行做成独立文本层，按行设置位置与不透明度关键帧。",
+      "0 ms (easeOutCubic) — 卡片淡入，标题与列头先行出现。",
+      "400 ms (easeOutCubic) — 各行自上而下依次扫入，停留中段用高亮条逐行扫描。",
+      "4000 ms (easeInQuad) — 整卡下沉淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger row clip reveals over the first 60% of hold and translate the scan bar over the remaining hold."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate each row precomp with a shared scan bar.",
+    "steps": [
+      "给每行做预合成，扫描条单独一层用位置关键帧移动。",
+      "0 ms (easeOutCubic) — 卡片淡入，标题与列头先行出现。",
+      "400 ms (easeOutCubic) — 各行自上而下依次扫入，停留中段用高亮条逐行扫描。",
+      "4000 ms (easeInQuad) — 整卡下沉淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger row clip reveals over the first 60% of hold and translate the scan bar over the remaining hold."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive row reveal and scan offset from the frame.",
+    "steps": [
+      "用 frame × 1000 / 30 换算毫秒，逐行计算本地进度。",
+      "0 ms (easeOutCubic) — 卡片淡入，标题与列头先行出现。",
+      "400 ms (easeOutCubic) — 各行自上而下依次扫入，停留中段用高亮条逐行扫描。",
+      "4000 ms (easeInQuad) — 整卡下沉淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger row clip reveals over the first 60% of hold and translate the scan bar over the remaining hold."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Time each row to the spoken spec.",
+    "steps": [
+      "把扫描条移动到正在朗读的那一行，读到的行保持可见。",
+      "0 ms (easeOutCubic) — 卡片淡入，标题与列头先行出现。",
+      "400 ms (easeOutCubic) — 各行自上而下依次扫入，停留中段用高亮条逐行扫描。",
+      "4000 ms (easeInQuad) — 整卡下沉淡出。",
+      "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3600,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger row clip reveals over the first 60% of hold and translate the scan bar over the remaining hold."
+    }
+  }
+}

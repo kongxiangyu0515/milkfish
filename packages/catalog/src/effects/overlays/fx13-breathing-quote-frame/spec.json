@@ -1,0 +1,85 @@
+{
+  "id": "fx13-breathing-quote-frame",
+  "version": "1.0.0",
+  "name": "Breathing Quote Frame",
+  "nameZh": "居中引语呼吸框",
+  "category": "overlays",
+  "summary": "Hold a centered quotation inside a frame that breathes slowly in and out.",
+  "summaryZh": "居中引语被圆角边框包住，边框与光晕缓慢起伏，像在呼吸。",
+  "useCases": [
+    "金句特写停留。",
+    "访谈引语卡片。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-quote",
+    "slot-center",
+    "引语",
+    "呼吸",
+    "边框",
+    "卡片",
+    "quote",
+    "breathing",
+    "frame"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 600,
+    "holdMs": 3200,
+    "exitMs": 500,
+    "defaultDurationMs": 4300,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "loop",
+    "stretchNote": "Loop the breathing cycle inside the hold when the clip gets longer."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "边框由细线张开，引号标记先落位。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 14,
+      "description": "引语逐行浮现，边框随呼吸轻微缩放。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "边框收合，引语淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "quote",
+      "label": "Quote",
+      "labelZh": "引语",
+      "description": "最多三十个字的引语。",
+      "type": "string",
+      "defaultValue": "慢一点，把每句话都讲清楚"
+    },
+    {
+      "key": "author",
+      "label": "Author",
+      "labelZh": "署名",
+      "description": "最多十个字的署名。",
+      "type": "string",
+      "defaultValue": "栏目组"
+    }
+  ],
+  "defaultParams": {
+    "quote": "慢一点，把每句话都讲清楚",
+    "author": "栏目组"
+  },
+  "aiDescription": "Hold a centered quotation inside a frame that breathes slowly in and out. CSS/GSAP: scale the frame between 1 and 1.02 with a slow sine on the looped hold, and stagger quote lines with opacity and translateY."
+}

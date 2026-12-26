@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A new scene slides up from the bottom and pushes the current one off frame.",
+    "steps": [
+      "将前后两幕分层，设置垂直位移关键帧，前幕向上、后幕从底部跟入",
+      "[0 ms] 当前画面向上加速推出，下一幕从底部跟入",
+      "[400 ms] 切场瞬间被新画面完全覆盖",
+      "[460 ms] 下一幕减速落位",
+      "Scale all three stages proportionally, preserving the covered push interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 60, "exitMs": 400, "css_gsap": "Translate both scenes vertically with easeInOutCubic in opposite directions." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A new scene slides up from the bottom and pushes the current one off frame.",
+    "steps": [
+      "为两个预合成设置 Position 关键帧，前幕上推、后幕从底部跟上",
+      "[0 ms] 当前画面向上加速推出，下一幕从底部跟入",
+      "[400 ms] 切场瞬间被新画面完全覆盖",
+      "[460 ms] 下一幕减速落位",
+      "Scale all three stages proportionally, preserving the covered push interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 60, "exitMs": 400, "css_gsap": "Translate both scenes vertically with easeInOutCubic in opposite directions." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A new scene slides up from the bottom and pushes the current one off frame.",
+    "steps": [
+      "Interpolate two scene translations from frame time in opposite directions",
+      "[0 ms] 当前画面向上加速推出，下一幕从底部跟入",
+      "[400 ms] 切场瞬间被新画面完全覆盖",
+      "[460 ms] 下一幕减速落位",
+      "Scale all three stages proportionally, preserving the covered push interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 60, "exitMs": 400, "css_gsap": "Translate both scenes vertically with easeInOutCubic in opposite directions." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A new scene slides up from the bottom and pushes the current one off frame.",
+    "steps": [
+      "对齐切场与旁白节奏，设置前后两幕的垂直位移轨道",
+      "[0 ms] 当前画面向上加速推出，下一幕从底部跟入",
+      "[400 ms] 切场瞬间被新画面完全覆盖",
+      "[460 ms] 下一幕减速落位",
+      "Scale all three stages proportionally, preserving the covered push interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 60, "exitMs": 400, "css_gsap": "Translate both scenes vertically with easeInOutCubic in opposite directions." }
+  }
+}

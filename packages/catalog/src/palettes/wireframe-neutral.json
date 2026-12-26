@@ -1,0 +1,27 @@
+{
+  "id": "wireframe-neutral",
+  "name": "Wireframe Neutral",
+  "nameZh": "蓝图灰",
+  "description": "Cool gray planes and blueprint blue outlines for motion studies.",
+  "descriptionZh": "冷灰块面与蓝图描边，便于审视动作节奏。",
+  "mode": "wireframe",
+  "tags": [
+    "blueprint",
+    "neutral"
+  ],
+  "tokens": {
+    "bg": "#F4F7FB",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#E2EAF3",
+    "inkPrimary": "#101D31",
+    "inkSecondary": "#30425B",
+    "inkMuted": "#4B5C71",
+    "accent": "#144BA5",
+    "accentAlt": "#006562",
+    "accentSoft": "#D6E7FF",
+    "stroke": "#507BB3",
+    "highlight": "#B1D9FF",
+    "danger": "#A32538",
+    "success": "#116143"
+  }
+}

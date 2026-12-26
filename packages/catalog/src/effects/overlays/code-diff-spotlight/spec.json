@@ -1,0 +1,116 @@
+{
+  "id": "code-diff-spotlight",
+  "nameZh": "代码差异聚焦",
+  "name": "Code Diff Spotlight",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "开发日志和提示词教程用行号与扫光对照修改前后。",
+  "version": "1.0.0",
+  "summary": "Sweep a focus bar from a removed line to its replacement in a numbered editor.",
+  "tags": ["scene-ai", "role-demo", "AI与代码", "编程", "智能体",
+    "code",
+    "prompt",
+    "diff"
+  ],
+  "useCases": [
+    "开发日志和提示词教程用行号与扫光对照修改前后。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "filename",
+      "label": "Filename",
+      "labelZh": "文件名",
+      "type": "string",
+      "description": "Single line, up to 36 Unicode code points.",
+      "defaultValue": "summary.ts"
+    },
+    {
+      "key": "startLine",
+      "label": "Start line",
+      "labelZh": "起始行",
+      "type": "number",
+      "description": "Number of the first displayed line.",
+      "defaultValue": 12,
+      "min": 1,
+      "max": 9999,
+      "step": 1
+    },
+    {
+      "key": "context",
+      "label": "Context",
+      "labelZh": "上下文",
+      "type": "string",
+      "description": "Single line, up to 48 Unicode code points.",
+      "defaultValue": "const options = {"
+    },
+    {
+      "key": "removed",
+      "label": "Removed",
+      "labelZh": "删除行",
+      "type": "string",
+      "description": "Single line, up to 48 Unicode code points.",
+      "defaultValue": "detail: 'brief',"
+    },
+    {
+      "key": "added",
+      "label": "Added",
+      "labelZh": "新增行",
+      "type": "string",
+      "description": "Single line, up to 48 Unicode code points.",
+      "defaultValue": "detail: 'full',"
+    },
+    {
+      "key": "closing",
+      "label": "Closing",
+      "labelZh": "末行",
+      "type": "string",
+      "description": "Single line, up to 48 Unicode code points.",
+      "defaultValue": "}"
+    }
+  ],
+  "defaultParams": {
+    "filename": "summary.ts",
+    "startLine": 12,
+    "context": "const options = {",
+    "removed": "detail: 'brief',",
+    "added": "detail: 'full',",
+    "closing": "}"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "文件栏和四行代码上浮",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8.97,
+      "description": "20–55% 焦点条从 danger 减号行移到 success 加号行，随后停留",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.03,
+      "description": "整个窗口下沉淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Sweep a focus bar from a removed line to its replacement in a numbered editor. 窗口居中，横屏加宽，等宽字体与行号分栏 文件栏和四行代码上浮 20–55% 焦点条从 danger 减号行移到 success 加号行，随后停留 整个窗口下沉淡出 Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: Translate the focus bar by one row."
+}

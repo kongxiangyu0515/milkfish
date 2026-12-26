@@ -1,0 +1,86 @@
+{
+  "id": "fx7-breakeven-horizon",
+  "version": "1.0.0",
+  "name": "Breakeven Horizon",
+  "nameZh": "回本周期水平时间线",
+  "category": "data-viz",
+  "summary": "A horizontal timeline climbs to the breakeven point and flags where the outlay is recovered.",
+  "summaryZh": "用水平时间线累计回款，标出投入回本的位置与所需年限。",
+  "useCases": [
+    "Payback period explainers",
+    "Insurance return horizon",
+    "Investment recovery lessons"
+  ],
+  "tags": ["scene-insurance", "role-analysis", "回本", "时间线", "周期", "回收", "breakeven", "horizon"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4050,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Draw the timeline across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the timeline.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Draw the cumulative line to the breakeven point and drop a flag there.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the timeline",
+      "defaultValue": "回本周期演示"
+    },
+    {
+      "key": "principal",
+      "label": "Outlay",
+      "labelZh": "投入金额",
+      "type": "number",
+      "description": "Total amount to recover",
+      "defaultValue": 100000,
+      "min": 1,
+      "max": 100000000,
+      "step": 1000
+    },
+    {
+      "key": "annualBenefit",
+      "label": "Annual benefit",
+      "labelZh": "每年回收",
+      "type": "number",
+      "description": "Amount recovered each year",
+      "defaultValue": 18000,
+      "min": 1,
+      "max": 100000000,
+      "step": 1000
+    }
+  ],
+  "defaultParams": {
+    "title": "回本周期演示",
+    "principal": 100000,
+    "annualBenefit": 18000
+  },
+  "aiDescription": "Draw a horizontal timeline with a cumulative recovery line that climbs to the outlay. Place a flag at the breakeven point and print the years required. Caption the figure as a demonstration."
+}

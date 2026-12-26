@@ -1,0 +1,85 @@
+{
+  "id": "fx6-marker-double-swipe",
+  "version": "1.0.0",
+  "name": "Double Marker Swipe",
+  "nameZh": "双道荧光笔划重点",
+  "category": "overlays",
+  "summary": "Swipe two overlapping highlighter strokes across a phrase with a marker tip.",
+  "summaryZh": "两道荧光笔迹先后划过重点短句，笔头同步推进。",
+  "useCases": [
+    "Study notes",
+    "Key takeaway cards"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-emphasis",
+    "聚焦强调",
+    "荧光笔",
+    "划重点",
+    "高亮",
+    "批注"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 2300,
+    "exitMs": 280,
+    "defaultDurationMs": 2920,
+    "minDurationMs": 1400,
+    "maxDurationMs": 8500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 340 ms entrance and 280 ms exit. Stretch only the held highlighted phrase."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Raise the note card, then swipe two staggered highlighter bands across the phrase while the marker tip follows the leading edge.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11.64,
+      "description": "Hold the phrase with the ink glow settling and a small tick mark popping at the end of the stroke.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.41,
+      "description": "Lift the marker tip and lower the note card out of view.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "phrase",
+      "label": "Highlighted phrase",
+      "labelZh": "重点短句",
+      "description": "Phrase that receives the dual highlighter strokes, up to 20 characters.",
+      "type": "string",
+      "defaultValue": "KEY TAKEAWAY"
+    },
+    {
+      "key": "slant",
+      "label": "Marker slant",
+      "labelZh": "笔迹倾斜",
+      "description": "Tilt of the highlighter bands in degrees.",
+      "type": "number",
+      "defaultValue": -3,
+      "min": -10,
+      "max": 10,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "phrase": "KEY TAKEAWAY",
+    "slant": -3
+  },
+  "aiDescription": "Raise the note card, then swipe two staggered highlighter bands across the phrase while the marker tip follows the leading edge. Hold the phrase with the ink glow settling and a small tick mark popping at the end of the stroke. Lift the marker tip and lower the note card out of view. Keep the 340 ms entrance and 280 ms exit. Stretch only the held highlighted phrase. CSS/GSAP: Place two skewed rounded rects behind the text and animate their scaleX from zero with staggered easing; translate a marker nib at each leading edge."
+}

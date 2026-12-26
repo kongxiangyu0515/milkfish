@@ -1,0 +1,80 @@
+{
+  "id": "fx7-quote-portrait-strip",
+  "version": "1.0.0",
+  "name": "Quote Portrait Strip",
+  "nameZh": "名人金句引用长条卡",
+  "category": "overlays",
+  "summary": "A long quote strip presents a famous line with its author and role.",
+  "summaryZh": "用长条卡展示名人金句，并标注作者与身份。",
+  "useCases": [
+    "Quote callouts",
+    "Expert aphorisms",
+    "Inspiration moments"
+  ],
+  "tags": ["scene-presenter", "role-quote", "slot-center", "金句", "引用", "名人", "quote", "strip"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1500,
+    "maxDurationMs": 16000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Hold the strip across the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide the strip in from the left and fade up.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Hold the quote strip fully opaque.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the strip out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "quote",
+      "label": "Quote",
+      "labelZh": "金句内容",
+      "type": "string",
+      "description": "The quoted line",
+      "defaultValue": "复利是世界第八大奇迹"
+    },
+    {
+      "key": "author",
+      "label": "Author",
+      "labelZh": "作者",
+      "type": "string",
+      "description": "Name of the person quoted",
+      "defaultValue": "示例名人"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "labelZh": "身份",
+      "type": "string",
+      "description": "Title or affiliation of the author",
+      "defaultValue": "投资思想家"
+    }
+  ],
+  "defaultParams": {
+    "quote": "复利是世界第八大奇迹",
+    "author": "示例名人",
+    "role": "投资思想家"
+  },
+  "aiDescription": "Draw a long rounded strip with large quote marks, the quoted line centered, and an author plus role line. Slide the strip in from the left and fade it out in place."
+}

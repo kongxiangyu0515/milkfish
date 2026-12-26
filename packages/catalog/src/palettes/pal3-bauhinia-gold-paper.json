@@ -1,0 +1,28 @@
+{
+  "id": "pal3-bauhinia-gold-paper",
+  "name": "Bauhinia Warm Gold Paper",
+  "nameZh": "紫荆暖金纸",
+  "description": "Bauhinia rose and burnished gold on warm ivory paper for cultural storytelling.",
+  "descriptionZh": "紫荆玫红配暖金，落在温润米白纸面，适合人文叙事与城市故事。",
+  "mode": "light",
+  "tags": [
+    "paper",
+    "gold",
+    "culture"
+  ],
+  "tokens": {
+    "bg": "#F6EFE3",
+    "surface": "#FFFBF3",
+    "surfaceAlt": "#EADFCB",
+    "inkPrimary": "#2B1B18",
+    "inkSecondary": "#54362D",
+    "inkMuted": "#765448",
+    "accent": "#A8324A",
+    "accentAlt": "#8A5A12",
+    "accentSoft": "#F2D9CE",
+    "stroke": "#A88B6F",
+    "highlight": "#F1C75B",
+    "danger": "#A3262A",
+    "success": "#2C6B4A"
+  }
+}

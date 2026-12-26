@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Two floating bars compare hands-on time with automated time and float the saved hours between them.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 基线与时标先淡入。",
+      "294 ms (easeOutCubic) — 手动浮标升到满高。",
+      "1325 ms (easeOutCubic) — 自动浮标升到较低位置。",
+      "2282 ms (easeOutBack) — 差额标签浮出并高亮。",
+      "3386 ms (easeInQuad) — 整组淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween each bar's scaleY with easeOutCubic, then pop the delta badge and count the saved hours."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Two floating bars compare hands-on time with automated time and float the saved hours between them.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 基线与时标先淡入。",
+      "294 ms (easeOutCubic) — 手动浮标升到满高。",
+      "1325 ms (easeOutCubic) — 自动浮标升到较低位置。",
+      "2282 ms (easeOutBack) — 差额标签浮出并高亮。",
+      "3386 ms (easeInQuad) — 整组淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween each bar's scaleY with easeOutCubic, then pop the delta badge and count the saved hours."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Two floating bars compare hands-on time with automated time and float the saved hours between them.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 基线与时标先淡入。",
+      "294 ms (easeOutCubic) — 手动浮标升到满高。",
+      "1325 ms (easeOutCubic) — 自动浮标升到较低位置。",
+      "2282 ms (easeOutBack) — 差额标签浮出并高亮。",
+      "3386 ms (easeInQuad) — 整组淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween each bar's scaleY with easeOutCubic, then pop the delta badge and count the saved hours."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Two floating bars compare hands-on time with automated time and float the saved hours between them.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 基线与时标先淡入。",
+      "294 ms (easeOutCubic) — 手动浮标升到满高。",
+      "1325 ms (easeOutCubic) — 自动浮标升到较低位置。",
+      "2282 ms (easeOutBack) — 差额标签浮出并高亮。",
+      "3386 ms (easeInQuad) — 整组淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween each bar's scaleY with easeOutCubic, then pop the delta badge and count the saved hours."
+    }
+  }
+}

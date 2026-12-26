@@ -1,0 +1,21 @@
+{
+  "id": "ft2-margin-footnote",
+  "group": "caption",
+  "nameZh": "页边脚注",
+  "descriptionZh": "小字页边注释补充说明",
+  "tags": ["脚注", "补充", "注释"],
+  "fontRole": "editorial",
+  "sample": "数据来源",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 400,
+    "fontSize": 28,
+    "tracking": 0,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Keyframe compound clips around center. Set a small scale peak before B settles and overlay radial lines.",
+    "steps": [
+      "For in, keep both centers fixed and start B small. Anchor transforms at frame center and keep the reticle in screen space.",
+      "Keyframe compound clips around center. Set a small scale peak before B settles and overlay radial lines.",
+      "[0 ms] Accelerate A toward the chosen edge while enlarging it. Fade A behind radial speed lines.",
+      "[380 ms] Bridge the cut with a fixed reticle and extending streaks.",
+      "[460 ms] Bring B from the opposite edge and settle with a small scale overshoot.",
+      "Scale all three stages proportionally, preserving the covered cut interval."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 80,
+      "exitMs": 440,
+      "rays": 24,
+      "zoomGain": 0.55
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate two precomps with centered anchors. Ease A in and use a short back ease on B under a reticle layer.",
+    "steps": [
+      "For in, keep both centers fixed and start B small. Anchor transforms at frame center and keep the reticle in screen space.",
+      "Animate two precomps with centered anchors. Ease A in and use a short back ease on B under a reticle layer.",
+      "[0 ms] Accelerate A toward the chosen edge while enlarging it. Fade A behind radial speed lines.",
+      "[380 ms] Bridge the cut with a fixed reticle and extending streaks.",
+      "[460 ms] Bring B from the opposite edge and settle with a small scale overshoot.",
+      "Scale all three stages proportionally, preserving the covered cut interval."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 80,
+      "exitMs": 440,
+      "rays": 24,
+      "zoomGain": 0.55
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Use nested translate and scale groups. Drive A with cubic-in and B with back-out, clamping opacity.",
+    "steps": [
+      "For in, keep both centers fixed and start B small. Anchor transforms at frame center and keep the reticle in screen space.",
+      "Use nested translate and scale groups. Drive A with cubic-in and B with back-out, clamping opacity.",
+      "[0 ms] Accelerate A toward the chosen edge while enlarging it. Fade A behind radial speed lines.",
+      "[380 ms] Bridge the cut with a fixed reticle and extending streaks.",
+      "[460 ms] Bring B from the opposite edge and settle with a small scale overshoot.",
+      "Scale all three stages proportionally, preserving the covered cut interval."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 80,
+      "exitMs": 440,
+      "rays": 24,
+      "zoomGain": 0.55
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Accelerate the first crop into a speed-line bridge. Slide and enlarge the second crop through final size then settle.",
+    "steps": [
+      "For in, keep both centers fixed and start B small. Anchor transforms at frame center and keep the reticle in screen space.",
+      "Accelerate the first crop into a speed-line bridge. Slide and enlarge the second crop through final size then settle.",
+      "[0 ms] Accelerate A toward the chosen edge while enlarging it. Fade A behind radial speed lines.",
+      "[380 ms] Bridge the cut with a fixed reticle and extending streaks.",
+      "[460 ms] Bring B from the opposite edge and settle with a small scale overshoot.",
+      "Scale all three stages proportionally, preserving the covered cut interval."
+    ],
+    "keyParameters": {
+      "enterMs": 380,
+      "holdMs": 80,
+      "exitMs": 440,
+      "rays": 24,
+      "zoomGain": 0.55
+    }
+  }
+}

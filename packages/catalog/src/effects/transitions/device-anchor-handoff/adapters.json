@@ -1,0 +1,79 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Carry one cutout sticker across the edit.",
+    "steps": [
+      "0 ms (easeOutCubic) — Start fully visible. Lift one project from A to center while fading the shell.",
+      "Mask the original slots on both clips. Place one project overlay above the cut and match the destination slot on the final frame.",
+      "400 ms (linear) — Hold a 260 × 90 card at center and switch the hidden device halfway.",
+      "600 ms (easeInQuad) — Reveal B and dock the same card in its slot. End fully visible.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 200,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Use one persistent SVG group. Tween to center with power2.out, swap hidden shells at 50%, then dock with power1.in. Keep the card opaque."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Keep a single shape layer above both device precomps.",
+    "steps": [
+      "0 ms (easeOutCubic) — Start fully visible. Lift one project from A to center while fading the shell.",
+      "Keep a single shape layer above both device precomps. Keyframe shell opacity independently of the project.",
+      "400 ms (linear) — Hold a 260 × 90 card at center and switch the hidden device halfway.",
+      "600 ms (easeInQuad) — Reveal B and dock the same card in its slot. End fully visible.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 200,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Use one persistent SVG group. Tween to center with power2.out, swap hidden shells at 50%, then dock with power1.in. Keep the card opaque."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Interpolate one shared rectangle in two legs.",
+    "steps": [
+      "Use frame × 1000 / 30 for milliseconds.",
+      "Resolve each anchor in its device content bounds. Hold the same centered 260 × 90 rect during the entire middle phase.",
+      "0 ms (easeOutCubic) — Start fully visible. Lift one project from A to center while fading the shell.",
+      "400 ms (linear) — Hold a 260 × 90 card at center and switch the hidden device halfway.",
+      "600 ms (easeInQuad) — Reveal B and dock the same card in its slot. End fully visible.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 200,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Use one persistent SVG group. Tween to center with power2.out, swap hidden shells at 50%, then dock with power1.in. Keep the card opaque."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Cut devices while the shared object rests at center.",
+    "steps": [
+      "0 ms (easeOutCubic) — Start fully visible. Lift one project from A to center while fading the shell.",
+      "Cut while both shells are invisible. Preserve the project label across the cut and finish on the full destination.",
+      "400 ms (linear) — Hold a 260 × 90 card at center and switch the hidden device halfway.",
+      "600 ms (easeInQuad) — Reveal B and dock the same card in its slot. End fully visible.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 200,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Use one persistent SVG group. Tween to center with power2.out, swap hidden shells at 50%, then dock with power1.in. Keep the card opaque."
+    }
+  }
+}

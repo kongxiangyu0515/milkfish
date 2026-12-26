@@ -1,0 +1,21 @@
+{
+  "id": "ft2-sticky-memo",
+  "group": "headline",
+  "nameZh": "便利贴批注",
+  "descriptionZh": "便利贴手写批注感",
+  "tags": ["便利贴", "批注", "手写"],
+  "fontRole": "sans",
+  "sample": "小本本记下",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 38,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

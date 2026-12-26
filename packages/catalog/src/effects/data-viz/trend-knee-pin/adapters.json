@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Crop the line with a moving linear mask. Key the pin sticker at the mask crossing.",
+    "steps": [
+      "Space readings evenly in time. Center a flat series vertically. Show No data alone for missing readings.",
+      "0 ms (easeOutCubic) — Reveal the accent line horizontally. Raise a dashed leader as the reveal reaches the event.",
+      "800 ms (linear) — Keep the event date, value and note above the line and the final reading below.",
+      "2600 ms (easeInQuad) — Remove the note first, then fade the chart.",
+      "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+    ],
+    "keyParameters": {
+      "enterMs": 800,
+      "holdMs": 1800,
+      "exitMs": 200,
+      "revealFraction": 0.8,
+      "css_gsap": "Animate inset(0 100% 0 0) to inset(0) with power2.out. Trigger the pin at 1 - cbrt(1 - focusFraction) of the reveal."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Use Linear Wipe on the plot precomp. Parent the callout to a null at the selected vertex.",
+    "steps": [
+      "Space readings evenly in time. Center a flat series vertically. Show No data alone for missing readings.",
+      "0 ms (easeOutCubic) — Reveal the accent line horizontally. Raise a dashed leader as the reveal reaches the event.",
+      "800 ms (linear) — Keep the event date, value and note above the line and the final reading below.",
+      "2600 ms (easeInQuad) — Remove the note first, then fade the chart.",
+      "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+    ],
+    "keyParameters": {
+      "enterMs": 800,
+      "holdMs": 1800,
+      "exitMs": 200,
+      "revealFraction": 0.8,
+      "css_gsap": "Animate inset(0 100% 0 0) to inset(0) with power2.out. Trigger the pin at 1 - cbrt(1 - focusFraction) of the reveal."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Interpolate the last visible segment at the current x. Draw only the preceding vertices plus that endpoint.",
+    "steps": [
+      "Space readings evenly in time. Center a flat series vertically. Show No data alone for missing readings.",
+      "0 ms (easeOutCubic) — Reveal the accent line horizontally. Raise a dashed leader as the reveal reaches the event.",
+      "800 ms (linear) — Keep the event date, value and note above the line and the final reading below.",
+      "2600 ms (easeInQuad) — Remove the note first, then fade the chart.",
+      "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+    ],
+    "keyParameters": {
+      "enterMs": 800,
+      "holdMs": 1800,
+      "exitMs": 200,
+      "revealFraction": 0.8,
+      "css_gsap": "Animate inset(0 100% 0 0) to inset(0) with power2.out. Trigger the pin at 1 - cbrt(1 - focusFraction) of the reveal."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer the chart under a horizontal reveal. Align the caption onset with the selected date.",
+    "steps": [
+      "Space readings evenly in time. Center a flat series vertically. Show No data alone for missing readings.",
+      "0 ms (easeOutCubic) — Reveal the accent line horizontally. Raise a dashed leader as the reveal reaches the event.",
+      "800 ms (linear) — Keep the event date, value and note above the line and the final reading below.",
+      "2600 ms (easeInQuad) — Remove the note first, then fade the chart.",
+      "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+    ],
+    "keyParameters": {
+      "enterMs": 800,
+      "holdMs": 1800,
+      "exitMs": 200,
+      "revealFraction": 0.8,
+      "css_gsap": "Animate inset(0 100% 0 0) to inset(0) with power2.out. Trigger the pin at 1 - cbrt(1 - focusFraction) of the reveal."
+    }
+  }
+}

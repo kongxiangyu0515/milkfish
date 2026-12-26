@@ -1,0 +1,76 @@
+{
+  "id": "fx6-blinds-flip-wipe",
+  "version": "1.0.0",
+  "name": "Blinds Flip Wipe",
+  "nameZh": "百叶窗翻转过场",
+  "category": "transitions",
+  "summary": "Close horizontal venetian slats one by one then flip them open on the new scene.",
+  "summaryZh": "百叶窗自上而下合拢，再逐片翻开新画面。",
+  "useCases": [
+    "Product reveals",
+    "Montage beats"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "转场",
+    "百叶窗",
+    "翻转",
+    "遮罩",
+    "过场"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 160,
+    "exitMs": 360,
+    "defaultDurationMs": 880,
+    "minDurationMs": 480,
+    "maxDurationMs": 2400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally. Keep the slats closed across hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fold the horizontal slats closed from top to bottom in a staggered cascade, each slat compressing about its center line.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 40.91,
+      "description": "Hold all slats closed with a faint edge highlight along each blade.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 59.09,
+      "description": "Flip the slats open in the same staggered order, each one revealing a compressed strip of the incoming scene.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "slatCount",
+      "label": "Slat count",
+      "labelZh": "百叶数量",
+      "description": "Number of horizontal venetian slats across the frame.",
+      "type": "number",
+      "defaultValue": 10,
+      "min": 6,
+      "max": 14,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "slatCount": 10
+  },
+  "aiDescription": "Fold the horizontal slats closed from top to bottom in a staggered cascade, each slat compressing about its center line. Hold all slats closed with a faint edge highlight along each blade. Flip the slats open in the same staggered order, each one revealing a compressed strip of the incoming scene. Scale all three phases proportionally. Keep the slats closed across hold. CSS/GSAP: Clip the scene into equal horizontal bands and animate each band scaleY from one to zero on exit and back to one on entry with stagger."
+}

@@ -1,0 +1,56 @@
+{
+  "id": "rcp4-parenting-howto",
+  "group": "explain",
+  "nameZh": "亲子教育干货",
+  "descriptionZh": "提问开场、步骤讲解、方法清单、成长证据、进度回顾与鼓励总结。",
+  "tags": [
+    "亲子",
+    "教育",
+    "干货"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft6-hook-question-big"
+        }
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft3-step-tip"
+        }
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "step-flow-cards",
+        "overlay": {
+          "typographyId": "ft3-step-num"
+        }
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx7-checklist-progress-card",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft5-growth-checkin"
+        }
+      }
+    }
+  ]
+}

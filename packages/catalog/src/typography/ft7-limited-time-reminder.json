@@ -1,0 +1,33 @@
+{
+  "id": "ft7-limited-time-reminder",
+  "nameZh": "限时催促提醒标",
+  "descriptionZh": "限时提醒标记催促观众抓紧行动",
+  "tags": [
+    "提醒",
+    "倒计时",
+    "催促"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "限时活动催促提醒",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "限时提醒短句，最多十字",
+    "color": "选用警示红角标令牌"
+  },
+  "fontRole": "sans",
+  "sample": "错过今天，再等一年",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

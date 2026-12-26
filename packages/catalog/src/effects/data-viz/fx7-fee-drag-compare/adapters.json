@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Draw a no-fee curve and a fee-dragged curve, shading the long-term gap.",
+    "steps": [
+      "Place a rounded card with a title and axes.",
+      "Draw the no-fee curve left to right.",
+      "Draw the fee-dragged curve beneath it.",
+      "Shade the widening gap between the two curves.",
+      "Print the final values and the total drag."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the two curves at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate two growth paths and a gap fill to show the fee drag.",
+    "steps": [
+      "Create the no-fee and fee-dragged paths from growth expressions.",
+      "Animate Trim Paths End on both curves.",
+      "Fill the gap between the curves.",
+      "Add legend and drag totals.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the two curves at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Sample both curves and build the gap polygon from revealed points.",
+    "steps": [
+      "Compute the no-fee and fee-dragged values per sample.",
+      "Build polylines and the gap polygon from shown samples.",
+      "Reveal more samples as the hold progress advances.",
+      "Print legend and long-term drag totals."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the two curves at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer two growth curves over the card and shade the gap.",
+    "steps": [
+      "Add the card, title and axes.",
+      "Reveal the no-fee and fee-dragged curves.",
+      "Shade the gap and print the drag total."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the two curves at the center"
+    }
+  }
+}

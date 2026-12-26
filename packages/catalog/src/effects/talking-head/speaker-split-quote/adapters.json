@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Pair a speaker monogram and byline with a line-by-line quotation highlight.",
+    "steps": [
+      "每行建立独立底色蒙版，错开线性擦除关键帧",
+      "横屏左侧显示头像、姓名和身份，右侧显示大引号与引言。竖屏和方屏改为上下排列。",
+      "enter 360 ms (easeOutCubic) · 发言人与引言双区上浮",
+      "hold 3000 ms (linear) · 前 80% 按行均分时间，从左向右铺开每行底色并点亮文字，最后 20% 保持全部高亮。",
+      "exit 340 ms (easeInQuad) · 双区整体下沉淡出",
+      "Keep 360 ms in and 340 ms out. Spread highlights over the first 80% of the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "css_gsap": "Scale each highlight from its left edge in reading order."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Pair a speaker monogram and byline with a line-by-line quotation highlight.",
+    "steps": [
+      "将底色矩形锚点设在左侧，依次增加宽度",
+      "横屏左侧显示头像、姓名和身份，右侧显示大引号与引言。竖屏和方屏改为上下排列。",
+      "enter 360 ms (easeOutCubic) · 发言人与引言双区上浮",
+      "hold 3000 ms (linear) · 前 80% 按行均分时间，从左向右铺开每行底色并点亮文字，最后 20% 保持全部高亮。",
+      "exit 340 ms (easeInQuad) · 双区整体下沉淡出",
+      "Keep 360 ms in and 340 ms out. Spread highlights over the first 80% of the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "css_gsap": "Scale each highlight from its left edge in reading order."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Pair a speaker monogram and byline with a line-by-line quotation highlight.",
+    "steps": [
+      "Interpolate each highlight width over its share of the first 80% of hold.",
+      "横屏左侧显示头像、姓名和身份，右侧显示大引号与引言。竖屏和方屏改为上下排列。",
+      "enter 360 ms (easeOutCubic) · 发言人与引言双区上浮",
+      "hold 3000 ms (linear) · 前 80% 按行均分时间，从左向右铺开每行底色并点亮文字，最后 20% 保持全部高亮。",
+      "exit 340 ms (easeInQuad) · 双区整体下沉淡出",
+      "Keep 360 ms in and 340 ms out. Spread highlights over the first 80% of the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "css_gsap": "Scale each highlight from its left edge in reading order."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Pair a speaker monogram and byline with a line-by-line quotation highlight.",
+    "steps": [
+      "Keep the byline pinned while highlighting the quoted lines in order.",
+      "横屏左侧显示头像、姓名和身份，右侧显示大引号与引言。竖屏和方屏改为上下排列。",
+      "enter 360 ms (easeOutCubic) · 发言人与引言双区上浮",
+      "hold 3000 ms (linear) · 前 80% 按行均分时间，从左向右铺开每行底色并点亮文字，最后 20% 保持全部高亮。",
+      "exit 340 ms (easeInQuad) · 双区整体下沉淡出",
+      "Keep 360 ms in and 340 ms out. Spread highlights over the first 80% of the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "css_gsap": "Scale each highlight from its left edge in reading order."
+    }
+  }
+}

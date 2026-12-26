@@ -1,0 +1,27 @@
+{
+  "id": "st9-resource-claim-guide",
+  "group": "pointer",
+  "nameZh": "资料领取指引标",
+  "descriptionZh": "箭头指向评论区或主页的资料领取入口",
+  "tags": [
+    "资料",
+    "领取",
+    "箭头",
+    "指引"
+  ],
+  "family": "navigation",
+  "scenario": "评论区或主页资料领取指引",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "箭头指向资料领取入口并避免遮挡文字"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 7,
+    "rotation": -28,
+    "scale": 1
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeInOutCubic) — Accelerate the outgoing scene toward the center with a stronger scale push and rising radial speed lines.",
+      "340 ms (linear) — Hold the punch at the beat center with an impact ring and a brief bright flash for the cut.",
+      "500 ms (easeInOutCubic) — Decelerate the incoming scene from the overshot scale back to rest while speed lines retract.",
+      "Scale all three phases proportionally. Keep the beat flash centered on the midpoint cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 160,
+      "exitMs": 340,
+      "stretchMode": "scale",
+      "punch": 1.18,
+      "lines": 32,
+      "flash": true,
+      "css_gsap": "Animate scale on the scene wrapper with easeIn on entry and easeOut on exit, burst radial lines with opacity and flash a centered impact ring."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeInOutCubic) — Accelerate the outgoing scene toward the center with a stronger scale push and rising radial speed lines.",
+      "340 ms (linear) — Hold the punch at the beat center with an impact ring and a brief bright flash for the cut.",
+      "500 ms (easeInOutCubic) — Decelerate the incoming scene from the overshot scale back to rest while speed lines retract.",
+      "Scale all three phases proportionally. Keep the beat flash centered on the midpoint cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 160,
+      "exitMs": 340,
+      "stretchMode": "scale",
+      "punch": 1.18,
+      "lines": 32,
+      "flash": true,
+      "css_gsap": "Animate scale on the scene wrapper with easeIn on entry and easeOut on exit, burst radial lines with opacity and flash a centered impact ring."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeInOutCubic) — Accelerate the outgoing scene toward the center with a stronger scale push and rising radial speed lines.",
+      "340 ms (linear) — Hold the punch at the beat center with an impact ring and a brief bright flash for the cut.",
+      "500 ms (easeInOutCubic) — Decelerate the incoming scene from the overshot scale back to rest while speed lines retract.",
+      "Scale all three phases proportionally. Keep the beat flash centered on the midpoint cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 160,
+      "exitMs": 340,
+      "stretchMode": "scale",
+      "punch": 1.18,
+      "lines": 32,
+      "flash": true,
+      "css_gsap": "Animate scale on the scene wrapper with easeIn on entry and easeOut on exit, burst radial lines with opacity and flash a centered impact ring."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeInOutCubic) — Accelerate the outgoing scene toward the center with a stronger scale push and rising radial speed lines.",
+      "340 ms (linear) — Hold the punch at the beat center with an impact ring and a brief bright flash for the cut.",
+      "500 ms (easeInOutCubic) — Decelerate the incoming scene from the overshot scale back to rest while speed lines retract.",
+      "Scale all three phases proportionally. Keep the beat flash centered on the midpoint cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 340,
+      "holdMs": 160,
+      "exitMs": 340,
+      "stretchMode": "scale",
+      "punch": 1.18,
+      "lines": 32,
+      "flash": true,
+      "css_gsap": "Animate scale on the scene wrapper with easeIn on entry and easeOut on exit, burst radial lines with opacity and flash a centered impact ring."
+    }
+  }
+}

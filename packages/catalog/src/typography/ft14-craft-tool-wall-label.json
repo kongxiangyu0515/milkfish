@@ -1,0 +1,34 @@
+{
+  "id": "ft14-craft-tool-wall-label",
+  "group": "caption",
+  "nameZh": "工具墙标签字",
+  "descriptionZh": "给工作台上的工具贴上名称标签",
+  "tags": [
+    "工具",
+    "标签",
+    "手作",
+    "收纳"
+  ],
+  "family": "evidence",
+  "scenario": "手作工具墙、工作台整理与收纳展示",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "工具名称，不超过十四字",
+    "color": "主字取 inkSecondary，角标取 highlight"
+  },
+  "fontRole": "sans",
+  "sample": "刻刀 竹尺 蜂蜡",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

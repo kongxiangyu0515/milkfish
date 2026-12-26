@@ -1,0 +1,81 @@
+{
+  "id": "editorial-mark-studio",
+  "group": "explain",
+  "nameZh": "社论标记工坊",
+  "descriptionZh": "三维证据窗母版，适配暖宣纸展板、纸面倾角与聚光放大镜。参数白名单仅开放枚举、语义色、文本、滑块、开关与坐标六类控件，支持镜头、场景与全局作用域及补丁式修改映射；拒绝缓动曲线、层级顺序与任意十六进制色值，文本与数字变更须通过金融零编造校验。允许证据窗倾转、锚点交接与印章落版，禁用机械推滑、光圈转场与纯淡入淡出。",
+  "tags": [
+    "v6",
+    "master:editorial-mark-studio",
+    "contract:plainly-creatomate-whitelist",
+    "社论标记工坊",
+    "证据解读",
+    "controls:enum|colorToken|text|slider|checkbox|point",
+    "scope:shot|scene|global",
+    "modifications:patch",
+    "allow-transitions:evidence-tilt|anchor-handoff|stamp-slam",
+    "deny-transitions:slidePush|irisReveal|fade-only",
+    "scenario:macro explainer, browser evidence spotlight, editorial annotation"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "portrait-type-sandwich"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "browser-focus-window"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "device-anchor-handoff"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "spec-row-duel"
+      }
+    }
+  ]
+}

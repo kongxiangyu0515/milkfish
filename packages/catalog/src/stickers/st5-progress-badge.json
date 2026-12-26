@@ -1,0 +1,19 @@
+{
+  "id": "st5-progress-badge",
+  "group": "focus",
+  "nameZh": "进度徽章",
+  "descriptionZh": "圆环刻度标注完成进度",
+  "tags": [
+    "进度",
+    "完成",
+    "徽章"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "success",
+    "highlight": "accent",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 1
+  }
+}

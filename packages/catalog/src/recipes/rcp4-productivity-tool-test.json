@@ -1,0 +1,59 @@
+{
+  "id": "rcp4-productivity-tool-test",
+  "group": "demo",
+  "nameZh": "效率工具实测",
+  "descriptionZh": "场景开场、界面讲解、功能对照、响应证据、操作聚焦与实测总结。",
+  "tags": [
+    "效率",
+    "工具",
+    "实测"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft6-hook-teaser-line"
+        }
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "browser-focus-window"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "fx9-feature-matrix-check",
+        "overlay": {
+          "stickerId": "st2-check-seal"
+        }
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx9-latency-speedometer",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "cursor-drag-click",
+        "overlay": {
+          "stickerId": "st6-tap-hint-ring"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    }
+  ]
+}

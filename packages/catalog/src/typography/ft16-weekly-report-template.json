@@ -1,0 +1,33 @@
+{
+  "id": "ft16-weekly-report-template",
+  "nameZh": "周报三段模板字",
+  "descriptionZh": "用进展风险下一步写周报",
+  "tags": [
+    "周报",
+    "模板",
+    "职场"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "周报三段式模板",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "三段标题短句，最多十八字",
+    "color": "取 accent 分隔三段"
+  },
+  "fontRole": "sans",
+  "sample": "进展风险下一步",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

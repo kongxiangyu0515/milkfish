@@ -1,0 +1,34 @@
+{
+  "id": "ft12-workplace-boundary-line",
+  "group": "caption",
+  "nameZh": "职场边界声明字",
+  "descriptionZh": "引语声明职场里不能退让的边界",
+  "tags": [
+    "职场",
+    "边界",
+    "声明",
+    "引语"
+  ],
+  "family": "emotion",
+  "scenario": "职场边界表达、拒绝加班沟通",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "声明短句 ≤ 16 字",
+    "color": "引号取 danger，文字取 inkPrimary"
+  },
+  "fontRole": "editorial",
+  "sample": "这件事我不接",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

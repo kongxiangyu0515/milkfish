@@ -1,0 +1,22 @@
+{
+  "name": "@milkfish/asr-bridge",
+  "version": "0.1.0",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "exports": { ".": "./src/index.ts" },
+  "bin": { "asr-bridge": "./bin/asr-bridge.mjs" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "asr-bridge": "node bin/asr-bridge.mjs"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "tsx": "^4.19.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

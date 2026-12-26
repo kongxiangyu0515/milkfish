@@ -1,0 +1,27 @@
+{
+  "id": "tech-obsidian",
+  "name": "Tech Obsidian",
+  "nameZh": "黑曜电蓝",
+  "description": "Electric blue traces and cyan signals on charcoal.",
+  "descriptionZh": "炭黑底色上以电蓝线条和青色突出信号。",
+  "mode": "dark",
+  "tags": [
+    "technology",
+    "data"
+  ],
+  "tokens": {
+    "bg": "#090E17",
+    "surface": "#111B29",
+    "surfaceAlt": "#1C2A3C",
+    "inkPrimary": "#F3F8FF",
+    "inkSecondary": "#C6D6EA",
+    "inkMuted": "#9EB3CE",
+    "accent": "#64A6FF",
+    "accentAlt": "#98A1FF",
+    "accentSoft": "#17365D",
+    "stroke": "#56769C",
+    "highlight": "#42ECFA",
+    "danger": "#FF8797",
+    "success": "#57DFBA"
+  }
+}

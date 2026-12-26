@@ -1,0 +1,70 @@
+{
+  "id": "rcp3-podcast-highlight",
+  "group": "demo",
+  "nameZh": "播客高光切片",
+  "descriptionZh": "访谈开场、声波拆解、双人引言、引语聚焦、观点对照、金句总结与时钟转场",
+  "tags": [
+    "播客",
+    "切片",
+    "高光"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft5-interview-hook"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "audio-waveform-bar"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "speaker-split-quote",
+        "overlay": {
+          "typographyId": "ft3-case-quote"
+        }
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st5-quote-bracket"
+        }
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "viewpoint-label-duel"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft4-quote-slow"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "fx6-clock-sweep-wipe",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

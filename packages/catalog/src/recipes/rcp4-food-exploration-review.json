@@ -1,0 +1,59 @@
+{
+  "id": "rcp4-food-exploration-review",
+  "group": "demo",
+  "nameZh": "美食探店测评",
+  "descriptionZh": "悬念开场、口味对比、前后对照、招牌讲解、细节聚焦与推荐总结。",
+  "tags": [
+    "美食",
+    "探店",
+    "测评"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft2-hook-question"
+        }
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "pros-cons-pk",
+        "overlay": {
+          "stickerId": "st6-price-tag-corner"
+        }
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx6-before-after-slider",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "fx6-three-column-grid"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st2-spark-burst"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    }
+  ]
+}

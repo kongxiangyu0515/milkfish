@@ -1,0 +1,70 @@
+{
+  "id": "rcp3-ai-tool-pick",
+  "group": "explain",
+  "nameZh": "人工智能工具种草",
+  "descriptionZh": "工具开场、工作流拆解、接口证据、功能矩阵对比、界面聚焦、清单核对与种草总结",
+  "tags": [
+    "智能",
+    "工具",
+    "种草"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-tech-score-callout"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "fx9-workflow-pipeline-nodes"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx9-api-request-flow",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "fx9-feature-matrix-check"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st6-tap-hint-ring"
+        }
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft3-step-tip"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-case-takeaway"
+        }
+      }
+    }
+  ]
+}

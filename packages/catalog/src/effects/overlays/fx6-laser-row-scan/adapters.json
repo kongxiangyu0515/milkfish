@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Stagger the table rows in, then fade up the header band and grid rules.",
+      "320 ms (linear) — Hold the table while the laser line steps down each row, tinting visited rows and locking the active row with bracket corners.",
+      "2920 ms (easeInCubic) — Fade the highlight tint and tuck the table out of frame.",
+      "Keep the 320 ms entrance and 280 ms exit. Stretch only the held row scan."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2600,
+      "exitMs": 280,
+      "stretchMode": "hold",
+      "rows": 7,
+      "columns": 4,
+      "css_gsap": "Stack table rows in a clipped container, translate a glowing laser line by row height and toggle the active row background with brackets."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Stagger the table rows in, then fade up the header band and grid rules.",
+      "320 ms (linear) — Hold the table while the laser line steps down each row, tinting visited rows and locking the active row with bracket corners.",
+      "2920 ms (easeInCubic) — Fade the highlight tint and tuck the table out of frame.",
+      "Keep the 320 ms entrance and 280 ms exit. Stretch only the held row scan."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2600,
+      "exitMs": 280,
+      "stretchMode": "hold",
+      "rows": 7,
+      "columns": 4,
+      "css_gsap": "Stack table rows in a clipped container, translate a glowing laser line by row height and toggle the active row background with brackets."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Stagger the table rows in, then fade up the header band and grid rules.",
+      "320 ms (linear) — Hold the table while the laser line steps down each row, tinting visited rows and locking the active row with bracket corners.",
+      "2920 ms (easeInCubic) — Fade the highlight tint and tuck the table out of frame.",
+      "Keep the 320 ms entrance and 280 ms exit. Stretch only the held row scan."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2600,
+      "exitMs": 280,
+      "stretchMode": "hold",
+      "rows": 7,
+      "columns": 4,
+      "css_gsap": "Stack table rows in a clipped container, translate a glowing laser line by row height and toggle the active row background with brackets."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Stagger the table rows in, then fade up the header band and grid rules.",
+      "320 ms (linear) — Hold the table while the laser line steps down each row, tinting visited rows and locking the active row with bracket corners.",
+      "2920 ms (easeInCubic) — Fade the highlight tint and tuck the table out of frame.",
+      "Keep the 320 ms entrance and 280 ms exit. Stretch only the held row scan."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 320,
+      "holdMs": 2600,
+      "exitMs": 280,
+      "stretchMode": "hold",
+      "rows": 7,
+      "columns": 4,
+      "css_gsap": "Stack table rows in a clipped container, translate a glowing laser line by row height and toggle the active row background with brackets."
+    }
+  }
+}

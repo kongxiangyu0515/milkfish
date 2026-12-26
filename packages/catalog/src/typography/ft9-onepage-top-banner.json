@@ -1,0 +1,35 @@
+{
+  "id": "ft9-onepage-top-banner",
+  "group": "headline",
+  "nameZh": "一图看懂顶部横幅",
+  "descriptionZh": "顶部横幅预告一图看懂本期主题",
+  "tags": [
+    "横幅",
+    "顶部",
+    "看懂",
+    "信息图"
+  ],
+  "family": "infographic",
+  "scenario": "视频顶部一图看懂主题横幅",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "横幅标题不超过十二字",
+    "number": "主题涉及的关键数值",
+    "color": "取强调色作为横幅边线"
+  },
+  "fontRole": "display",
+  "sample": "一图看懂保费结构",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 44,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  }
+}

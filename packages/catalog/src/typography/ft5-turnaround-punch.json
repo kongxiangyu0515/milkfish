@@ -1,0 +1,25 @@
+{
+  "id": "ft5-turnaround-punch",
+  "group": "headline",
+  "nameZh": "转折一击",
+  "descriptionZh": "商业转折点断言",
+  "tags": [
+    "商业",
+    "转折",
+    "爆点"
+  ],
+  "fontRole": "display",
+  "sample": "拐点就在下个季度",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

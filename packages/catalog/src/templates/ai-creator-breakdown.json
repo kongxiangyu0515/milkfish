@@ -1,0 +1,28 @@
+{
+  "id": "ai-creator-breakdown",
+  "name": "AI Creator Breakdown",
+  "nameZh": "AI 博主测评与工作流拆解",
+  "vertical": "ai-creator",
+  "description": "Follow a prompt through a multi-agent workflow, identify bottlenecks and compare model scores before the hands-on test.",
+  "descriptionZh": "从提示词和成品对照开始，追踪多智能体协作中的瓶颈，按统一口径比较模型得分，再进入实测。",
+  "recommendedPaletteId": "ai-monochrome",
+  "recommendedAspectRatio": "16:9",
+  "shots": [
+    {
+      "effectId": "prompt-output-console",
+      "note": "展示提示词到成品的输入输出对照 / Show the prompt alongside the finished output."
+    },
+    {
+      "effectId": "agent-join-trace",
+      "note": "并行多智能体工作流汇流与瓶颈示意 / Trace parallel agents to their meeting point and flag bottlenecks."
+    },
+    {
+      "effectId": "model-benchmark-podium",
+      "note": "同口径多任务跑分榜动态重排 / Reorder the models by scores across tasks using the same criteria."
+    },
+    {
+      "effectId": "foreground-pass",
+      "note": "前景扫屏转场切入下节实测 / Wipe the foreground across the frame to introduce the hands-on test."
+    }
+  ]
+}

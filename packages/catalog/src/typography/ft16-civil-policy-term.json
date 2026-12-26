@@ -1,0 +1,33 @@
+{
+  "id": "ft16-civil-policy-term",
+  "nameZh": "考公政策术语字",
+  "descriptionZh": "摘录政策术语并给出白话解释",
+  "tags": [
+    "考公",
+    "政策",
+    "术语"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "考公政策原文摘录",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "政策术语短句，最多十八字",
+    "color": "取 accent 标出术语重点"
+  },
+  "fontRole": "sans",
+  "sample": "先把定义背下来",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ft8-museum-wall-plaque",
+  "nameZh": "美术馆展墙铭牌字",
+  "descriptionZh": "展墙铭牌式标题配安静副注",
+  "tags": [
+    "美术馆",
+    "展墙",
+    "铭牌",
+    "展览"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "美术馆前言、展厅导览与展览标题",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 3200,
+  "slots": {
+    "text": "展览标题不超过十字",
+    "note": "展期与展厅编号"
+  },
+  "fontRole": "editorial",
+  "sample": "光与影的边界",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 40,
+    "tracking": 4,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

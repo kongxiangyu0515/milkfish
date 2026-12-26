@@ -1,0 +1,21 @@
+{
+  "id": "ft2-myth-buster",
+  "group": "headline",
+  "nameZh": "谣言粉碎",
+  "descriptionZh": "粉碎谣言的判定排版",
+  "tags": ["谣言", "粉碎", "判定"],
+  "fontRole": "display",
+  "sample": "这是谣言",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

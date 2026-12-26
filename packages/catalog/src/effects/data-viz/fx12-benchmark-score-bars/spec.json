@@ -1,0 +1,105 @@
+{
+  "id": "fx12-benchmark-score-bars",
+  "version": "1.0.0",
+  "name": "Model Benchmark Score Bars",
+  "nameZh": "模型基准跑分对比柱图",
+  "category": "data-viz",
+  "summary": "Score columns rise side by side, crown the leader, and print each value above the bar.",
+  "summaryZh": "候选对象的跑分以柱状高度横向比较，最高柱被强调并标出数值。",
+  "useCases": [
+    "模型跑分、专项能力等横向对比讲解。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-compare",
+    "图表",
+    "对比",
+    "跑分",
+    "benchmark",
+    "bars",
+    "scores"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 300,
+    "defaultDurationMs": 3700,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与刻度网格先行淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "柱体从底轴依次升起，最高柱转为强调色。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 60,
+      "description": "最高柱上方浮出记号，数值同步到位。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 20 个字。",
+      "type": "string",
+      "defaultValue": "专项跑分对比"
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "labelZh": "单位",
+      "description": "跟在数值后面的单位，最多 3 个字。",
+      "type": "string",
+      "defaultValue": "分"
+    },
+    {
+      "key": "bars",
+      "label": "Bars",
+      "labelZh": "柱体",
+      "description": "3 至 5 组，格式为名称,分数。",
+      "type": "string-list",
+      "defaultValue": [
+        "旗舰甲,92",
+        "旗舰乙,88",
+        "轻量丙,76"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "专项跑分对比",
+    "unit": "分",
+    "bars": [
+      "旗舰甲,92",
+      "旗舰乙,88",
+      "轻量丙,76"
+    ]
+  },
+  "aiDescription": "Draw a baseline grid and one rising column per series. Scale column heights by the largest score, crown the leader with a marker, and print each value above its bar. CSS/GSAP: stagger the column scaleY with easeOutCubic and pop the crown marker after the last bar lands."
+}

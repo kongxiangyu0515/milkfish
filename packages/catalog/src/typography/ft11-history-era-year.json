@@ -1,0 +1,35 @@
+{
+  "id": "ft11-history-era-year",
+  "group": "headline",
+  "nameZh": "历史年份纪元字",
+  "descriptionZh": "标注历史年份与纪元的厚重年代字",
+  "tags": [
+    "历史",
+    "年份",
+    "纪元",
+    "年代"
+  ],
+  "family": "numeric",
+  "scenario": "历史故事年代标注、编年体纪年开场",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "year": "年份或纪元，最多八字",
+    "caption": "年代说明，最多十二字",
+    "color": "取主文字色与强调色"
+  },
+  "fontRole": "editorial",
+  "sample": "公元前二二一年",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 48,
+    "tracking": 4,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

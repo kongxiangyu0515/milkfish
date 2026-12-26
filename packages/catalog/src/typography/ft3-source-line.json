@@ -1,0 +1,25 @@
+{
+  "id": "ft3-source-line",
+  "group": "caption",
+  "nameZh": "来源标注",
+  "descriptionZh": "标注数据与事实的出处",
+  "tags": [
+    "来源",
+    "标注",
+    "引用"
+  ],
+  "fontRole": "editorial",
+  "sample": "数据来源国家统计局",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 400,
+    "fontSize": 26,
+    "tracking": 1,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "id": "velocity-match-cut",
+  "version": "1.0.0",
+  "name": "Velocity Match",
+  "nameZh": "动作接切",
+  "category": "transitions",
+  "summary": "One moving subject crosses a hard scene change on a fixed horizontal track.",
+  "summaryZh": "主体沿同一水平线加速，在画心换景后减速停稳。",
+  "useCases": [
+    "Gesture match",
+    "Travel montage"
+  ],
+  "tags": ["scene-cut", "role-transition", "镜头接切", "运镜", "切换",
+    "match",
+    "speed",
+    "gesture"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 100,
+    "exitMs": 300,
+    "defaultDurationMs": 700,
+    "minDurationMs": 400,
+    "maxDurationMs": 1400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale every stage together and preserve the midpoint cut."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Accelerate quadratically from 20% to 45% of width at a fixed height.",
+      "easing": "easeInQuad"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 43,
+      "description": "Travel linearly to 55%. Switch A to B at 50% with identical subject centers and no dissolve.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 57,
+      "description": "Decelerate quadratically to rest at 80%.",
+      "easing": "easeOutQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "direction",
+      "label": "Direction",
+      "labelZh": "移动方向",
+      "description": "Horizontal travel",
+      "type": "enum",
+      "defaultValue": "left-to-right",
+      "options": [
+        {
+          "value": "left-to-right",
+          "label": "Right",
+          "labelZh": "向右"
+        },
+        {
+          "value": "right-to-left",
+          "label": "Left",
+          "labelZh": "向左"
+        }
+      ]
+    },
+    {
+      "key": "anchorY",
+      "label": "Track height",
+      "labelZh": "轨道高度",
+      "description": "Vertical center as a fraction of frame height",
+      "type": "number",
+      "defaultValue": 0.55,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.01
+    }
+  ],
+  "defaultParams": {
+    "direction": "left-to-right",
+    "anchorY": 0.55
+  },
+  "aiDescription": "Keep both backgrounds stationary. Mirror all horizontal coordinates for reverse travel. Accelerate quadratically from 20% to 45% of width at a fixed height. Travel linearly to 55%. Switch A to B at 50% with identical subject centers and no dissolve. Decelerate quadratically to rest at 80%. Scale every stage together and preserve the midpoint cut."
+}

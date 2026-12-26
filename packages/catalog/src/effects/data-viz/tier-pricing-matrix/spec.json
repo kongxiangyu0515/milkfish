@@ -1,0 +1,149 @@
+{
+  "id": "tier-pricing-matrix",
+  "version": "1.0.0",
+  "name": "Tier Pricing Matrix",
+  "nameZh": "三档定价对比",
+  "category": "data-viz",
+  "summary": "Compare three plans and spotlight the recommended price.",
+  "summaryZh": "对照三档价格与功能，突出推荐方案。",
+  "useCases": [
+    "SaaS pricing",
+    "Subscription comparisons"
+  ],
+  "tags": ["scene-compare", "role-compare", "评测与对比", "选购", "对照",
+    "pricing",
+    "comparison",
+    "product"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3400,
+    "exitMs": 350,
+    "defaultDurationMs": 4150,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep both edges fixed and stretch only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Lift and fade three cards at 0, 80 and 160 ms over 240 ms each. Stack in portrait and use columns elsewhere.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Frame the recommended plan with a pill and pulse its price once over the first quarter of hold. Show a check for each included feature and a dash otherwise.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "Fade the entire matrix together.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "Up to 16 characters",
+      "type": "string",
+      "defaultValue": "每月订阅方案"
+    },
+    {
+      "key": "tiers",
+      "label": "Tiers",
+      "labelZh": "方案",
+      "description": "Three distinct names, up to 12 characters each",
+      "type": "string-list",
+      "defaultValue": [
+        "Starter",
+        "Pro",
+        "Enterprise"
+      ]
+    },
+    {
+      "key": "prices",
+      "label": "Prices",
+      "labelZh": "价格",
+      "description": "Three displayed prices, up to 8 characters each",
+      "type": "string-list",
+      "defaultValue": [
+        "$0",
+        "$29",
+        "$99"
+      ]
+    },
+    {
+      "key": "features",
+      "label": "Features",
+      "labelZh": "功能",
+      "description": "Three distinct features, up to 8 characters each",
+      "type": "string-list",
+      "defaultValue": [
+        "项目管理",
+        "团队协作",
+        "专属支持"
+      ]
+    },
+    {
+      "key": "included",
+      "label": "Included features",
+      "labelZh": "包含功能",
+      "description": "One three-digit string per tier in feature order, 1 included and 0 unavailable",
+      "type": "string-list",
+      "defaultValue": [
+        "100",
+        "110",
+        "111"
+      ]
+    },
+    {
+      "key": "recommended",
+      "label": "Recommended tier",
+      "labelZh": "推荐方案",
+      "description": "Tier position from 1 to 3",
+      "type": "number",
+      "defaultValue": 2,
+      "min": 1,
+      "max": 3,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "每月订阅方案",
+    "tiers": [
+      "Starter",
+      "Pro",
+      "Enterprise"
+    ],
+    "prices": [
+      "$0",
+      "$29",
+      "$99"
+    ],
+    "features": [
+      "项目管理",
+      "团队协作",
+      "专属支持"
+    ],
+    "included": [
+      "100",
+      "110",
+      "111"
+    ],
+    "recommended": 2
+  },
+  "aiDescription": "Lift and fade three cards at 0, 80 and 160 ms over 240 ms each. Stack in portrait and use columns elsewhere. Frame the recommended plan with a pill and pulse its price once over the first quarter of hold. Show a check for each included feature and a dash otherwise. Fade the entire matrix together. Keep both edges fixed and stretch only the hold."
+}

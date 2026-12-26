@@ -1,0 +1,25 @@
+{
+  "id": "ft5-negotiation-line",
+  "group": "caption",
+  "nameZh": "谈判话术",
+  "descriptionZh": "谈判关键话术引语",
+  "tags": [
+    "职场",
+    "谈判",
+    "引言"
+  ],
+  "fontRole": "editorial",
+  "sample": "先给台阶再谈条件",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 38,
+    "tracking": 2,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

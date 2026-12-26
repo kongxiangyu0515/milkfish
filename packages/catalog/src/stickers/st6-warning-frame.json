@@ -1,0 +1,19 @@
+{
+  "id": "st6-warning-frame",
+  "nameZh": "警告边框",
+  "descriptionZh": "警示边框包住风险信息",
+  "tags": [
+    "警告",
+    "边框",
+    "风险"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "corners",
+    "stroke": "danger",
+    "highlight": "inkPrimary",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 1
+  }
+}

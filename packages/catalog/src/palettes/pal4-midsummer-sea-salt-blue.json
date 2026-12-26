@@ -1,0 +1,28 @@
+{
+  "id": "pal4-midsummer-sea-salt-blue",
+  "name": "Midsummer Sea Salt Blue",
+  "nameZh": "盛夏海盐蓝",
+  "description": "Salt-washed blues and bright sky highlights for summer travel cuts.",
+  "descriptionZh": "海盐蓝配高亮晴空，适合盛夏出行与清爽生活方式画面。",
+  "mode": "light",
+  "tags": [
+    "summer",
+    "blue",
+    "travel"
+  ],
+  "tokens": {
+    "bg": "#EEF6FB",
+    "surface": "#FDFEFF",
+    "surfaceAlt": "#D8EAF5",
+    "inkPrimary": "#10222E",
+    "inkSecondary": "#2E4A5C",
+    "inkMuted": "#526B7C",
+    "accent": "#1F6E9C",
+    "accentAlt": "#4C9EC4",
+    "accentSoft": "#CFE8F3",
+    "stroke": "#92B4C6",
+    "highlight": "#79C7E0",
+    "danger": "#B24A45",
+    "success": "#2E7A63"
+  }
+}

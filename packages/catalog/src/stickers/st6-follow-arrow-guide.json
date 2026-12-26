@@ -1,0 +1,19 @@
+{
+  "id": "st6-follow-arrow-guide",
+  "nameZh": "关注引导箭头",
+  "descriptionZh": "箭头指向关注与主页入口",
+  "tags": [
+    "关注",
+    "箭头",
+    "引导"
+  ],
+  "group": "pointer",
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 7,
+    "rotation": -36,
+    "scale": 1
+  }
+}

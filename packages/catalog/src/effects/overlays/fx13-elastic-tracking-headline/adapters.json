@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Open the letter spacing with an elastic overshoot so the headline stretches into place.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutBack) — 字距从紧贴状态弹性拉开，每个字依次亮起。",
+      "688 ms (easeOutCubic) — 整行字距回弹到标准值，中心强调线向两侧展开。",
+      "3913 ms (easeInCubic) — 整行字向中心收拢并淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate letter-spacing from minus 0.14 em to plus 0.06 em with a back-ease overshoot and stagger per-character opacity."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Open the letter spacing with an elastic overshoot so the headline stretches into place.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutBack) — 字距从紧贴状态弹性拉开，每个字依次亮起。",
+      "688 ms (easeOutCubic) — 整行字距回弹到标准值，中心强调线向两侧展开。",
+      "3913 ms (easeInCubic) — 整行字向中心收拢并淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate letter-spacing from minus 0.14 em to plus 0.06 em with a back-ease overshoot and stagger per-character opacity."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Open the letter spacing with an elastic overshoot so the headline stretches into place.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutBack) — 字距从紧贴状态弹性拉开，每个字依次亮起。",
+      "688 ms (easeOutCubic) — 整行字距回弹到标准值，中心强调线向两侧展开。",
+      "3913 ms (easeInCubic) — 整行字向中心收拢并淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate letter-spacing from minus 0.14 em to plus 0.06 em with a back-ease overshoot and stagger per-character opacity."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Open the letter spacing with an elastic overshoot so the headline stretches into place.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutBack) — 字距从紧贴状态弹性拉开，每个字依次亮起。",
+      "688 ms (easeOutCubic) — 整行字距回弹到标准值，中心强调线向两侧展开。",
+      "3913 ms (easeInCubic) — 整行字向中心收拢并淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate letter-spacing from minus 0.14 em to plus 0.06 em with a back-ease overshoot and stagger per-character opacity."
+    }
+  }
+}

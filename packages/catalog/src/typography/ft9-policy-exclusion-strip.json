@@ -1,0 +1,35 @@
+{
+  "id": "ft9-policy-exclusion-strip",
+  "group": "headline",
+  "nameZh": "免责条款划重点字",
+  "descriptionZh": "划出免责条款中的关键限制",
+  "tags": [
+    "条款",
+    "免责",
+    "风险",
+    "高亮"
+  ],
+  "family": "evidence",
+  "scenario": "免责条款关键限制高亮",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "免责要点不超过十八字",
+    "number": "条款序号",
+    "color": "取警示色高亮"
+  },
+  "fontRole": "sans",
+  "sample": "免责条款 这三项不赔",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 0,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

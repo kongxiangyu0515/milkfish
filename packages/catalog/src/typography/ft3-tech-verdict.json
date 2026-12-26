@@ -1,0 +1,25 @@
+{
+  "id": "ft3-tech-verdict",
+  "group": "headline",
+  "nameZh": "智能测评结论",
+  "descriptionZh": "开场一句话给出测评结论",
+  "tags": [
+    "评测",
+    "结论",
+    "科技"
+  ],
+  "fontRole": "display",
+  "sample": "一句话看懂这次升级",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

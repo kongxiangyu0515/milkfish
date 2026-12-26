@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Expand a segmented bar from left to right, one share block at a time.",
+    "steps": [
+      "Place a rounded card with a title.",
+      "Add a full-width horizontal bar split into share segments.",
+      "Scale each segment from zero width in share order.",
+      "Print a color swatch, name and percent per segment.",
+      "Caption the mix as an example, not investment advice."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the segmented bar across the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate each segment scale from its left edge with staggered timing.",
+    "steps": [
+      "Create a shape layer per allocation segment.",
+      "Position each segment by cumulative share offset.",
+      "Animate segment scale from zero with a staggered delay.",
+      "Add swatch, name and percent text layers.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the segmented bar across the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render segments by cumulative offset and reveal width from hold progress.",
+    "steps": [
+      "Parse each name,share pair.",
+      "Compute each segment left offset from cumulative shares.",
+      "Scale segment width by a staggered reveal function.",
+      "Print legend swatches, names and percentages."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the segmented bar across the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer segment blocks over a baseline bar and sync the share labels.",
+    "steps": [
+      "Add the card and title.",
+      "Reveal each segment in share order.",
+      "Attach a swatch, name and percent to each segment."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the segmented bar across the center"
+    }
+  }
+}

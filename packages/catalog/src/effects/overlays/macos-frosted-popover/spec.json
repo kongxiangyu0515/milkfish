@@ -1,0 +1,69 @@
+{
+  "id": "macos-frosted-popover",
+  "nameZh": "毛玻璃浮窗弹出",
+  "name": "macOS Frosted Popover",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 2600,
+    "exitMs": 320,
+    "defaultDurationMs": 3280,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 360 ms in and 320 ms out. Allocate the remainder to the hold."
+  },
+  "summaryZh": "毛玻璃浮窗从锚点弹性放大，停顿后回缩淡出。",
+  "version": "1.0.0",
+  "summary": "A frosted glass popover springs up from its anchor and retracts.",
+  "tags": ["scene-screen", "role-focus", "slot-center", "界面交互", "弹窗", "桌面"],
+  "useCases": [
+    "桌面系统演示、教程与产品功能介绍中弹出提示浮窗。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Single line, up to 16 Unicode code points.",
+      "defaultValue": "更新可用"
+    },
+    {
+      "key": "body",
+      "label": "Body",
+      "labelZh": "正文",
+      "type": "string",
+      "description": "Single line, up to 48 Unicode code points, wrapped to fit.",
+      "defaultValue": "新版本已下载，点击重启以完成安装。"
+    }
+  ],
+  "defaultParams": {
+    "title": "更新可用",
+    "body": "新版本已下载，点击重启以完成安装。"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "浮窗从锚点以 0.6 比例弹性放大到 1，透明度同步提升。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.98,
+      "description": "浮窗保持静止，标题与正文完全显示。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.24,
+      "description": "浮窗回缩到锚点并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "A frosted glass popover springs up from its anchor and retracts. 浮窗从锚点以 0.6 比例弹性放大到 1，透明度同步提升。 浮窗保持静止，标题与正文完全显示。 浮窗回缩到锚点并淡出 Keep 360 ms in and 320 ms out. Allocate the remainder to the hold. CSS/GSAP: scale from 0.6 with easeOutBack, fade with easeInCubic."
+}

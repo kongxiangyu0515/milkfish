@@ -1,0 +1,92 @@
+{
+  "id": "fx11-front-page-zoom",
+  "version": "1.0.0",
+  "name": "Front Page Zoom",
+  "nameZh": "报纸头版特写放大",
+  "category": "overlays",
+  "summary": "A newspaper front page zooms a magnifier onto its lead headline.",
+  "summaryZh": "报纸头版铺满画面后，放大镜推近头版标题并框出关键文字。",
+  "useCases": [
+    "展示旧报头版与历史标题。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-evidence",
+    "slot-upper-right",
+    "报纸头版",
+    "特写",
+    "放大镜",
+    "newspaper",
+    "front-page",
+    "zoom"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "头版报头、分栏与灰条文字淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "放大镜从头版中部推向主标题，框内文字同步放大。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "放大镜收起，整版淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "masthead",
+      "label": "Masthead",
+      "labelZh": "报头",
+      "description": "单行，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "每日观察"
+    },
+    {
+      "key": "headline",
+      "label": "Headline",
+      "labelZh": "主标题",
+      "description": "单行，最多 22 个字。",
+      "type": "string",
+      "defaultValue": "旧报纸里的一九二九"
+    },
+    {
+      "key": "kicker",
+      "label": "Kicker",
+      "labelZh": "肩题",
+      "description": "单行，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "头版特写"
+    }
+  ],
+  "defaultParams": {
+    "masthead": "每日观察",
+    "headline": "旧报纸里的一九二九",
+    "kicker": "头版特写"
+  },
+  "aiDescription": "A newspaper front page zooms a magnifier onto its lead headline. CSS/GSAP: Draw the page first, then scale a clipped magnifier group around the headline and add a rim highlight."
+}

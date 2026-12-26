@@ -1,0 +1,19 @@
+{
+  "id": "st5-coordinate-pin",
+  "group": "pointer",
+  "nameZh": "坐标定位",
+  "descriptionZh": "箭头指向画面中的精确位置",
+  "tags": [
+    "定位",
+    "坐标",
+    "指向"
+  ],
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "danger",
+    "thickness": 7,
+    "rotation": -30,
+    "scale": 0.95
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ft8-auction-lot-caption",
+  "nameZh": "拍卖图录拍品说明字",
+  "descriptionZh": "图录式拍品名、年代与估价说明",
+  "tags": [
+    "拍卖",
+    "图录",
+    "拍品",
+    "说明"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "拍卖图录、藏品介绍与估价展示",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "拍品名不超过十字",
+    "estimate": "年代与估价区间"
+  },
+  "fontRole": "editorial",
+  "sample": "清乾隆 青花梅瓶",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 32,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

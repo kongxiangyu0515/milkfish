@@ -1,0 +1,34 @@
+{
+  "id": "ft8-masthead-serif-statement",
+  "nameZh": "报刊刊头衬线宣言",
+  "descriptionZh": "大报刊头式粗衬线宣言标题",
+  "tags": [
+    "报刊",
+    "刊头",
+    "宣言",
+    "衬线"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "新闻开篇、品牌宣言与社论主标",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "主标不超过十二字",
+    "color": "取底色作反白"
+  },
+  "fontRole": "display",
+  "sample": "时代需要记录者",
+  "textStyle": {
+    "fill": "surface",
+    "background": "inkPrimary",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 2,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

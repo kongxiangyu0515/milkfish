@@ -1,0 +1,33 @@
+{
+  "id": "slam-headline",
+  "group": "headline",
+  "nameZh": "重锤标题",
+  "descriptionZh": "盖章重锤砸出开场主张",
+  "tags": [
+    "标题",
+    "冲击",
+    "开场"
+  ],
+  "family": "impact",
+  "scenario": "开场主张重锤",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "主张标题 ≤ 12 字",
+    "color": "danger"
+  },
+  "fontRole": "display",
+  "sample": "真相只有一个",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 2,
+    "decoration": "stamp",
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp"
+  }
+}

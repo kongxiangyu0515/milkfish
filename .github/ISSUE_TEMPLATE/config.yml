@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞 / Security Advisories
+    url: https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/report-privately
+    about: 请按 SECURITY.md 私密上报。Use Security → Advisories → Report a vulnerability in this repository.
+  - name: 贡献指南 / CONTRIBUTING.md
+    url: https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/setting-guidelines-for-repository-contributors
+    about: 请阅读仓库根目录的 CONTRIBUTING.md。Open the Contributing tab on the repository home page.

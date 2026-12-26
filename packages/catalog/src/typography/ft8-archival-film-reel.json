@@ -1,0 +1,34 @@
+{
+  "id": "ft8-archival-film-reel",
+  "nameZh": "档案胶片卷次标记",
+  "descriptionZh": "档案编号与胶片卷次标记",
+  "tags": [
+    "档案",
+    "胶片",
+    "卷次",
+    "编号"
+  ],
+  "group": "caption",
+  "family": "navigation",
+  "scenario": "档案影像、修复片段与资料片标注",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "卷次与编号不超过十二字",
+    "color": "取暖色作底衬"
+  },
+  "fontRole": "display",
+  "sample": "资料片 第三卷",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "accentSoft",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 3,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

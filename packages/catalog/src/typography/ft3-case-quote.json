@@ -1,0 +1,25 @@
+{
+  "id": "ft3-case-quote",
+  "group": "caption",
+  "nameZh": "人物引语",
+  "descriptionZh": "引用创始人或关键人物原话",
+  "tags": [
+    "案例",
+    "引言",
+    "人物"
+  ],
+  "fontRole": "editorial",
+  "sample": "创始人的那句原话",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 30,
+    "tracking": 2,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

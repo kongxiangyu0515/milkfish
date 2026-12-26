@@ -1,0 +1,33 @@
+{
+  "id": "ft16-listening-signal-word",
+  "nameZh": "听力关键词信号字",
+  "descriptionZh": "听到转折词就立刻记下来",
+  "tags": [
+    "听力",
+    "关键词",
+    "语言学习"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "听力转折信号词捕捉",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "信号词短句，最多十二字",
+    "color": "取 danger 标出转折词"
+  },
+  "fontRole": "sans",
+  "sample": "听到转折就记下",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  }
+}

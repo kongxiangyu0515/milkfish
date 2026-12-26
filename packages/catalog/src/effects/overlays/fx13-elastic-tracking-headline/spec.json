@@ -1,0 +1,85 @@
+{
+  "id": "fx13-elastic-tracking-headline",
+  "version": "1.0.0",
+  "name": "Elastic Tracking Headline",
+  "nameZh": "弹性字距拉开主标题",
+  "category": "overlays",
+  "summary": "Open the letter spacing with an elastic overshoot so the headline stretches into place.",
+  "summaryZh": "整行字从紧贴的字距弹性拉开，末尾带回弹把主标题推到落定位置。",
+  "useCases": [
+    "重点结论开场。",
+    "发布会主标题。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-impact",
+    "slot-center",
+    "字距",
+    "弹性",
+    "主标题",
+    "排版",
+    "tracking",
+    "elastic",
+    "headline"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 700,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4300,
+    "minDurationMs": 2000,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "字距从紧贴状态弹性拉开，每个字依次亮起。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 16,
+      "description": "整行字距回弹到标准值，中心强调线向两侧展开。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整行字向中心收拢并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "主标题",
+      "description": "最多十六个字的主标题。",
+      "type": "string",
+      "defaultValue": "把复杂讲清楚"
+    },
+    {
+      "key": "kicker",
+      "label": "Kicker",
+      "labelZh": "上方小标",
+      "description": "最多十二个字的小标语。",
+      "type": "string",
+      "defaultValue": "本期要点"
+    }
+  ],
+  "defaultParams": {
+    "title": "把复杂讲清楚",
+    "kicker": "本期要点"
+  },
+  "aiDescription": "Open the letter spacing with an elastic overshoot so the headline stretches into place. CSS/GSAP: animate letter-spacing from minus 0.14 em to plus 0.06 em with a back-ease overshoot and stagger per-character opacity."
+}

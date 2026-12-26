@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A quote card floats up, reveals the line word by word, and seals itself with a stamp.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 卡片自下浮起。",
+      "388 ms (easeOutCubic) — 大引号先出现。",
+      "1164 ms (linear) — 金句逐字显现。",
+      "2871 ms (easeOutBack) — 印章旋转落下。",
+      "3570 ms (easeInQuad) — 整卡上浮淡出。",
+      "Keep 360 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween card translateY, step the text reveal, then scale the stamp down with a short overshoot."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A quote card floats up, reveals the line word by word, and seals itself with a stamp.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 卡片自下浮起。",
+      "388 ms (easeOutCubic) — 大引号先出现。",
+      "1164 ms (linear) — 金句逐字显现。",
+      "2871 ms (easeOutBack) — 印章旋转落下。",
+      "3570 ms (easeInQuad) — 整卡上浮淡出。",
+      "Keep 360 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween card translateY, step the text reveal, then scale the stamp down with a short overshoot."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A quote card floats up, reveals the line word by word, and seals itself with a stamp.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 卡片自下浮起。",
+      "388 ms (easeOutCubic) — 大引号先出现。",
+      "1164 ms (linear) — 金句逐字显现。",
+      "2871 ms (easeOutBack) — 印章旋转落下。",
+      "3570 ms (easeInQuad) — 整卡上浮淡出。",
+      "Keep 360 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween card translateY, step the text reveal, then scale the stamp down with a short overshoot."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A quote card floats up, reveals the line word by word, and seals itself with a stamp.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 卡片自下浮起。",
+      "388 ms (easeOutCubic) — 大引号先出现。",
+      "1164 ms (linear) — 金句逐字显现。",
+      "2871 ms (easeOutBack) — 印章旋转落下。",
+      "3570 ms (easeInQuad) — 整卡上浮淡出。",
+      "Keep 360 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween card translateY, step the text reveal, then scale the stamp down with a short overshoot."
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "fx13-diamond-radial-mask",
+  "version": "1.0.0",
+  "name": "Diamond Radial Mask",
+  "nameZh": "几何菱形放射遮罩",
+  "category": "transitions",
+  "summary": "Grow a radial field of diamonds from one point until they cut the next shot in.",
+  "summaryZh": "菱形从一点向四周放射放大，铺满画面后切开，露出下一镜。",
+  "useCases": [
+    "几何风格转场。",
+    "品牌片头切换。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "菱形",
+    "放射",
+    "遮罩",
+    "几何",
+    "diamond",
+    "radial",
+    "mask"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 160,
+    "exitMs": 380,
+    "defaultDurationMs": 920,
+    "minDurationMs": 500,
+    "maxDurationMs": 2000,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "菱形自定点向外放射放大，缝隙里透出后一镜。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 41,
+      "description": "菱形铺满画面，接缝亮起一圈强调线。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 59,
+      "description": "菱形继续放大并退出画面边缘。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "origin",
+      "label": "Origin",
+      "labelZh": "放射起点",
+      "description": "菱形放射的起点位置。",
+      "type": "enum",
+      "defaultValue": "center",
+      "options": [
+        {
+          "value": "center",
+          "label": "Center",
+          "labelZh": "画面中心"
+        },
+        {
+          "value": "corner",
+          "label": "Corner",
+          "labelZh": "画面角点"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "origin": "center"
+  },
+  "aiDescription": "Grow a radial field of diamonds from one point until they cut the next shot in. CSS/GSAP: build a clipPath of rotated square rects that scale up in a radial stagger, then keep scaling past the frame corner on exit."
+}

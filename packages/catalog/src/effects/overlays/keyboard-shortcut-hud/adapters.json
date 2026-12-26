@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Press a chord of two or three beveled keys above an action caption.",
+    "steps": [
+      "将底座、键面和字符分层，为键面和字符设置同步位移关键帧",
+      "画面下部居中排列键帽，修饰键显示符号，操作说明置于下方胶囊内。",
+      "enter 280 ms (easeOutCubic) · 键组和说明一起上浮",
+      "hold 2200 ms (linear) · 首键在 20–30% 下压，50–62% 回弹，后续每键延迟 4%。底座固定，键面下移 18 单位并点亮。",
+      "exit 280 ms (easeInQuad) · 键组与说明下沉淡出",
+      "Keep 280 ms in and 280 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 280,
+      "holdMs": 2200,
+      "exitMs": 280,
+      "css_gsap": "Stagger face translateY and accent opacity by 4% of hold."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Press a chord of two or three beveled keys above an action caption.",
+    "steps": [
+      "将字符绑定到键面，按图层序号偏移位置关键帧",
+      "画面下部居中排列键帽，修饰键显示符号，操作说明置于下方胶囊内。",
+      "enter 280 ms (easeOutCubic) · 键组和说明一起上浮",
+      "hold 2200 ms (linear) · 首键在 20–30% 下压，50–62% 回弹，后续每键延迟 4%。底座固定，键面下移 18 单位并点亮。",
+      "exit 280 ms (easeInQuad) · 键组与说明下沉淡出",
+      "Keep 280 ms in and 280 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 280,
+      "holdMs": 2200,
+      "exitMs": 280,
+      "css_gsap": "Stagger face translateY and accent opacity by 4% of hold."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Press a chord of two or three beveled keys above an action caption.",
+    "steps": [
+      "Interpolate face Y and accent opacity per key from frame time.",
+      "画面下部居中排列键帽，修饰键显示符号，操作说明置于下方胶囊内。",
+      "enter 280 ms (easeOutCubic) · 键组和说明一起上浮",
+      "hold 2200 ms (linear) · 首键在 20–30% 下压，50–62% 回弹，后续每键延迟 4%。底座固定，键面下移 18 单位并点亮。",
+      "exit 280 ms (easeInQuad) · 键组与说明下沉淡出",
+      "Keep 280 ms in and 280 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 280,
+      "holdMs": 2200,
+      "exitMs": 280,
+      "css_gsap": "Stagger face translateY and accent opacity by 4% of hold."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Press a chord of two or three beveled keys above an action caption.",
+    "steps": [
+      "Align the final key press with the demonstrated action.",
+      "画面下部居中排列键帽，修饰键显示符号，操作说明置于下方胶囊内。",
+      "enter 280 ms (easeOutCubic) · 键组和说明一起上浮",
+      "hold 2200 ms (linear) · 首键在 20–30% 下压，50–62% 回弹，后续每键延迟 4%。底座固定，键面下移 18 单位并点亮。",
+      "exit 280 ms (easeInQuad) · 键组与说明下沉淡出",
+      "Keep 280 ms in and 280 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 280,
+      "holdMs": 2200,
+      "exitMs": 280,
+      "css_gsap": "Stagger face translateY and accent opacity by 4% of hold."
+    }
+  }
+}

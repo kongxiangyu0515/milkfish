@@ -1,0 +1,60 @@
+{
+  "id": "search-box-typing",
+  "nameZh": "搜索框打字回车",
+  "name": "Search Box Typing",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 2800,
+    "exitMs": 300,
+    "defaultDurationMs": 3400,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 300 ms in and 300 ms out. Map typing cues to the remaining duration."
+  },
+  "summaryZh": "搜索框逐个敲入字符，回车后边框高亮并轻微回弹。",
+  "version": "1.0.0",
+  "summary": "Types a query into a search field, then highlights it on enter.",
+  "tags": ["scene-screen", "role-focus", "slot-center", "界面交互", "搜索", "输入"],
+  "useCases": [
+    "搜索、输入与查询流程的教程演示画面。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "query",
+      "label": "Query",
+      "labelZh": "搜索词",
+      "type": "string",
+      "description": "Single line, up to 16 Unicode code points.",
+      "defaultValue": "动效预设"
+    }
+  ],
+  "defaultParams": {
+    "query": "动效预设"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "搜索框淡入并轻微放大。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8.82,
+      "description": "字符按顺序逐个敲入，回车后边框高亮并回弹。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.18,
+      "description": "搜索框淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "Types a query into a search field, then highlights it on enter. 搜索框淡入并轻微放大。 字符按顺序逐个敲入，回车后边框高亮并回弹。 搜索框淡出 Keep 300 ms in and 300 ms out. Map typing cues to the remaining duration. CSS/GSAP: reveal characters with hold progress, pulse the border on enter."
+}

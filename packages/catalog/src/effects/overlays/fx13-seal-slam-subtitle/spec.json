@@ -1,0 +1,85 @@
+{
+  "id": "fx13-seal-slam-subtitle",
+  "version": "1.0.0",
+  "name": "Seal Slam Subtitle",
+  "nameZh": "印章重击落款字幕",
+  "category": "overlays",
+  "summary": "Drop a stamped seal onto the frame with an impact ring, then slide the byline in beneath it.",
+  "summaryZh": "印章重砸落屏带出冲击环，落款字幕紧跟着从下方推入。",
+  "useCases": [
+    "结论核实落款。",
+    "档案与史料标记。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-emphasis",
+    "slot-lower-third",
+    "印章",
+    "落款",
+    "冲击",
+    "标记",
+    "seal",
+    "slam",
+    "stamp"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 520,
+    "holdMs": 3000,
+    "exitMs": 420,
+    "defaultDurationMs": 3940,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "印章由大缩小砸落，冲击环向外扩散。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 13,
+      "description": "落款字幕自下方推入，印章轻微回弹。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "印章与字幕一同淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "stamp",
+      "label": "Stamp",
+      "labelZh": "印章文字",
+      "description": "最多八个字的印章文字。",
+      "type": "string",
+      "defaultValue": "已核实"
+    },
+    {
+      "key": "byline",
+      "label": "Byline",
+      "labelZh": "落款字幕",
+      "description": "最多十四个字的落款说明。",
+      "type": "string",
+      "defaultValue": "现场记录整理"
+    }
+  ],
+  "defaultParams": {
+    "stamp": "已核实",
+    "byline": "现场记录整理"
+  },
+  "aiDescription": "Drop a stamped seal onto the frame with an impact ring, then slide the byline in beneath it. CSS/GSAP: animate the seal scale from 1.6 to 1 with a back ease, expand a ring stroke with radius and fading stroke width, then slide the byline up from 18 px."
+}

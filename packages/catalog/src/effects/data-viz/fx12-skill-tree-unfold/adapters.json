@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A root skill branches into sub skills that unfold their own key points one level at a time.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 根节点先落位，标题淡入。",
+      "394 ms (easeOutCubic) — 连线向支线生长，支线节点依次弹出。",
+      "2206 ms (easeOutBack) — 各支线展开要点标签，层级逐级锁定。",
+      "3625 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate connector length with a linear tween and pop each node and chip on arrival."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A root skill branches into sub skills that unfold their own key points one level at a time.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 根节点先落位，标题淡入。",
+      "394 ms (easeOutCubic) — 连线向支线生长，支线节点依次弹出。",
+      "2206 ms (easeOutBack) — 各支线展开要点标签，层级逐级锁定。",
+      "3625 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate connector length with a linear tween and pop each node and chip on arrival."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A root skill branches into sub skills that unfold their own key points one level at a time.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 根节点先落位，标题淡入。",
+      "394 ms (easeOutCubic) — 连线向支线生长，支线节点依次弹出。",
+      "2206 ms (easeOutBack) — 各支线展开要点标签，层级逐级锁定。",
+      "3625 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate connector length with a linear tween and pop each node and chip on arrival."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A root skill branches into sub skills that unfold their own key points one level at a time.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 根节点先落位，标题淡入。",
+      "394 ms (easeOutCubic) — 连线向支线生长，支线节点依次弹出。",
+      "2206 ms (easeOutBack) — 各支线展开要点标签，层级逐级锁定。",
+      "3625 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate connector length with a linear tween and pop each node and chip on arrival."
+    }
+  }
+}

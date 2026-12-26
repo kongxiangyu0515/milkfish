@@ -1,0 +1,25 @@
+{
+  "id": "ft6-outro-triple-ask",
+  "nameZh": "片尾三连引导",
+  "descriptionZh": "一次提示点赞收藏关注",
+  "tags": [
+    "片尾",
+    "三连",
+    "引导"
+  ],
+  "group": "headline",
+  "fontRole": "display",
+  "sample": "点赞收藏再加关注",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 40,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

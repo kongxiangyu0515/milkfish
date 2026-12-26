@@ -1,0 +1,59 @@
+{
+  "id": "rcp2-knowledge-steps",
+  "group": "explain",
+  "nameZh": "知识干货步骤",
+  "descriptionZh": "步骤开场、流程讲解、清单贴士、占比证据、总结与转场",
+  "tags": [
+    "干货",
+    "步骤",
+    "清单"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-step-title"
+        },
+        "sfxHint": "pop",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "step-flow-cards"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft3-step-tip"
+        }
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "donut-metric-ring",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "iris-focus-wipe",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

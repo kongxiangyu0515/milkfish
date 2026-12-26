@@ -1,0 +1,28 @@
+{
+  "id": "pal2-warm-paper-finance",
+  "name": "Warm Paper Finance",
+  "nameZh": "暖纸财经",
+  "description": "Warm cream stock and ink with vermilion and deep-green counters.",
+  "descriptionZh": "暖纸墨字搭配朱红与深绿，用于财经口播的温润底色。",
+  "mode": "light",
+  "tags": [
+    "paper",
+    "finance",
+    "editorial"
+  ],
+  "tokens": {
+    "bg": "#F5EEDC",
+    "surface": "#FFFDF4",
+    "surfaceAlt": "#EAE0C8",
+    "inkPrimary": "#241C14",
+    "inkSecondary": "#4A3D2C",
+    "inkMuted": "#6B5946",
+    "accent": "#C0392B",
+    "accentAlt": "#2E6B4F",
+    "accentSoft": "#F4D8C4",
+    "stroke": "#9C8466",
+    "highlight": "#F2B94B",
+    "danger": "#A8241F",
+    "success": "#1F6B44"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ft7-opening-claim-hammer",
+  "nameZh": "开场断言锤字",
+  "descriptionZh": "开场用斩钉截铁断言锤住观众注意力",
+  "tags": [
+    "开场",
+    "断言",
+    "结论"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "开场断言定调",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "开场断言短句，最多十二字",
+    "color": "选用荧光高亮令牌"
+  },
+  "fontRole": "display",
+  "sample": "这件事只有一个结论",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 48,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "duotone"
+  }
+}

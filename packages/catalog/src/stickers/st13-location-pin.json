@@ -1,0 +1,28 @@
+{
+  "id": "st13-location-pin",
+  "nameZh": "楼盘位置图钉",
+  "descriptionZh": "图钉标出楼盘在地图上的位置",
+  "tags": [
+    "房产",
+    "楼盘",
+    "位置",
+    "地图"
+  ],
+  "group": "pointer",
+  "family": "navigation",
+  "scenario": "楼盘位置示意",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "钉在地图点位上方，竖向朝下",
+    "color": "钉头取强调色"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accent",
+    "highlight": "danger",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.85
+  }
+}

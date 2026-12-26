@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Float a small tip above the waterline and stack hidden causes beneath it.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题与水面之上的小尖角淡入。",
+      "410 ms (easeOutCubic) — 水面线向两侧拉开，水下主体浮现，深层原因自下而上依次列出。",
+      "3700 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3300,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "scale the waterline on the X axis, fade the body from 0 to 100 percent opacity, then stagger the cause rows upward by 90 ms."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Float a small tip above the waterline and stack hidden causes beneath it.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题与水面之上的小尖角淡入。",
+      "410 ms (easeOutCubic) — 水面线向两侧拉开，水下主体浮现，深层原因自下而上依次列出。",
+      "3700 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3300,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "scale the waterline on the X axis, fade the body from 0 to 100 percent opacity, then stagger the cause rows upward by 90 ms."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Float a small tip above the waterline and stack hidden causes beneath it.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题与水面之上的小尖角淡入。",
+      "410 ms (easeOutCubic) — 水面线向两侧拉开，水下主体浮现，深层原因自下而上依次列出。",
+      "3700 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3300,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "scale the waterline on the X axis, fade the body from 0 to 100 percent opacity, then stagger the cause rows upward by 90 ms."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Float a small tip above the waterline and stack hidden causes beneath it.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题与水面之上的小尖角淡入。",
+      "410 ms (easeOutCubic) — 水面线向两侧拉开，水下主体浮现，深层原因自下而上依次列出。",
+      "3700 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3300,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "scale the waterline on the X axis, fade the body from 0 to 100 percent opacity, then stagger the cause rows upward by 90 ms."
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Tuck a small identity plate into the lower corner with an avatar initial and a role line.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutBack) — 铭牌自右下角外滑入并轻微过冲。",
+      "568 ms (easeOutCubic) — 头像块亮起，姓名与身份依次浮现。",
+      "3735 ms (easeInCubic) — 铭牌缩回右下角外。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 480,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "translate the plate in from 40 px right and 26 px down with easeOutBack, then fade the avatar initial and role line in with a short stagger."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Tuck a small identity plate into the lower corner with an avatar initial and a role line.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutBack) — 铭牌自右下角外滑入并轻微过冲。",
+      "568 ms (easeOutCubic) — 头像块亮起，姓名与身份依次浮现。",
+      "3735 ms (easeInCubic) — 铭牌缩回右下角外。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 480,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "translate the plate in from 40 px right and 26 px down with easeOutBack, then fade the avatar initial and role line in with a short stagger."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Tuck a small identity plate into the lower corner with an avatar initial and a role line.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutBack) — 铭牌自右下角外滑入并轻微过冲。",
+      "568 ms (easeOutCubic) — 头像块亮起，姓名与身份依次浮现。",
+      "3735 ms (easeInCubic) — 铭牌缩回右下角外。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 480,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "translate the plate in from 40 px right and 26 px down with easeOutBack, then fade the avatar initial and role line in with a short stagger."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Tuck a small identity plate into the lower corner with an avatar initial and a role line.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutBack) — 铭牌自右下角外滑入并轻微过冲。",
+      "568 ms (easeOutCubic) — 头像块亮起，姓名与身份依次浮现。",
+      "3735 ms (easeInCubic) — 铭牌缩回右下角外。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 480,
+      "holdMs": 3200,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "translate the plate in from 40 px right and 26 px down with easeOutBack, then fade the avatar initial and role line in with a short stagger."
+    }
+  }
+}

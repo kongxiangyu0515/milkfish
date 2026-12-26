@@ -1,0 +1,35 @@
+{
+  "id": "ft15-size-fit-tip",
+  "nameZh": "尺码合身提示字",
+  "descriptionZh": "身高体重对照尺码，把合身建议直接写在画面上",
+  "tags": [
+    "尺码",
+    "合身",
+    "提示",
+    "选购"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "尺码表与试穿对照镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "提示不超过十二字",
+    "size": "尺码范围写在数值位",
+    "height": "身高范围写在副行"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 30,
+    "tracking": 1.5,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  },
+  "sample": "偏高选大一码"
+}

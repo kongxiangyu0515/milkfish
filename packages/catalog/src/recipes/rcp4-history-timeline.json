@@ -1,0 +1,57 @@
+{
+  "id": "rcp4-history-timeline",
+  "group": "explain",
+  "nameZh": "历史大事件时间轴",
+  "descriptionZh": "年代开场、事件清单、时代长轴、节点证据、翻页转场与脉络总结。",
+  "tags": [
+    "历史",
+    "时间轴",
+    "纪录"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft6-dry-numbered-title"
+        }
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "chapter-agenda-rail"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "fx9-timeline-era-scroll"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "fx7-key-date-stamp-card",
+        "overlay": {
+          "stickerId": "st5-calendar-node"
+        },
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "fx6-magazine-page-turn",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

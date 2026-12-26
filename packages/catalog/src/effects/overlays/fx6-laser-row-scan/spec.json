@@ -1,0 +1,88 @@
+{
+  "id": "fx6-laser-row-scan",
+  "version": "1.0.0",
+  "name": "Laser Row Scan",
+  "nameZh": "激光扫描高亮行",
+  "category": "overlays",
+  "summary": "Sweep a laser line down a data table and lock the active row in highlight.",
+  "summaryZh": "激光线逐行扫过数据表，当前行高亮锁定。",
+  "useCases": [
+    "Spreadsheet tours",
+    "Metrics table callouts"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-focus",
+    "聚焦强调",
+    "激光扫描",
+    "表格",
+    "高亮行",
+    "数据"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 320,
+    "holdMs": 2600,
+    "exitMs": 280,
+    "defaultDurationMs": 3200,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 320 ms entrance and 280 ms exit. Stretch only the held row scan."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Stagger the table rows in, then fade up the header band and grid rules.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Hold the table while the laser line steps down each row, tinting visited rows and locking the active row with bracket corners.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.25,
+      "description": "Fade the highlight tint and tuck the table out of frame.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "rows",
+      "label": "Table rows",
+      "labelZh": "表格行数",
+      "description": "Number of data rows below the table header.",
+      "type": "number",
+      "defaultValue": 7,
+      "min": 4,
+      "max": 9,
+      "step": 1
+    },
+    {
+      "key": "columns",
+      "label": "Table columns",
+      "labelZh": "表格列数",
+      "description": "Number of metric columns in the table.",
+      "type": "number",
+      "defaultValue": 4,
+      "min": 3,
+      "max": 6,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "rows": 7,
+    "columns": 4
+  },
+  "aiDescription": "Stagger the table rows in, then fade up the header band and grid rules. Hold the table while the laser line steps down each row, tinting visited rows and locking the active row with bracket corners. Fade the highlight tint and tuck the table out of frame. Keep the 320 ms entrance and 280 ms exit. Stretch only the held row scan. CSS/GSAP: Stack table rows in a clipped container, translate a glowing laser line by row height and toggle the active row background with brackets."
+}

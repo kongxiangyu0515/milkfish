@@ -1,0 +1,94 @@
+{
+  "id": "fx10-moments-like-flow",
+  "version": "1.0.0",
+  "name": "Moments Like Flow",
+  "nameZh": "朋友圈点赞评论流",
+  "category": "overlays",
+  "summary": "Settle a feed card in place, then drop like hearts and comment bubbles down its right side.",
+  "summaryZh": "动态卡片稳稳浮现，点赞爱心与评论气泡沿右侧接连下落。",
+  "useCases": [
+    "朋友圈互动展示",
+    "社交口碑截图",
+    "评论热度演示"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-evidence",
+    "朋友圈",
+    "点赞",
+    "评论",
+    "互动"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "动态卡片自上而下落入画幅，头像与配图同时淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "点赞爱心依次弹出并聚成一排，评论气泡沿卡片右侧接连滑出。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "互动元素向内收拢，卡片整体向下淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "author",
+      "label": "Author",
+      "labelZh": "发布人",
+      "description": "发布人昵称，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "林小满"
+    },
+    {
+      "key": "text",
+      "label": "Caption",
+      "labelZh": "动态文字",
+      "description": "动态正文，最多 36 个字。",
+      "type": "string",
+      "defaultValue": "这家店真的值得再来一次"
+    },
+    {
+      "key": "likes",
+      "label": "Likes",
+      "labelZh": "点赞数",
+      "description": "点赞数量，上限 9999。",
+      "type": "number",
+      "defaultValue": 128,
+      "min": 0,
+      "max": 9999,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "author": "林小满",
+    "text": "这家店真的值得再来一次",
+    "likes": 128
+  },
+  "aiDescription": "Drop the feed card into frame and fade in its avatar and photo block. Pop like hearts into a row and slide comment bubbles down the right edge of the card. Pull the interactive elements inward and fade the card away. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Drop the card with easeOutCubic, then pop hearts and comment pills on a shared stagger with a small overshoot."
+}

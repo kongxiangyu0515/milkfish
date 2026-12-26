@@ -1,0 +1,33 @@
+{
+  "id": "ft7-infographic-step-ribbon",
+  "nameZh": "信息图步骤条标题",
+  "descriptionZh": "步骤流程信息图标题一眼看清结构",
+  "tags": [
+    "步骤",
+    "流程",
+    "结构"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "步骤流程信息图标题",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "流程标题短句，最多十二字",
+    "color": "选用主题强调色令牌"
+  },
+  "fontRole": "sans",
+  "sample": "三步看懂整个流程",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

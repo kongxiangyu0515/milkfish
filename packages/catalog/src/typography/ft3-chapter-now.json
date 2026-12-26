@@ -1,0 +1,25 @@
+{
+  "id": "ft3-chapter-now",
+  "group": "caption",
+  "nameZh": "当前定位",
+  "descriptionZh": "提示正在讲解哪一部分",
+  "tags": [
+    "章节",
+    "进度",
+    "定位"
+  ],
+  "fontRole": "sans",
+  "sample": "正在讲解第三部分",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 28,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

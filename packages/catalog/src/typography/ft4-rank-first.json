@@ -1,0 +1,25 @@
+{
+  "id": "ft4-rank-first",
+  "group": "headline",
+  "nameZh": "榜首第一",
+  "descriptionZh": "榜首名次花字，突出排名第一",
+  "tags": [
+    "榜单",
+    "排名",
+    "第一"
+  ],
+  "fontRole": "sans",
+  "sample": "第一名",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 56,
+    "tracking": 0,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Draw a cumulative timeline to the breakeven point and flag the recovery year.",
+    "steps": [
+      "Place a rounded card with a title and axes.",
+      "Add a dashed outlay reference line.",
+      "Draw the cumulative recovery line to the breakeven point.",
+      "Drop a flag and marker at the breakeven point.",
+      "Print the years required in the footer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the timeline at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate a recovery line and a breakeven flag with a dashed reference.",
+    "steps": [
+      "Create the recovery path and the dashed outlay line.",
+      "Animate Trim Paths End on the recovery path.",
+      "Place a flag at the breakeven point.",
+      "Add year and amount labels.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the timeline at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Sample the cumulative line and reveal it up to the breakeven point.",
+    "steps": [
+      "Compute the breakeven year from outlay and annual benefit.",
+      "Sample the cumulative recovery line.",
+      "Reveal points with the hold progress.",
+      "Render the outlay line, breakeven flag and labels."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the timeline at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a recovery line and breakeven flag over the card.",
+    "steps": [
+      "Add the card, title and axes.",
+      "Reveal the cumulative line to the breakeven point.",
+      "Show the breakeven flag and the years required."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the timeline at the center"
+    }
+  }
+}

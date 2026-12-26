@@ -1,0 +1,35 @@
+{
+  "id": "price-slam",
+  "group": "headline",
+  "nameZh": "划线促销价",
+  "descriptionZh": "原价划线盖章，突出到手价",
+  "tags": [
+    "数字",
+    "金额",
+    "促销",
+    "对比"
+  ],
+  "family": "numeric",
+  "scenario": "促销到手价划线",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "价格短句",
+    "number": "价格数字",
+    "color": "danger"
+  },
+  "fontRole": "display",
+  "sample": "到手价 ¥199",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 1,
+    "decoration": "strike",
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

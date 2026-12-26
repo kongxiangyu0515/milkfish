@@ -1,0 +1,28 @@
+{
+  "id": "pal3-xiaohongshu-cream-apricot",
+  "name": "Xiaohongshu Cream Apricot",
+  "nameZh": "小红书奶油杏",
+  "description": "Creamy apricot surfaces with berry red accents and soft peach highlights for lifestyle notes.",
+  "descriptionZh": "奶油杏色底配莓果红点缀与柔桃高光，适合生活方式与种草笔记画面。",
+  "mode": "light",
+  "tags": [
+    "lifestyle",
+    "cream",
+    "apricot"
+  ],
+  "tokens": {
+    "bg": "#FFF3E6",
+    "surface": "#FFFBF6",
+    "surfaceAlt": "#F9E3D0",
+    "inkPrimary": "#3A2420",
+    "inkSecondary": "#643F36",
+    "inkMuted": "#855E53",
+    "accent": "#C43A4A",
+    "accentAlt": "#A8581C",
+    "accentSoft": "#FBD9D2",
+    "stroke": "#C9A18D",
+    "highlight": "#FFD27D",
+    "danger": "#C0323E",
+    "success": "#2F7D5B"
+  }
+}

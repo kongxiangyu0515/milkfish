@@ -1,0 +1,27 @@
+{
+  "id": "st9-series-episode-number",
+  "group": "focus",
+  "nameZh": "合集连载编号标",
+  "descriptionZh": "旗标标注合集连载的集数编号",
+  "tags": [
+    "合集",
+    "连载",
+    "编号",
+    "系列"
+  ],
+  "family": "navigation",
+  "scenario": "合集连载单集编号标注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "放在封面角标或合集进度旁"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Camera shutter blades rotate shut over the scene and reopen on the next.",
+    "steps": [
+      "将前后两幕分层，用多片叶片形状层围绕中心旋转，闭合时盖住画面",
+      "[0 ms] 快门叶片旋转闭合，逐步盖住当前画面",
+      "[400 ms] 叶片完全闭合，切场瞬间高光闪过",
+      "[480 ms] 叶片反向旋转打开，露出下一幕",
+      "Scale all three stages proportionally, preserving the covered shutter interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 80, "exitMs": 400, "blades": 6, "css_gsap": "Rotate blade wedges around center with easeInOutCubic, closing to a full cover." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Camera shutter blades rotate shut over the scene and reopen on the next.",
+    "steps": [
+      "用形状层的旋转关键帧表现叶片开合，闭合帧覆盖画面后切换预合成",
+      "[0 ms] 快门叶片旋转闭合，逐步盖住当前画面",
+      "[400 ms] 叶片完全闭合，切场瞬间高光闪过",
+      "[480 ms] 叶片反向旋转打开，露出下一幕",
+      "Scale all three stages proportionally, preserving the covered shutter interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 80, "exitMs": 400, "blades": 6, "css_gsap": "Rotate blade wedges around center with easeInOutCubic, closing to a full cover." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Camera shutter blades rotate shut over the scene and reopen on the next.",
+    "steps": [
+      "Interpolate blade angles from frame time and swap the scene while fully closed",
+      "[0 ms] 快门叶片旋转闭合，逐步盖住当前画面",
+      "[400 ms] 叶片完全闭合，切场瞬间高光闪过",
+      "[480 ms] 叶片反向旋转打开，露出下一幕",
+      "Scale all three stages proportionally, preserving the covered shutter interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 80, "exitMs": 400, "blades": 6, "css_gsap": "Rotate blade wedges around center with easeInOutCubic, closing to a full cover." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Camera shutter blades rotate shut over the scene and reopen on the next.",
+    "steps": [
+      "对齐快门切换与卡点节奏，设置叶片旋转轨道并按时切换画面",
+      "[0 ms] 快门叶片旋转闭合，逐步盖住当前画面",
+      "[400 ms] 叶片完全闭合，切场瞬间高光闪过",
+      "[480 ms] 叶片反向旋转打开，露出下一幕",
+      "Scale all three stages proportionally, preserving the covered shutter interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 80, "exitMs": 400, "blades": 6, "css_gsap": "Rotate blade wedges around center with easeInOutCubic, closing to a full cover." }
+  }
+}

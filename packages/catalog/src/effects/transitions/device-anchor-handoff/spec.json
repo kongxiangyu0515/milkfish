@@ -1,0 +1,138 @@
+{
+  "id": "device-anchor-handoff",
+  "version": "1.0.0",
+  "name": "Cross-device Anchor Match",
+  "nameZh": "跨端锚点接切",
+  "category": "transitions",
+  "summary": "Carry one project between phone and browser through a centered match cut.",
+  "summaryZh": "同一项目框移至画心，切换设备后落入新槽。",
+  "useCases": [
+    "Cross-device demos",
+    "Workflow tutorials"
+  ],
+  "tags": ["scene-cut", "role-transition", "镜头接切", "运镜", "切换",
+    "device",
+    "transition",
+    "match"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 200,
+    "exitMs": 400,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 600,
+    "maxDurationMs": 2400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Start fully visible. Lift one project from A to center while fading the shell.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 40,
+      "description": "Hold a 260 × 90 card at center and switch the hidden device halfway.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 60,
+      "description": "Reveal B and dock the same card in its slot. End fully visible.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "direction",
+      "label": "Direction",
+      "labelZh": "方向",
+      "description": "Source and destination devices",
+      "type": "enum",
+      "defaultValue": "phone-web",
+      "options": [
+        {
+          "value": "phone-web",
+          "label": "phone-web",
+          "labelZh": "手机到网页"
+        },
+        {
+          "value": "web-phone",
+          "label": "web-phone",
+          "labelZh": "网页到手机"
+        }
+      ]
+    },
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "项目",
+      "description": "Shared project label",
+      "type": "string",
+      "defaultValue": "项目A"
+    },
+    {
+      "key": "ax",
+      "label": "Ax",
+      "labelZh": "起点横坐标",
+      "description": "Source content x",
+      "type": "number",
+      "defaultValue": 0.5,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.01
+    },
+    {
+      "key": "ay",
+      "label": "Ay",
+      "labelZh": "起点纵坐标",
+      "description": "Source content y",
+      "type": "number",
+      "defaultValue": 0.65,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.01
+    },
+    {
+      "key": "bx",
+      "label": "Bx",
+      "labelZh": "终点横坐标",
+      "description": "Destination content x",
+      "type": "number",
+      "defaultValue": 0.3,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.01
+    },
+    {
+      "key": "by",
+      "label": "By",
+      "labelZh": "终点纵坐标",
+      "description": "Destination content y",
+      "type": "number",
+      "defaultValue": 0.35,
+      "min": 0.2,
+      "max": 0.8,
+      "step": 0.01
+    }
+  ],
+  "defaultParams": {
+    "direction": "phone-web",
+    "label": "项目A",
+    "ax": 0.5,
+    "ay": 0.65,
+    "bx": 0.3,
+    "by": 0.35
+  },
+  "aiDescription": "Start fully visible. Lift one project from A to center while fading the shell. Hold a 260 × 90 card at center and switch the hidden device halfway. Reveal B and dock the same card in its slot. End fully visible. Scale all three phases proportionally."
+}

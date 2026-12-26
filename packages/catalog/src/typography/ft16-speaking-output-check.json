@@ -1,0 +1,33 @@
+{
+  "id": "ft16-speaking-output-check",
+  "nameZh": "口语输出检查字",
+  "descriptionZh": "先复述再替换词练输出",
+  "tags": [
+    "口语",
+    "输出",
+    "语言学习"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "口语复述替换练习",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "输出提示短句，最多十八字",
+    "color": "取 success 标记完成动作"
+  },
+  "fontRole": "editorial",
+  "sample": "先复述再替换",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "bubble"
+  }
+}

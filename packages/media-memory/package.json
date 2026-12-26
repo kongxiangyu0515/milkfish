@@ -1,0 +1,17 @@
+{
+  "name": "@milkfish/media-memory",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Lightweight zero-copy local B-roll media index, semantic matcher, on-demand frame probe, and 4KB hot BROLL_MEMORY.md manager.",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --root ../.. packages/media-memory"
+  }
+}

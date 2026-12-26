@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A red alert stamp slams down with impact and holds.",
+    "steps": [
+      "将印章外框、内框与文字分层，设置缩放与旋转关键帧",
+      "enter 260 ms (easeOutBack) · 印章从上方旋转放大砸落，带冲击震感",
+      "hold 2600 ms (linear) · 印章定格，边缘轻微脉动强调",
+      "exit 280 ms (easeInCubic) · 印章淡出",
+      "Keep 260 ms in and 280 ms out. Map the slam to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 260, "holdMs": 2600, "exitMs": 280, "css_gsap": "Scale from 2.4 to 1 with easeOutBack and a small rotation settle." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A red alert stamp slams down with impact and holds.",
+    "steps": [
+      "为印章设置 Scale 与 Rotation 关键帧，模拟砸落冲击",
+      "enter 260 ms (easeOutBack) · 印章从上方旋转放大砸落，带冲击震感",
+      "hold 2600 ms (linear) · 印章定格，边缘轻微脉动强调",
+      "exit 280 ms (easeInCubic) · 印章淡出",
+      "Keep 260 ms in and 280 ms out. Map the slam to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 260, "holdMs": 2600, "exitMs": 280, "css_gsap": "Scale from 2.4 to 1 with easeOutBack and a small rotation settle." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A red alert stamp slams down with impact and holds.",
+    "steps": [
+      "Drive stamp scale and rotation from frame time with easeOutBack",
+      "enter 260 ms (easeOutBack) · 印章从上方旋转放大砸落，带冲击震感",
+      "hold 2600 ms (linear) · 印章定格，边缘轻微脉动强调",
+      "exit 280 ms (easeInCubic) · 印章淡出",
+      "Keep 260 ms in and 280 ms out. Map the slam to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 260, "holdMs": 2600, "exitMs": 280, "css_gsap": "Scale from 2.4 to 1 with easeOutBack and a small rotation settle." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A red alert stamp slams down with impact and holds.",
+    "steps": [
+      "对齐印章砸落与旁白强调时机，设置缩放旋转与淡出",
+      "enter 260 ms (easeOutBack) · 印章从上方旋转放大砸落，带冲击震感",
+      "hold 2600 ms (linear) · 印章定格，边缘轻微脉动强调",
+      "exit 280 ms (easeInCubic) · 印章淡出",
+      "Keep 260 ms in and 280 ms out. Map the slam to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 260, "holdMs": 2600, "exitMs": 280, "css_gsap": "Scale from 2.4 to 1 with easeOutBack and a small rotation settle." }
+  }
+}

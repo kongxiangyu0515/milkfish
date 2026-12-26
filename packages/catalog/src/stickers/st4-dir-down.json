@@ -1,0 +1,19 @@
+{
+  "id": "st4-dir-down",
+  "group": "pointer",
+  "nameZh": "下指箭头",
+  "descriptionZh": "向下箭头标示下跌或下位",
+  "tags": [
+    "方向",
+    "箭头",
+    "下跌"
+  ],
+  "vector": {
+    "shape": "arrow",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 10,
+    "rotation": 90,
+    "scale": 0.95
+  }
+}

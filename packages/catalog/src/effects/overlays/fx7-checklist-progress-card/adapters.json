@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Tick checklist items in order and advance a progress counter.",
+    "steps": [
+      "Place a title and a progress counter.",
+      "Add one checkbox row per item.",
+      "Tick each item with a check mark in order.",
+      "Advance the completed counter.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the checklist at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate check marks and a counter with staggered timing.",
+    "steps": [
+      "Create a checkbox row per item.",
+      "Reveal each check mark with a staggered delay.",
+      "Recolor the checked box with the success color.",
+      "Animate the completed counter.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the checklist at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute each check reveal from hold progress.",
+    "steps": [
+      "Map hold progress to a per-item check reveal.",
+      "Draw checked boxes with a check mark.",
+      "Count completed items for the counter.",
+      "Fade the card at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the checklist at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a checklist that ticks items in sequence.",
+    "steps": [
+      "Add the title, counter and rows.",
+      "Tick each item in order.",
+      "Advance the completed counter."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the checklist at the center"
+    }
+  }
+}

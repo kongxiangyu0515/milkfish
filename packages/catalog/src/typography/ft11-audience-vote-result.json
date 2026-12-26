@@ -1,0 +1,35 @@
+{
+  "id": "ft11-audience-vote-result",
+  "group": "headline",
+  "nameZh": "观众投票结果字",
+  "descriptionZh": "公布观众投票结果的揭晓大字",
+  "tags": [
+    "观众",
+    "投票",
+    "结果",
+    "揭晓"
+  ],
+  "family": "numeric",
+  "scenario": "综艺观众投票揭晓、现场票数结果公布",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "结果短句，最多十字",
+    "count": "票数或占比，最多八字",
+    "color": "取强调色或高亮色"
+  },
+  "fontRole": "display",
+  "sample": "观众票选第一名",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 2,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

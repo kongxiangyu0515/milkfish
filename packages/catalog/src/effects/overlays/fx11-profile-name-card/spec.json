@@ -1,0 +1,100 @@
+{
+  "id": "fx11-profile-name-card",
+  "version": "1.0.0",
+  "name": "Profile Name Card",
+  "nameZh": "人物履历名片卡",
+  "category": "overlays",
+  "summary": "A portrait frame and credential list introduce a person on a name card.",
+  "summaryZh": "人物剪影与履历要点组成一张名片卡，逐条点出身份与经历。",
+  "useCases": [
+    "介绍受访人物或传记主角。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-hook",
+    "slot-lower-third",
+    "人物名片",
+    "履历",
+    "身份卡",
+    "profile",
+    "name-card",
+    "bio"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片底板、人物剪影与姓名淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "履历要点逐条弹出，强调圆点依次点亮。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "卡片整体淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "name",
+      "label": "Name",
+      "labelZh": "姓名",
+      "description": "单行，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "林知远"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "labelZh": "身份",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "经济史研究者"
+    },
+    {
+      "key": "highlights",
+      "label": "Highlights",
+      "labelZh": "履历要点",
+      "description": "2 至 3 条，每条最多 14 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "主持长期经济观察",
+        "著有商业史通识读本",
+        "走访四十余家老企业"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "name": "林知远",
+    "role": "经济史研究者",
+    "highlights": [
+      "主持长期经济观察",
+      "著有商业史通识读本",
+      "走访四十余家老企业"
+    ]
+  },
+  "aiDescription": "A portrait frame and credential list introduce a person on a name card. CSS/GSAP: Rise the card with a soft spring, draw the portrait ring, then stagger each credential row with opacity and a short translateX."
+}

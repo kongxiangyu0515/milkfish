@@ -1,0 +1,106 @@
+{
+  "id": "fx11-fx-band-envelope",
+  "version": "1.0.0",
+  "name": "FX Volatility Band",
+  "nameZh": "汇率波动区间带",
+  "category": "data-viz",
+  "summary": "Upper and lower bounds wrap a currency pair in a soft volatility band.",
+  "summaryZh": "汇率上下限围出一条柔软的波动区间带，报价轨迹在带内起伏。",
+  "useCases": [
+    "展示汇率波动的上下限区间。"
+  ],
+  "tags": [
+    "scene-finance",
+    "role-explain",
+    "汇率",
+    "区间",
+    "波动",
+    "currency",
+    "band",
+    "range"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题、月份刻度与区间中线淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "上限与下限向外撑开，区间带鼓起，报价轨迹在带内穿行。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "区间带收窄，整体淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "汇率波动区间"
+    },
+    {
+      "key": "pairLabel",
+      "label": "Pair label",
+      "labelZh": "货币对",
+      "description": "货币对名称，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "美元兑人民币"
+    },
+    {
+      "key": "upper",
+      "label": "Upper bound",
+      "labelZh": "上限",
+      "description": "区间上限报价。",
+      "type": "number",
+      "defaultValue": 7.32,
+      "min": 1,
+      "max": 20,
+      "step": 0.01
+    },
+    {
+      "key": "lower",
+      "label": "Lower bound",
+      "labelZh": "下限",
+      "description": "区间下限报价。",
+      "type": "number",
+      "defaultValue": 6.81,
+      "min": 1,
+      "max": 20,
+      "step": 0.01
+    }
+  ],
+  "defaultParams": {
+    "title": "汇率波动区间",
+    "pairLabel": "美元兑人民币",
+    "upper": 7.32,
+    "lower": 6.81
+  },
+  "aiDescription": "Upper and lower bounds wrap a currency pair in a soft volatility band. CSS/GSAP: Animate the band opening from its midline, then dash-draw the quote path inside the band and slide the bound chips outward."
+}

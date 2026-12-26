@@ -1,0 +1,25 @@
+{
+  "id": "ft4-count-big",
+  "group": "headline",
+  "nameZh": "数字冲击",
+  "descriptionZh": "超大数字冲击花字，突出关键数值",
+  "tags": [
+    "数字",
+    "冲击",
+    "重点"
+  ],
+  "fontRole": "display",
+  "sample": "大数字",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 56,
+    "tracking": -1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

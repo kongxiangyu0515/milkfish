@@ -1,0 +1,72 @@
+{
+  "id": "page-flip-chapter",
+  "version": "1.0.0",
+  "name": "Page Flip Chapter",
+  "nameZh": "翻页章节卡",
+  "category": "overlays",
+  "summary": "A book page rises in and turns a corner to reveal the chapter number.",
+  "summaryZh": "书本页面上浮，掀起一角翻页并露出章节序号。",
+  "useCases": [
+    "翻书章节、目录转场与叙事分段卡片画面。"
+  ],
+  "tags": ["scene-structure", "role-progress", "slot-center", "章节与总结", "结构", "翻页"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 360,
+    "defaultDurationMs": 3760,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 360 ms out. Map the page turn to the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "书页从下方上浮淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.64,
+      "description": "书页右上角掀起翻页，露出章节序号。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.43,
+      "description": "书页淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "chapterNumber",
+      "label": "Chapter number",
+      "labelZh": "章节序号",
+      "type": "number",
+      "description": "Chapter ordinal from 1 to 99.",
+      "defaultValue": 3,
+      "min": 1,
+      "max": 99,
+      "step": 1
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "章节标题",
+      "type": "string",
+      "description": "Single line, up to 16 Unicode code points.",
+      "defaultValue": "剪辑节奏"
+    }
+  ],
+  "defaultParams": {
+    "chapterNumber": 3,
+    "title": "剪辑节奏"
+  },
+  "aiDescription": "A book page rises in and turns a corner to reveal the chapter number. 书页从下方上浮淡入。 书页右上角掀起翻页，露出章节序号。 书页淡出 Keep 400 ms in and 360 ms out. Map the page turn to the remaining hold. CSS/GSAP: rise the page with easeOutCubic and grow the fold triangle with easeOutBack."
+}

@@ -1,0 +1,79 @@
+{
+  "id": "breadcrumb-trail",
+  "version": "1.0.0",
+  "name": "Breadcrumb Trail",
+  "nameZh": "面包屑导航",
+  "category": "overlays",
+  "summary": "Path crumbs reveal left to right with separators, ending on a highlighted current step.",
+  "summaryZh": "路径层级从左到右依次显现，最终停在当前高亮层级。",
+  "useCases": [
+    "Path navigation",
+    "Location indicator"
+  ],
+  "tags": ["scene-screen", "role-pointer", "章节与转场", "导航", "路径",
+    "breadcrumb",
+    "trail",
+    "location"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 600,
+    "holdMs": 2400,
+    "exitMs": 450,
+    "defaultDurationMs": 3450,
+    "minDurationMs": 1400,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entry and exit fixed. Allocate the remainder to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Reveal crumbs left to right with separators drawing between them.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 17,
+      "description": "Emphasize the current crumb with an accent tint.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 87,
+      "description": "Fade the trail while sliding left 24 units.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "path",
+      "label": "Path",
+      "labelZh": "路径层级",
+      "type": "string-list",
+      "description": "Two to five path segments.",
+      "defaultValue": [
+        "首页",
+        "教程",
+        "剪辑",
+        "字幕"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "path": [
+      "首页",
+      "教程",
+      "剪辑",
+      "字幕"
+    ]
+  },
+  "aiDescription": "Use a surface bar on the palette bg with inkPrimary crumbs. Reveal crumbs left to right with separators drawing between them. Emphasize the current crumb with an accent tint. Fade the trail while sliding left 24 units. Keep entry and exit fixed and allocate the remainder to the reading hold."
+}

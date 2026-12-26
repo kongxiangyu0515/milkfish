@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Place parallelogram stickers on separate tracks. Offset position keys by lane and splice shots during cover.",
+    "steps": [
+      "Stack horizontal lanes for lateral motion or vertical lanes for upward motion. Use accent, accentAlt, highlight, surface and optional accentSoft. Overscan skewed corners.",
+      "Place parallelogram stickers on separate tracks. Offset position keys by lane and splice shots during cover.",
+      "[0 ms] Send staggered strips from the chosen edge until every lane covers A.",
+      "[420 ms] Cut to B under full coverage. Maintain lane colors and slanted edges.",
+      "[540 ms] Continue strips in the same direction until B is clear.",
+      "Scale all three stages proportionally, preserving the covered cut interval."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 120,
+      "exitMs": 460,
+      "overlap": 0.65,
+      "edgeOverlap": 1
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Shear rectangle paths along travel. Offset Position keys by index and extend each strip beyond the comp.",
+    "steps": [
+      "Stack horizontal lanes for lateral motion or vertical lanes for upward motion. Use accent, accentAlt, highlight, surface and optional accentSoft. Overscan skewed corners.",
+      "Shear rectangle paths along travel. Offset Position keys by index and extend each strip beyond the comp.",
+      "[0 ms] Send staggered strips from the chosen edge until every lane covers A.",
+      "[420 ms] Cut to B under full coverage. Maintain lane colors and slanted edges.",
+      "[540 ms] Continue strips in the same direction until B is clear.",
+      "Scale all three stages proportionally, preserving the covered cut interval."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 120,
+      "exitMs": 460,
+      "overlap": 0.65,
+      "edgeOverlap": 1
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Translate overscanned polygons using staggered local progress and swap scene children during cover.",
+    "steps": [
+      "Stack horizontal lanes for lateral motion or vertical lanes for upward motion. Use accent, accentAlt, highlight, surface and optional accentSoft. Overscan skewed corners.",
+      "Translate overscanned polygons using staggered local progress and swap scene children during cover.",
+      "[0 ms] Send staggered strips from the chosen edge until every lane covers A.",
+      "[420 ms] Cut to B under full coverage. Maintain lane colors and slanted edges.",
+      "[540 ms] Continue strips in the same direction until B is clear.",
+      "Scale all three stages proportionally, preserving the covered cut interval."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 120,
+      "exitMs": 460,
+      "overlap": 0.65,
+      "edgeOverlap": 1
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Overlap strip overlays slightly to hide seams. Align the source cut to the fully covered interval.",
+    "steps": [
+      "Stack horizontal lanes for lateral motion or vertical lanes for upward motion. Use accent, accentAlt, highlight, surface and optional accentSoft. Overscan skewed corners.",
+      "Overlap strip overlays slightly to hide seams. Align the source cut to the fully covered interval.",
+      "[0 ms] Send staggered strips from the chosen edge until every lane covers A.",
+      "[420 ms] Cut to B under full coverage. Maintain lane colors and slanted edges.",
+      "[540 ms] Continue strips in the same direction until B is clear.",
+      "Scale all three stages proportionally, preserving the covered cut interval."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 120,
+      "exitMs": 460,
+      "overlap": 0.65,
+      "edgeOverlap": 1
+    }
+  }
+}

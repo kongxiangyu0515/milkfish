@@ -1,0 +1,35 @@
+{
+  "id": "ft11-laugh-track-caption",
+  "group": "caption",
+  "nameZh": "现场笑声音效字",
+  "descriptionZh": "画面角落标出全场爆笑的花字",
+  "tags": [
+    "笑声",
+    "爆笑",
+    "现场",
+    "综艺"
+  ],
+  "family": "emotion",
+  "scenario": "综艺名场面爆笑、棚内笑声反应标注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1600,
+  "slots": {
+    "text": "笑声短句，最多八字",
+    "note": "补充说明，最多十字",
+    "color": "取高亮色或强调色"
+  },
+  "fontRole": "display",
+  "sample": "全场笑到拍桌",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "torn"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ft7-pain-point-contrast-line",
+  "nameZh": "痛点暴击对比字",
+  "descriptionZh": "前半句扎心后半句翻盘形成暴击",
+  "tags": [
+    "痛点",
+    "暴击",
+    "反差"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "痛点反差暴击对比",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "前后反差短句，最多十四字",
+    "color": "选用警示红碰撞色令牌"
+  },
+  "fontRole": "display",
+  "sample": "以为省了，其实更贵",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 44,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "duotone"
+  }
+}

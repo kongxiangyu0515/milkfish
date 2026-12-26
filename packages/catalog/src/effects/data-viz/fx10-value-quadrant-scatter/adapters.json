@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Place product dots across a value quadrant and ring the best pick.",
+    "steps": [
+      "把卡片与文字拆成独立图层，编组到一个复合片段，按提示时间打上位置、缩放与不透明度关键帧。",
+      "0 毫秒（easeOutCubic）· 四象限坐标轴与轴标签淡入，象限底色分区出现。",
+      "420 毫秒（easeOutBack）· 产品散点逐个落下，最佳选择被光圈圈住并浮出名称。",
+      "3620 毫秒（easeInCubic）· 散点收缩到轴线交点后淡出。",
+      "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Drop each dot with a small overshoot, then sweep the highlight ring around the best value pick."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Place product dots across a value quadrant and ring the best pick.",
+    "steps": [
+      "每个元素各建一个形状图层，按行父级绑定到主卡片，再对变换与不透明度打关键帧。",
+      "0 毫秒（easeOutCubic）· 四象限坐标轴与轴标签淡入，象限底色分区出现。",
+      "420 毫秒（easeOutBack）· 产品散点逐个落下，最佳选择被光圈圈住并浮出名称。",
+      "3620 毫秒（easeInCubic）· 散点收缩到轴线交点后淡出。",
+      "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Drop each dot with a small overshoot, then sweep the highlight ring around the best value pick."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Place product dots across a value quadrant and ring the best pick.",
+    "steps": [
+      "用 useCurrentFrame 与 fps 推导每一帧，通过 resolvePhaseProgress 保证任意时刻都能重放。",
+      "0 毫秒（easeOutCubic）· 四象限坐标轴与轴标签淡入，象限底色分区出现。",
+      "420 毫秒（easeOutBack）· 产品散点逐个落下，最佳选择被光圈圈住并浮出名称。",
+      "3620 毫秒（easeInCubic）· 散点收缩到轴线交点后淡出。",
+      "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Drop each dot with a small overshoot, then sweep the highlight ring around the best value pick."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Place product dots across a value quadrant and ring the best pick.",
+    "steps": [
+      "把整组元素放在单独轨道上，按口播提示词触发每个节拍，保持入场与退场时长不变。",
+      "0 毫秒（easeOutCubic）· 四象限坐标轴与轴标签淡入，象限底色分区出现。",
+      "420 毫秒（easeOutBack）· 产品散点逐个落下，最佳选择被光圈圈住并浮出名称。",
+      "3620 毫秒（easeInCubic）· 散点收缩到轴线交点后淡出。",
+      "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Drop each dot with a small overshoot, then sweep the highlight ring around the best value pick."
+    }
+  }
+}

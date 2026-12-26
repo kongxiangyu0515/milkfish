@@ -1,0 +1,34 @@
+{
+  "id": "ft14-craft-reveal-headline",
+  "group": "headline",
+  "nameZh": "成品惊艳亮相大字",
+  "descriptionZh": "成品揭晓瞬间用大字压住惊艳感",
+  "tags": [
+    "成品",
+    "亮相",
+    "手作",
+    "惊艳"
+  ],
+  "family": "impact",
+  "scenario": "手作成品揭晓、前后对照与成品特写",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "成品短句，不超过十二字",
+    "color": "主字取 inkPrimary，双色块取 accentAlt"
+  },
+  "fontRole": "display",
+  "sample": "成品亮相 值了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

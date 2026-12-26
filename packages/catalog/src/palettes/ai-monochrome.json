@@ -1,0 +1,27 @@
+{
+  "id": "ai-monochrome",
+  "name": "AI Monochrome",
+  "nameZh": "AI 黑白",
+  "description": "Graphite type on light technical sheets with indigo accents.",
+  "descriptionZh": "浅色技术图表配石墨色文字和靛蓝强调色。",
+  "mode": "light",
+  "tags": [
+    "ai",
+    "technical"
+  ],
+  "tokens": {
+    "bg": "#F4F5F7",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#E6E9EF",
+    "inkPrimary": "#151722",
+    "inkSecondary": "#34384A",
+    "inkMuted": "#565D70",
+    "accent": "#4338CA",
+    "accentAlt": "#176A77",
+    "accentSoft": "#E2E0FF",
+    "stroke": "#84899A",
+    "highlight": "#F9DC81",
+    "danger": "#AD263A",
+    "success": "#006748"
+  }
+}

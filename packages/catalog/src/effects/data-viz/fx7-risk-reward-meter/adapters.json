@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Sweep two needles to their marks on shared gauge tracks.",
+    "steps": [
+      "Place a rounded card with a title.",
+      "Add two horizontal gauge tracks with low and high ends.",
+      "Sweep the risk needle and the expected-return needle to their marks.",
+      "Print the numeric value under each needle.",
+      "Caption the scale as an illustration, not a promise."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two needles at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate two needle positions from zero to their target marks.",
+    "steps": [
+      "Create a track and needle for risk and for expected return.",
+      "Animate each needle from the low end to its mark.",
+      "Fill the track portion behind each needle.",
+      "Add low and high end labels plus values.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two needles at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute needle offsets from the two level parameters.",
+    "steps": [
+      "Map risk and reward values to track offsets.",
+      "Animate offsets with an ease-out sweep.",
+      "Draw filled tracks and needles.",
+      "Print numeric values and end labels."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two needles at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer two gauges over a card and sync the needle markers.",
+    "steps": [
+      "Add the card and title.",
+      "Draw both gauge tracks and needles.",
+      "Show values and the illustration caption."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two needles at the center"
+    }
+  }
+}

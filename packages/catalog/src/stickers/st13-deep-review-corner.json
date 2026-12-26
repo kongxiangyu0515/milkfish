@@ -1,0 +1,28 @@
+{
+  "id": "st13-deep-review-corner",
+  "nameZh": "深度复盘角标",
+  "descriptionZh": "角标标示深度复盘章节",
+  "tags": [
+    "复盘",
+    "章节",
+    "角标",
+    "导航"
+  ],
+  "group": "focus",
+  "family": "navigation",
+  "scenario": "深度复盘段落的分节",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "锁定画面右下角，保持安全边距",
+    "color": "角线取互补强调色"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

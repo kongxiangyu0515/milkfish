@@ -1,0 +1,25 @@
+{
+  "id": "ft3-macro-warning",
+  "group": "headline",
+  "nameZh": "风险提示",
+  "descriptionZh": "醒目提示投资风险与免责",
+  "tags": [
+    "财经",
+    "风险",
+    "提示"
+  ],
+  "fontRole": "display",
+  "sample": "投资有风险入市需谨慎",
+  "textStyle": {
+    "fill": "danger",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 2,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft15-warranty-service-point",
+  "nameZh": "售后保障要点字",
+  "descriptionZh": "把售后年限与换新方式讲明白，承诺范围写得越清楚越可信",
+  "tags": [
+    "售后",
+    "保障",
+    "要点",
+    "服务"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "售后条款与保障范围镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "保障点不超过十字",
+    "period": "时长写在数值位",
+    "color": "条款色取描边色"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "stroke",
+    "weight": 700,
+    "fontSize": 32,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  },
+  "sample": "两年免费换新"
+}

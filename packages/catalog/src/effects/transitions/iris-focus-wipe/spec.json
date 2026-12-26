@@ -1,0 +1,84 @@
+{
+  "id": "iris-focus-wipe",
+  "version": "1.0.0",
+  "name": "Iris Focus Wipe",
+  "nameZh": "焦点光圈转场",
+  "category": "transitions",
+  "summary": "Close a rounded aperture on a chosen point and reopen on the next shot.",
+  "summaryZh": "圆角光圈向指定焦点收拢，对准十字标后展开。",
+  "useCases": [
+    "Product demos",
+    "Screen tutorials"
+  ],
+  "tags": ["scene-wipe", "role-transition", "遮罩转场", "擦除", "遮罩",
+    "iris",
+    "focus",
+    "transition"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 150,
+    "exitMs": 350,
+    "defaultDurationMs": 850,
+    "minDurationMs": 500,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Shrink a rounded rectangle from beyond all edges toward the percentage anchor.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 41,
+      "description": "Seal the aperture and cut at center beneath the registration marks.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 59,
+      "description": "Expand from the same anchor until B fills the frame.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "anchorX",
+      "label": "Anchor X",
+      "labelZh": "焦点X",
+      "description": "Focal position in percent",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "anchorY",
+      "label": "Anchor Y",
+      "labelZh": "焦点Y",
+      "description": "Focal position in percent",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "anchorX": 50,
+    "anchorY": 50
+  },
+  "aiDescription": "Shrink a rounded rectangle from beyond all edges toward the percentage anchor. Seal the aperture and cut at center beneath the registration marks. Expand from the same anchor until B fills the frame. Scale all three phases proportionally."
+}

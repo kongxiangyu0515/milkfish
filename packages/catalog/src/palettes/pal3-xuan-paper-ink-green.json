@@ -1,0 +1,28 @@
+{
+  "id": "pal3-xuan-paper-ink-green",
+  "name": "New Chinese Rice Paper Ink Green",
+  "nameZh": "新中式宣纸墨绿",
+  "description": "Warm rice paper with pine ink green, cinnabar seal red, and quiet gold accents.",
+  "descriptionZh": "温润宣纸底配松烟墨绿、朱砂印红与淡金点缀，适合新中式文化与美学内容。",
+  "mode": "light",
+  "tags": [
+    "chinese",
+    "paper",
+    "ink"
+  ],
+  "tokens": {
+    "bg": "#F3EEE2",
+    "surface": "#FBF8EF",
+    "surfaceAlt": "#E7DFCC",
+    "inkPrimary": "#1F2A24",
+    "inkSecondary": "#3C4A41",
+    "inkMuted": "#5D6B61",
+    "accent": "#2F6146",
+    "accentAlt": "#A6422F",
+    "accentSoft": "#D7E2D4",
+    "stroke": "#8E9A86",
+    "highlight": "#D9B45E",
+    "danger": "#A33128",
+    "success": "#2F6B4A"
+  }
+}

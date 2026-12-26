@@ -1,0 +1,69 @@
+{
+  "id": "sticky-note-peel",
+  "version": "1.0.0",
+  "name": "Sticky Note Peel",
+  "nameZh": "便利贴撕贴",
+  "category": "overlays",
+  "summary": "A sticky note drops in, sticks, then peels away from one corner.",
+  "summaryZh": "便利贴从上方旋落贴稳，随后掀起一角撕离。",
+  "useCases": [
+    "待办提醒、标注与口播提示便签画面。"
+  ],
+  "tags": ["scene-screen", "role-emphasis", "slot-center", "贴纸", "便签", "标注"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 2600,
+    "exitMs": 420,
+    "defaultDurationMs": 3440,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 420 ms out. Map the stick and peel to the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "便利贴从上方带旋转落下，回弹贴稳。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12.21,
+      "description": "便利贴保持贴稳，标签与正文完全显示。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 87.79,
+      "description": "便利贴掀起一角并旋离淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "note",
+      "label": "Note",
+      "labelZh": "便签正文",
+      "type": "string",
+      "description": "Single line, up to 28 Unicode code points.",
+      "defaultValue": "记得导出成片"
+    },
+    {
+      "key": "tag",
+      "label": "Tag",
+      "labelZh": "标签",
+      "type": "string",
+      "description": "Short corner label, up to 10 Unicode code points.",
+      "defaultValue": "提醒"
+    }
+  ],
+  "defaultParams": {
+    "note": "记得导出成片",
+    "tag": "提醒"
+  },
+  "aiDescription": "A sticky note drops in, sticks, then peels away from one corner. 便利贴从上方带旋转落下，回弹贴稳。 便利贴保持贴稳，标签与正文完全显示。 便利贴掀起一角并旋离淡出 Keep 420 ms in and 420 ms out. Map the stick and peel to the remaining hold. CSS/GSAP: rotate and drop the note with easeOutBack, then lift with easeInCubic."
+}

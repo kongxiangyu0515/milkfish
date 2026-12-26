@@ -1,0 +1,101 @@
+{
+  "id": "speaker-split-quote",
+  "nameZh": "访谈双区引言",
+  "name": "Speaker Split Quote",
+  "category": "talking-head",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 3000,
+    "exitMs": 340,
+    "defaultDurationMs": 3700,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 360 ms in and 340 ms out. Spread highlights over the first 80% of the remaining duration."
+  },
+  "summaryZh": "访谈片段用头像字标、姓名和身份标明出处，再逐行点亮引言。",
+  "version": "1.0.0",
+  "summary": "Pair a speaker monogram and byline with a line-by-line quotation highlight.",
+  "tags": ["scene-presenter", "role-quote", "人物与访谈", "口播", "访谈",
+    "podcast",
+    "interview",
+    "quote"
+  ],
+  "useCases": [
+    "访谈片段用头像字标、姓名和身份标明出处，再逐行点亮引言。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "monogram",
+      "label": "Monogram",
+      "labelZh": "头像字标",
+      "type": "string",
+      "description": "Single line, up to 3 Unicode code points.",
+      "defaultValue": "LZ"
+    },
+    {
+      "key": "speaker",
+      "label": "Speaker",
+      "labelZh": "发言人",
+      "type": "string",
+      "description": "Single line, up to 24 Unicode code points.",
+      "defaultValue": "林舟"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "labelZh": "身份",
+      "type": "string",
+      "description": "Single line, up to 32 Unicode code points.",
+      "defaultValue": "播客制作人"
+    },
+    {
+      "key": "lines",
+      "label": "Lines",
+      "labelZh": "引言",
+      "type": "string-list",
+      "description": "One to four lines, up to 32 characters each.",
+      "defaultValue": [
+        "好的采访，",
+        "从听懂对方的停顿开始。"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "monogram": "LZ",
+    "speaker": "林舟",
+    "role": "播客制作人",
+    "lines": [
+      "好的采访，",
+      "从听懂对方的停顿开始。"
+    ]
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "发言人与引言双区上浮",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.73,
+      "description": "前 80% 按行均分时间，从左向右铺开每行底色并点亮文字，最后 20% 保持全部高亮。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.81,
+      "description": "双区整体下沉淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Pair a speaker monogram and byline with a line-by-line quotation highlight. 横屏左侧显示头像、姓名和身份，右侧显示大引号与引言。竖屏和方屏改为上下排列。 发言人与引言双区上浮 前 80% 按行均分时间，从左向右铺开每行底色并点亮文字，最后 20% 保持全部高亮。 双区整体下沉淡出 Keep 360 ms in and 340 ms out. Spread highlights over the first 80% of the remaining duration. CSS/GSAP: Scale each highlight from its left edge in reading order."
+}

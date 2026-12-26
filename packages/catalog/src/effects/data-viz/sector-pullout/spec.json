@@ -1,0 +1,110 @@
+{
+  "id": "sector-pullout",
+  "version": "1.0.0",
+  "name": "Sector Pullout",
+  "nameZh": "份额拆解",
+  "category": "data-viz",
+  "summary": "A solid pie sweeps clockwise and separates the selected share along its bisector.",
+  "summaryZh": "实心饼图顺时针展开，选中扇区沿中线移出，引线标注占比。",
+  "useCases": [
+    "Market share",
+    "Budget breakdown"
+  ],
+  "tags": ["scene-metrics", "role-evidence", "数字与占比", "图表", "数据",
+    "pie",
+    "share",
+    "breakdown"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 700,
+    "holdMs": 1700,
+    "exitMs": 300,
+    "defaultDurationMs": 2700,
+    "minDurationMs": 1400,
+    "maxDurationMs": 7500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Sweep clockwise. Over the last 30% lift the accent slice along its bisector by 5% of the short side.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 26,
+      "description": "Lock the elbow leader to the selected percentage and retain the category list.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Reseat the slice before fading the chart.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "values",
+      "label": "Weights",
+      "labelZh": "权重",
+      "description": "Nonnegative numeric weights in label order, positive total",
+      "type": "string-list",
+      "defaultValue": [
+        46,
+        29,
+        17,
+        8
+      ]
+    },
+    {
+      "key": "labels",
+      "label": "Categories",
+      "labelZh": "分类",
+      "description": "One label per weight",
+      "type": "string-list",
+      "defaultValue": [
+        "Direct",
+        "Search",
+        "Social",
+        "Referral"
+      ]
+    },
+    {
+      "key": "focusIndex",
+      "label": "Selected slice",
+      "labelZh": "选中扇区",
+      "description": "Zero-based slice index",
+      "type": "number",
+      "defaultValue": 0,
+      "min": 0,
+      "max": 11,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "values": [
+      46,
+      29,
+      17,
+      8
+    ],
+    "labels": [
+      "Direct",
+      "Search",
+      "Social",
+      "Referral"
+    ],
+    "focusIndex": 0
+  },
+  "aiDescription": "Divide a solid circle by normalized weight. Start at noon. Put the legend on the right or below on narrow frames. Invalid totals show No data. Sweep clockwise. Over the last 30% lift the accent slice along its bisector by 5% of the short side. Lock the elbow leader to the selected percentage and retain the category list. Reseat the slice before fading the chart. Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+}

@@ -1,0 +1,80 @@
+{
+  "id": "fx7-key-date-stamp-card",
+  "version": "1.0.0",
+  "name": "Key Date Stamp Card",
+  "nameZh": "历史关键年份邮戳卡",
+  "category": "overlays",
+  "summary": "A postmark-style card stamps a key year with its event and a note.",
+  "summaryZh": "用邮戳样式卡片盖下关键年份，并配事件标题与备注。",
+  "useCases": [
+    "Historical milestones",
+    "Timeline anchors",
+    "Market history lessons"
+  ],
+  "tags": ["scene-finance", "role-evidence", "slot-center", "年份", "邮戳", "历史", "stamp", "date"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1500,
+    "maxDurationMs": 16000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Stamp the card down across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Stamp the year ring down and reveal the event title and note.",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "year",
+      "label": "Year",
+      "labelZh": "年份",
+      "type": "string",
+      "description": "The key year to stamp",
+      "defaultValue": "二〇〇八"
+    },
+    {
+      "key": "title",
+      "label": "Event",
+      "labelZh": "事件标题",
+      "type": "string",
+      "description": "The headline event for that year",
+      "defaultValue": "全球市场剧烈波动"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "labelZh": "备注",
+      "type": "string",
+      "description": "A short takeaway about the event",
+      "defaultValue": "分散配置更显重要"
+    }
+  ],
+  "defaultParams": {
+    "year": "二〇〇八",
+    "title": "全球市场剧烈波动",
+    "note": "分散配置更显重要"
+  },
+  "aiDescription": "Draw a postmark-style card with a dashed circular stamp containing the year, an event headline, and a short takeaway note. Stamp the ring down with a spring and fade the card out."
+}

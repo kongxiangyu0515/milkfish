@@ -1,0 +1,104 @@
+{
+  "id": "fx12-skill-tree-unfold",
+  "version": "1.0.0",
+  "name": "Skill Tree Unfold",
+  "nameZh": "技能树层级展开图",
+  "category": "data-viz",
+  "summary": "A root skill branches into sub skills that unfold their own key points one level at a time.",
+  "summaryZh": "主干技能向下分出多条支线，支线再展开要点并逐级锁定。",
+  "useCases": [
+    "技能体系、学习路径等层级讲解。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-list",
+    "层级",
+    "展开",
+    "skill",
+    "tree",
+    "hierarchy"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3940,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 320 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "根节点先落位，标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "连线向支线生长，支线节点依次弹出。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 56,
+      "description": "各支线展开要点标签，层级逐级锁定。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 16 个字。",
+      "type": "string",
+      "defaultValue": "技能树"
+    },
+    {
+      "key": "root",
+      "label": "Root",
+      "labelZh": "根节点",
+      "description": "主干技能名，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "核心技能"
+    },
+    {
+      "key": "branches",
+      "label": "Branches",
+      "labelZh": "支线",
+      "description": "3 至 5 条，格式为支线,要点。",
+      "type": "string-list",
+      "defaultValue": [
+        "表达,结构",
+        "检索,筛选",
+        "执行,复核"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "技能树",
+    "root": "核心技能",
+    "branches": [
+      "表达,结构",
+      "检索,筛选",
+      "执行,复核"
+    ]
+  },
+  "aiDescription": "Place the root skill at the top, grow connectors down to sub skills, then unfold one key point chip per branch. Stagger the growth so each level lands before the next. CSS/GSAP: animate connector length with a linear tween and pop each node and chip on arrival."
+}

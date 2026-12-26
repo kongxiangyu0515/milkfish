@@ -1,0 +1,28 @@
+{
+  "id": "st13-speed-gauge",
+  "nameZh": "速度表盘徽章",
+  "descriptionZh": "表盘徽章显示速度与加速成绩",
+  "tags": [
+    "速度",
+    "表盘",
+    "徽章",
+    "性能"
+  ],
+  "group": "focus",
+  "family": "numeric",
+  "scenario": "加速测试的速度读数",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "覆盖在仪表盘读数上",
+    "color": "刻度取高亮色"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "danger",
+    "highlight": "highlight",
+    "thickness": 9,
+    "rotation": 0,
+    "scale": 0.95
+  }
+}

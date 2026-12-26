@@ -1,0 +1,25 @@
+{
+  "id": "ft3-tech-score-callout",
+  "group": "headline",
+  "nameZh": "跑分标红",
+  "descriptionZh": "突出核心跑分与提升幅度",
+  "tags": [
+    "评测",
+    "跑分",
+    "数字"
+  ],
+  "fontRole": "sans",
+  "sample": "跑分提升近三成",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 0,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

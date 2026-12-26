@@ -1,0 +1,25 @@
+{
+  "id": "ft5-liability-caveat",
+  "group": "headline",
+  "nameZh": "责任豁免",
+  "descriptionZh": "免责声明与责任边界",
+  "tags": [
+    "法律",
+    "免责",
+    "责任"
+  ],
+  "fontRole": "sans",
+  "sample": "谁担责写清楚了吗",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

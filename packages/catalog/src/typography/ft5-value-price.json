@@ -1,0 +1,25 @@
+{
+  "id": "ft5-value-price",
+  "group": "headline",
+  "nameZh": "性价比标注",
+  "descriptionZh": "价格与价值对比标注",
+  "tags": [
+    "消费",
+    "性价比",
+    "价格"
+  ],
+  "fontRole": "display",
+  "sample": "同价位没一个能打",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

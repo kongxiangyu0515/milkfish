@@ -1,0 +1,21 @@
+{
+  "id": "ft2-billion-impact",
+  "group": "headline",
+  "nameZh": "亿级冲击",
+  "descriptionZh": "超大数字冲击展示亿级体量",
+  "tags": ["数字", "体量", "冲击"],
+  "fontRole": "display",
+  "sample": "三百亿资金",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 60,
+    "tracking": 0,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

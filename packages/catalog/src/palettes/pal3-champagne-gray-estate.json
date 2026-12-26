@@ -1,0 +1,28 @@
+{
+  "id": "pal3-champagne-gray-estate",
+  "name": "Champagne Gray Estate",
+  "nameZh": "地产轻奢香槟灰",
+  "description": "Warm greige stone, champagne gold trim, and espresso ink for refined property tours.",
+  "descriptionZh": "暖调高级灰石材配香槟金线条与咖啡墨色，适合轻奢楼盘与空间展示。",
+  "mode": "light",
+  "tags": [
+    "estate",
+    "champagne",
+    "luxury"
+  ],
+  "tokens": {
+    "bg": "#F0ECE4",
+    "surface": "#FAF8F3",
+    "surfaceAlt": "#E3DCD0",
+    "inkPrimary": "#24211D",
+    "inkSecondary": "#463F37",
+    "inkMuted": "#655C51",
+    "accent": "#886936",
+    "accentAlt": "#4D5E6E",
+    "accentSoft": "#E8DCC6",
+    "stroke": "#A89A87",
+    "highlight": "#E3C98B",
+    "danger": "#A43A32",
+    "success": "#376A54"
+  }
+}

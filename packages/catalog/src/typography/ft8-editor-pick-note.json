@@ -1,0 +1,34 @@
+{
+  "id": "ft8-editor-pick-note",
+  "nameZh": "编辑部推荐批注字",
+  "descriptionZh": "编辑手写批注式推荐短句",
+  "tags": [
+    "编辑部",
+    "推荐",
+    "批注",
+    "手写"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "编辑推荐、书评眉批与选品笔记",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "推荐语不超过十四字",
+    "color": "取批注色作强调"
+  },
+  "fontRole": "editorial",
+  "sample": "本期编辑力荐",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "accentSoft",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 32,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

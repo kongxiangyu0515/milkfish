@@ -1,0 +1,77 @@
+{
+  "id": "fx7-market-cycle-wave",
+  "version": "1.0.0",
+  "name": "Market Cycle Wave",
+  "nameZh": "经济周期波浪定位图",
+  "category": "data-viz",
+  "summary": "A wave is split into four economic phases and a marker drops on the current one.",
+  "summaryZh": "把经济周期波浪划成四个阶段，并用圆点标出当前所处阶段。",
+  "useCases": [
+    "Business cycle briefings",
+    "Macro market explainers",
+    "Investment outlook"
+  ],
+  "tags": ["scene-finance", "role-overview", "经济周期", "复苏", "繁荣", "衰退", "萧条", "cycle", "wave"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4050,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Draw the wave and drop the marker across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Draw the wave left to right and drop a marker on the current phase.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the chart",
+      "defaultValue": "经济周期定位"
+    },
+    {
+      "key": "currentPhase",
+      "label": "Current phase",
+      "labelZh": "当前阶段",
+      "type": "enum",
+      "description": "Phase to mark on the wave",
+      "defaultValue": "recovery",
+      "options": [
+        { "value": "recovery", "label": "Recovery", "labelZh": "复苏" },
+        { "value": "boom", "label": "Boom", "labelZh": "繁荣" },
+        { "value": "recession", "label": "Recession", "labelZh": "衰退" },
+        { "value": "slump", "label": "Slump", "labelZh": "萧条" }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "经济周期定位",
+    "currentPhase": "recovery"
+  },
+  "aiDescription": "Draw a smooth wave split into four economic phases: recovery, boom, recession and slump. Draw the wave left to right and drop a marker on the center of the current phase. Label each phase below its section."
+}

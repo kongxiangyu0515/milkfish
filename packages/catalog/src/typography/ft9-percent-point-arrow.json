@@ -1,0 +1,35 @@
+{
+  "id": "ft9-percent-point-arrow",
+  "group": "headline",
+  "nameZh": "百分点涨跌箭标字",
+  "descriptionZh": "百分点升降配合箭头强调变动",
+  "tags": [
+    "数字",
+    "百分比",
+    "涨跌",
+    "箭标"
+  ],
+  "family": "numeric",
+  "scenario": "利率与费率百分点变动口播",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "涨跌短语不超过十二字",
+    "number": "百分点数值带正负号",
+    "color": "上升取强调色下降取警示色"
+  },
+  "fontRole": "display",
+  "sample": "利率上调 0.25 个百分点",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 0,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "underline"
+  }
+}

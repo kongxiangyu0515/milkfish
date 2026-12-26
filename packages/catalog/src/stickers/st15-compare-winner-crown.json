@@ -1,0 +1,27 @@
+{
+  "id": "st15-compare-winner-crown",
+  "nameZh": "对比胜出皇冠",
+  "descriptionZh": "皇冠悬在胜出项上方，横评结论不用再补一句旁白",
+  "tags": [
+    "对比",
+    "胜出",
+    "皇冠",
+    "横评"
+  ],
+  "group": "focus",
+  "family": "infographic",
+  "scenario": "对比表格胜出列镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "悬停在胜出项上方，水平居中"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "highlight",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.9
+  }
+}

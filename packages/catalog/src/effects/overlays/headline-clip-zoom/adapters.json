@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A newspaper headline clip crops and zooms toward the lead phrase.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Scale a clipped headline region up while a selection frame tightens around the phrase.",
+      "[0 ms] Crop and zoom the headline region toward the lead phrase.",
+      "[450 ms] Hold the enlarged headline with the selection frame settled on the phrase.",
+      "[3150 ms] Fade the clipped headline back toward the full page.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2700,
+      "exitMs": 400,
+      "css_gsap": "hold the enlarged clip and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A newspaper headline clip crops and zooms toward the lead phrase.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Scale a clipped headline region up while a selection frame tightens around the phrase.",
+      "[0 ms] Crop and zoom the headline region toward the lead phrase.",
+      "[450 ms] Hold the enlarged headline with the selection frame settled on the phrase.",
+      "[3150 ms] Fade the clipped headline back toward the full page.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2700,
+      "exitMs": 400,
+      "css_gsap": "hold the enlarged clip and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A newspaper headline clip crops and zooms toward the lead phrase.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Scale a clipped headline region up while a selection frame tightens around the phrase.",
+      "[0 ms] Crop and zoom the headline region toward the lead phrase.",
+      "[450 ms] Hold the enlarged headline with the selection frame settled on the phrase.",
+      "[3150 ms] Fade the clipped headline back toward the full page.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2700,
+      "exitMs": 400,
+      "css_gsap": "hold the enlarged clip and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A newspaper headline clip crops and zooms toward the lead phrase.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Scale a clipped headline region up while a selection frame tightens around the phrase.",
+      "[0 ms] Crop and zoom the headline region toward the lead phrase.",
+      "[450 ms] Hold the enlarged headline with the selection frame settled on the phrase.",
+      "[3150 ms] Fade the clipped headline back toward the full page.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2700,
+      "exitMs": 400,
+      "css_gsap": "hold the enlarged clip and fade out as one group"
+    }
+  }
+}

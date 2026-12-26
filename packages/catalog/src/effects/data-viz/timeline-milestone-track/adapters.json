@@ -1,0 +1,75 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Animate a line mask and cut between aligned event captions.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in the track and first milestone.",
+      "400 ms (linear) — Advance evenly through 82% of hold. Update the card on arrival at each date. Use a vertical spine in portrait.",
+      "3800 ms (easeInQuad) — Fade out the track and card.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Tween stroke-dashoffset to zero by 82% of hold and step through dated captions."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Use Trim Paths and swap source text at each reached vertex.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in the track and first milestone.",
+      "400 ms (linear) — Advance evenly through 82% of hold. Update the card on arrival at each date. Use a vertical spine in portrait.",
+      "3800 ms (easeInQuad) — Fade out the track and card.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Tween stroke-dashoffset to zero by 82% of hold and step through dated captions."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Derive the active index by flooring the scaled distance along the spine.",
+    "steps": [
+      "Convert frame to milliseconds at 30 fps.",
+      "0 ms (easeOutCubic) — Fade in the track and first milestone.",
+      "400 ms (linear) — Advance evenly through 82% of hold. Update the card on arrival at each date. Use a vertical spine in portrait.",
+      "3800 ms (easeInQuad) — Fade out the track and card.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Tween stroke-dashoffset to zero by 82% of hold and step through dated captions."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Synchronize each release name to the instant its date lights up.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in the track and first milestone.",
+      "400 ms (linear) — Advance evenly through 82% of hold. Update the card on arrival at each date. Use a vertical spine in portrait.",
+      "3800 ms (easeInQuad) — Fade out the track and card.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Tween stroke-dashoffset to zero by 82% of hold and step through dated captions."
+    }
+  }
+}

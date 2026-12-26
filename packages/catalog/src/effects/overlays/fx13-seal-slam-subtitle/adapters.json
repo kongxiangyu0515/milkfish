@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Drop a stamped seal onto the frame with an impact ring, then slide the byline in beneath it.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutBack) — 印章由大缩小砸落，冲击环向外扩散。",
+      "512 ms (easeOutCubic) — 落款字幕自下方推入，印章轻微回弹。",
+      "3546 ms (easeInCubic) — 印章与字幕一同淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 520,
+      "holdMs": 3000,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate the seal scale from 1.6 to 1 with a back ease, expand a ring stroke with radius and fading stroke width, then slide the byline up from 18 px."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Drop a stamped seal onto the frame with an impact ring, then slide the byline in beneath it.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutBack) — 印章由大缩小砸落，冲击环向外扩散。",
+      "512 ms (easeOutCubic) — 落款字幕自下方推入，印章轻微回弹。",
+      "3546 ms (easeInCubic) — 印章与字幕一同淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 520,
+      "holdMs": 3000,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate the seal scale from 1.6 to 1 with a back ease, expand a ring stroke with radius and fading stroke width, then slide the byline up from 18 px."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drop a stamped seal onto the frame with an impact ring, then slide the byline in beneath it.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutBack) — 印章由大缩小砸落，冲击环向外扩散。",
+      "512 ms (easeOutCubic) — 落款字幕自下方推入，印章轻微回弹。",
+      "3546 ms (easeInCubic) — 印章与字幕一同淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 520,
+      "holdMs": 3000,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate the seal scale from 1.6 to 1 with a back ease, expand a ring stroke with radius and fading stroke width, then slide the byline up from 18 px."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Drop a stamped seal onto the frame with an impact ring, then slide the byline in beneath it.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutBack) — 印章由大缩小砸落，冲击环向外扩散。",
+      "512 ms (easeOutCubic) — 落款字幕自下方推入，印章轻微回弹。",
+      "3546 ms (easeInCubic) — 印章与字幕一同淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 520,
+      "holdMs": 3000,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate the seal scale from 1.6 to 1 with a back ease, expand a ring stroke with radius and fading stroke width, then slide the byline up from 18 px."
+    }
+  }
+}

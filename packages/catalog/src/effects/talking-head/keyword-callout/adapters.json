@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Build Keyword Callout with a skewed marker, centered text and a separate elbow arrow.",
+    "steps": [
+      "Create a 30 fps sequence and stack the graphics on overlay tracks.",
+      "Center the lead above the keyword. Wipe a translucent highlight parallelogram left to right, scaling the word from 72% through overshoot to 100%.",
+      "Wipe a slanted sticker with a linear mask below the word. Keyframe text scale 72/103/100%.",
+      "Finish drawing the accent elbow from the lower annotation to the marker. Keep the badge and lead fixed.",
+      "Pull the marker back to the left while shrinking and fading the whole group.",
+      "Keep the first 480 ms and final 400 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 480,
+      "holdMs": 1920,
+      "exitMs": 400,
+      "stretchMode": "hold",
+      "startScale": 0.72,
+      "pointerStart": 0.5
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Build Keyword Callout with a skewed marker, centered text and a separate elbow arrow.",
+    "steps": [
+      "Create a 30 fps composition with shape and text layers linked to palette controls.",
+      "Center the lead above the keyword. Wipe a translucent highlight parallelogram left to right, scaling the word from 72% through overshoot to 100%.",
+      "Skew a shape group and keyframe rectangle width with a pinned left edge. Trim Paths on the pointer.",
+      "Finish drawing the accent elbow from the lower annotation to the marker. Keep the badge and lead fixed.",
+      "Pull the marker back to the left while shrinking and fading the whole group.",
+      "Keep the first 480 ms and final 400 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 480,
+      "holdMs": 1920,
+      "exitMs": 400,
+      "stretchMode": "hold",
+      "startScale": 0.72,
+      "pointerStart": 0.5
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Build Keyword Callout with a skewed marker, centered text and a separate elbow arrow.",
+    "steps": [
+      "Read useCurrentFrame and fps, convert local frames to milliseconds and resolve phase progress.",
+      "Center the lead above the keyword. Wipe a translucent highlight parallelogram left to right, scaling the word from 72% through overshoot to 100%.",
+      "Scale the keyword about its baseline center. Grow a skewX rectangle and decrease arrow dash offset.",
+      "Finish drawing the accent elbow from the lower annotation to the marker. Keep the badge and lead fixed.",
+      "Pull the marker back to the left while shrinking and fading the whole group.",
+      "Keep the first 480 ms and final 400 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 480,
+      "holdMs": 1920,
+      "exitMs": 400,
+      "stretchMode": "hold",
+      "startScale": 0.72,
+      "pointerStart": 0.5
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Build Keyword Callout with a skewed marker, centered text and a separate elbow arrow.",
+    "steps": [
+      "Create a timed overlay group at shot start with separate graphic and caption layers.",
+      "Center the lead above the keyword. Wipe a translucent highlight parallelogram left to right, scaling the word from 72% through overshoot to 100%.",
+      "Place the marker below the keyword layer and time the pointer draw to the last half of entry.",
+      "Finish drawing the accent elbow from the lower annotation to the marker. Keep the badge and lead fixed.",
+      "Pull the marker back to the left while shrinking and fading the whole group.",
+      "Keep the first 480 ms and final 400 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 480,
+      "holdMs": 1920,
+      "exitMs": 400,
+      "stretchMode": "hold",
+      "startScale": 0.72,
+      "pointerStart": 0.5
+    }
+  }
+}

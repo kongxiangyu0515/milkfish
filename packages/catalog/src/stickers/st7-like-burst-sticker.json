@@ -1,0 +1,26 @@
+{
+  "id": "st7-like-burst-sticker",
+  "nameZh": "点赞爆灯贴纸",
+  "descriptionZh": "贴纸点亮点赞瞬间带动观众互动情绪",
+  "tags": [
+    "点赞",
+    "爆灯",
+    "情绪"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "点赞互动爆灯提示",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "靠近点赞按钮，保持轻快角度"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.95
+  }
+}

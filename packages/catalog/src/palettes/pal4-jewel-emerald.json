@@ -1,0 +1,28 @@
+{
+  "id": "pal4-jewel-emerald",
+  "name": "Jewel Emerald",
+  "nameZh": "高端珠宝祖母绿",
+  "description": "Deep emerald velvet with gold lettering for luxury jewelry.",
+  "descriptionZh": "祖母绿绒底托起金色文字，沉稳贵重，适合高端珠宝与腕表。",
+  "mode": "dark",
+  "tags": [
+    "luxury",
+    "emerald",
+    "jewel"
+  ],
+  "tokens": {
+    "bg": "#081310",
+    "surface": "#0F1C17",
+    "surfaceAlt": "#17291F",
+    "inkPrimary": "#EDF5EA",
+    "inkSecondary": "#CFE0C9",
+    "inkMuted": "#A6BCA2",
+    "accent": "#2E9E6B",
+    "accentAlt": "#D4AF37",
+    "accentSoft": "#12291E",
+    "stroke": "#5E7E6C",
+    "highlight": "#7FD9A8",
+    "danger": "#DD6E64",
+    "success": "#4FBE86"
+  }
+}

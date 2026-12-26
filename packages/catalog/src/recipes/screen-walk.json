@@ -1,0 +1,69 @@
+{
+  "id": "screen-walk",
+  "group": "demo",
+  "nameZh": "录屏操作讲解",
+  "descriptionZh": "开场、讲解、圈画证据、总结四段式",
+  "tags": [
+    "文稿",
+    "录屏操作讲解"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "browser-focus-window"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "iris-focus-wipe"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "bar-compare-chart"
+      }
+    }
+  ]
+}

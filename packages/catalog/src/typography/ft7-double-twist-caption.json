@@ -1,0 +1,33 @@
+{
+  "id": "ft7-double-twist-caption",
+  "nameZh": "反转再反转字幕",
+  "descriptionZh": "连续反转字幕把剧情推向意外结局",
+  "tags": [
+    "反转",
+    "剧情",
+    "意外"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "剧情连续反转揭示",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "连续反转短句，最多十六字",
+    "color": "选用撞色强调令牌"
+  },
+  "fontRole": "display",
+  "sample": "你以为结束了，其实才开始",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 0,
+    "enter": "shake",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "torn"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ft7-number-impact-headline",
+  "nameZh": "数字暴击大标题",
+  "descriptionZh": "超大数字标题放大关键数字的冲击",
+  "tags": [
+    "数字",
+    "标题",
+    "冲击"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "关键数字放大暴击",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "数字结论短句，最多十四字",
+    "color": "选用荧光高亮令牌"
+  },
+  "fontRole": "display",
+  "sample": "九成人都不知道的真相",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 54,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

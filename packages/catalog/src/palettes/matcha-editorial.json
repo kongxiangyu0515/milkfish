@@ -1,0 +1,27 @@
+{
+  "id": "matcha-editorial",
+  "name": "Matcha Editorial",
+  "nameZh": "抹茶纸刊",
+  "description": "Matcha green headings and ochre details on warm oat paper.",
+  "descriptionZh": "暖燕麦色纸面搭配抹茶绿标题与赭石色细节。",
+  "mode": "light",
+  "tags": [
+    "botanical",
+    "editorial"
+  ],
+  "tokens": {
+    "bg": "#F5F3EC",
+    "surface": "#EAE6DA",
+    "surfaceAlt": "#DFD9C8",
+    "inkPrimary": "#1A211B",
+    "inkSecondary": "#354638",
+    "inkMuted": "#505D50",
+    "accent": "#2D6A4F",
+    "accentAlt": "#B45309",
+    "accentSoft": "#C9DFC9",
+    "stroke": "#75806D",
+    "highlight": "#F3CE76",
+    "danger": "#A33132",
+    "success": "#106347"
+  }
+}

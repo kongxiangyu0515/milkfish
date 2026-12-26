@@ -1,0 +1,91 @@
+{
+  "id": "spec-row-duel",
+  "version": "1.0.0",
+  "name": "Spec Row Duel",
+  "nameZh": "逐项参数擂台",
+  "category": "data-viz",
+  "summary": "Compare two products using a separate winning direction per metric.",
+  "summaryZh": "VS 转折点亮右栏，按逐行规则标记数值，并列保留双标记。",
+  "useCases": [
+    "Phone comparisons",
+    "Hardware reviews"
+  ],
+  "tags": ["scene-compare", "role-compare", "评测与对比", "选购", "对照",
+    "products",
+    "comparison",
+    "specs",
+    "contrast-vs", "转折对比"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3600,
+    "exitMs": 300,
+    "defaultDurationMs": 4300,
+    "minDurationMs": 2300,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed and resize the hold interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade in fixed product headers.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9,
+      "description": "Sweep rows in order through 80%. During each final 30% check the preferred value on accentSoft or mark both ties ≈. Keep earlier rows.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93,
+      "description": "Hide rows from bottom to top.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "products",
+      "label": "Products",
+      "labelZh": "产品",
+      "description": "Two unique product names",
+      "type": "string-list",
+      "defaultValue": [
+        "甲",
+        "乙"
+      ]
+    },
+    {
+      "key": "rows",
+      "label": "Rows",
+      "labelZh": "参数行",
+      "description": "2–5 rows of metric,unit,A,B,min or max (five fields)",
+      "type": "string-list",
+      "defaultValue": [
+        "续航,h,12,10,max",
+        "重量,g,185,170,min"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "products": [
+      "甲",
+      "乙"
+    ],
+    "rows": [
+      "续航,h,12,10,max",
+      "重量,g,185,170,min"
+    ]
+  },
+  "aiDescription": "Fade in fixed product headers. Sweep rows in order through 80%. During each final 30% check the preferred value on accentSoft or mark both ties ≈. Keep earlier rows. Hide rows from bottom to top. Keep entrance and exit fixed and resize the hold interval."
+}

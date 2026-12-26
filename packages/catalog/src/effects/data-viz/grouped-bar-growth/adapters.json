@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Anchor each column at the baseline and stagger vertical scale keys by category.",
+    "steps": [
+      "Divide the width evenly by category and draw two bars per category, scaled by value over the shared peak.",
+      "Anchor each rectangle at its baseline and stagger vertical scale keys by category with overlapping ease-outs.",
+      "[0 ms] Grow both columns per category in input order, then hold final heights with the taller bar accent.",
+      "[3200 ms] Fade the entire plot while keeping bar heights fixed.",
+      "Keep entrance and exit fixed at 400 ms each and allocate the rest to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "overlap": 0.6,
+      "css_gsap": "hold the final heights and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Set shape anchors at the baseline and parent each value label to its column top.",
+    "steps": [
+      "Divide the width evenly by category and draw two bars per category, scaled by value over the shared peak.",
+      "Set shape anchors at the baseline and parent each value label to its column top via an expression.",
+      "[0 ms] Grow both columns per category in input order, then hold final heights with the taller bar accent.",
+      "[3200 ms] Fade the entire plot while keeping bar heights fixed.",
+      "Keep entrance and exit fixed at 400 ms each and allocate the rest to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "overlap": 0.6,
+      "css_gsap": "hold the final heights and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Map each series to rects with y equal to baseline minus height, offsetting local progress by index.",
+    "steps": [
+      "Divide the width evenly by category and draw two bars per category, scaled by value over the shared peak.",
+      "Map each series to rects with y equal to baseline minus height, offsetting local frame progress by category.",
+      "[0 ms] Grow both columns per category in input order, then hold final heights with the taller bar accent.",
+      "[3200 ms] Fade the entire plot while keeping bar heights fixed.",
+      "Keep entrance and exit fixed at 400 ms each and allocate the rest to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "overlap": 0.6,
+      "css_gsap": "hold the final heights and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Align column bottoms and delay successive growth clips across categories.",
+    "steps": [
+      "Divide the width evenly by category and draw two bars per category, scaled by value over the shared peak.",
+      "Align column bottoms and delay successive growth clips across categories with a slight overlap.",
+      "[0 ms] Grow both columns per category in input order, then hold final heights with the taller bar accent.",
+      "[3200 ms] Fade the entire plot while keeping bar heights fixed.",
+      "Keep entrance and exit fixed at 400 ms each and allocate the rest to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "overlap": 0.6,
+      "css_gsap": "hold the final heights and fade out as one group"
+    }
+  }
+}

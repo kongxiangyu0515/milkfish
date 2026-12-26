@@ -1,0 +1,33 @@
+{
+  "id": "ft7-variety-spring-pop",
+  "nameZh": "综艺弹簧爆字",
+  "descriptionZh": "弹簧弹跳大字模拟综艺花字爆点",
+  "tags": [
+    "综艺",
+    "弹跳",
+    "爆点"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "综艺感弹跳爆点花字",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "综艺爆点短句，最多十字",
+    "color": "选用明快撞色令牌"
+  },
+  "fontRole": "display",
+  "sample": "哇塞，这也行",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 1,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

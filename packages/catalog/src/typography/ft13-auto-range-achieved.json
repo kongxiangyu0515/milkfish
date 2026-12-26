@@ -1,0 +1,35 @@
+{
+  "id": "ft13-auto-range-achieved",
+  "nameZh": "续航实测达成率字",
+  "descriptionZh": "标注实测续航与标称续航的达成率",
+  "tags": [
+    "新能源",
+    "续航",
+    "实测",
+    "达成率",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "新能源车续航实测结论",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "十二字以内达成率结论",
+    "color": "达成率取向好语义色"
+  },
+  "fontRole": "display",
+  "sample": "实测达成八成五",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

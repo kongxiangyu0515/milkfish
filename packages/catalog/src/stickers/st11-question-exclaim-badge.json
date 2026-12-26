@@ -1,0 +1,28 @@
+{
+  "id": "st11-question-exclaim-badge",
+  "group": "focus",
+  "nameZh": "惊叹问号徽章",
+  "descriptionZh": "放大问号的惊叹徽章标注",
+  "tags": [
+    "问号",
+    "惊叹",
+    "徽章",
+    "疑问"
+  ],
+  "family": "impact",
+  "scenario": "冷知识提问标注、悬念疑问引导",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "圈住疑问对象，保持安全边距",
+    "color": "取警示色或强调色"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 8,
+    "rotation": 6,
+    "scale": 1.05
+  }
+}

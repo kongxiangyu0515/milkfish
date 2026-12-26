@@ -1,0 +1,67 @@
+{
+  "id": "rcp4-legal-rights-guide",
+  "group": "explain",
+  "nameZh": "法律维权指南",
+  "descriptionZh": "红线开场、流程讲解、条款证据、维权清单、条款引用与行动总结。",
+  "tags": [
+    "法律",
+    "维权",
+    "指南"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft5-legal-redline"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "step-flow-cards",
+        "overlay": {
+          "typographyId": "ft5-statute-cite"
+        }
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "clause-spotlight-loupe",
+        "overlay": {
+          "stickerId": "st5-gavel-seal"
+        },
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal",
+        "overlay": {
+          "typographyId": "ft5-liability-caveat"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-policy-clause"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "id": "rcp4-viral-hook-cut",
+  "group": "demo",
+  "nameZh": "爆款前三秒快剪",
+  "descriptionZh": "冷开场钩子、快节奏转场、圈画聚焦与结论落版，三秒内抓住注意力。",
+  "tags": [
+    "爆款",
+    "快剪",
+    "开场"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft6-hook-cold-open"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "film-flash-cut",
+        "sfxHint": "whoosh"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "st6-hand-double-circle"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "fx7-summary-verdict-banner"
+      }
+    }
+  ]
+}

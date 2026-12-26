@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Slice the headline into bands and offset them in a deterministic glitch burst that settles clean.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 条带从两端撕开，标题在错位中显现。",
+      "518 ms (linear) — 条带抖动逐渐收敛，双色残影对齐主字。",
+      "3140 ms (easeInCubic) — 条带再次撕开并整体淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "clip the headline into horizontal bands with clipPath and offset each band with translateX driven by absolute sine waves, then settle every band to zero offset."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Slice the headline into bands and offset them in a deterministic glitch burst that settles clean.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 条带从两端撕开，标题在错位中显现。",
+      "518 ms (linear) — 条带抖动逐渐收敛，双色残影对齐主字。",
+      "3140 ms (easeInCubic) — 条带再次撕开并整体淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "clip the headline into horizontal bands with clipPath and offset each band with translateX driven by absolute sine waves, then settle every band to zero offset."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Slice the headline into bands and offset them in a deterministic glitch burst that settles clean.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 条带从两端撕开，标题在错位中显现。",
+      "518 ms (linear) — 条带抖动逐渐收敛，双色残影对齐主字。",
+      "3140 ms (easeInCubic) — 条带再次撕开并整体淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "clip the headline into horizontal bands with clipPath and offset each band with translateX driven by absolute sine waves, then settle every band to zero offset."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Slice the headline into bands and offset them in a deterministic glitch burst that settles clean.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 条带从两端撕开，标题在错位中显现。",
+      "518 ms (linear) — 条带抖动逐渐收敛，双色残影对齐主字。",
+      "3140 ms (easeInCubic) — 条带再次撕开并整体淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 2600,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "clip the headline into horizontal bands with clipPath and offset each band with translateX driven by absolute sine waves, then settle every band to zero offset."
+    }
+  }
+}

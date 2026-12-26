@@ -1,0 +1,25 @@
+{
+  "id": "ft6-duo-keyword-split",
+  "nameZh": "双色关键词",
+  "descriptionZh": "一行两色区分主次关键词",
+  "tags": [
+    "字幕",
+    "双色",
+    "关键词"
+  ],
+  "group": "headline",
+  "fontRole": "sans",
+  "sample": "先看结论再看原因",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

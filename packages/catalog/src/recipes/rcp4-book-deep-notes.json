@@ -1,0 +1,61 @@
+{
+  "id": "rcp4-book-deep-notes",
+  "group": "explain",
+  "nameZh": "深度拆书笔记",
+  "descriptionZh": "书名开场、层层拆解、原文高亮、金句引用、清单回顾与一页结论。",
+  "tags": [
+    "拆书",
+    "笔记",
+    "阅读"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft2-newspaper-masthead"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "fx9-iceberg-surface-deep"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "article-highlight",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft2-magazine-pullquote"
+        }
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft2-bottom-line-bar"
+        }
+      }
+    }
+  ]
+}

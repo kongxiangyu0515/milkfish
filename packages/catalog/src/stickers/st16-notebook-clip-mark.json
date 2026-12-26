@@ -1,0 +1,26 @@
+{
+  "id": "st16-notebook-clip-mark",
+  "nameZh": "笔记本回形针标",
+  "descriptionZh": "用回形针框标住笔记重点页",
+  "tags": [
+    "笔记本",
+    "回形针",
+    "标注"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "笔记本重点页标注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "夹住重点页边角，避免遮挡正文"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "inkMuted",
+    "highlight": "accent",
+    "thickness": 4,
+    "rotation": 6,
+    "scale": 0.85
+  }
+}

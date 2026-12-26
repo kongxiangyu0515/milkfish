@@ -1,0 +1,81 @@
+{
+  "id": "fx12-digital-scanline-wipe",
+  "version": "1.0.0",
+  "name": "Digital Scanline Wipe",
+  "nameZh": "数字扫描线切场转场",
+  "category": "transitions",
+  "summary": "Stacked scanlines sweep down the frame and reveal the next shot band by band.",
+  "summaryZh": "多条扫描线自上而下扫过，线条穿过处逐段露出下一镜。",
+  "useCases": [
+    "科技感切镜、数据面板切换等过场。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "遮罩转场",
+    "擦除",
+    "scanline",
+    "wipe",
+    "digital"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 160,
+    "exitMs": 420,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 600,
+    "maxDurationMs": 2400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "上一镜压暗，扫描线自顶部亮起。",
+      "easing": "linear"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8,
+      "description": "扫描线向下推进，所过之处露出下一镜。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 52,
+      "description": "整屏切换完成，残留线继续下扫。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 88,
+      "description": "扫描线与闪光收尾。",
+      "easing": "easeOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "lines",
+      "label": "Scanlines",
+      "labelZh": "扫描线条数",
+      "description": "6 至 14 条。",
+      "type": "number",
+      "defaultValue": 9,
+      "min": 6,
+      "max": 14,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "lines": 9
+  },
+  "aiDescription": "Split the frame into horizontal bands, sweep a scanline from top to bottom, and reveal the next shot inside each band as the line passes. CSS/GSAP: animate each band's clip rect height on a small stagger and slide the accent scanline with a linear tween."
+}

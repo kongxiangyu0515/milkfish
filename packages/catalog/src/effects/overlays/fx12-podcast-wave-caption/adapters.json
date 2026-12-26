@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A lower-third caption bar carries looping wave bars on both sides and the current spoken line in the middle.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 字幕条从底部升起，两侧声波先出现。",
+      "456 ms (linear) — 声波按循环节奏起伏，字幕逐字浮现。",
+      "2660 ms (easeOutCubic) — 进度细线推到当前播放位置。",
+      "3496 ms (easeInQuad) — 字幕条下沉淡出。",
+      "Keep 300 ms in and 300 ms out. Repeat 3200 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "animate each bar's scaleY on a loop and widen the underline with the progress value."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A lower-third caption bar carries looping wave bars on both sides and the current spoken line in the middle.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 字幕条从底部升起，两侧声波先出现。",
+      "456 ms (linear) — 声波按循环节奏起伏，字幕逐字浮现。",
+      "2660 ms (easeOutCubic) — 进度细线推到当前播放位置。",
+      "3496 ms (easeInQuad) — 字幕条下沉淡出。",
+      "Keep 300 ms in and 300 ms out. Repeat 3200 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "animate each bar's scaleY on a loop and widen the underline with the progress value."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A lower-third caption bar carries looping wave bars on both sides and the current spoken line in the middle.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 字幕条从底部升起，两侧声波先出现。",
+      "456 ms (linear) — 声波按循环节奏起伏，字幕逐字浮现。",
+      "2660 ms (easeOutCubic) — 进度细线推到当前播放位置。",
+      "3496 ms (easeInQuad) — 字幕条下沉淡出。",
+      "Keep 300 ms in and 300 ms out. Repeat 3200 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "animate each bar's scaleY on a loop and widen the underline with the progress value."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A lower-third caption bar carries looping wave bars on both sides and the current spoken line in the middle.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 字幕条从底部升起，两侧声波先出现。",
+      "456 ms (linear) — 声波按循环节奏起伏，字幕逐字浮现。",
+      "2660 ms (easeOutCubic) — 进度细线推到当前播放位置。",
+      "3496 ms (easeInQuad) — 字幕条下沉淡出。",
+      "Keep 300 ms in and 300 ms out. Repeat 3200 ms cycles during hold, trimming the last cycle. Scrub once across the entire shot."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 3200,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "animate each bar's scaleY on a loop and widen the underline with the progress value."
+    }
+  }
+}

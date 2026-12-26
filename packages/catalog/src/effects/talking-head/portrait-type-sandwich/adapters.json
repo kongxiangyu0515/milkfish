@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Reveal a title between a portrait panel and the isolated speaker.",
+    "steps": [
+      "Duplicate the host track, cut out the upper copy and insert text between tracks. Widen a centered rectangular mask below them.",
+      "0–400 ms, cubic out. Open the vertical surface panel from its center. At 35% of entry raise the accent title by 8 short-edge units behind the face.",
+      "Hold the cutout above the type. Keep overlap below one fifth of the letter height at the crown.",
+      "Final 200 ms, quadratic in. Lower and fade the title first, then contract the backdrop. Keep the speaker visible.",
+      "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 1600,
+      "exitMs": 200,
+      "titleDelayMs": 140,
+      "riseUnits": 8,
+      "css_gsap": "Tween panel scaleX from 0 with center origin. At 0.14 s tween the middle layer from y:8vmin and opacity:0. Keep the host above both."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Reveal a title between a portrait panel and the isolated speaker.",
+    "steps": [
+      "Place the heading behind a roto duplicate. Animate mask expansion horizontally and key the title baseline at 140 and 400 ms.",
+      "0–400 ms, cubic out. Open the vertical surface panel from its center. At 35% of entry raise the accent title by 8 short-edge units behind the face.",
+      "Hold the cutout above the type. Keep overlap below one fifth of the letter height at the crown.",
+      "Final 200 ms, quadratic in. Lower and fade the title first, then contract the backdrop. Keep the speaker visible.",
+      "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 1600,
+      "exitMs": 200,
+      "titleDelayMs": 140,
+      "riseUnits": 8,
+      "css_gsap": "Tween panel scaleX from 0 with center origin. At 0.14 s tween the middle layer from y:8vmin and opacity:0. Keep the host above both."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Reveal a title between a portrait panel and the isolated speaker.",
+    "steps": [
+      "Render the panel, text and head in paint order. Interpolate baseline from +8 to 0 after entry fraction 0.35.",
+      "0–400 ms, cubic out. Open the vertical surface panel from its center. At 35% of entry raise the accent title by 8 short-edge units behind the face.",
+      "Hold the cutout above the type. Keep overlap below one fifth of the letter height at the crown.",
+      "Final 200 ms, quadratic in. Lower and fade the title first, then contract the backdrop. Keep the speaker visible.",
+      "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 1600,
+      "exitMs": 200,
+      "titleDelayMs": 140,
+      "riseUnits": 8,
+      "css_gsap": "Tween panel scaleX from 0 with center origin. At 0.14 s tween the middle layer from y:8vmin and opacity:0. Keep the host above both."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Reveal a title between a portrait panel and the isolated speaker.",
+    "steps": [
+      "Pin a foreground cutout to the face box. Time the rear title independently of the expanding portrait matte.",
+      "0–400 ms, cubic out. Open the vertical surface panel from its center. At 35% of entry raise the accent title by 8 short-edge units behind the face.",
+      "Hold the cutout above the type. Keep overlap below one fifth of the letter height at the crown.",
+      "Final 200 ms, quadratic in. Lower and fade the title first, then contract the backdrop. Keep the speaker visible.",
+      "Keep entrance at 400 ms and exit at 200 ms. Extend or trim only the middle pose."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 1600,
+      "exitMs": 200,
+      "titleDelayMs": 140,
+      "riseUnits": 8,
+      "css_gsap": "Tween panel scaleX from 0 with center origin. At 0.14 s tween the middle layer from y:8vmin and opacity:0. Keep the host above both."
+    }
+  }
+}

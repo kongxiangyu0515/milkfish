@@ -1,0 +1,59 @@
+{
+  "id": "short-form-viral-reel",
+  "name": "Short-Form Viral Reel",
+  "nameZh": "竖屏节奏短片 · 动作接切",
+  "vertical": "general",
+  "description": "Teach a match cut in a short loop with a spoken cue, a fast cut and a foreground wipe back to the opening.",
+  "descriptionZh": "用口播提示和快速接切示范动作匹配，再借前景遮挡回到开头。",
+  "recommendedPaletteId": "creator-pop",
+  "recommendedAspectRatio": "9:16",
+  "shots": [
+    {
+      "effectId": "portrait-type-sandwich",
+      "durationMs": 1200,
+      "params": {
+        "title": "无缝接切"
+      },
+      "note": "手从左侧入画，标题压在人物身后。 / Bring a hand in from the left with the title behind the host."
+    },
+    {
+      "effectId": "phrase-tracker",
+      "durationMs": 1500,
+      "params": {
+        "chunks": [
+          "看方向",
+          "找落点",
+          "切！"
+        ]
+      },
+      "note": "让重音贴住手势。 / Time each word to the gesture."
+    },
+    {
+      "effectId": "velocity-match-cut",
+      "durationMs": 500,
+      "params": {
+        "direction": "left-to-right"
+      },
+      "note": "动作最快时切到第二个场景。 / Cut to the second scene at peak speed."
+    },
+    {
+      "effectId": "keyword-callout",
+      "durationMs": 1800,
+      "params": {
+        "leadText": "前后两镜",
+        "keyword": "同向运动",
+        "annotation": "让视线跟上手势",
+        "badgeText": "接切要点"
+      },
+      "note": "定格一拍强调方向。 / Pause for one beat to underline the direction."
+    },
+    {
+      "effectId": "foreground-pass",
+      "durationMs": 500,
+      "params": {
+        "direction": "left-to-right"
+      },
+      "note": "让手掌遮满画面，接回首帧。 / Cover the lens with the palm and return to the opening frame."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ft3-case-hook",
+  "group": "headline",
+  "nameZh": "案例开场钩子",
+  "descriptionZh": "用一个反常识开场抓住注意力",
+  "tags": [
+    "案例",
+    "商业",
+    "开场"
+  ],
+  "fontRole": "display",
+  "sample": "这家公司只做对一件事",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

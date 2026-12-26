@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Tap, scroll and zoom inside a stationary phone shell.",
+    "steps": [
+      "边框贴纸锁定、内轨蒙版打点",
+      "横机身居右，左侧操作词。竖机身居中占高 84%。方机身占高 78%，标题置顶。",
+      "enter 400 ms (easeOutCubic) · 圆角机身、听筒和内部裁切区上移 40",
+      "hold 3000 ms (linear) · 0–15% 在 (x,y) 扩散 accent 触环，15–50% 内容上移 scroll，50–75% 围绕 (x,y−scroll) 缩放内层，偶奇遮片留宽 34%、高 16% 的圆角孔",
+      "exit 400 ms (easeInQuad) · 恢复比例并撤罩。无圆形副本。",
+      "Keep 400 ms in and 400 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "Clip overflow and transform the content around the scrolled tap point."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Tap, scroll and zoom inside a stationary phone shell.",
+    "steps": [
+      "clipPath 内嵌变换组，按帧号 × 1000 ÷ 30 计算毫秒。",
+      "横机身居右，左侧操作词。竖机身居中占高 84%。方机身占高 78%，标题置顶。",
+      "enter 400 ms (easeOutCubic) · 圆角机身、听筒和内部裁切区上移 40",
+      "hold 3000 ms (linear) · 0–15% 在 (x,y) 扩散 accent 触环，15–50% 内容上移 scroll，50–75% 围绕 (x,y−scroll) 缩放内层，偶奇遮片留宽 34%、高 16% 的圆角孔",
+      "exit 400 ms (easeInQuad) · 恢复比例并撤罩。无圆形副本。",
+      "Keep 400 ms in and 400 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "Clip overflow and transform the content around the scrolled tap point."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Tap, scroll and zoom inside a stationary phone shell.",
+    "steps": [
+      "固定机壳加内容预合成",
+      "横机身居右，左侧操作词。竖机身居中占高 84%。方机身占高 78%，标题置顶。",
+      "enter 400 ms (easeOutCubic) · 圆角机身、听筒和内部裁切区上移 40",
+      "hold 3000 ms (linear) · 0–15% 在 (x,y) 扩散 accent 触环，15–50% 内容上移 scroll，50–75% 围绕 (x,y−scroll) 缩放内层，偶奇遮片留宽 34%、高 16% 的圆角孔",
+      "exit 400 ms (easeInQuad) · 恢复比例并撤罩。无圆形副本。",
+      "Keep 400 ms in and 400 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "Clip overflow and transform the content around the scrolled tap point."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Tap, scroll and zoom inside a stationary phone shell.",
+    "steps": [
+      "点按后跟滚至目标并停帧。",
+      "横机身居右，左侧操作词。竖机身居中占高 84%。方机身占高 78%，标题置顶。",
+      "enter 400 ms (easeOutCubic) · 圆角机身、听筒和内部裁切区上移 40",
+      "hold 3000 ms (linear) · 0–15% 在 (x,y) 扩散 accent 触环，15–50% 内容上移 scroll，50–75% 围绕 (x,y−scroll) 缩放内层，偶奇遮片留宽 34%、高 16% 的圆角孔",
+      "exit 400 ms (easeInQuad) · 恢复比例并撤罩。无圆形副本。",
+      "Keep 400 ms in and 400 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "Clip overflow and transform the content around the scrolled tap point."
+    }
+  }
+}

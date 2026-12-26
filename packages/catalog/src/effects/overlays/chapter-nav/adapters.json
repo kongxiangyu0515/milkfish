@@ -1,0 +1,46 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Place section tabs in a row and slide a marker under the active one.",
+    "steps": [
+      "Place section labels in a horizontal bar.",
+      "Rise the tabs into a row with staggered starts.",
+      "[600 ms] Slide a marker underline to the active chapter and tint its label.",
+      "[3200 ms] Slide the nav bar down and fade."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2600, "exitMs": 500, "activeIndex": 2 }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate the marker position with an ease and tint the active label.",
+    "steps": [
+      "Place section labels in a horizontal bar.",
+      "Rise the tabs into a row with staggered starts.",
+      "[600 ms] Slide a marker underline to the active chapter and tint its label.",
+      "[3200 ms] Slide the nav bar down and fade."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2600, "exitMs": 500, "activeIndex": 2 }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive the marker x position and label color from frame and fps.",
+    "steps": [
+      "Place section labels in a horizontal bar.",
+      "Rise the tabs into a row with staggered starts.",
+      "[600 ms] Slide a marker underline to the active chapter and tint its label.",
+      "[3200 ms] Slide the nav bar down and fade."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2600, "exitMs": 500, "activeIndex": 2 }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Composite section labels and slide the marker by keyframed position.",
+    "steps": [
+      "Place section labels in a horizontal bar.",
+      "Rise the tabs into a row with staggered starts.",
+      "[600 ms] Slide a marker underline to the active chapter and tint its label.",
+      "[3200 ms] Slide the nav bar down and fade."
+    ],
+    "keyParameters": { "enterMs": 600, "holdMs": 2600, "exitMs": 500, "activeIndex": 2 }
+  }
+}

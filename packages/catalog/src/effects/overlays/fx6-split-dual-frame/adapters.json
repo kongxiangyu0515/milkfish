@@ -1,0 +1,90 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Slide the two framed panels in from opposite edges while the divider grows from the center and the versus badge pops in.",
+      "360 ms (linear) — Hold the split, lift the focused side and keep the versus badge breathing.",
+      "2760 ms (easeInCubic) — Retract both framed panels toward their outer edges and fade the divider.",
+      "Keep the 360 ms entrance and 300 ms exit. Stretch only the held split composition."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "leftLabel": "A",
+      "rightLabel": "B",
+      "focus": "balanced",
+      "css_gsap": "Use two clipped panels that translate in from opposite sides; pop the badge with a scale spring around the divider origin."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Slide the two framed panels in from opposite edges while the divider grows from the center and the versus badge pops in.",
+      "360 ms (linear) — Hold the split, lift the focused side and keep the versus badge breathing.",
+      "2760 ms (easeInCubic) — Retract both framed panels toward their outer edges and fade the divider.",
+      "Keep the 360 ms entrance and 300 ms exit. Stretch only the held split composition."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "leftLabel": "A",
+      "rightLabel": "B",
+      "focus": "balanced",
+      "css_gsap": "Use two clipped panels that translate in from opposite sides; pop the badge with a scale spring around the divider origin."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Slide the two framed panels in from opposite edges while the divider grows from the center and the versus badge pops in.",
+      "360 ms (linear) — Hold the split, lift the focused side and keep the versus badge breathing.",
+      "2760 ms (easeInCubic) — Retract both framed panels toward their outer edges and fade the divider.",
+      "Keep the 360 ms entrance and 300 ms exit. Stretch only the held split composition."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "leftLabel": "A",
+      "rightLabel": "B",
+      "focus": "balanced",
+      "css_gsap": "Use two clipped panels that translate in from opposite sides; pop the badge with a scale spring around the divider origin."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Slide the two framed panels in from opposite edges while the divider grows from the center and the versus badge pops in.",
+      "360 ms (linear) — Hold the split, lift the focused side and keep the versus badge breathing.",
+      "2760 ms (easeInCubic) — Retract both framed panels toward their outer edges and fade the divider.",
+      "Keep the 360 ms entrance and 300 ms exit. Stretch only the held split composition."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "leftLabel": "A",
+      "rightLabel": "B",
+      "focus": "balanced",
+      "css_gsap": "Use two clipped panels that translate in from opposite sides; pop the badge with a scale spring around the divider origin."
+    }
+  }
+}

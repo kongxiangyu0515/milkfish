@@ -1,0 +1,64 @@
+{
+  "id": "rcp2-macro-lecture",
+  "group": "explain",
+  "nameZh": "宏观财经科普",
+  "descriptionZh": "论点开场、贡献证据、趋势讲解、数据对照、结论与来源标注",
+  "tags": [
+    "财经",
+    "宏观",
+    "科普"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-macro-thesis"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "macro-contribution-bridge",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "trend-knee-pin"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "bar-compare-chart",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-macro-verdict"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-source-line"
+        }
+      }
+    }
+  ]
+}

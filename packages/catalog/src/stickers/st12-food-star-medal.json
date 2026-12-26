@@ -1,0 +1,27 @@
+{
+  "id": "st12-food-star-medal",
+  "group": "focus",
+  "nameZh": "探店星级勋章",
+  "descriptionZh": "星级勋章给探店体验打出评分",
+  "tags": [
+    "探店",
+    "星级",
+    "勋章",
+    "美食"
+  ],
+  "family": "numeric",
+  "scenario": "探店评分、菜品推荐指数",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "放在评分旁侧，可轻微旋转"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accentAlt",
+    "highlight": "highlight",
+    "thickness": 6,
+    "rotation": 12,
+    "scale": 0.88
+  }
+}

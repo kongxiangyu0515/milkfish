@@ -1,0 +1,35 @@
+{
+  "id": "ft11-archive-dossier-reveal",
+  "group": "headline",
+  "nameZh": "悬疑档案揭秘字",
+  "descriptionZh": "档案袋揭开真相的悬疑揭秘字",
+  "tags": [
+    "悬疑",
+    "档案",
+    "揭秘",
+    "真相"
+  ],
+  "family": "impact",
+  "scenario": "悬疑故事揭秘、案件档案真相揭晓",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "档案标题，最多十二字",
+    "caseNo": "档案编号，最多八字",
+    "color": "取强调色或警示色"
+  },
+  "fontRole": "display",
+  "sample": "尘封档案终揭晓",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 3,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "stamp"
+  }
+}

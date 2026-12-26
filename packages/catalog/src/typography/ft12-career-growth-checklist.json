@@ -1,0 +1,34 @@
+{
+  "id": "ft12-career-growth-checklist",
+  "group": "headline",
+  "nameZh": "职场成长清单字",
+  "descriptionZh": "半年清单列出职场要补齐的能力",
+  "tags": [
+    "职场",
+    "成长",
+    "清单",
+    "能力"
+  ],
+  "family": "infographic",
+  "scenario": "职场成长规划、能力补齐清单",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "清单标题 ≤ 12 字，条目另起行",
+    "color": "勾选取 accent，文字取 inkPrimary"
+  },
+  "fontRole": "display",
+  "sample": "半年补齐这三项",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

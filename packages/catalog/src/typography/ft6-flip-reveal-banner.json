@@ -1,0 +1,25 @@
+{
+  "id": "ft6-flip-reveal-banner",
+  "nameZh": "反转揭晓条",
+  "descriptionZh": "先抑后扬的反转字幕",
+  "tags": [
+    "反转",
+    "揭晓",
+    "弹幕"
+  ],
+  "group": "headline",
+  "fontRole": "sans",
+  "sample": "原来问题出在这",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

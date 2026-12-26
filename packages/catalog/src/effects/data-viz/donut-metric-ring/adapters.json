@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Stack a radial reveal over a track and align its start to noon. Sync sampled percentage captions.",
+    "steps": [
+      "Place the legend on the right in landscape and below otherwise. Surround the ring with 60 ticks, lengthening every fifth.",
+      "Stack a radial reveal over a track and align its start to noon. Sync sampled percentage captions.",
+      "[0 ms] Sweep clockwise from twelve o'clock and count the central percentage using the same cubic ease-out.",
+      "[850 ms] Lock the arc and show the complementary share against an accentSoft track.",
+      "[3100 ms] Fade the calibrated dial and legend in unison.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 850,
+      "holdMs": 2250,
+      "exitMs": 450,
+      "ticks": 60,
+      "startAngle": -90
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rotate the circle start to noon. Link Trim Paths End and the number layer to one percentage slider.",
+    "steps": [
+      "Place the legend on the right in landscape and below otherwise. Surround the ring with 60 ticks, lengthening every fifth.",
+      "Rotate the circle start to noon. Link Trim Paths End and the number layer to one percentage slider.",
+      "[0 ms] Sweep clockwise from twelve o'clock and count the central percentage using the same cubic ease-out.",
+      "[850 ms] Lock the arc and show the complementary share against an accentSoft track.",
+      "[3100 ms] Fade the calibrated dial and legend in unison.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 850,
+      "holdMs": 2250,
+      "exitMs": 450,
+      "ticks": 60,
+      "startAngle": -90
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Rotate an SVG circle -90 degrees and subtract the displayed fraction from one for normalized dash offset.",
+    "steps": [
+      "Place the legend on the right in landscape and below otherwise. Surround the ring with 60 ticks, lengthening every fifth.",
+      "Rotate an SVG circle -90 degrees and subtract the displayed fraction from one for normalized dash offset.",
+      "[0 ms] Sweep clockwise from twelve o'clock and count the central percentage using the same cubic ease-out.",
+      "[850 ms] Lock the arc and show the complementary share against an accentSoft track.",
+      "[3100 ms] Fade the calibrated dial and legend in unison.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 850,
+      "holdMs": 2250,
+      "exitMs": 450,
+      "ticks": 60,
+      "startAngle": -90
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a clockwise radial matte above a static track. Sync central and complementary numeric overlays.",
+    "steps": [
+      "Place the legend on the right in landscape and below otherwise. Surround the ring with 60 ticks, lengthening every fifth.",
+      "Layer a clockwise radial matte above a static track. Sync central and complementary numeric overlays.",
+      "[0 ms] Sweep clockwise from twelve o'clock and count the central percentage using the same cubic ease-out.",
+      "[850 ms] Lock the arc and show the complementary share against an accentSoft track.",
+      "[3100 ms] Fade the calibrated dial and legend in unison.",
+      "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+    ],
+    "keyParameters": {
+      "enterMs": 850,
+      "holdMs": 2250,
+      "exitMs": 450,
+      "ticks": 60,
+      "startAngle": -90
+    }
+  }
+}

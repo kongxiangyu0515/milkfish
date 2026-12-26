@@ -1,0 +1,27 @@
+{
+  "id": "st9-formula-magnifier",
+  "group": "focus",
+  "nameZh": "核心公式放大镜",
+  "descriptionZh": "放大镜圈出画面中的核心公式",
+  "tags": [
+    "公式",
+    "放大镜",
+    "圈注",
+    "核心"
+  ],
+  "family": "evidence",
+  "scenario": "公式截图放大圈注重心",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "圈住公式主体并微调旋转角度"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accentAlt",
+    "highlight": "highlight",
+    "thickness": 7,
+    "rotation": 12,
+    "scale": 0.9
+  }
+}

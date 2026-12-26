@@ -1,0 +1,35 @@
+{
+  "id": "ft13-auto-teardown-detail",
+  "nameZh": "拆机做工细节字",
+  "descriptionZh": "圈出拆机后可见的做工细节",
+  "tags": [
+    "数码",
+    "拆机",
+    "做工",
+    "细节",
+    "证据"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "拆机视频的做工细节标注",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "十二字以内部件说明",
+    "color": "圈选取荧光色"
+  },
+  "fontRole": "sans",
+  "sample": "拆开看做工",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "circle"
+  }
+}

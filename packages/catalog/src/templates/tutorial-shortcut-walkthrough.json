@@ -1,0 +1,45 @@
+{
+  "id": "tutorial-shortcut-walkthrough",
+  "name": "Shortcut Walkthrough · Format a File",
+  "nameZh": "快捷键教程 · 一键格式化代码",
+  "vertical": "ai-creator",
+  "description": "Show how to open the editor’s command palette, run Format Document and check the spacing in an AI-generated snippet.",
+  "descriptionZh": "用快捷键打开编辑器命令面板，执行文档格式化，再对照 AI 生成的代码检查空格变化。",
+  "recommendedPaletteId": "blueprint-cobalt",
+  "recommendedAspectRatio": "16:9",
+  "shots": [
+    {
+      "effectId": "three-point-takeaway",
+      "params": {
+        "heading": "整理 AI 生成的代码",
+        "badge": "TUTORIAL",
+        "items": ["打开命令面板", "执行文档格式化", "检查代码差异"]
+      },
+      "note": "逐条预告操作，提醒观众先打开待整理的文件。 / Preview the three steps and ask viewers to open the file they want to format."
+    },
+    {
+      "effectId": "keyboard-shortcut-hud",
+      "params": {
+        "keys": ["Cmd", "Shift", "P"],
+        "action": "打开命令面板 / Command Palette"
+      },
+      "note": "配合键帽下压打开命令面板，搜索并执行 Format Document。 / Open the command palette as the keys press down, then search for and run Format Document."
+    },
+    {
+      "effectId": "code-diff-spotlight",
+      "params": {
+        "filename": "summary.ts",
+        "context": "const options = {",
+        "removed": "  maxTokens:512,",
+        "added": "  maxTokens: 512,",
+        "closing": "};"
+      },
+      "note": "指向冒号后新增的空格，确认数值仍是 512。 / Point out the new space after the colon and confirm the value is still 512."
+    },
+    {
+      "effectId": "grid-mosaic-wipe",
+      "params": { "direction": "top-left" },
+      "note": "拼片完全遮住差异窗口时，切回格式化后的完整文件。 / Cut to the full formatted file when the tiles cover the diff."
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "fx10-trending-hot-list",
+  "version": "1.0.0",
+  "name": "Trending Hot List",
+  "nameZh": "热搜榜单实时跳动条",
+  "category": "overlays",
+  "summary": "Stack ranked trending rows, then pulse their heat bars and bump the rising arrows.",
+  "summaryZh": "热搜条目按名次依次排开，热度条实时跳动并带上升箭头。",
+  "useCases": [
+    "热点话题盘点",
+    "榜单排名演示",
+    "舆情热度追踪"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-metric",
+    "热搜",
+    "榜单",
+    "热度",
+    "排名"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "榜单底板与标题弹入，名次徽章依次点亮。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "每行热度条交替伸缩跳动，上升箭头轻微上下浮动。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "整块榜单向右侧滑出并淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "topic",
+      "label": "Topic",
+      "labelZh": "话题标签",
+      "description": "榜单标题，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "城市漫步路线"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "热搜条目",
+      "description": "三到五条互不重复的条目，每条最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "地铁新线开通",
+        "周末露营指南",
+        "平价咖啡测评",
+        "旧书店打卡",
+        "夏日防晒清单"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "topic": "城市漫步路线",
+    "items": [
+      "地铁新线开通",
+      "周末露营指南",
+      "平价咖啡测评",
+      "旧书店打卡",
+      "夏日防晒清单"
+    ]
+  },
+  "aiDescription": "Pop in the list plate and title, then light the rank badges in order. Pulse each heat bar in turn and float the rising arrows with a gentle wave. Slide the whole list to the right and fade it out. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Pulse the heat bars with looping scaleX offsets driven by time, and nudge the ranking arrows with a sine wave."
+}

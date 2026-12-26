@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Move a single backing pill beneath a fixed sentence in sync with speech.",
+    "steps": [
+      "Align separate caption clips on one baseline. Keyframe a single rounded sticker under them at each cue and at 80% of the preceding interval.",
+      "0–200 ms, cubic out. Fade in one stationary sentence with baseline at 76% of frame height and 12% side margins.",
+      "Multiply each cue fraction by effective hold duration. During the last 20% of each nonfinal interval interpolate the accentSoft pill center and width to the next phrase. Never shift glyphs.",
+      "Final 200 ms, quadratic in. Compress the pill vertically around its center and fade the sentence.",
+      "Keep entrance at 200 ms and exit at 200 ms. Map normalized cues over the remaining time."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 200,
+      "holdMs": 2400,
+      "exitMs": 200,
+      "baseline": 0.76,
+      "travelFraction": 0.2,
+      "css_gsap": "Use a fixed flex row with an absolute pill. Tween x and width at each interval’s 80% point with ease:none for its remaining fifth."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Move a single backing pill beneath a fixed sentence in sync with speech.",
+    "steps": [
+      "Measure text bounds once. Keyframe rectangle Size and Position on one shape layer under the fixed type.",
+      "0–200 ms, cubic out. Fade in one stationary sentence with baseline at 76% of frame height and 12% side margins.",
+      "Multiply each cue fraction by effective hold duration. During the last 20% of each nonfinal interval interpolate the accentSoft pill center and width to the next phrase. Never shift glyphs.",
+      "Final 200 ms, quadratic in. Compress the pill vertically around its center and fade the sentence.",
+      "Keep entrance at 200 ms and exit at 200 ms. Map normalized cues over the remaining time."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 200,
+      "holdMs": 2400,
+      "exitMs": 200,
+      "baseline": 0.76,
+      "travelFraction": 0.2,
+      "css_gsap": "Use a fixed flex row with an absolute pill. Tween x and width at each interval’s 80% point with ease:none for its remaining fifth."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Move a single backing pill beneath a fixed sentence in sync with speech.",
+    "steps": [
+      "Lay out word boxes once. Find the interval containing holdProgress and lerp the backing edges over its final fifth.",
+      "0–200 ms, cubic out. Fade in one stationary sentence with baseline at 76% of frame height and 12% side margins.",
+      "Multiply each cue fraction by effective hold duration. During the last 20% of each nonfinal interval interpolate the accentSoft pill center and width to the next phrase. Never shift glyphs.",
+      "Final 200 ms, quadratic in. Compress the pill vertically around its center and fade the sentence.",
+      "Keep entrance at 200 ms and exit at 200 ms. Map normalized cues over the remaining time."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 200,
+      "holdMs": 2400,
+      "exitMs": 200,
+      "baseline": 0.76,
+      "travelFraction": 0.2,
+      "css_gsap": "Use a fixed flex row with an absolute pill. Tween x and width at each interval’s 80% point with ease:none for its remaining fifth."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Move a single backing pill beneath a fixed sentence in sync with speech.",
+    "steps": [
+      "Lock subtitle anchors. Convert normalized boundaries to shot times after the entrance and animate only the backing layer.",
+      "0–200 ms, cubic out. Fade in one stationary sentence with baseline at 76% of frame height and 12% side margins.",
+      "Multiply each cue fraction by effective hold duration. During the last 20% of each nonfinal interval interpolate the accentSoft pill center and width to the next phrase. Never shift glyphs.",
+      "Final 200 ms, quadratic in. Compress the pill vertically around its center and fade the sentence.",
+      "Keep entrance at 200 ms and exit at 200 ms. Map normalized cues over the remaining time."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 200,
+      "holdMs": 2400,
+      "exitMs": 200,
+      "baseline": 0.76,
+      "travelFraction": 0.2,
+      "css_gsap": "Use a fixed flex row with an absolute pill. Tween x and width at each interval’s 80% point with ease:none for its remaining fifth."
+    }
+  }
+}

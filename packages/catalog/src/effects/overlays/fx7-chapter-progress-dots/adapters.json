@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Light a row of chapter dots as the clip advances.",
+    "steps": [
+      "Place a row of dots near the selected edge with labels.",
+      "Fill completed dots with the accent color.",
+      "Enlarge and fill the active dot.",
+      "Leave future dots hollow.",
+      "Move the active dot with the elapsed fraction."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the dot row near the edge"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Drive dot fills from a progress slider tied to the composition time.",
+    "steps": [
+      "Create a dot and label per chapter.",
+      "Animate each dot fill as the progress passes it.",
+      "Scale the active dot slightly larger.",
+      "Slide the row in from the edge.",
+      "Fade the row out at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the dot row near the edge"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute the active dot from raw progress and render fills.",
+    "steps": [
+      "Map elapsed fraction to an active dot index.",
+      "Fill completed dots and enlarge the active dot.",
+      "Leave future dots hollow.",
+      "Slide and fade the row from the edge."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the dot row near the edge"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a dot row near the edge and sync the active dot.",
+    "steps": [
+      "Add the dots and chapter labels.",
+      "Light completed dots and highlight the active one.",
+      "Move the active dot with the elapsed fraction."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the dot row near the edge"
+    }
+  }
+}

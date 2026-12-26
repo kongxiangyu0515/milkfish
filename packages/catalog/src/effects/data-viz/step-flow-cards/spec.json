@@ -1,0 +1,97 @@
+{
+  "id": "step-flow-cards",
+  "version": "1.0.0",
+  "name": "Step Flow Cards",
+  "nameZh": "步骤逻辑流程图",
+  "category": "data-viz",
+  "summary": "Numbered nodes appear in sequence as arrows connect the steps.",
+  "summaryZh": "编号卡片依序出现，箭头逐段连接流程。",
+  "useCases": [
+    "Onboarding instructions",
+    "Production workflows"
+  ],
+  "tags": ["scene-structure", "role-explain", "章节与总结", "结构", "清单",
+    "steps",
+    "process",
+    "arrows"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 700,
+    "holdMs": 2800,
+    "exitMs": 500,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1800,
+    "maxDurationMs": 15000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Alternate node reveals and connector draws in equal time slots, starting with 01.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 18,
+      "description": "Keep the full chain visible with the last card selected if enabled.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 88,
+      "description": "Fade all nodes and arrows together.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "流程标题",
+      "type": "string",
+      "description": "Heading above the nodes",
+      "defaultValue": "Publishing workflow"
+    },
+    {
+      "key": "steps",
+      "label": "Steps",
+      "labelZh": "步骤",
+      "type": "string-list",
+      "description": "Three or four ordered titles",
+      "defaultValue": [
+        "Plan",
+        "Record",
+        "Edit",
+        "Publish"
+      ]
+    },
+    {
+      "key": "highlightActiveStep",
+      "label": "Highlight active step",
+      "labelZh": "高亮当前步骤",
+      "type": "boolean",
+      "description": "Outline the latest node in accent",
+      "defaultValue": true
+    }
+  ],
+  "defaultParams": {
+    "heading": "Publishing workflow",
+    "steps": [
+      "Plan",
+      "Record",
+      "Edit",
+      "Publish"
+    ],
+    "highlightActiveStep": true
+  },
+  "aiDescription": "Use one row in landscape and one column otherwise. Draw arrowheads at the advancing tips. Select the newest card as it begins. Alternate node reveals and connector draws in equal time slots, starting with 01. Keep the full chain visible with the last card selected if enabled. Fade all nodes and arrows together. Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+}

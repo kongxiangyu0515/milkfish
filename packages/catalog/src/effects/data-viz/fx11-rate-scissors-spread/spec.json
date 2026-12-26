@@ -1,0 +1,103 @@
+{
+  "id": "fx11-rate-scissors-spread",
+  "version": "1.0.0",
+  "name": "Rate Scissors Spread",
+  "nameZh": "利率剪刀差双线图",
+  "category": "data-viz",
+  "summary": "Two rate lines pivot apart like scissors to expose the widening spread.",
+  "summaryZh": "两条利率曲线从同一起点分叉张开，中间差额带逐渐显露为剪刀差。",
+  "useCases": [
+    "解释短端与长端利率分化。"
+  ],
+  "tags": [
+    "scene-finance",
+    "role-explain",
+    "利率",
+    "剪刀差",
+    "双线对比",
+    "rate",
+    "spread",
+    "scissors"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题、基准轴与起点的枢纽圆点淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "上下两条利率线向两侧张开，差带填充并弹出差额读数。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "差带收拢，整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "利率剪刀差在走阔"
+    },
+    {
+      "key": "highLabel",
+      "label": "Upper label",
+      "labelZh": "上方标签",
+      "description": "上方曲线名称，最多 8 个字。",
+      "type": "string",
+      "defaultValue": "长端利率"
+    },
+    {
+      "key": "lowLabel",
+      "label": "Lower label",
+      "labelZh": "下方标签",
+      "description": "下方曲线名称，最多 8 个字。",
+      "type": "string",
+      "defaultValue": "短端利率"
+    },
+    {
+      "key": "spread",
+      "label": "Spread",
+      "labelZh": "差额",
+      "description": "右端差额数值，单位为百分点。",
+      "type": "number",
+      "defaultValue": 2.4,
+      "min": 0,
+      "max": 9,
+      "step": 0.1
+    }
+  ],
+  "defaultParams": {
+    "title": "利率剪刀差在走阔",
+    "highLabel": "长端利率",
+    "lowLabel": "短端利率",
+    "spread": 2.4
+  },
+  "aiDescription": "Two rate lines pivot apart like scissors to expose the widening spread. CSS/GSAP: Pivot two stroke paths from the left hub with mirrored rotations, then fill the wedge between them and count the spread chip in."
+}

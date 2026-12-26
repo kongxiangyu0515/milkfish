@@ -1,0 +1,87 @@
+{
+  "id": "fx9-architecture-layer-stack",
+  "version": "1.0.0",
+  "name": "Architecture Layer Stack",
+  "nameZh": "架构分层堆叠图",
+  "category": "data-viz",
+  "summary": "Stack system layers from foundation to surface, each sliding in below.",
+  "summaryZh": "从底层到表层逐层堆叠系统架构，每层自左滑入。",
+  "useCases": [
+    "系统架构、技术栈等分层结构讲解。"
+  ],
+  "tags": ["scene-structure", "role-explain", "章节与总结", "结构", "清单",
+    "architecture",
+    "layers",
+    "stack"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3400,
+    "exitMs": 300,
+    "defaultDurationMs": 4100,
+    "minDurationMs": 2200,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片与标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "自底向上逐层滑入堆叠，每层左侧点亮序号。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93,
+      "description": "整卡淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 20 个字。",
+      "type": "string",
+      "defaultValue": "系统架构分层"
+    },
+    {
+      "key": "layers",
+      "label": "Layers",
+      "labelZh": "分层",
+      "description": "3–6 层，从底层到表层依次填写。",
+      "type": "string-list",
+      "defaultValue": [
+        "数据存储",
+        "业务逻辑",
+        "接口服务",
+        "前端界面"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "系统架构分层",
+    "layers": [
+      "数据存储",
+      "业务逻辑",
+      "接口服务",
+      "前端界面"
+    ]
+  },
+  "aiDescription": "Stack system layers from foundation to surface, each sliding in below. 卡片与标题淡入。 自底向上逐层滑入堆叠，每层左侧点亮序号。 整卡淡出。 Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration. CSS/GSAP: translate each layer from the left with a bottom-up stagger."
+}

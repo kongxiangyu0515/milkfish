@@ -1,0 +1,28 @@
+{
+  "id": "pal3-geek-terminal-emerald",
+  "name": "Geek Terminal Emerald",
+  "nameZh": "极客终端翡翠",
+  "description": "Deep carbon terminal with emerald glow, jade highlights, and muted mint logs.",
+  "descriptionZh": "深炭终端底配翡翠荧光、玉色高光与淡薄荷日志文字，适合代码与极客演示。",
+  "mode": "dark",
+  "tags": [
+    "terminal",
+    "emerald",
+    "code"
+  ],
+  "tokens": {
+    "bg": "#06100C",
+    "surface": "#0D1A14",
+    "surfaceAlt": "#14271E",
+    "inkPrimary": "#E3F8EC",
+    "inkSecondary": "#B4DEC9",
+    "inkMuted": "#84B5A0",
+    "accent": "#2CE69B",
+    "accentAlt": "#E8C56A",
+    "accentSoft": "#0F3B2A",
+    "stroke": "#457863",
+    "highlight": "#B8FF8A",
+    "danger": "#FF7482",
+    "success": "#4BE6A7"
+  }
+}

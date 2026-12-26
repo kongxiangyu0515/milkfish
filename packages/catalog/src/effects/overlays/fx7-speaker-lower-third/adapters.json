@@ -1,0 +1,66 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Slide a lower-third identity card up from the bottom edge.",
+    "steps": [
+      "Place a rounded card near the bottom with an accent bar.",
+      "Print the speaker name large and the role beside it.",
+      "Add an optional organization line below.",
+      "Slide the card up from the bottom edge.",
+      "Slide it back down and fade on exit."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the lower third at the bottom"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate a lower-third card position and opacity.",
+    "steps": [
+      "Create a card shape and name, role and org text layers.",
+      "Animate the card from below the frame to its rest position.",
+      "Hold fully opaque through the reading time.",
+      "Slide the card down and fade on exit."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the lower third at the bottom"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive card translateY and opacity from the phase progress.",
+    "steps": [
+      "Compute the card position from the entrance and exit progress.",
+      "Render the name, role and optional org lines.",
+      "Animate the vertical lift with ease-out.",
+      "Fade the card out at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the lower third at the bottom"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a lower-third card over the video and sync its slide.",
+    "steps": [
+      "Add the card and accent bar.",
+      "Type the name, role and org lines.",
+      "Slide the card up on entrance and down on exit."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 400,
+      "css_gsap": "hold the lower third at the bottom"
+    }
+  }
+}

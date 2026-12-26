@@ -1,0 +1,28 @@
+{
+  "id": "st13-battery-full",
+  "nameZh": "续航电量满格标",
+  "descriptionZh": "满格电量标强调续航表现",
+  "tags": [
+    "续航",
+    "电量",
+    "满格",
+    "数字"
+  ],
+  "group": "focus",
+  "family": "numeric",
+  "scenario": "续航测试的满格电量提示",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "贴在电量条右端",
+    "color": "电量格取向好语义色"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "success",
+    "highlight": "accentSoft",
+    "thickness": 5,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "ft2-red-pen-circle",
+  "group": "headline",
+  "nameZh": "红笔圈批",
+  "descriptionZh": "手绘红笔圈出关键批注",
+  "tags": ["圈批", "手绘", "强调"],
+  "fontRole": "sans",
+  "sample": "圈住重点",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

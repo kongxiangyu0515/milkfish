@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Move a pulse dot between nodes with a returning reply.",
+    "steps": [
+      "脉冲圆点用位置关键帧往返移动，步骤标签依次淡入。",
+      "0 ms (easeOutCubic) — 双节点与连线淡入。",
+      "400 ms (linear) — 请求脉冲发往服务端，随后响应脉冲折返，步骤标签依次点亮。",
+      "3800 ms (easeInQuad) — 整卡淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "stretchMode": "hold",
+      "css_gsap": "Move a pulse dot from the client to the server over the first half of hold and back over the second half."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate the round-trip pulse with two motion paths.",
+    "steps": [
+      "脉冲点绑定两条往返路径，响应阶段换色并折返。",
+      "0 ms (easeOutCubic) — 双节点与连线淡入。",
+      "400 ms (linear) — 请求脉冲发往服务端，随后响应脉冲折返，步骤标签依次点亮。",
+      "3800 ms (easeInQuad) — 整卡淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "stretchMode": "hold",
+      "css_gsap": "Move a pulse dot from the client to the server over the first half of hold and back over the second half."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute the pulse position from the frame.",
+    "steps": [
+      "用 frame × 1000 / 30 换算毫秒，前一半右行后一半左行。",
+      "0 ms (easeOutCubic) — 双节点与连线淡入。",
+      "400 ms (linear) — 请求脉冲发往服务端，随后响应脉冲折返，步骤标签依次点亮。",
+      "3800 ms (easeInQuad) — 整卡淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "stretchMode": "hold",
+      "css_gsap": "Move a pulse dot from the client to the server over the first half of hold and back over the second half."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Sync the round trip to the narration.",
+    "steps": [
+      "讲到请求就让脉冲右行，讲到响应就让脉冲折返。",
+      "0 ms (easeOutCubic) — 双节点与连线淡入。",
+      "400 ms (linear) — 请求脉冲发往服务端，随后响应脉冲折返，步骤标签依次点亮。",
+      "3800 ms (easeInQuad) — 整卡淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "stretchMode": "hold",
+      "css_gsap": "Move a pulse dot from the client to the server over the first half of hold and back over the second half."
+    }
+  }
+}

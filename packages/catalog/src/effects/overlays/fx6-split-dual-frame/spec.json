@@ -1,0 +1,109 @@
+{
+  "id": "fx6-split-dual-frame",
+  "version": "1.0.0",
+  "name": "Split Dual Frame",
+  "nameZh": "左右双屏对比框",
+  "category": "overlays",
+  "summary": "Slide two framed speakers into a balanced split with a center versus badge.",
+  "summaryZh": "双画面从两侧滑入分屏，中央弹出对比徽章。",
+  "useCases": [
+    "Debate clips",
+    "Reaction comparisons"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-speaker",
+    "role-compare",
+    "口播构图",
+    "双屏对比",
+    "分屏",
+    "对比框",
+    "人物"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 2400,
+    "exitMs": 300,
+    "defaultDurationMs": 3060,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 360 ms entrance and 300 ms exit. Stretch only the held split composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide the two framed panels in from opposite edges while the divider grows from the center and the versus badge pops in.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11.76,
+      "description": "Hold the split, lift the focused side and keep the versus badge breathing.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.2,
+      "description": "Retract both framed panels toward their outer edges and fade the divider.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "leftLabel",
+      "label": "Left label",
+      "labelZh": "左侧文案",
+      "description": "Short label inside the left frame, up to 4 characters.",
+      "type": "string",
+      "defaultValue": "A"
+    },
+    {
+      "key": "rightLabel",
+      "label": "Right label",
+      "labelZh": "右侧文案",
+      "description": "Short label inside the right frame, up to 4 characters.",
+      "type": "string",
+      "defaultValue": "B"
+    },
+    {
+      "key": "focus",
+      "label": "Focus side",
+      "labelZh": "强调侧",
+      "description": "Which frame receives the emphasized border and scale.",
+      "type": "enum",
+      "defaultValue": "balanced",
+      "options": [
+        {
+          "value": "balanced",
+          "label": "Balanced",
+          "labelZh": "平衡"
+        },
+        {
+          "value": "left",
+          "label": "Left",
+          "labelZh": "左侧"
+        },
+        {
+          "value": "right",
+          "label": "Right",
+          "labelZh": "右侧"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "leftLabel": "A",
+    "rightLabel": "B",
+    "focus": "balanced"
+  },
+  "aiDescription": "Slide the two framed panels in from opposite edges while the divider grows from the center and the versus badge pops in. Hold the split, lift the focused side and keep the versus badge breathing. Retract both framed panels toward their outer edges and fade the divider. Keep the 360 ms entrance and 300 ms exit. Stretch only the held split composition. CSS/GSAP: Use two clipped panels that translate in from opposite sides; pop the badge with a scale spring around the divider origin."
+}

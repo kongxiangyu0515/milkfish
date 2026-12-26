@@ -1,0 +1,27 @@
+{
+  "id": "st15-repurchase-wish-star",
+  "nameZh": "回购心愿星标",
+  "descriptionZh": "星标点亮回购心愿，老客复购的推荐更有温度",
+  "tags": [
+    "回购",
+    "心愿",
+    "星标",
+    "复购"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "回购理由与心愿单镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "放在回购按钮右上，避开按钮文字"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 4,
+    "rotation": 8,
+    "scale": 0.75
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st8-film-sprocket-corner",
+  "nameZh": "胶片齿孔角标",
+  "descriptionZh": "胶片齿孔造型的取景角标",
+  "tags": [
+    "胶片",
+    "齿孔",
+    "角标",
+    "取景"
+  ],
+  "group": "focus",
+  "family": "navigation",
+  "scenario": "胶片片头、回忆段落与档案影像",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "框住画面主体，保持四角留白"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "inkPrimary",
+    "highlight": "highlight",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.92
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "rcp4-finance-deep-review",
+  "group": "explain",
+  "nameZh": "三分钟深度财经复盘",
+  "descriptionZh": "立论开场、归因拆解、指标证据、行情对照、来源引用与三点复盘。",
+  "tags": [
+    "财经",
+    "复盘",
+    "宏观"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-macro-thesis"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "macro-contribution-bridge"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "kpi-counter-card",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "bar-compare-chart",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-source-line"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-macro-verdict"
+        }
+      }
+    }
+  ]
+}

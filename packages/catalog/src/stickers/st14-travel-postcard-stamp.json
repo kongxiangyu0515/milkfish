@@ -1,0 +1,27 @@
+{
+  "id": "st14-travel-postcard-stamp",
+  "group": "focus",
+  "nameZh": "旅行明信片邮票",
+  "descriptionZh": "邮票齿边框住旅拍明信片画面",
+  "tags": [
+    "邮票",
+    "明信片",
+    "旅拍",
+    "边框"
+  ],
+  "family": "evidence",
+  "scenario": "旅拍明信片、风景定格与城市打卡",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "齿边框住风景画面，四周留白均匀"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "inkSecondary",
+    "highlight": "accentAlt",
+    "thickness": 7,
+    "rotation": 3,
+    "scale": 1.05
+  }
+}

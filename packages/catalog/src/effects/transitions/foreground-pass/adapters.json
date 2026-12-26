@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Place a skewed opaque sticker above slightly overscaled clips. Check both upper and lower corners before splitting.",
+    "steps": [
+      "Add height times absolute tangent of tilt plus an overscan margin to the panel width. Drift the background 3% across the shot.",
+      "0 ms (easeOutCubic) — Ease a textured surfaceAlt panel across the full viewport.",
+      "300 ms (linear) — Keep all four corners under the opaque panel. Swap sources exactly halfway through coverage.",
+      "400 ms (easeInQuad) — Continue in the same direction until the incoming scene is clear.",
+      "Scale every stage together and preserve the midpoint cut."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 100,
+      "exitMs": 300,
+      "cutFraction": 0.5,
+      "parallax": 0.03,
+      "css_gsap": "Skew a centered oversize div with skewX. Tween x to cover, then past the opposite edge. Toggle the scene at timeline midpoint."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Shear a solid shape layer around its center. Extend it beyond comp bounds and cut the footage underneath.",
+    "steps": [
+      "Add height times absolute tangent of tilt plus an overscan margin to the panel width. Drift the background 3% across the shot.",
+      "0 ms (easeOutCubic) — Ease a textured surfaceAlt panel across the full viewport.",
+      "300 ms (linear) — Keep all four corners under the opaque panel. Swap sources exactly halfway through coverage.",
+      "400 ms (easeInQuad) — Continue in the same direction until the incoming scene is clear.",
+      "Scale every stage together and preserve the midpoint cut."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 100,
+      "exitMs": 300,
+      "cutFraction": 0.5,
+      "parallax": 0.03,
+      "css_gsap": "Skew a centered oversize div with skewX. Tween x to cover, then past the opposite edge. Toggle the scene at timeline midpoint."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute shear from degrees. Render a filled parallelogram above one translated scene selected by midpoint.",
+    "steps": [
+      "Add height times absolute tangent of tilt plus an overscan margin to the panel width. Drift the background 3% across the shot.",
+      "0 ms (easeOutCubic) — Ease a textured surfaceAlt panel across the full viewport.",
+      "300 ms (linear) — Keep all four corners under the opaque panel. Swap sources exactly halfway through coverage.",
+      "400 ms (easeInQuad) — Continue in the same direction until the incoming scene is clear.",
+      "Scale every stage together and preserve the midpoint cut."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 100,
+      "exitMs": 300,
+      "cutFraction": 0.5,
+      "parallax": 0.03,
+      "css_gsap": "Skew a centered oversize div with skewX. Tween x to cover, then past the opposite edge. Toggle the scene at timeline midpoint."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Overlay a full-height tilted matte. Extend its covered interval across the splice and pan both shots slowly.",
+    "steps": [
+      "Add height times absolute tangent of tilt plus an overscan margin to the panel width. Drift the background 3% across the shot.",
+      "0 ms (easeOutCubic) — Ease a textured surfaceAlt panel across the full viewport.",
+      "300 ms (linear) — Keep all four corners under the opaque panel. Swap sources exactly halfway through coverage.",
+      "400 ms (easeInQuad) — Continue in the same direction until the incoming scene is clear.",
+      "Scale every stage together and preserve the midpoint cut."
+    ],
+    "keyParameters": {
+      "enterMs": 300,
+      "holdMs": 100,
+      "exitMs": 300,
+      "cutFraction": 0.5,
+      "parallax": 0.03,
+      "css_gsap": "Skew a centered oversize div with skewX. Tween x to cover, then past the opposite edge. Toggle the scene at timeline midpoint."
+    }
+  }
+}

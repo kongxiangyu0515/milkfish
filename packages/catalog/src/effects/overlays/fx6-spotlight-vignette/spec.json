@@ -1,0 +1,112 @@
+{
+  "id": "fx6-spotlight-vignette",
+  "version": "1.0.0",
+  "name": "Spotlight Vignette",
+  "nameZh": "聚光灯暗角聚焦",
+  "category": "overlays",
+  "summary": "Dim the stage with a vignette and open a breathing spotlight on the chosen point.",
+  "summaryZh": "暗角压暗舞台，聚光灯在指定位置呼吸聚焦。",
+  "useCases": [
+    "Key metric reveals",
+    "Speaker moment focus"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-focus",
+    "聚焦强调",
+    "聚光灯",
+    "暗角",
+    "聚焦",
+    "舞台"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 2500,
+    "exitMs": 300,
+    "defaultDurationMs": 3140,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 340 ms entrance and 300 ms exit. Stretch only the held spotlight."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Reveal the stage and expand the spotlight from the chosen point while the vignette darkens around it.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.83,
+      "description": "Hold the spotlight with breathing radius, a slowly rotating dashed ring and drifting dust motes.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.45,
+      "description": "Close the spotlight and lift the vignette to reveal the full stage again.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "focusX",
+      "label": "Focus X",
+      "labelZh": "焦点横坐标",
+      "description": "Horizontal spotlight center in percent of the stage width.",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 20,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "key": "focusY",
+      "label": "Focus Y",
+      "labelZh": "焦点纵坐标",
+      "description": "Vertical spotlight center in percent of the stage height.",
+      "type": "number",
+      "defaultValue": 48,
+      "min": 20,
+      "max": 80,
+      "step": 1
+    },
+    {
+      "key": "radius",
+      "label": "Spot radius",
+      "labelZh": "聚光半径",
+      "description": "Spotlight radius as a share of the short edge.",
+      "type": "number",
+      "defaultValue": 20,
+      "min": 12,
+      "max": 30,
+      "step": 1
+    },
+    {
+      "key": "dim",
+      "label": "Vignette density",
+      "labelZh": "暗角浓度",
+      "description": "Opacity of the dark vignette outside the spot.",
+      "type": "number",
+      "defaultValue": 0.72,
+      "min": 0.45,
+      "max": 0.85,
+      "step": 0.01
+    }
+  ],
+  "defaultParams": {
+    "focusX": 50,
+    "focusY": 48,
+    "radius": 20,
+    "dim": 0.72
+  },
+  "aiDescription": "Reveal the stage and expand the spotlight from the chosen point while the vignette darkens around it. Hold the spotlight with breathing radius, a slowly rotating dashed ring and drifting dust motes. Close the spotlight and lift the vignette to reveal the full stage again. Keep the 340 ms entrance and 300 ms exit. Stretch only the held spotlight. CSS/GSAP: Overlay an evenodd path covering the stage minus the spotlight circle, pulse its radius with a sine and rotate a dashed ring."
+}

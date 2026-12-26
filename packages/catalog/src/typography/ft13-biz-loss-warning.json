@@ -1,0 +1,34 @@
+{
+  "id": "ft13-biz-loss-warning",
+  "nameZh": "亏损预警标记字",
+  "descriptionZh": "标记连续亏损与经营风险",
+  "tags": [
+    "商业",
+    "亏损",
+    "预警",
+    "风险"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "财报里的亏损预警镜头",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "十字以内预警",
+    "color": "警示条取危险语义色"
+  },
+  "fontRole": "display",
+  "sample": "连续三季亏损",
+  "textStyle": {
+    "fill": "surface",
+    "background": "danger",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 46,
+    "tracking": 2,
+    "enter": "shake",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  }
+}

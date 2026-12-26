@@ -1,0 +1,92 @@
+{
+  "id": "fx11-authority-citation-bar",
+  "version": "1.0.0",
+  "name": "Authority Citation Bar",
+  "nameZh": "权威出处背书引注条",
+  "category": "overlays",
+  "summary": "A bottom bar pairs a claim with a sealed source and date.",
+  "summaryZh": "底栏将一句论点与权威出处、日期并列，印章与细线强化可信感。",
+  "useCases": [
+    "为数据或结论标注权威出处。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-evidence",
+    "slot-lower-third",
+    "权威出处",
+    "引注",
+    "背书",
+    "citation",
+    "authority",
+    "source"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "底栏自下而上滑入并淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "强调细线张开，印章旋入，出处与日期依次亮起。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "底栏向下滑出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "text",
+      "label": "Citation",
+      "labelZh": "引注内容",
+      "description": "单行，最多 40 个字。",
+      "type": "string",
+      "defaultValue": "过去二十年全球实际人均产出年均增长约两个百分点"
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "labelZh": "出处",
+      "description": "最多 14 个字。",
+      "type": "string",
+      "defaultValue": "示例研究机构"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "labelZh": "日期",
+      "description": "最多 10 个字。",
+      "type": "string",
+      "defaultValue": "二〇二五年"
+    }
+  ],
+  "defaultParams": {
+    "text": "过去二十年全球实际人均产出年均增长约两个百分点",
+    "source": "示例研究机构",
+    "date": "二〇二五年"
+  },
+  "aiDescription": "A bottom bar pairs a claim with a sealed source and date. CSS/GSAP: Slide the bar up, expand its accent rule, then rotate the seal in and fade the source line last."
+}

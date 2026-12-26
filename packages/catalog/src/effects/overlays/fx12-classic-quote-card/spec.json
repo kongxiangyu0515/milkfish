@@ -1,0 +1,94 @@
+{
+  "id": "fx12-classic-quote-card",
+  "version": "1.0.0",
+  "name": "Classic Quote Card",
+  "nameZh": "经典金句卡片浮层",
+  "category": "overlays",
+  "summary": "A quote card floats up, reveals the line word by word, and seals itself with a stamp.",
+  "summaryZh": "引号卡片自下浮起，金句逐字显现并盖章收尾。",
+  "useCases": [
+    "金句摘录、观点总结等讲解。"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-quote",
+    "slot-center",
+    "金句",
+    "引用",
+    "quote",
+    "card",
+    "stamp"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3880,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 360 ms in and 320 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片自下浮起。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "大引号先出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 30,
+      "description": "金句逐字显现。",
+      "easing": "linear"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 74,
+      "description": "印章旋转落下。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整卡上浮淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "quote",
+      "label": "Quote",
+      "labelZh": "金句",
+      "description": "单行，最多 36 个字。",
+      "type": "string",
+      "defaultValue": "真正的效率来自把重复动作交给流程"
+    },
+    {
+      "key": "author",
+      "label": "Author",
+      "labelZh": "署名",
+      "description": "单行，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "工作流笔记"
+    }
+  ],
+  "defaultParams": {
+    "quote": "真正的效率来自把重复动作交给流程",
+    "author": "工作流笔记"
+  },
+  "aiDescription": "Float a quote card upward, draw oversized quotation marks, reveal the line in chunks, and stamp a rotated seal at the bottom corner. CSS/GSAP: tween card translateY, step the text reveal, then scale the stamp down with a short overshoot."
+}

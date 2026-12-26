@@ -1,0 +1,94 @@
+{
+  "id": "fx6-before-after-slider",
+  "version": "1.0.0",
+  "name": "Before After Slider",
+  "nameZh": "前后对比拉幕滑杆",
+  "category": "overlays",
+  "summary": "Wipe between muted before and vivid after states with a draggable slider handle.",
+  "summaryZh": "滑杆左右拉幕，在灰暗前后与鲜亮对比之间切换。",
+  "useCases": [
+    "Editing comparisons",
+    "Product upgrades"
+  ],
+  "tags": [
+    "scene-compare",
+    "role-compare",
+    "对比强调",
+    "前后对比",
+    "滑杆",
+    "拉幕",
+    "对比"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 2500,
+    "exitMs": 300,
+    "defaultDurationMs": 3160,
+    "minDurationMs": 1600,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 360 ms entrance and 300 ms exit. Stretch only the held comparison sweep."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Draw in the comparison frame, settle the clipped after layer and pop the slider knob at the resting position.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11.39,
+      "description": "Hold the comparison while the slider glides in a gentle sine sweep around the resting position.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.51,
+      "description": "Close the after clip to the before side and fade the slider knob.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "position",
+      "label": "Slider position",
+      "labelZh": "滑杆位置",
+      "description": "Resting slider position in percent of the comparison axis.",
+      "type": "number",
+      "defaultValue": 55,
+      "min": 25,
+      "max": 75,
+      "step": 1
+    },
+    {
+      "key": "beforeLabel",
+      "label": "Before label",
+      "labelZh": "左侧标签",
+      "description": "Label printed on the muted before side, up to 10 characters.",
+      "type": "string",
+      "defaultValue": "BEFORE"
+    },
+    {
+      "key": "afterLabel",
+      "label": "After label",
+      "labelZh": "右侧标签",
+      "description": "Label printed on the vivid after side, up to 10 characters.",
+      "type": "string",
+      "defaultValue": "AFTER"
+    }
+  ],
+  "defaultParams": {
+    "position": 55,
+    "beforeLabel": "BEFORE",
+    "afterLabel": "AFTER"
+  },
+  "aiDescription": "Draw in the comparison frame, settle the clipped after layer and pop the slider knob at the resting position. Hold the comparison while the slider glides in a gentle sine sweep around the resting position. Close the after clip to the before side and fade the slider knob. Keep the 360 ms entrance and 300 ms exit. Stretch only the held comparison sweep. CSS/GSAP: Clip the vivid layer with an inset rect driven by the slider position, then translate the knob and rotate subtle chevrons with the sweep."
+}

@@ -1,0 +1,88 @@
+{
+  "id": "fx6-signal-glitch-cut",
+  "version": "1.0.0",
+  "name": "Signal Glitch Cut",
+  "nameZh": "微故障信号切屏",
+  "category": "transitions",
+  "summary": "Tear the frame into shifted signal slices with scan noise and colored blocks at the cut.",
+  "summaryZh": "画面被切成错位信号条，噪点与色块在切点闪现。",
+  "useCases": [
+    "Tech reviews",
+    "AI workflow reels"
+  ],
+  "tags": [
+    "scene-cut",
+    "role-transition",
+    "转场",
+    "故障",
+    "信号",
+    "切屏",
+    "噪点"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 200,
+    "holdMs": 160,
+    "exitMs": 200,
+    "defaultDurationMs": 560,
+    "minDurationMs": 400,
+    "maxDurationMs": 1600,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally. Keep the glitch pulse centered on the midpoint cut."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Offset horizontal slices of the outgoing frame in alternating directions while colored noise blocks and scan lines streak in.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 35.71,
+      "description": "Hold the torn signal at the midpoint cut with a flicker overlay and scattered palette blocks jumping across the slices.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 64.29,
+      "description": "Settle the slice offsets to zero as the incoming frame snaps back into signal lock.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "slices",
+      "label": "Glitch slices",
+      "labelZh": "故障切条数",
+      "description": "Number of horizontal signal slices that tear the frame.",
+      "type": "number",
+      "defaultValue": 10,
+      "min": 6,
+      "max": 14,
+      "step": 1
+    },
+    {
+      "key": "intensity",
+      "label": "Glitch intensity",
+      "labelZh": "故障强度",
+      "description": "Amplitude of slice offsets and noise blocks.",
+      "type": "number",
+      "defaultValue": 0.8,
+      "min": 0.3,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "defaultParams": {
+    "slices": 10,
+    "intensity": 0.8
+  },
+  "aiDescription": "Offset horizontal slices of the outgoing frame in alternating directions while colored noise blocks and scan lines streak in. Hold the torn signal at the midpoint cut with a flicker overlay and scattered palette blocks jumping across the slices. Settle the slice offsets to zero as the incoming frame snaps back into signal lock. Scale all three phases proportionally. Keep the glitch pulse centered on the midpoint cut. CSS/GSAP: Duplicate the scene into clipped horizontal bands, translate each band by a sine offset with opacity noise blocks and a flicker overlay."
+}

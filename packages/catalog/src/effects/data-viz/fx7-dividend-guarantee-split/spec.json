@@ -1,0 +1,113 @@
+{
+  "id": "fx7-dividend-guarantee-split",
+  "version": "1.0.0",
+  "name": "Dividend Guarantee Split",
+  "nameZh": "保证与非保证分红拆分层",
+  "category": "data-viz",
+  "summary": "An exploded two-layer bar separates the guaranteed portion from the non-guaranteed demonstration.",
+  "summaryZh": "把分红拆成保证部分与非保证演示两层，明确标注二者性质差异。",
+  "useCases": [
+    "Insurance dividend explainers",
+    "Guaranteed benefit disclosure",
+    "Risk communication"
+  ],
+  "tags": ["scene-insurance", "role-analysis", "分红", "保证部分", "非保证演示", "拆分", "dividend", "guarantee"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4050,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Reveal the two layers across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Reveal the guaranteed layer first, then the non-guaranteed demonstration layer, and separate them with a gap.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the split",
+      "defaultValue": "分红构成拆分演示"
+    },
+    {
+      "key": "guaranteeLabel",
+      "label": "Guaranteed label",
+      "labelZh": "保证层标签",
+      "type": "string",
+      "description": "Label for the guaranteed portion",
+      "defaultValue": "保证部分"
+    },
+    {
+      "key": "demoLabel",
+      "label": "Demonstration label",
+      "labelZh": "非保证层标签",
+      "type": "string",
+      "description": "Label for the non-guaranteed demonstration",
+      "defaultValue": "非保证演示"
+    },
+    {
+      "key": "guaranteePct",
+      "label": "Guaranteed percent",
+      "labelZh": "保证占比",
+      "type": "number",
+      "description": "Guaranteed share in percent",
+      "defaultValue": 60,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "demoPct",
+      "label": "Demonstration percent",
+      "labelZh": "非保证占比",
+      "type": "number",
+      "description": "Non-guaranteed demonstration share in percent",
+      "defaultValue": 40,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "labelZh": "说明",
+      "type": "string",
+      "description": "Disclosure line under the split",
+      "defaultValue": "非保证部分为演示假设，不代表实际派发"
+    }
+  ],
+  "defaultParams": {
+    "title": "分红构成拆分演示",
+    "guaranteeLabel": "保证部分",
+    "demoLabel": "非保证演示",
+    "guaranteePct": 60,
+    "demoPct": 40,
+    "note": "非保证部分为演示假设，不代表实际派发"
+  },
+  "aiDescription": "Stack two layers separated by a small gap: a solid guaranteed layer below and a dashed non-guaranteed demonstration layer above. Reveal the guaranteed layer first, print each share, and carry a clear disclosure that the non-guaranteed part is an assumption, not an actual payout."
+}

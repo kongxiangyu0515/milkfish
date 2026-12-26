@@ -1,0 +1,27 @@
+{
+  "id": "st12-evidence-keep-stamp",
+  "group": "focus",
+  "nameZh": "证据留存印章",
+  "descriptionZh": "印章框提醒观众先把证据留存",
+  "tags": [
+    "证据",
+    "留存",
+    "印章",
+    "维权"
+  ],
+  "family": "evidence",
+  "scenario": "证据留存提醒、维权材料标注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "vector": "盖住证据截图一角，留出关键内容"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "danger",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": -4,
+    "scale": 1
+  }
+}

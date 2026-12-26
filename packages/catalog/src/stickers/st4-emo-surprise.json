@@ -1,0 +1,19 @@
+{
+  "id": "st4-emo-surprise",
+  "group": "focus",
+  "nameZh": "惊叹强调",
+  "descriptionZh": "惊叹式角标强调意外信息",
+  "tags": [
+    "情绪",
+    "惊叹",
+    "强调"
+  ],
+  "vector": {
+    "shape": "corners",
+    "stroke": "highlight",
+    "highlight": "inkPrimary",
+    "thickness": 7,
+    "rotation": 2,
+    "scale": 1
+  }
+}

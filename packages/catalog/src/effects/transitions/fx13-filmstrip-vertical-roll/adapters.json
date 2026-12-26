@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Roll a perforated film strip upward to swap the outgoing frame for the next one.",
+    "steps": [
+      "Stack both shots on adjacent tracks and keyframe the mask or transform on the incoming clip against the cue times.",
+      "0 ms (easeInOutCubic) — 片格起点亮齿孔，胶片开始向上滚。",
+      "420 ms (linear) — 接缝经过画面中线，两格画面完成交接。",
+      "580 ms (easeInOutCubic) — 胶片减速停稳，后一镜对齐。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate a stacked strip by one frame height with easeInOutCubic, and draw two perforation columns with alternating rects on each edge."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Roll a perforated film strip upward to swap the outgoing frame for the next one.",
+    "steps": [
+      "Build both shots as precomps, animate the mask or transform on the top layer, and match easing to the cue times.",
+      "0 ms (easeInOutCubic) — 片格起点亮齿孔，胶片开始向上滚。",
+      "420 ms (linear) — 接缝经过画面中线，两格画面完成交接。",
+      "580 ms (easeInOutCubic) — 胶片减速停稳，后一镜对齐。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate a stacked strip by one frame height with easeInOutCubic, and draw two perforation columns with alternating rects on each edge."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Roll a perforated film strip upward to swap the outgoing frame for the next one.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeInOutCubic) — 片格起点亮齿孔，胶片开始向上滚。",
+      "420 ms (linear) — 接缝经过画面中线，两格画面完成交接。",
+      "580 ms (easeInOutCubic) — 胶片减速停稳，后一镜对齐。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate a stacked strip by one frame height with easeInOutCubic, and draw two perforation columns with alternating rects on each edge."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Roll a perforated film strip upward to swap the outgoing frame for the next one.",
+    "steps": [
+      "Place the two shots on stacked tracks and trigger the mask or transform beat on the incoming clip at the matching phrase.",
+      "0 ms (easeInOutCubic) — 片格起点亮齿孔，胶片开始向上滚。",
+      "420 ms (linear) — 接缝经过画面中线，两格画面完成交接。",
+      "580 ms (easeInOutCubic) — 胶片减速停稳，后一镜对齐。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "translate a stacked strip by one frame height with easeInOutCubic, and draw two perforation columns with alternating rects on each edge."
+    }
+  }
+}

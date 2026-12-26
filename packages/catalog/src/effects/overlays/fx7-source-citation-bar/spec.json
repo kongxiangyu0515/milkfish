@@ -1,0 +1,80 @@
+{
+  "id": "fx7-source-citation-bar",
+  "version": "1.0.0",
+  "name": "Source Citation Bar",
+  "nameZh": "权威数据出处底栏",
+  "category": "overlays",
+  "summary": "A bottom bar shows a data quote with its source and date.",
+  "summaryZh": "底栏展示一条数据引用，并标注权威出处与时间。",
+  "useCases": [
+    "Data attribution",
+    "Evidence citations",
+    "Source credibility"
+  ],
+  "tags": ["scene-presenter", "role-evidence", "slot-lower-third", "出处", "引用", "数据", "citation", "source"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3000,
+    "exitMs": 400,
+    "defaultDurationMs": 3800,
+    "minDurationMs": 1200,
+    "maxDurationMs": 20000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Hold the bar across the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Slide the bar up from the bottom and fade in.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Hold the citation bar fully opaque.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Slide the bar back down and fade out.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "text",
+      "label": "Citation",
+      "labelZh": "引用内容",
+      "type": "string",
+      "description": "The data or claim being cited",
+      "defaultValue": "过去十年权益类资产长期回报约百分之六"
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "labelZh": "出处",
+      "type": "string",
+      "description": "Authority or publication name",
+      "defaultValue": "示例统计机构"
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "labelZh": "时间",
+      "type": "string",
+      "description": "Publication or sample date",
+      "defaultValue": "二〇二六年"
+    }
+  ],
+  "defaultParams": {
+    "text": "过去十年权益类资产长期回报约百分之六",
+    "source": "示例统计机构",
+    "date": "二〇二六年"
+  },
+  "aiDescription": "Place a full-width bar near the bottom with a large quote mark, the cited claim, and a source plus date line. Slide the bar up from the bottom and back down on exit."
+}

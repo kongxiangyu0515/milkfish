@@ -1,0 +1,27 @@
+{
+  "id": "st14-camera-viewfinder",
+  "group": "focus",
+  "nameZh": "相机取景框贴纸",
+  "descriptionZh": "四角取景框模拟相机对焦区域",
+  "tags": [
+    "取景框",
+    "相机",
+    "对焦",
+    "旅拍"
+  ],
+  "family": "evidence",
+  "scenario": "取景教学、对焦演示与摄影参数讲解",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "对准画面主体，四角留在安全区内"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "inkPrimary",
+    "highlight": "highlight",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 1.05
+  }
+}

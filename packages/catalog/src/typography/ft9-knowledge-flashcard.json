@@ -1,0 +1,35 @@
+{
+  "id": "ft9-knowledge-flashcard",
+  "group": "headline",
+  "nameZh": "干货速记卡片字",
+  "descriptionZh": "卡片式归纳干货速记要点",
+  "tags": [
+    "干货",
+    "速记",
+    "卡片",
+    "要点"
+  ],
+  "family": "infographic",
+  "scenario": "知识口播干货速记卡片",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "速记要点不超过十二字",
+    "number": "要点编号或数量",
+    "color": "取强调色点缀卡片"
+  },
+  "fontRole": "sans",
+  "sample": "三个要点 一次记牢",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "torn"
+  }
+}

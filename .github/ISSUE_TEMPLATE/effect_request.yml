@@ -1,0 +1,30 @@
+name: 资产提案 / Effect request
+description: 建议新的动效、花字、贴纸或配色 / Propose an effect, text treatment, sticker or palette
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: 资产分类 / Asset category
+      options:
+        - 动效 / Motion effect
+        - 花字 / Typography
+        - 贴纸 / Sticker
+        - 配色 / Palette
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 口播应用场景 / Script use case
+      description: 给出一句示例口播和希望突出的信息。Include a sample line and the detail to emphasize.
+    validations:
+      required: true
+  - type: textarea
+    id: timing
+    attributes:
+      label: 三阶段节奏建议 / Suggested timing
+      description: 描述入场、停留和退场的变化与时长。Describe the entrance, hold and exit, including durations.
+      placeholder: |
+        入场 / Enter (ms)
+        停留 / Hold (ms)
+        退场 / Exit (ms)

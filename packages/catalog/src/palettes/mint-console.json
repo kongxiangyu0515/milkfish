@@ -1,0 +1,27 @@
+{
+  "id": "mint-console",
+  "name": "Mint Console",
+  "nameZh": "薄荷仪表",
+  "description": "White dashboard cards on pale mint with teal trend lines.",
+  "descriptionZh": "薄荷底色搭配白色仪表卡和青绿趋势线。",
+  "mode": "light",
+  "tags": [
+    "dashboard",
+    "data"
+  ],
+  "tokens": {
+    "bg": "#EFF8F2",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#DCEFE5",
+    "inkPrimary": "#112E25",
+    "inkSecondary": "#284D41",
+    "inkMuted": "#496859",
+    "accent": "#006548",
+    "accentAlt": "#1753A1",
+    "accentSoft": "#C3F2D6",
+    "stroke": "#709686",
+    "highlight": "#AAEF59",
+    "danger": "#B32039",
+    "success": "#00613B"
+  }
+}

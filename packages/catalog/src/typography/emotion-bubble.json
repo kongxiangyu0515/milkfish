@@ -1,0 +1,33 @@
+{
+  "id": "emotion-bubble",
+  "group": "caption",
+  "nameZh": "情绪气泡",
+  "descriptionZh": "圆角气泡托住一句吐槽或对白",
+  "tags": [
+    "情绪",
+    "对白",
+    "弹幕"
+  ],
+  "family": "emotion",
+  "scenario": "吐槽对白气泡",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "一句对白",
+    "color": "accent"
+  },
+  "fontRole": "sans",
+  "sample": "这也太离谱了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 38,
+    "tracking": 1,
+    "decoration": "bubble",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

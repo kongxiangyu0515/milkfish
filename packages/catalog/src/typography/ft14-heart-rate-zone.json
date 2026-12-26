@@ -1,0 +1,34 @@
+{
+  "id": "ft14-heart-rate-zone",
+  "group": "caption",
+  "nameZh": "心率区间提示字",
+  "descriptionZh": "提示当前心率落在哪个训练区间",
+  "tags": [
+    "心率",
+    "区间",
+    "训练",
+    "数据"
+  ],
+  "family": "numeric",
+  "scenario": "有氧训练、心率区间与强度控制",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "区间名加数值，不超过十四字",
+    "color": "主字取 inkPrimary，条纹取 accent"
+  },
+  "fontRole": "sans",
+  "sample": "燃脂区间 一百三十",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft15-brand-origin-story-tag",
+  "nameZh": "品牌产地溯源标",
+  "descriptionZh": "产地与批次写进溯源标，给品牌故事一段可查的注脚",
+  "tags": [
+    "产地",
+    "溯源",
+    "品牌",
+    "故事"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "产地与工厂溯源镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "产地名不超过十字",
+    "batch": "批次编号写在角标",
+    "color": "溯源色取描边色"
+  },
+  "fontRole": "editorial",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "stroke",
+    "weight": 600,
+    "fontSize": 32,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  },
+  "sample": "原产地直采"
+}

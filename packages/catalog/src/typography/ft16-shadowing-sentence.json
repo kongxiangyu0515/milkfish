@@ -1,0 +1,33 @@
+{
+  "id": "ft16-shadowing-sentence",
+  "nameZh": "跟读影子练习字",
+  "descriptionZh": "字幕跟读三遍练语音语调",
+  "tags": [
+    "跟读",
+    "口语",
+    "语言学习"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "外语跟读练习提示",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "跟读短句，最多十八字",
+    "color": "取 accentSoft 放软提示语"
+  },
+  "fontRole": "editorial",
+  "sample": "跟着读三遍",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

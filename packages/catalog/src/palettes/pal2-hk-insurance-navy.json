@@ -1,0 +1,28 @@
+{
+  "id": "pal2-hk-insurance-navy",
+  "name": "HK Insurance Navy Gold",
+  "nameZh": "港险深蓝金",
+  "description": "Deep navy surfaces with gold signals and cool blue counters.",
+  "descriptionZh": "深蓝底配金色信号与冷蓝辅色，用于港险与高端金融场景。",
+  "mode": "dark",
+  "tags": [
+    "finance",
+    "insurance",
+    "navy"
+  ],
+  "tokens": {
+    "bg": "#0C1630",
+    "surface": "#14213F",
+    "surfaceAlt": "#1E2F55",
+    "inkPrimary": "#F4F7FF",
+    "inkSecondary": "#C9D6F2",
+    "inkMuted": "#A0B1D8",
+    "accent": "#D9A441",
+    "accentAlt": "#6FA8DC",
+    "accentSoft": "#2C3A5E",
+    "stroke": "#5E6F9E",
+    "highlight": "#FFD977",
+    "danger": "#FF8E80",
+    "success": "#6FD9A6"
+  }
+}

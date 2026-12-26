@@ -1,0 +1,27 @@
+{
+  "id": "st9-three-step-circles",
+  "group": "focus",
+  "nameZh": "一二三步骤圆标",
+  "descriptionZh": "圆标标注一二三步操作顺序",
+  "tags": [
+    "步骤",
+    "编号",
+    "圆标",
+    "清单"
+  ],
+  "family": "infographic",
+  "scenario": "三步操作清单逐项圈标",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "依次圈住第一步第二步第三步"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 1
+  }
+}

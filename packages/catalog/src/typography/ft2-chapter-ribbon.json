@@ -1,0 +1,21 @@
+{
+  "id": "ft2-chapter-ribbon",
+  "group": "headline",
+  "nameZh": "章节缎带",
+  "descriptionZh": "缎带式章节标签",
+  "tags": ["章节", "缎带", "标签"],
+  "fontRole": "display",
+  "sample": "第二章",
+  "textStyle": {
+    "fill": "surface",
+    "background": "accent",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 4,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

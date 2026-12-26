@@ -1,0 +1,27 @@
+{
+  "id": "st15-tested-recommend-red-mark",
+  "nameZh": "实测推荐红标",
+  "descriptionZh": "横评结论旁的红标，把推荐位钉在胜出产品一侧",
+  "tags": [
+    "实测",
+    "推荐",
+    "红标",
+    "横评"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "横评结论与推荐位镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "贴在推荐结论左侧，留出半个安全边距"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "danger",
+    "highlight": "danger",
+    "thickness": 6,
+    "rotation": -8,
+    "scale": 0.95
+  }
+}

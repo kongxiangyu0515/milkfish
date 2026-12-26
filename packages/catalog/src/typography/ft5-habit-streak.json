@@ -1,0 +1,25 @@
+{
+  "id": "ft5-habit-streak",
+  "group": "headline",
+  "nameZh": "连续坚持",
+  "descriptionZh": "连续坚持天数与里程碑标注",
+  "tags": [
+    "成长",
+    "习惯",
+    "数字"
+  ],
+  "fontRole": "display",
+  "sample": "连续坚持三十天",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 44,
+    "tracking": 0,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schemaVersion": "1.0",
+  "templatesRoot": {
+    "placeholder": "<LOCAL_TEMPLATES_ROOT>",
+    "descriptionZh": "外部本地素材根目录，存放商业 .aep、预览视频、字体与音效，严禁提交进 Git 仓库。",
+    "descriptionEn": "The external local asset root that holds commercial .aep files, preview videos, fonts, and audio; never commit it to git."
+  },
+  "templates": [
+    {
+      "id": "data-compare-cards",
+      "code": "MF-AEP-001",
+      "name": {
+        "zh": "数据对比双卡",
+        "en": "Data Comparison Dual Cards"
+      },
+      "aepRelativePath": "finance/data-compare-cards/data-compare-cards.aep",
+      "compName": "Main Comp",
+      "previewVideoRelativePath": "finance/data-compare-cards/preview.mp4",
+      "sceneTags": [
+        { "zh": "金融数据对比", "en": "Finance Data Comparison" },
+        { "zh": "参数横评", "en": "Spec Comparison" }
+      ],
+      "durationSec": 3,
+      "aspectRatio": "9:16",
+      "slots": [
+        {
+          "id": "title-a",
+          "layerName": "TITLE_A",
+          "type": "text",
+          "label": { "zh": "左侧标题", "en": "Left title" },
+          "maxChars": 12,
+          "required": true
+        },
+        {
+          "id": "value-a",
+          "layerName": "VALUE_A",
+          "type": "number",
+          "label": { "zh": "左侧数值", "en": "Left value" },
+          "maxChars": 16,
+          "required": true
+        },
+        {
+          "id": "title-b",
+          "layerName": "TITLE_B",
+          "type": "text",
+          "label": { "zh": "右侧标题", "en": "Right title" },
+          "maxChars": 12,
+          "required": true
+        },
+        {
+          "id": "value-b",
+          "layerName": "VALUE_B",
+          "type": "number",
+          "label": { "zh": "右侧数值", "en": "Right value" },
+          "maxChars": 16,
+          "required": true
+        },
+        {
+          "id": "footnote",
+          "layerName": "FOOTNOTE",
+          "type": "text",
+          "label": { "zh": "数据来源脚注", "en": "Source footnote" },
+          "maxChars": 40,
+          "required": false
+        }
+      ],
+      "allowedBrandPalettes": ["finance-terminal", "noir-amber"],
+      "constraints": {
+        "lockLayout": true,
+        "lockEasing": true,
+        "allowOnlySlotAndPaletteEdits": true
+      },
+      "license": "Commercial .aep, Regular License (single end product)"
+    },
+    {
+      "id": "doc-news-highlight",
+      "code": "MF-AEP-002",
+      "name": {
+        "zh": "文档新闻荧光高亮",
+        "en": "Document News Highlight"
+      },
+      "aepRelativePath": "news/doc-news-highlight/doc-news-highlight.aep",
+      "compName": "Highlight Comp",
+      "previewVideoRelativePath": "news/doc-news-highlight/preview.mp4",
+      "sceneTags": [
+        { "zh": "新闻文档高亮", "en": "News Document Highlight" },
+        { "zh": "要点标注", "en": "Key Point Annotation" }
+      ],
+      "durationSec": 3,
+      "aspectRatio": "16:9",
+      "slots": [
+        {
+          "id": "headline",
+          "layerName": "HEADLINE",
+          "type": "text",
+          "label": { "zh": "标题", "en": "Headline" },
+          "maxChars": 20,
+          "required": true
+        },
+        {
+          "id": "highlight-line",
+          "layerName": "HIGHLIGHT_LINE",
+          "type": "text",
+          "label": { "zh": "高亮句子", "en": "Highlighted line" },
+          "maxChars": 60,
+          "required": true
+        },
+        {
+          "id": "source-doc",
+          "layerName": "SOURCE_DOC",
+          "type": "image",
+          "label": { "zh": "文档截图", "en": "Document image" },
+          "maxChars": 24,
+          "required": false
+        }
+      ],
+      "allowedBrandPalettes": ["porcelain-white", "editorial-ink"],
+      "constraints": {
+        "lockLayout": true,
+        "lockEasing": true,
+        "allowOnlySlotAndPaletteEdits": true
+      },
+      "license": "Commercial .aep, Regular License (single end product)"
+    },
+    {
+      "id": "core-metric-emphasis",
+      "code": "MF-AEP-003",
+      "name": {
+        "zh": "核心指标强调",
+        "en": "Core Metric Emphasis"
+      },
+      "aepRelativePath": "finance/core-metric-emphasis/core-metric-emphasis.aep",
+      "compName": "Metric Comp",
+      "previewVideoRelativePath": "finance/core-metric-emphasis/preview.mp4",
+      "sceneTags": [
+        { "zh": "核心数字强调", "en": "Core Metric Emphasis" },
+        { "zh": "指标判读", "en": "Metric Interpretation" }
+      ],
+      "durationSec": 3,
+      "aspectRatio": "9:16",
+      "slots": [
+        {
+          "id": "metric-label",
+          "layerName": "METRIC_LABEL",
+          "type": "text",
+          "label": { "zh": "指标名", "en": "Metric label" },
+          "maxChars": 12,
+          "required": true
+        },
+        {
+          "id": "metric-value",
+          "layerName": "METRIC_VALUE",
+          "type": "number",
+          "label": { "zh": "指标数值", "en": "Metric value" },
+          "maxChars": 16,
+          "required": true
+        },
+        {
+          "id": "qualifier",
+          "layerName": "QUALIFIER",
+          "type": "text",
+          "label": { "zh": "限定语", "en": "Qualifier" },
+          "maxChars": 24,
+          "required": false
+        }
+      ],
+      "allowedBrandPalettes": ["signal-lemon", "finance-terminal"],
+      "constraints": {
+        "lockLayout": true,
+        "lockEasing": true,
+        "allowOnlySlotAndPaletteEdits": true
+      },
+      "license": "Commercial .aep, Regular License (single end product)"
+    }
+  ]
+}

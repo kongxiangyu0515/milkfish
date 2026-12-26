@@ -1,0 +1,35 @@
+{
+  "id": "ft9-risk-warning-tag",
+  "group": "headline",
+  "nameZh": "风险警示眉标字",
+  "descriptionZh": "眉标提示产品风险等级与适配要求",
+  "tags": [
+    "风险",
+    "警示",
+    "眉标",
+    "等级"
+  ],
+  "family": "impact",
+  "scenario": "产品风险等级眉标提醒",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "警示眉标不超过十二字",
+    "number": "风险等级标识",
+    "color": "取警示色盖章强调"
+  },
+  "fontRole": "display",
+  "sample": "先看风险等级再选",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "danger",
+    "accent": "inkPrimary",
+    "weight": 900,
+    "fontSize": 44,
+    "tracking": 2,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

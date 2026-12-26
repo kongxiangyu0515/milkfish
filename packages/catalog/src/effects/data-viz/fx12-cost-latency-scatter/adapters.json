@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Each option lands as a dot on latency and cost axes while the best zone is framed.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 坐标轴与网格先行铺开。",
+      "392 ms (easeOutBack) — 散点按顺序落位，标签跟随浮出。",
+      "2274 ms (easeOutCubic) — 左下最优区间被框出并着色。",
+      "3606 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "pop the dots with a small overshoot, then fade the best-zone frame in."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Each option lands as a dot on latency and cost axes while the best zone is framed.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 坐标轴与网格先行铺开。",
+      "392 ms (easeOutBack) — 散点按顺序落位，标签跟随浮出。",
+      "2274 ms (easeOutCubic) — 左下最优区间被框出并着色。",
+      "3606 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "pop the dots with a small overshoot, then fade the best-zone frame in."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Each option lands as a dot on latency and cost axes while the best zone is framed.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 坐标轴与网格先行铺开。",
+      "392 ms (easeOutBack) — 散点按顺序落位，标签跟随浮出。",
+      "2274 ms (easeOutCubic) — 左下最优区间被框出并着色。",
+      "3606 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "pop the dots with a small overshoot, then fade the best-zone frame in."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Each option lands as a dot on latency and cost axes while the best zone is framed.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 坐标轴与网格先行铺开。",
+      "392 ms (easeOutBack) — 散点按顺序落位，标签跟随浮出。",
+      "2274 ms (easeOutCubic) — 左下最优区间被框出并着色。",
+      "3606 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "pop the dots with a small overshoot, then fade the best-zone frame in."
+    }
+  }
+}

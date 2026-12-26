@@ -1,0 +1,27 @@
+{
+  "id": "st14-fat-burn-flame",
+  "group": "focus",
+  "nameZh": "燃脂火苗标",
+  "descriptionZh": "火苗角标标记燃脂最猛的一段",
+  "tags": [
+    "燃脂",
+    "火苗",
+    "减脂",
+    "标注"
+  ],
+  "family": "emotion",
+  "scenario": "有氧训练、燃脂段落与热量消耗",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "角标贴在画面右上，标记燃脂段落"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "danger",
+    "highlight": "accentAlt",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 0.85
+  }
+}

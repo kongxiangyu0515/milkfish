@@ -1,0 +1,28 @@
+{
+  "id": "pal2-hard-science-orange",
+  "name": "Hard Science Gray Orange",
+  "nameZh": "硬核科普灰橙",
+  "description": "Dark neutral gray with a hard orange accent and cool teal.",
+  "descriptionZh": "硬朗中性灰配橙色强调与青色辅色，用于硬核科普讲解。",
+  "mode": "dark",
+  "tags": [
+    "science",
+    "dark",
+    "orange"
+  ],
+  "tokens": {
+    "bg": "#141416",
+    "surface": "#1D1D20",
+    "surfaceAlt": "#29292E",
+    "inkPrimary": "#F5F3EF",
+    "inkSecondary": "#CFCCC4",
+    "inkMuted": "#A6A29A",
+    "accent": "#F58A2E",
+    "accentAlt": "#5BB7C9",
+    "accentSoft": "#3A2A1E",
+    "stroke": "#66635C",
+    "highlight": "#FFC266",
+    "danger": "#E8695B",
+    "success": "#77CE9A"
+  }
+}

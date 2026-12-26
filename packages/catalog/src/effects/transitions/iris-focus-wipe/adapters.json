@@ -1,0 +1,75 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Invert a rounded mask and keyframe its size around the chosen point.",
+    "steps": [
+      "0 ms (easeInOutCubic) — Shrink a rounded rectangle from beyond all edges toward the percentage anchor.",
+      "350 ms (linear) — Seal the aperture and cut at center beneath the registration marks.",
+      "500 ms (easeInOutCubic) — Expand from the same anchor until B fills the frame.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale the inner rounded path about the focal point and pulse crosshairs at center."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Use a subtractive rounded rectangle on a matte with fixed anchor coordinates.",
+    "steps": [
+      "0 ms (easeInOutCubic) — Shrink a rounded rectangle from beyond all edges toward the percentage anchor.",
+      "350 ms (linear) — Seal the aperture and cut at center beneath the registration marks.",
+      "500 ms (easeInOutCubic) — Expand from the same anchor until B fills the frame.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale the inner rounded path about the focal point and pulse crosshairs at center."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Build an even-odd SVG path with a shrinking inner opening.",
+    "steps": [
+      "Convert frame to milliseconds at 30 fps.",
+      "0 ms (easeInOutCubic) — Shrink a rounded rectangle from beyond all edges toward the percentage anchor.",
+      "350 ms (linear) — Seal the aperture and cut at center beneath the registration marks.",
+      "500 ms (easeInOutCubic) — Expand from the same anchor until B fills the frame.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale the inner rounded path about the focal point and pulse crosshairs at center."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Align both shots on the same detail and place the cut under full cover.",
+    "steps": [
+      "0 ms (easeInOutCubic) — Shrink a rounded rectangle from beyond all edges toward the percentage anchor.",
+      "350 ms (linear) — Seal the aperture and cut at center beneath the registration marks.",
+      "500 ms (easeInOutCubic) — Expand from the same anchor until B fills the frame.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale the inner rounded path about the focal point and pulse crosshairs at center."
+    }
+  }
+}

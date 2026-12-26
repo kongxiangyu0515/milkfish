@@ -1,0 +1,25 @@
+{
+  "id": "ft4-shock-tag",
+  "group": "headline",
+  "nameZh": "震惊反转",
+  "descriptionZh": "高冲击震惊词，强化意外结果",
+  "tags": [
+    "震惊",
+    "反差",
+    "爆点"
+  ],
+  "fontRole": "display",
+  "sample": "万万没想到",
+  "textStyle": {
+    "fill": "accent",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 54,
+    "tracking": 0,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pal4-fruit-tea-lemon",
+  "name": "Fruit Tea Lemon",
+  "nameZh": "清新果茶柠檬",
+  "description": "Lemon yellow and leafy green over a fresh light base.",
+  "descriptionZh": "柠檬黄点缀叶绿，底子清透明亮，主打果茶与清爽饮品。",
+  "mode": "light",
+  "tags": [
+    "drink",
+    "lemon",
+    "fresh"
+  ],
+  "tokens": {
+    "bg": "#FDFBEF",
+    "surface": "#FFFEF8",
+    "surfaceAlt": "#F4EECB",
+    "inkPrimary": "#23261A",
+    "inkSecondary": "#3D452A",
+    "inkMuted": "#5F6845",
+    "accent": "#5E8C22",
+    "accentAlt": "#C9B227",
+    "accentSoft": "#EEF3C8",
+    "stroke": "#A9AE86",
+    "highlight": "#E3D45A",
+    "danger": "#B24A3A",
+    "success": "#4F7F35"
+  }
+}

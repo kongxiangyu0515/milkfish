@@ -1,0 +1,123 @@
+{
+  "id": "pros-cons-pk",
+  "version": "1.0.0",
+  "name": "Pros and Cons PK",
+  "nameZh": "左右双栏优劣对决",
+  "category": "data-viz",
+  "summary": "Two side-by-side panels stack pros and cons rows with check and cross marks.",
+  "summaryZh": "左右双栏分别堆叠优势与劣势，逐行落下并配勾叉标记。",
+  "useCases": [
+    "Option comparison",
+    "Decision aid"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-compare",
+    "对比",
+    "优劣",
+    "PK",
+    "pros",
+    "cons"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed at 400 ms each. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Reveal the left and right panels with a staggered wipe.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Drop each pros and cons row in alternation with check and cross marks.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade both panels while keeping the final rows visible.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "对比标题",
+      "type": "string",
+      "description": "Heading above the panels",
+      "defaultValue": "Which option wins"
+    },
+    {
+      "key": "leftLabel",
+      "label": "Left label",
+      "labelZh": "左栏标题",
+      "type": "string",
+      "description": "Heading of the pros panel",
+      "defaultValue": "Pros"
+    },
+    {
+      "key": "rightLabel",
+      "label": "Right label",
+      "labelZh": "右栏标题",
+      "type": "string",
+      "description": "Heading of the cons panel",
+      "defaultValue": "Cons"
+    },
+    {
+      "key": "pros",
+      "label": "Pros",
+      "labelZh": "优势列表",
+      "type": "string-list",
+      "description": "One to five advantage points",
+      "defaultValue": [
+        "Lower cost",
+        "Faster delivery",
+        "Better support"
+      ]
+    },
+    {
+      "key": "cons",
+      "label": "Cons",
+      "labelZh": "劣势列表",
+      "type": "string-list",
+      "description": "One to five drawback points",
+      "defaultValue": [
+        "Smaller network",
+        "Fewer integrations"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "Which option wins",
+    "leftLabel": "Pros",
+    "rightLabel": "Cons",
+    "pros": [
+      "Lower cost",
+      "Faster delivery",
+      "Better support"
+    ],
+    "cons": [
+      "Smaller network",
+      "Fewer integrations"
+    ]
+  },
+  "aiDescription": "Draw two side-by-side panels for pros and cons. Reveal the panels with a staggered wipe, then drop each row in alternation with a success check for pros and a danger cross for cons. Keep entrance and exit fixed and adjust the reading hold."
+}

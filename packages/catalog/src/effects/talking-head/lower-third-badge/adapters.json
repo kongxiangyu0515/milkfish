@@ -1,0 +1,90 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Build Lower Third Badge with a spine, two horizontal mattes and a chapter lamp.",
+    "steps": [
+      "Create a 30 fps sequence and stack the graphics on overlay tracks.",
+      "Anchor low inside the safe margin. Grow the accent spine vertically over 160 ms. Wipe the name at 80 ms and the role at 200 ms, each over 320 ms. Mirror wipe origins for right docking.",
+      "Stack two text compounds with linear masks. Delay the second by about four frames at 30 fps.",
+      "Keep type stationary. Pulse the success dot between 50% and full opacity twice over the hold.",
+      "Retract the role then the name towards the spine. Collapse the spine last.",
+      "Keep the first 520 ms and final 400 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 520,
+      "holdMs": 2680,
+      "exitMs": 400,
+      "stretchMode": "hold",
+      "staggerMs": 120,
+      "wipeMs": 320,
+      "lampCycles": 2
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Build Lower Third Badge with a spine, two horizontal mattes and a chapter lamp.",
+    "steps": [
+      "Create a 30 fps composition with shape and text layers linked to palette controls.",
+      "Anchor low inside the safe margin. Grow the accent spine vertically over 160 ms. Wipe the name at 80 ms and the role at 200 ms, each over 320 ms. Mirror wipe origins for right docking.",
+      "Animate two track matte widths from the dock edge and use two opacity cycles on the lamp.",
+      "Keep type stationary. Pulse the success dot between 50% and full opacity twice over the hold.",
+      "Retract the role then the name towards the spine. Collapse the spine last.",
+      "Keep the first 520 ms and final 400 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 520,
+      "holdMs": 2680,
+      "exitMs": 400,
+      "stretchMode": "hold",
+      "staggerMs": 120,
+      "wipeMs": 320,
+      "lampCycles": 2
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Build Lower Third Badge with a spine, two horizontal mattes and a chapter lamp.",
+    "steps": [
+      "Read useCurrentFrame and fps, convert local frames to milliseconds and resolve phase progress.",
+      "Anchor low inside the safe margin. Grow the accent spine vertically over 160 ms. Wipe the name at 80 ms and the role at 200 ms, each over 320 ms. Mirror wipe origins for right docking.",
+      "Clip each plate with an SVG viewport. Drive lamp opacity with cosine of hold progress times 4π.",
+      "Keep type stationary. Pulse the success dot between 50% and full opacity twice over the hold.",
+      "Retract the role then the name towards the spine. Collapse the spine last.",
+      "Keep the first 520 ms and final 400 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 520,
+      "holdMs": 2680,
+      "exitMs": 400,
+      "stretchMode": "hold",
+      "staggerMs": 120,
+      "wipeMs": 320,
+      "lampCycles": 2
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Build Lower Third Badge with a spine, two horizontal mattes and a chapter lamp.",
+    "steps": [
+      "Create a timed overlay group at shot start with separate graphic and caption layers.",
+      "Anchor low inside the safe margin. Grow the accent spine vertically over 160 ms. Wipe the name at 80 ms and the role at 200 ms, each over 320 ms. Mirror wipe origins for right docking.",
+      "Group text with its plate and offset role wipe by 120 ms. Mirror mask direction for right placement.",
+      "Keep type stationary. Pulse the success dot between 50% and full opacity twice over the hold.",
+      "Retract the role then the name towards the spine. Collapse the spine last.",
+      "Keep the first 520 ms and final 400 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 520,
+      "holdMs": 2680,
+      "exitMs": 400,
+      "stretchMode": "hold",
+      "staggerMs": 120,
+      "wipeMs": 320,
+      "lampCycles": 2
+    }
+  }
+}

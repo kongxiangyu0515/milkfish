@@ -1,0 +1,21 @@
+{
+  "id": "ft2-checklist-tick",
+  "group": "headline",
+  "nameZh": "清单打勾",
+  "descriptionZh": "打勾清单逐条确认",
+  "tags": ["清单", "打勾", "确认"],
+  "fontRole": "sans",
+  "sample": "第一点已确认",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

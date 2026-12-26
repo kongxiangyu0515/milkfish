@@ -1,0 +1,106 @@
+{
+  "id": "fx6-pip-editorial-card",
+  "version": "1.0.0",
+  "name": "Editorial Square Picture-in-Picture",
+  "nameZh": "杂志感方窗画中画",
+  "category": "overlays",
+  "summary": "Drop a tilted square speaker card with a hard offset shadow onto an editorial layout.",
+  "summaryZh": "方形讲者卡片带硬阴影与刊头字幕，斜落在杂志版面上。",
+  "useCases": [
+    "Magazine style reviews",
+    "Creator commentaries"
+  ],
+  "tags": [
+    "scene-presenter",
+    "role-speaker",
+    "口播构图",
+    "方窗画中画",
+    "杂志排版",
+    "卡片",
+    "人物"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 2500,
+    "exitMs": 320,
+    "defaultDurationMs": 3200,
+    "minDurationMs": 1700,
+    "maxDurationMs": 9500,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 380 ms entrance and 320 ms exit. Stretch only the held card."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Build the editorial backdrop, swing the square card in from off screen with its hard accent shadow and settle at the tilt.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11.88,
+      "description": "Hold the card with a subtle caption ticker while the offset shadow breathes.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Lift the card out of frame and settle the backdrop.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "caption",
+      "label": "Card caption",
+      "labelZh": "卡片字幕",
+      "description": "Caption printed on the accent strip, up to 16 characters.",
+      "type": "string",
+      "defaultValue": "FIELD NOTES"
+    },
+    {
+      "key": "side",
+      "label": "Card side",
+      "labelZh": "卡片方位",
+      "description": "Side of the stage where the square card docks.",
+      "type": "enum",
+      "defaultValue": "right",
+      "options": [
+        {
+          "value": "right",
+          "label": "Right",
+          "labelZh": "右侧"
+        },
+        {
+          "value": "left",
+          "label": "Left",
+          "labelZh": "左侧"
+        }
+      ]
+    },
+    {
+      "key": "tilt",
+      "label": "Card tilt",
+      "labelZh": "倾斜角度",
+      "description": "Settled rotation of the square card in degrees.",
+      "type": "number",
+      "defaultValue": -3,
+      "min": -8,
+      "max": 8,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "caption": "FIELD NOTES",
+    "side": "right",
+    "tilt": -3
+  },
+  "aiDescription": "Build the editorial backdrop, swing the square card in from off screen with its hard accent shadow and settle at the tilt. Hold the card with a subtle caption ticker while the offset shadow breathes. Lift the card out of frame and settle the backdrop. Keep the 380 ms entrance and 320 ms exit. Stretch only the held card. CSS/GSAP: Wrap the square card in a rotate and translate group with a hard box-shadow; animate the clipPath rect for the reveal."
+}

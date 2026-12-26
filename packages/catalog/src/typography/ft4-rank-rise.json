@@ -1,0 +1,25 @@
+{
+  "id": "ft4-rank-rise",
+  "group": "headline",
+  "nameZh": "排名上升",
+  "descriptionZh": "排名上升花字，凸显名次攀升",
+  "tags": [
+    "榜单",
+    "排名",
+    "上升"
+  ],
+  "fontRole": "sans",
+  "sample": "排名飙升",
+  "textStyle": {
+    "fill": "success",
+    "background": "surface",
+    "accent": "success",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 0,
+    "decoration": "stripe",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

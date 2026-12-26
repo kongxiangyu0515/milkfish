@@ -1,0 +1,35 @@
+{
+  "id": "ft11-dynasty-change-seal",
+  "group": "headline",
+  "nameZh": "朝代更替印章字",
+  "descriptionZh": "像印章盖下的朝代更替节点字",
+  "tags": [
+    "朝代",
+    "更替",
+    "印章",
+    "历史"
+  ],
+  "family": "impact",
+  "scenario": "历史朝代更替节点、重大历史事件转折",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "dynasty": "朝代名称，最多六字",
+    "year": "起止年份，最多十字",
+    "color": "取警示色或强调色"
+  },
+  "fontRole": "display",
+  "sample": "大唐 由盛转衰",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 3,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "stamp"
+  }
+}

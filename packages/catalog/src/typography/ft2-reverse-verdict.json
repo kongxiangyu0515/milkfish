@@ -1,0 +1,21 @@
+{
+  "id": "ft2-reverse-verdict",
+  "group": "headline",
+  "nameZh": "反转判定",
+  "descriptionZh": "先扬后抑的反转结论排版",
+  "tags": ["反转", "结论", "判定"],
+  "fontRole": "display",
+  "sample": "其实恰恰相反",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 50,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

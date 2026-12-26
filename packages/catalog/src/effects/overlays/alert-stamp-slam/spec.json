@@ -1,0 +1,60 @@
+{
+  "id": "alert-stamp-slam",
+  "nameZh": "高能预警印章",
+  "name": "Alert Stamp Slam",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 260,
+    "holdMs": 2600,
+    "exitMs": 280,
+    "defaultDurationMs": 3140,
+    "minDurationMs": 1400,
+    "maxDurationMs": 8000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 260 ms in and 280 ms out. Map the slam to the remaining hold."
+  },
+  "summaryZh": "红色高能预警印章旋转砸落，带冲击震感后定格。",
+  "version": "1.0.0",
+  "summary": "A red alert stamp slams down with impact and holds.",
+  "tags": ["scene-screen", "role-emphasis", "slot-center", "贴纸", "印章", "预警"],
+  "useCases": [
+    "高能提醒、重点强调与警示画面。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "印章文字",
+      "type": "string",
+      "description": "Single line, up to 10 Unicode code points.",
+      "defaultValue": "高能预警"
+    }
+  ],
+  "defaultParams": {
+    "label": "高能预警"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "印章从上方旋转放大砸落，带冲击震感。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8.28,
+      "description": "印章定格，边缘轻微脉动强调。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.08,
+      "description": "印章淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "A red alert stamp slams down with impact and holds. 印章从上方旋转放大砸落，带冲击震感。 印章定格，边缘轻微脉动强调。 印章淡出 Keep 260 ms in and 280 ms out. Map the slam to the remaining hold. CSS/GSAP: scale from 2.4 to 1 with easeOutBack and a small rotation settle."
+}

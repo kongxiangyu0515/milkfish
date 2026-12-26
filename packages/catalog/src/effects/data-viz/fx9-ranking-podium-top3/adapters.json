@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Sort three entries by score and raise the podium blocks from third place to first.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题与地台底线淡入。",
+      "370 ms (easeOutCubic) — 台柱按第三名到第一名依次升起，名称与数值随后浮现，冠军台柱变强调色。",
+      "3400 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate block height with easeOutCubic using a stagger ordered from last place to first."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Sort three entries by score and raise the podium blocks from third place to first.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题与地台底线淡入。",
+      "370 ms (easeOutCubic) — 台柱按第三名到第一名依次升起，名称与数值随后浮现，冠军台柱变强调色。",
+      "3400 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate block height with easeOutCubic using a stagger ordered from last place to first."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Sort three entries by score and raise the podium blocks from third place to first.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题与地台底线淡入。",
+      "370 ms (easeOutCubic) — 台柱按第三名到第一名依次升起，名称与数值随后浮现，冠军台柱变强调色。",
+      "3400 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate block height with easeOutCubic using a stagger ordered from last place to first."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Sort three entries by score and raise the podium blocks from third place to first.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题与地台底线淡入。",
+      "370 ms (easeOutCubic) — 台柱按第三名到第一名依次升起，名称与数值随后浮现，冠军台柱变强调色。",
+      "3400 ms (easeInQuad) — 整组淡出。",
+      "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "animate block height with easeOutCubic using a stagger ordered from last place to first."
+    }
+  }
+}

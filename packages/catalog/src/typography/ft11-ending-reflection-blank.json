@@ -1,0 +1,35 @@
+{
+  "id": "ft11-ending-reflection-blank",
+  "group": "caption",
+  "nameZh": "结尾留白思考字",
+  "descriptionZh": "片尾留白处浮出的思考余韵小字",
+  "tags": [
+    "结尾",
+    "留白",
+    "思考",
+    "余韵"
+  ],
+  "family": "impact",
+  "scenario": "视频结尾留白收束、深度内容余韵思考",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 3200,
+  "slots": {
+    "text": "思考短句，最多十六字",
+    "sub": "追问补充，最多十四字",
+    "color": "取次级文字色"
+  },
+  "fontRole": "editorial",
+  "sample": "如果换成是你呢",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "bg",
+    "accent": "accentSoft",
+    "weight": 400,
+    "fontSize": 30,
+    "tracking": 4,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Pop countdown numbers then reveal the result inside a suspense box.",
+    "steps": [
+      "Place a centered box with a title above it.",
+      "Pop each countdown number in sequence.",
+      "After the last number, reveal the result.",
+      "Highlight the result with an accent pill.",
+      "Fade the box in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the suspense box at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate number pops and a final result reveal.",
+    "steps": [
+      "Create the box and title layers.",
+      "Pop each number with an overshoot scale.",
+      "Swap the final number for the result text.",
+      "Add an accent pill behind the result.",
+      "Fade the box in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the suspense box at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute the current countdown step and reveal from hold progress.",
+    "steps": [
+      "Map hold progress to a countdown step index.",
+      "Render the current number with a pop scale.",
+      "Render the result pill once the count finishes.",
+      "Fade the box at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the suspense box at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a countdown box and sync the number and result.",
+    "steps": [
+      "Add the box and title.",
+      "Show the countdown numbers in order.",
+      "Reveal the result at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the suspense box at the center"
+    }
+  }
+}

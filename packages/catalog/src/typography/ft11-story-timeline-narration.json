@@ -1,0 +1,35 @@
+{
+  "id": "ft11-story-timeline-narration",
+  "group": "caption",
+  "nameZh": "剧情时间线旁白字",
+  "descriptionZh": "沿剧情时间线推进的旁白说明字",
+  "tags": [
+    "剧情",
+    "时间线",
+    "旁白",
+    "叙事"
+  ],
+  "family": "infographic",
+  "scenario": "剧情时间线梳理、多线叙事旁白提示",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "time": "时间节点，最多八字",
+    "text": "旁白说明，最多十六字",
+    "color": "取强调色"
+  },
+  "fontRole": "sans",
+  "sample": "三年前的同一场雨夜",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 30,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

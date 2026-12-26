@@ -1,0 +1,124 @@
+{
+  "id": "fx10-rating-distribution-bars",
+  "version": "1.0.0",
+  "name": "Rating Distribution Bars",
+  "nameZh": "星级好评分布条",
+  "category": "data-viz",
+  "summary": "Unroll five star-level bars, label each share and settle an average rating stamp.",
+  "summaryZh": "五个星级评价以横向长条依次展开，标出占比并汇总平均星级。",
+  "useCases": [
+    "好评率拆解",
+    "评价结构说明",
+    "口碑数据分析"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-metric",
+    "好评",
+    "分布",
+    "星级",
+    "占比"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3940,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "坐标底板与标题弹入，五条刻度槽先排好。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.66,
+      "description": "五个星级长条依次展开，占比数字跟着累加到位。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.88,
+      "description": "长条缩短并随底板淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "图表标题，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "星级好评分布"
+    },
+    {
+      "key": "ratings",
+      "label": "Ratings",
+      "labelZh": "各星级数量",
+      "description": "固定五档，从五星到一星，数量上限 100000。",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "五星",
+          "value": 6820
+        },
+        {
+          "label": "四星",
+          "value": 2140
+        },
+        {
+          "label": "三星",
+          "value": 760
+        },
+        {
+          "label": "二星",
+          "value": 320
+        },
+        {
+          "label": "一星",
+          "value": 180
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "星级好评分布",
+    "ratings": [
+      {
+        "label": "五星",
+        "value": 6820
+      },
+      {
+        "label": "四星",
+        "value": 2140
+      },
+      {
+        "label": "三星",
+        "value": 760
+      },
+      {
+        "label": "二星",
+        "value": 320
+      },
+      {
+        "label": "一星",
+        "value": 180
+      }
+    ]
+  },
+  "aiDescription": "Pop in the chart plate and title, then lay out the five track slots. Unroll the five star bars in order and count each share label into place. Shorten the bars and fade them with the plate. Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration. CSS/GSAP: Unroll each bar with scaleX on a stagger, then count the share labels and stamp the average rating last."
+}

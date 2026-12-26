@@ -1,0 +1,34 @@
+{
+  "id": "ft12-parent-alert-strip",
+  "group": "headline",
+  "nameZh": "家长必看警示条",
+  "descriptionZh": "警示条提醒家长这段内容不能跳过",
+  "tags": [
+    "家长",
+    "必看",
+    "警示",
+    "亲子"
+  ],
+  "family": "impact",
+  "scenario": "家长必看提示、亲子安全警告",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "提醒短句 ≤ 18 字",
+    "color": "底色取 danger，文字取 surface"
+  },
+  "fontRole": "display",
+  "sample": "家长务必看完这段",
+  "textStyle": {
+    "fill": "surface",
+    "background": "danger",
+    "accent": "inkPrimary",
+    "weight": 800,
+    "fontSize": 38,
+    "tracking": 2,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  }
+}

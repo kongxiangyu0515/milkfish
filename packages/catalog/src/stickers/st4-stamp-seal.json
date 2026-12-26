@@ -1,0 +1,19 @@
+{
+  "id": "st4-stamp-seal",
+  "group": "focus",
+  "nameZh": "圆形印章",
+  "descriptionZh": "圆形印章框强调重要结论",
+  "tags": [
+    "印章",
+    "圆形",
+    "强调"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 10,
+    "rotation": -10,
+    "scale": 0.9
+  }
+}

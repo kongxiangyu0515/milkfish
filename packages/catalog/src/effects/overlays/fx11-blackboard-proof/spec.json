@@ -1,0 +1,93 @@
+{
+  "id": "fx11-blackboard-proof",
+  "version": "1.0.0",
+  "name": "Blackboard Proof Card",
+  "nameZh": "黑板公式手写推演卡",
+  "category": "overlays",
+  "summary": "Chalk lines build a derivation step by step on a dark board.",
+  "summaryZh": "黑板底色上手写粉笔字逐步推演，步骤之间以箭头衔接。",
+  "useCases": [
+    "推演公式或逐步论证。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-explain",
+    "slot-center",
+    "黑板",
+    "手写推演",
+    "公式步骤",
+    "blackboard",
+    "chalk",
+    "proof"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "黑板、粉笔槽与标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "每一步手写字从左向右写出，箭头连接相邻步骤。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "黑板上擦除并淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "从恒等式到结论"
+    },
+    {
+      "key": "lines",
+      "label": "Steps",
+      "labelZh": "推演步骤",
+      "description": "3 至 4 步，每步最多 16 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "资产等于负债加权益",
+        "收入减去成本等于利润",
+        "利润留存再投入",
+        "规模带动单位成本下降"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "从恒等式到结论",
+    "lines": [
+      "资产等于负债加权益",
+      "收入减去成本等于利润",
+      "利润留存再投入",
+      "规模带动单位成本下降"
+    ]
+  },
+  "aiDescription": "Chalk lines build a derivation step by step on a dark board. CSS/GSAP: Reveal each chalk line with a widening clip rect, then draw the connecting arrows between rows."
+}

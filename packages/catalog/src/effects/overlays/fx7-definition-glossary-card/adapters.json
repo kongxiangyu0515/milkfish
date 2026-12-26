@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Reveal a jargon term then its plain-language definition.",
+    "steps": [
+      "Place a rounded card with an accent bar.",
+      "Type the jargon term large in the accent color.",
+      "Add a divider line.",
+      "Reveal the plain-language definition below.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the glossary card at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate the term and definition reveals.",
+    "steps": [
+      "Create the card and accent bar.",
+      "Reveal the term text first.",
+      "Reveal the divider and definition after.",
+      "Add the plain-language caption.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the glossary card at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render the term and definition with staggered reveal.",
+    "steps": [
+      "Compute the term and definition reveal from hold progress.",
+      "Wrap the definition across lines.",
+      "Render the term in the accent color.",
+      "Fade the card at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the glossary card at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a glossary card and sync the term and definition.",
+    "steps": [
+      "Add the card, term and divider.",
+      "Reveal the definition below.",
+      "Fade the card in and out."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the glossary card at the center"
+    }
+  }
+}

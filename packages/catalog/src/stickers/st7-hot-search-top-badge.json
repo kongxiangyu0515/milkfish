@@ -1,0 +1,26 @@
+{
+  "id": "st7-hot-search-top-badge",
+  "nameZh": "热搜第一徽章",
+  "descriptionZh": "徽章标出热搜榜首制造爆款氛围",
+  "tags": [
+    "热搜",
+    "徽章",
+    "爆款"
+  ],
+  "group": "focus",
+  "family": "impact",
+  "scenario": "热搜榜首徽章标注",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "放在榜单左上，留出标题空间"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "danger",
+    "highlight": "highlight",
+    "thickness": 6,
+    "rotation": -6,
+    "scale": 0.88
+  }
+}

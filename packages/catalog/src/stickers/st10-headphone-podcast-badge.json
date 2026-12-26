@@ -1,0 +1,27 @@
+{
+  "id": "st10-headphone-podcast-badge",
+  "group": "focus",
+  "nameZh": "耳机播客徽章",
+  "descriptionZh": "耳机轮廓徽章标出播客段落",
+  "tags": [
+    "耳机",
+    "播客",
+    "徽章"
+  ],
+  "family": "emotion",
+  "scenario": "播客段落提示镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "圆形徽章压在标题左上方，保持安全边距",
+    "shape": "圆形徽章"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 1
+  }
+}

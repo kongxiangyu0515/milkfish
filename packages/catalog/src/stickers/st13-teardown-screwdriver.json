@@ -1,0 +1,28 @@
+{
+  "id": "st13-teardown-screwdriver",
+  "nameZh": "拆机螺丝刀贴纸",
+  "descriptionZh": "螺丝刀贴纸提示接下来拆机",
+  "tags": [
+    "拆机",
+    "螺丝刀",
+    "工具",
+    "细节"
+  ],
+  "group": "pointer",
+  "family": "evidence",
+  "scenario": "拆机视频的开箱动作",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "指向机身螺丝位，斜向插入",
+    "color": "刀杆取中性文字色"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "inkSecondary",
+    "highlight": "accent",
+    "thickness": 7,
+    "rotation": -25,
+    "scale": 0.85
+  }
+}

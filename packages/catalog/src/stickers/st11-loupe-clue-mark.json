@@ -1,0 +1,28 @@
+{
+  "id": "st11-loupe-clue-mark",
+  "group": "focus",
+  "nameZh": "放大镜线索标",
+  "descriptionZh": "放大镜圈出关键线索的标注",
+  "tags": [
+    "放大镜",
+    "线索",
+    "圈注",
+    "证据"
+  ],
+  "family": "evidence",
+  "scenario": "悬疑线索放大、原文细节核查",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "vector": "圈住线索细节，避免压住文字",
+    "color": "取强调色或高亮色"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 7,
+    "rotation": -2,
+    "scale": 1
+  }
+}

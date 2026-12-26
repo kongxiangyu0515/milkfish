@@ -1,0 +1,33 @@
+{
+  "id": "ft16-interview-answer-structure",
+  "nameZh": "面试答题结构字",
+  "descriptionZh": "用情境任务行动结果拆解答案",
+  "tags": [
+    "面试",
+    "答题",
+    "结构"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "面试答题分步拆解",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "答题要点短句，最多十八字",
+    "color": "取 accent 标记答题步骤"
+  },
+  "fontRole": "sans",
+  "sample": "情境任务行动结果",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

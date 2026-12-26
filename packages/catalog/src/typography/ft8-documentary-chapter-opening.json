@@ -1,0 +1,34 @@
+{
+  "id": "ft8-documentary-chapter-opening",
+  "nameZh": "纪录片章节序幕字",
+  "descriptionZh": "宽字距衬线字拉开纪录片章节",
+  "tags": [
+    "纪录片",
+    "章节",
+    "序幕",
+    "片头"
+  ],
+  "group": "headline",
+  "family": "navigation",
+  "scenario": "纪录片分章、人物小传与年代序幕",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3200,
+  "slots": {
+    "text": "章节名不超过八字",
+    "color": "取强调色作序号"
+  },
+  "fontRole": "editorial",
+  "sample": "第一幕 潮汐",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 42,
+    "tracking": 5,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

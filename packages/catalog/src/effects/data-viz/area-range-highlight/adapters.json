@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "An area chart draws a band and dims everything outside a highlighted interval.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Reveal the area, then slide a vertical range mask over the interval of interest.",
+      "[0 ms] Draw the area band and its baseline from left to right.",
+      "[500 ms] Slide the highlight mask to the chosen interval and dim the rest.",
+      "[3300 ms] Fade the entire chart while keeping the mask position.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the highlighted interval and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "An area chart draws a band and dims everything outside a highlighted interval.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Reveal the area, then slide a vertical range mask over the interval of interest.",
+      "[0 ms] Draw the area band and its baseline from left to right.",
+      "[500 ms] Slide the highlight mask to the chosen interval and dim the rest.",
+      "[3300 ms] Fade the entire chart while keeping the mask position.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the highlighted interval and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "An area chart draws a band and dims everything outside a highlighted interval.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Reveal the area, then slide a vertical range mask over the interval of interest.",
+      "[0 ms] Draw the area band and its baseline from left to right.",
+      "[500 ms] Slide the highlight mask to the chosen interval and dim the rest.",
+      "[3300 ms] Fade the entire chart while keeping the mask position.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the highlighted interval and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "An area chart draws a band and dims everything outside a highlighted interval.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Reveal the area, then slide a vertical range mask over the interval of interest.",
+      "[0 ms] Draw the area band and its baseline from left to right.",
+      "[500 ms] Slide the highlight mask to the chosen interval and dim the rest.",
+      "[3300 ms] Fade the entire chart while keeping the mask position.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 500,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the highlighted interval and fade out as one group"
+    }
+  }
+}

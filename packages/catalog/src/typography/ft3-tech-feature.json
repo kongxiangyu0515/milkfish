@@ -1,0 +1,25 @@
+{
+  "id": "ft3-tech-feature",
+  "group": "headline",
+  "nameZh": "功能亮点",
+  "descriptionZh": "突出最值得关注的升级点",
+  "tags": [
+    "评测",
+    "功能",
+    "亮点"
+  ],
+  "fontRole": "display",
+  "sample": "三个升级最值得关注",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "st13-decision-badge",
+  "nameZh": "决策参考小徽章",
+  "descriptionZh": "小徽章标出决策参考要点",
+  "tags": [
+    "决策",
+    "参考",
+    "徽章",
+    "判断"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "结论页的决策参考提示",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "落在结论文字左上角",
+    "color": "徽章底取高亮色"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "highlight",
+    "highlight": "inkSecondary",
+    "thickness": 5,
+    "rotation": 3,
+    "scale": 0.75
+  }
+}

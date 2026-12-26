@@ -1,0 +1,35 @@
+{
+  "id": "ft9-clause-gray-note",
+  "group": "caption",
+  "nameZh": "条款细则灰底提示条",
+  "descriptionZh": "灰底提示条摘录条款细则要点",
+  "tags": [
+    "条款",
+    "细则",
+    "提示",
+    "原文"
+  ],
+  "family": "evidence",
+  "scenario": "保险条款细则原文摘录",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "条款摘录不超过十八字",
+    "number": "条款编号或页码",
+    "color": "取次要文字色配灰底"
+  },
+  "fontRole": "sans",
+  "sample": "细则第三条规定",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 32,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

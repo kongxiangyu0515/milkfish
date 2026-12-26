@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Paired bars contrast buying power between two periods row by row.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题、两列表头与行标签淡入。",
+      "471 ms (easeInOutCubic) — 每行前后两条长条依次伸长，差额标签从条尾弹出。",
+      "3895 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Grow the two bars per row from the left baseline with staggered delays, then slide the delta chip out from the longer bar end."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Paired bars contrast buying power between two periods row by row.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题、两列表头与行标签淡入。",
+      "471 ms (easeInOutCubic) — 每行前后两条长条依次伸长，差额标签从条尾弹出。",
+      "3895 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Grow the two bars per row from the left baseline with staggered delays, then slide the delta chip out from the longer bar end."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Paired bars contrast buying power between two periods row by row.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题、两列表头与行标签淡入。",
+      "471 ms (easeInOutCubic) — 每行前后两条长条依次伸长，差额标签从条尾弹出。",
+      "3895 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Grow the two bars per row from the left baseline with staggered delays, then slide the delta chip out from the longer bar end."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Paired bars contrast buying power between two periods row by row.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题、两列表头与行标签淡入。",
+      "471 ms (easeInOutCubic) — 每行前后两条长条依次伸长，差额标签从条尾弹出。",
+      "3895 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Grow the two bars per row from the left baseline with staggered delays, then slide the delta chip out from the longer bar end."
+    }
+  }
+}

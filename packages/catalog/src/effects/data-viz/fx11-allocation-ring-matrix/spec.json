@@ -1,0 +1,92 @@
+{
+  "id": "fx11-allocation-ring-matrix",
+  "version": "1.0.0",
+  "name": "Allocation Ring Matrix",
+  "nameZh": "资产配置饼环矩阵",
+  "category": "data-viz",
+  "summary": "A segmented ring pairs with a legend matrix of share bars.",
+  "summaryZh": "分段环形图与图例矩阵并列展示资产配置比例，环段与图例条同步扫开。",
+  "useCases": [
+    "展示组合资产配置比例。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-explain",
+    "资产配置",
+    "饼环",
+    "图例矩阵",
+    "allocation",
+    "ring",
+    "matrix"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题、环形底槽与中心指标淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "环段按比例扫开，图例卡片依次弹出并显示占比。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整组同步淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "组合资产配置"
+    },
+    {
+      "key": "slices",
+      "label": "Slices",
+      "labelZh": "资产类别",
+      "description": "3 至 4 行，每行「名称,占比」，占比为整数。",
+      "type": "string-list",
+      "defaultValue": [
+        "现金,32",
+        "债券,26",
+        "股票,28",
+        "另类,14"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "组合资产配置",
+    "slices": [
+      "现金,32",
+      "债券,26",
+      "股票,28",
+      "另类,14"
+    ]
+  },
+  "aiDescription": "A segmented ring pairs with a legend matrix of share bars. CSS/GSAP: Sweep each ring arc with strokeDasharray in proportion to its share, then pop the legend rows in the same order."
+}

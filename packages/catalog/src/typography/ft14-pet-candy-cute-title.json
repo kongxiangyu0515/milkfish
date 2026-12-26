@@ -1,0 +1,34 @@
+{
+  "id": "ft14-pet-candy-cute-title",
+  "group": "headline",
+  "nameZh": "毛孩子卖萌软糖字",
+  "descriptionZh": "软糖质感的圆润大字配卖萌特写",
+  "tags": [
+    "萌宠",
+    "卖萌",
+    "软糖",
+    "标题"
+  ],
+  "family": "emotion",
+  "scenario": "毛孩子卖萌特写、撒娇互动与可爱日常",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "可爱短句，不超过十二字",
+    "color": "主字取 inkPrimary，圈线取 accentAlt"
+  },
+  "fontRole": "display",
+  "sample": "今天也要贴贴",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "circle"
+  }
+}

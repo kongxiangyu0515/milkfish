@@ -1,0 +1,28 @@
+{
+  "id": "pal2-economist-red-white",
+  "name": "Economist Red White",
+  "nameZh": "经济学人红白",
+  "description": "Bright Economist red on white stock with warm ink.",
+  "descriptionZh": "亮红标题压在暖白纸上，致敬经济学人式的克制版式。",
+  "mode": "light",
+  "tags": [
+    "editorial",
+    "magazine",
+    "red"
+  ],
+  "tokens": {
+    "bg": "#FCFAF6",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#EFE7DB",
+    "inkPrimary": "#17130E",
+    "inkSecondary": "#41382F",
+    "inkMuted": "#6A5E52",
+    "accent": "#E3120B",
+    "accentAlt": "#B27A0E",
+    "accentSoft": "#FAD7D2",
+    "stroke": "#A89A8C",
+    "highlight": "#F2C14E",
+    "danger": "#C00F0A",
+    "success": "#2A7A4A"
+  }
+}

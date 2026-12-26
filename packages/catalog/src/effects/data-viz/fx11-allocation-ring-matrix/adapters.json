@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A segmented ring pairs with a legend matrix of share bars.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题、环形底槽与中心指标淡入。",
+      "471 ms (easeInOutCubic) — 环段按比例扫开，图例卡片依次弹出并显示占比。",
+      "3895 ms (easeInQuad) — 整组同步淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Sweep each ring arc with strokeDasharray in proportion to its share, then pop the legend rows in the same order."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A segmented ring pairs with a legend matrix of share bars.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题、环形底槽与中心指标淡入。",
+      "471 ms (easeInOutCubic) — 环段按比例扫开，图例卡片依次弹出并显示占比。",
+      "3895 ms (easeInQuad) — 整组同步淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Sweep each ring arc with strokeDasharray in proportion to its share, then pop the legend rows in the same order."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A segmented ring pairs with a legend matrix of share bars.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题、环形底槽与中心指标淡入。",
+      "471 ms (easeInOutCubic) — 环段按比例扫开，图例卡片依次弹出并显示占比。",
+      "3895 ms (easeInQuad) — 整组同步淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Sweep each ring arc with strokeDasharray in proportion to its share, then pop the legend rows in the same order."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A segmented ring pairs with a legend matrix of share bars.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题、环形底槽与中心指标淡入。",
+      "471 ms (easeInOutCubic) — 环段按比例扫开，图例卡片依次弹出并显示占比。",
+      "3895 ms (easeInQuad) — 整组同步淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Sweep each ring arc with strokeDasharray in proportion to its share, then pop the legend rows in the same order."
+    }
+  }
+}

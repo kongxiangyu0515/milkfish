@@ -1,0 +1,130 @@
+{
+  "id": "bar-compare-chart",
+  "version": "1.0.0",
+  "name": "Bar Compare Chart",
+  "nameZh": "多组柱状对比图",
+  "category": "data-viz",
+  "summary": "Staggered columns rise against a dashed grid with moving value labels.",
+  "summaryZh": "柱体从基线依次升起，数值随柱顶移动并突出峰值。",
+  "useCases": [
+    "Quarterly results",
+    "Channel comparisons"
+  ],
+  "tags": ["scene-metrics", "role-compare", "role-evidence", "数字与占比", "图表", "数据",
+    "bars",
+    "comparison",
+    "ranking"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 850,
+    "holdMs": 2450,
+    "exitMs": 500,
+    "defaultDurationMs": 3800,
+    "minDurationMs": 1600,
+    "maxDurationMs": 14000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Grow columns from a common baseline in input order with overlapping cubic ease-outs. Float values above their tips.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 22,
+      "description": "Keep four dashed intervals fixed and emphasize the first maximum in accent when enabled.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 87,
+      "description": "Fade the whole plot while retaining final bar heights.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "图表标题",
+      "type": "string",
+      "description": "Heading above the grid",
+      "defaultValue": "Orders by quarter"
+    },
+    {
+      "key": "unit",
+      "label": "Unit",
+      "labelZh": "单位",
+      "type": "string",
+      "description": "Suffix on each value",
+      "defaultValue": "k"
+    },
+    {
+      "key": "highlightMax",
+      "label": "Highlight max",
+      "labelZh": "强调峰值",
+      "type": "boolean",
+      "description": "Accent the first maximum",
+      "defaultValue": true
+    },
+    {
+      "key": "series",
+      "label": "Series",
+      "labelZh": "数据系列",
+      "type": "data-series",
+      "description": "Two to six signed values with short category names",
+      "defaultValue": [
+        {
+          "label": "Q1",
+          "value": 34
+        },
+        {
+          "label": "Q2",
+          "value": 56
+        },
+        {
+          "label": "Q3",
+          "value": 48
+        },
+        {
+          "label": "Q4",
+          "value": 82
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "Orders by quarter",
+    "unit": "k",
+    "highlightMax": true,
+    "series": [
+      {
+        "label": "Q1",
+        "value": 34
+      },
+      {
+        "label": "Q2",
+        "value": 56
+      },
+      {
+        "label": "Q3",
+        "value": 48
+      },
+      {
+        "label": "Q4",
+        "value": 82
+      }
+    ]
+  },
+  "aiDescription": "Divide available width equally. Scale signed values around zero using the full range including zero. Use accentSoft and stroke for ordinary columns. Grow columns from a common baseline in input order with overlapping cubic ease-outs. Float values above their tips. Keep four dashed intervals fixed and emphasize the first maximum in accent when enabled. Fade the whole plot while retaining final bar heights. Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+}

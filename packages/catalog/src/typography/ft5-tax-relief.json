@@ -1,0 +1,25 @@
+{
+  "id": "ft5-tax-relief",
+  "group": "headline",
+  "nameZh": "税费减免",
+  "descriptionZh": "税费减免与优惠标注",
+  "tags": [
+    "房产",
+    "税费",
+    "减免"
+  ],
+  "fontRole": "sans",
+  "sample": "这笔税能省下来",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

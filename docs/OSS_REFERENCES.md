@@ -1,0 +1,23 @@
+# Milkfish Open-Source Architecture & Design Reference Fusion
+
+This document records the high-star, battle-tested open-source repositories whose proven architectural and UX patterns Milkfish adopts and fuses (so we build on industry standards instead of reinventing them):
+
+| Reference Repo | GitHub Stars | Proven Strength Adopted by Milkfish | Concrete Mapping in Milkfish |
+| :--- | ---: | :--- | :--- |
+| **`shadcn-ui/ui`** + **`magicuidesign/magicui`** + **`imskyleen/animate-ui`** | 131k / 24.3k / 5.4k | **Compiled Registry Pattern (`registry.json`)** + directory-per-item contribution model + AI-readable `/llms.txt` & single-item spec endpoints | `packages/catalog/src/effects/<category>/<id>/` compiled by `build-registry.mjs` into `packages/catalog/src/generated/registry.json`, served canonically via `/registry.json`, `/llms.txt`, `/spec/[id]`, and MCP `/api/mcp` |
+| **`jnsahaj/tweakcn`** | 10.7k | **Real-Time Visual Theme & Palette Studio UX**: palette swatch strips (4-dot previews), `Prev` / `Next` / `Shuffle` instant theme cycling, live CSS-variable/token swapping without reload, resizable studio panels, and exportable theme/code sheet | Milkfish Header Palette Switcher (`Prev` / `Next` / `Shuffle` + 4-swatch chips + `wireframe` / `light` / `dark` mode badges) + live token-driven wireframe gallery + custom palette token tweaker in Wave 2 |
+| **`remotion-dev/remotion`** + **`motion-canvas/motion-canvas`** | 80.4k / 21.4k | **Pure Deterministic `f(frame/timeMs)` Motion Rendering**: zero CSS keyframes / zero wall-clock randomness so scrubbing any timestamp (0%, 30%, 50%, 70%, 100%) and rendering multi-frame contact sheets is 100% reproducible | Every `Preview.tsx` is a pure deterministic React+SVG function of `{ timeMs, durationMs, timing, aspectRatio, palette, params }` using `resolvePhaseProgress()` |
+| **`OpenCut-app/OpenCut`** | 100.7k | **Broadcast Timeline & Shot-Track Ergonomics**: clean dark/studio stage framing, proportional duration blocks on a horizontal timeline track, safe-area aspect-ratio toggle (`16:9` / `9:16` / `1:1`), and keyboard scrubbing (`Space` play/pause, `←/→` frame step) | Milkfish Effect Inspector Stage + proportional Enter/Hold/Exit scrub bar + Storyboard Basket horizontal mini-timeline track + keyboard shortcuts in Wave 2 |
+
+## Canonical Single-Source-of-Truth Decisions (Closing Round 0 QA P1s)
+1. **Zero Competing Public Representations (QA P1 #2)**:
+   - App Router handlers (`/llms.txt`, `/registry.json`, `/spec/[id]`) are the **sole canonical HTTP surface** for Vercel deployment, sharing a single pure renderer module (`packages/schema/src/ir-render.ts` or `@milkfish/schema` + `@milkfish/mcp-server`) with both MCP resources and offline export.
+   - `packages/catalog/scripts/build-registry.mjs` writes generated artifacts ONLY inside `packages/catalog/src/generated/` (NO duplicate static copies in `apps/web/public/{llms.txt,registry.json,spec/**}`), eliminating `next.config.ts` `beforeFiles` rewrite hacks and ensuring `/llms.txt`, `/registry.json`, `/spec/{id}`, `/spec/{id}.md`, and MCP resources return 100% identical rich content (including categories, palette tokens, default durations, and stretch modes).
+2. **Vercel Monorepo Build Self-Sufficiency (QA P1 #3)**:
+   - `apps/web/package.json` `"build"` runs `npm run build:registry --prefix ../.. && next build` (or root `"build"` simply delegates `npm run build --workspace=@milkfish/web` so registry generation happens **exactly once** regardless of whether Vercel uses repository root or `apps/web` as Root Directory!).
+   - Document exact Vercel Root Directory + `vercel.json` config in `README.md`.
+3. **Stateless MCP Origin Validation (QA P1 #1)**:
+   - `packages/mcp-server/src/http.ts` enforces deployment-aware `Origin` validation per MCP 2025-11-25 Streamable HTTP spec BEFORE method dispatch: allows absent `Origin` (non-browser CLI/Agent clients), allows same-origin / `localhost` / `127.0.0.1` / configured `MILKFISH_ALLOWED_ORIGINS` / `*.vercel.app` (or request host match), and returns `403 Forbidden` for disallowed cross-site browser origins.
+4. **Timing & Short Prompt Precision (QA P2 #4 & #5)**:
+   - `docs/PROTOCOL.md` & `packages/schema/src/timing.ts`: Explicitly ratify proportional edge compression when `durationMs < enterMs + exitMs` across `hold`/`loop` modes, with full boundary tests (`0`, negative, exact loop wraps, exit boundary, overshoot).
+   - `packages/schema/src/storyboard.ts`: Include exact millisecond intervals (`startMs..endMs`, e.g., `1001-3101ms`) alongside formatted `timecode` in `mcpShortPrompt` so sub-10ms timing is never lost.

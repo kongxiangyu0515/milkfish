@@ -1,0 +1,34 @@
+{
+  "id": "ft13-home-rental-yield",
+  "nameZh": "租售比测算字",
+  "descriptionZh": "用租售比衡量房产回报水平",
+  "tags": [
+    "房产",
+    "租售比",
+    "测算",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "房产投资测算的租售比镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "十字以内测算结论",
+    "color": "比例数字取向好语义色"
+  },
+  "fontRole": "sans",
+  "sample": "租售比百分之二",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "circle"
+  }
+}

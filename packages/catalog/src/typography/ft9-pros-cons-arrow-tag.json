@@ -1,0 +1,35 @@
+{
+  "id": "ft9-pros-cons-arrow-tag",
+  "group": "headline",
+  "nameZh": "优劣箭标对照字",
+  "descriptionZh": "箭头分别指向左右两侧优劣项",
+  "tags": [
+    "对比",
+    "箭头",
+    "优劣",
+    "左右"
+  ],
+  "family": "infographic",
+  "scenario": "方案长板短板箭头对照",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "对照短句不超过十二字",
+    "number": "两侧分值或金额",
+    "color": "优劣两侧分别取强调色与警示色"
+  },
+  "fontRole": "sans",
+  "sample": "左边看优势 右边看短板",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 0,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Stack aligned wedge images under a clockwise reveal. Key the selected layer position from 490 to 700 ms.",
+    "steps": [
+      "Divide a solid circle by normalized weight. Start at noon. Put the legend on the right or below on narrow frames. Invalid totals show No data.",
+      "0 ms (easeOutCubic) — Sweep clockwise. Over the last 30% lift the accent slice along its bisector by 5% of the short side.",
+      "700 ms (linear) — Lock the elbow leader to the selected percentage and retain the category list.",
+      "2400 ms (easeInQuad) — Reseat the slice before fading the chart.",
+      "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 1700,
+      "exitMs": 300,
+      "liftRatio": 0.05,
+      "pullStart": 0.7,
+      "css_gsap": "Tween a conic mask from 0 to 360deg with power2.out. Translate the selected SVG group by the bisector vector starting at 70%."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Apply Radial Wipe to the pie precomp. Offset the selected shape group along its mid-angle.",
+    "steps": [
+      "Divide a solid circle by normalized weight. Start at noon. Put the legend on the right or below on narrow frames. Invalid totals show No data.",
+      "0 ms (easeOutCubic) — Sweep clockwise. Over the last 30% lift the accent slice along its bisector by 5% of the short side.",
+      "700 ms (linear) — Lock the elbow leader to the selected percentage and retain the category list.",
+      "2400 ms (easeInQuad) — Reseat the slice before fading the chart.",
+      "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 1700,
+      "exitMs": 300,
+      "liftRatio": 0.05,
+      "pullStart": 0.7,
+      "css_gsap": "Tween a conic mask from 0 to 360deg with power2.out. Translate the selected SVG group by the bisector vector starting at 70%."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute cumulative angles per frame. Split a complete revolution into two semicircles.",
+    "steps": [
+      "Divide a solid circle by normalized weight. Start at noon. Put the legend on the right or below on narrow frames. Invalid totals show No data.",
+      "0 ms (easeOutCubic) — Sweep clockwise. Over the last 30% lift the accent slice along its bisector by 5% of the short side.",
+      "700 ms (linear) — Lock the elbow leader to the selected percentage and retain the category list.",
+      "2400 ms (easeInQuad) — Reseat the slice before fading the chart.",
+      "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 1700,
+      "exitMs": 300,
+      "liftRatio": 0.05,
+      "pullStart": 0.7,
+      "css_gsap": "Tween a conic mask from 0 to 360deg with power2.out. Translate the selected SVG group by the bisector vector starting at 70%."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Reveal a layered pie with a rotating matte. Move the selected overlay outward and pin a percentage caption.",
+    "steps": [
+      "Divide a solid circle by normalized weight. Start at noon. Put the legend on the right or below on narrow frames. Invalid totals show No data.",
+      "0 ms (easeOutCubic) — Sweep clockwise. Over the last 30% lift the accent slice along its bisector by 5% of the short side.",
+      "700 ms (linear) — Lock the elbow leader to the selected percentage and retain the category list.",
+      "2400 ms (easeInQuad) — Reseat the slice before fading the chart.",
+      "Keep the entrance and exit fixed. Extend or shorten the still reading interval."
+    ],
+    "keyParameters": {
+      "enterMs": 700,
+      "holdMs": 1700,
+      "exitMs": 300,
+      "liftRatio": 0.05,
+      "pullStart": 0.7,
+      "css_gsap": "Tween a conic mask from 0 to 360deg with power2.out. Translate the selected SVG group by the bisector vector starting at 70%."
+    }
+  }
+}

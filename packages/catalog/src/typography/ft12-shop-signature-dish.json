@@ -1,0 +1,34 @@
+{
+  "id": "ft12-shop-signature-dish",
+  "group": "headline",
+  "nameZh": "探店必点招牌字",
+  "descriptionZh": "招牌字重磅推荐店里必点的一道",
+  "tags": [
+    "探店",
+    "必点",
+    "招牌",
+    "美食"
+  ],
+  "family": "impact",
+  "scenario": "探店必点推荐、招牌菜介绍",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "菜名或推荐短句 ≤ 16 字",
+    "color": "条纹取 accentAlt，文字取 inkPrimary"
+  },
+  "fontRole": "display",
+  "sample": "第一次来就点它",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

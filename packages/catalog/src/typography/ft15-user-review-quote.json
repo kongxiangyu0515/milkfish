@@ -1,0 +1,35 @@
+{
+  "id": "ft15-user-review-quote",
+  "nameZh": "真实用户好评引语",
+  "descriptionZh": "摘一句真实评价做引语，用衬线字保留口吻与分量",
+  "tags": [
+    "好评",
+    "引语",
+    "用户",
+    "口碑"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "买家评价与口碑截图镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "引语不超过十八字",
+    "author": "评价来源不超过六字",
+    "color": "引号取柔色强调"
+  },
+  "fontRole": "editorial",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 500,
+    "fontSize": 34,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  },
+  "sample": "用了一个月还想买"
+}

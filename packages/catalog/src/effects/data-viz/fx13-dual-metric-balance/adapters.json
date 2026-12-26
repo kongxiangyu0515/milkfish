@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Tilt a balance beam by the gap between two metrics and hang each value in a pan.",
+    "steps": [
+      "Group the chart shapes on one compound clip and keyframe the reveal and value counters against the cue times.",
+      "0 ms (easeOutCubic) — 支架与横梁先立起，托盘随后挂上。",
+      "552 ms (easeOutCubic) — 横梁按差值缓缓倾斜，托盘内数值同时跳出。",
+      "4140 ms (easeInCubic) — 天平归平并淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 550,
+      "holdMs": 3600,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "rotate the beam around its pivot by a mapped angle, keep the pans upright with a counter rotation, and count each value up with easeOutCubic."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Tilt a balance beam by the gap between two metrics and hang each value in a pan.",
+    "steps": [
+      "Build the chart as shape layers, parent labels, and keyframe trim paths and counters against the cue times.",
+      "0 ms (easeOutCubic) — 支架与横梁先立起，托盘随后挂上。",
+      "552 ms (easeOutCubic) — 横梁按差值缓缓倾斜，托盘内数值同时跳出。",
+      "4140 ms (easeInCubic) — 天平归平并淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 550,
+      "holdMs": 3600,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "rotate the beam around its pivot by a mapped angle, keep the pans upright with a counter rotation, and count each value up with easeOutCubic."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Tilt a balance beam by the gap between two metrics and hang each value in a pan.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 支架与横梁先立起，托盘随后挂上。",
+      "552 ms (easeOutCubic) — 横梁按差值缓缓倾斜，托盘内数值同时跳出。",
+      "4140 ms (easeInCubic) — 天平归平并淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 550,
+      "holdMs": 3600,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "rotate the beam around its pivot by a mapped angle, keep the pans upright with a counter rotation, and count each value up with easeOutCubic."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Tilt a balance beam by the gap between two metrics and hang each value in a pan.",
+    "steps": [
+      "Place the chart on its own track and trigger each reveal beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 支架与横梁先立起，托盘随后挂上。",
+      "552 ms (easeOutCubic) — 横梁按差值缓缓倾斜，托盘内数值同时跳出。",
+      "4140 ms (easeInCubic) — 天平归平并淡出。",
+      "Keep the entrance and exit fixed and extend only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 550,
+      "holdMs": 3600,
+      "exitMs": 450,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "rotate the beam around its pivot by a mapped angle, keep the pans upright with a counter rotation, and count each value up with easeOutCubic."
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "ft16-boss-question-response",
+  "nameZh": "老板提问应答字",
+  "descriptionZh": "先接住问题再给出方案",
+  "tags": [
+    "沟通",
+    "应答",
+    "职场"
+  ],
+  "group": "headline",
+  "family": "emotion",
+  "scenario": "应对上级临时提问",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "应答短句，最多十八字",
+    "color": "取 accentAlt 标出应对动作"
+  },
+  "fontRole": "sans",
+  "sample": "先接住再给方案",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "bubble"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "fx12-workflow-pipeline-status",
+  "version": "1.0.0",
+  "name": "Workflow Pipeline Status",
+  "nameZh": "工作流管道状态图",
+  "category": "data-viz",
+  "summary": "Pipeline stages color-code their status while a progress rail advances to the active step.",
+  "summaryZh": "管道各环节按状态着色，推进条走到当前一步后停住并显示进度。",
+  "useCases": [
+    "自动化流程、审核链路的状态讲解。"
+  ],
+  "tags": [
+    "scene-ai",
+    "role-progress",
+    "编程",
+    "流程",
+    "进度",
+    "workflow",
+    "pipeline",
+    "status"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 3200,
+    "exitMs": 340,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题与管道底色淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 12,
+      "description": "推进条沿管道前进，已完成节点转为成功色并打勾。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 58,
+      "description": "当前节点闪动提醒，后续节点保持灰色。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "交付流水线"
+    },
+    {
+      "key": "stages",
+      "label": "Stages",
+      "labelZh": "环节",
+      "description": "3 至 5 个，每个最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "提交",
+        "审核",
+        "构建",
+        "发布"
+      ]
+    },
+    {
+      "key": "active",
+      "label": "Active stage",
+      "labelZh": "当前环节",
+      "description": "1 至 5，表示当前进行到第几步。",
+      "type": "number",
+      "defaultValue": 3,
+      "min": 1,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "交付流水线",
+    "stages": [
+      "提交",
+      "审核",
+      "构建",
+      "发布"
+    ],
+    "active": 3
+  },
+  "aiDescription": "Draw a status rail with one rounded node per stage. Advance the rail to the active stage, mark earlier nodes with a check, pulsing the active node while later nodes stay muted. CSS/GSAP: tween the rail width, swap node states at each cue, and loop a soft pulse on the active node."
+}

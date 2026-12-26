@@ -1,0 +1,28 @@
+{
+  "id": "pal4-nordic-oak-minimal",
+  "name": "Nordic Oak Minimal",
+  "nameZh": "极简北欧原木",
+  "description": "Oak tones and quiet linen whites for minimal home styling.",
+  "descriptionZh": "原木色与亚麻白相叠，克制的留白撑起极简家居气质。",
+  "mode": "light",
+  "tags": [
+    "nordic",
+    "oak",
+    "minimal"
+  ],
+  "tokens": {
+    "bg": "#F7F4EF",
+    "surface": "#FFFDFA",
+    "surfaceAlt": "#EAE2D8",
+    "inkPrimary": "#241F1A",
+    "inkSecondary": "#3F362D",
+    "inkMuted": "#635749",
+    "accent": "#8C6B4A",
+    "accentAlt": "#A98B66",
+    "accentSoft": "#EADCCB",
+    "stroke": "#B7A897",
+    "highlight": "#D9C3A5",
+    "danger": "#A4544A",
+    "success": "#5F7A5C"
+  }
+}

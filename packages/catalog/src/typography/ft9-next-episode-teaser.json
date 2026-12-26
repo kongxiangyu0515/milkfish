@@ -1,0 +1,35 @@
+{
+  "id": "ft9-next-episode-teaser",
+  "group": "headline",
+  "nameZh": "结尾下期预告字",
+  "descriptionZh": "结尾预告下一期主题与更新时间",
+  "tags": [
+    "片尾",
+    "预告",
+    "下期",
+    "结尾"
+  ],
+  "family": "navigation",
+  "scenario": "视频结尾下期预告",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "预告短句不超过十二字",
+    "number": "下期期数或更新时间",
+    "color": "取强调色标注时间"
+  },
+  "fontRole": "sans",
+  "sample": "下期拆解分红险",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

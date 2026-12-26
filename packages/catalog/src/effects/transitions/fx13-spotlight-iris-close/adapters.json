@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Pull a spotlight iris open from one point and let its beam hand off to the next shot.",
+    "steps": [
+      "Stack both shots on adjacent tracks and keyframe the mask or transform on the incoming clip against the cue times.",
+      "0 ms (easeInOutCubic) — 光斑收成一点，聚光边缘压暗四周。",
+      "420 ms (easeOutCubic) — 虹膜张开，后一镜从光心里透出。",
+      "580 ms (easeInOutCubic) — 虹膜继续放大到满屏，聚光边缘退出。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "shrink a circular clipPath radius on entry and grow it on exit from the anchor point, and fade a radial gradient glow with the same radius."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Pull a spotlight iris open from one point and let its beam hand off to the next shot.",
+    "steps": [
+      "Build both shots as precomps, animate the mask or transform on the top layer, and match easing to the cue times.",
+      "0 ms (easeInOutCubic) — 光斑收成一点，聚光边缘压暗四周。",
+      "420 ms (easeOutCubic) — 虹膜张开，后一镜从光心里透出。",
+      "580 ms (easeInOutCubic) — 虹膜继续放大到满屏，聚光边缘退出。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "shrink a circular clipPath radius on entry and grow it on exit from the anchor point, and fade a radial gradient glow with the same radius."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Pull a spotlight iris open from one point and let its beam hand off to the next shot.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeInOutCubic) — 光斑收成一点，聚光边缘压暗四周。",
+      "420 ms (easeOutCubic) — 虹膜张开，后一镜从光心里透出。",
+      "580 ms (easeInOutCubic) — 虹膜继续放大到满屏，聚光边缘退出。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "shrink a circular clipPath radius on entry and grow it on exit from the anchor point, and fade a radial gradient glow with the same radius."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Pull a spotlight iris open from one point and let its beam hand off to the next shot.",
+    "steps": [
+      "Place the two shots on stacked tracks and trigger the mask or transform beat on the incoming clip at the matching phrase.",
+      "0 ms (easeInOutCubic) — 光斑收成一点，聚光边缘压暗四周。",
+      "420 ms (easeOutCubic) — 虹膜张开，后一镜从光心里透出。",
+      "580 ms (easeInOutCubic) — 虹膜继续放大到满屏，聚光边缘退出。",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 160,
+      "exitMs": 420,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "shrink a circular clipPath radius on entry and grow it on exit from the anchor point, and fade a radial gradient glow with the same radius."
+    }
+  }
+}

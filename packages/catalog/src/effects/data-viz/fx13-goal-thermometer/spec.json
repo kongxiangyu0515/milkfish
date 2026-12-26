@@ -1,0 +1,100 @@
+{
+  "id": "fx13-goal-thermometer",
+  "version": "1.0.0",
+  "name": "Goal Thermometer",
+  "nameZh": "动态目标达成温度计",
+  "category": "data-viz",
+  "summary": "Fill a thermometer up to the achieved level and mark the goal line on the scale.",
+  "summaryZh": "温度计从球泡向上灌注到当前进度，刻度上同时标出目标线。",
+  "useCases": [
+    "目标进度汇报。",
+    "项目达成情况展示。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-progress",
+    "slot-center",
+    "温度计",
+    "目标",
+    "达成",
+    "进度",
+    "thermometer",
+    "goal",
+    "progress"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3800,
+    "exitMs": 450,
+    "defaultDurationMs": 4700,
+    "minDurationMs": 1800,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "温度计外壳与刻度画入，球泡先亮。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "液柱按达成比例上升，目标线随之标出。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整体淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "最多十个字的标题。",
+      "type": "string",
+      "defaultValue": "目标达成"
+    },
+    {
+      "key": "achieved",
+      "label": "Achieved",
+      "labelZh": "当前值",
+      "description": "当前达成的百分比。",
+      "type": "number",
+      "defaultValue": 72,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "goal",
+      "label": "Goal",
+      "labelZh": "目标值",
+      "description": "目标线的百分比。",
+      "type": "number",
+      "defaultValue": 90,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "目标达成",
+    "achieved": 72,
+    "goal": 90
+  },
+  "aiDescription": "Fill a thermometer up to the achieved level and mark the goal line on the scale. CSS/GSAP: clip a mercury rect from the bulb upward with a growing clipPath, and draw the goal line plus its label with a short scaleX reveal."
+}

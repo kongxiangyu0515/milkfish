@@ -1,0 +1,108 @@
+{
+  "id": "fx10-spec-compare-card",
+  "version": "1.0.0",
+  "name": "Spec Compare Card",
+  "nameZh": "商品核心参数对比卡",
+  "category": "overlays",
+  "summary": "Line up two products row by row, highlight the stronger value and strike a verdict divider.",
+  "summaryZh": "两款商品按参数逐行对比，更优数值高亮并带中间对决分隔线。",
+  "useCases": [
+    "参数横评对照",
+    "选购决策演示",
+    "双机对比讲解"
+  ],
+  "tags": [
+    "scene-compare",
+    "role-compare",
+    "对比",
+    "参数",
+    "横评",
+    "选购"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "双列卡片从左右两侧对向滑入，中间分隔线自上而下拉开。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "参数行逐条浮现，较优一侧数值放大并点亮底色。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "两列向中心合并后一起淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "对比卡标题，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "核心参数对比"
+    },
+    {
+      "key": "productA",
+      "label": "Product A",
+      "labelZh": "商品甲",
+      "description": "左侧商品名称，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "标准版"
+    },
+    {
+      "key": "productB",
+      "label": "Product B",
+      "labelZh": "商品乙",
+      "description": "右侧商品名称，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "升级版"
+    },
+    {
+      "key": "rows",
+      "label": "Rows",
+      "labelZh": "参数行",
+      "description": "两到四行，每行写成参数名,甲值,乙值，数值越大代表越强。",
+      "type": "string-list",
+      "defaultValue": [
+        "续航,12,18",
+        "快充功率,65,90",
+        "保修,1,2"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "核心参数对比",
+    "productA": "标准版",
+    "productB": "升级版",
+    "rows": [
+      "续航,12,18",
+      "快充功率,65,90",
+      "保修,1,2"
+    ]
+  },
+  "aiDescription": "Slide both column cards in from opposite edges and draw the center divider downward. Reveal the spec rows one by one, scale the winning value and light its cell. Merge both columns toward the center and fade them together. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Slide both columns in from opposite edges, then stagger each row and scale the winning cell with easeOutBack."
+}

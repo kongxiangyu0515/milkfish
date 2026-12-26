@@ -1,0 +1,34 @@
+{
+  "id": "ft12-doctor-key-point",
+  "group": "headline",
+  "nameZh": "医生划重点蓝标字",
+  "descriptionZh": "医生口播用蓝标框出三条关键提醒",
+  "tags": [
+    "医疗",
+    "医生",
+    "划重点",
+    "提醒"
+  ],
+  "family": "evidence",
+  "scenario": "医疗科普口播划重点、医嘱提醒",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "医嘱短句 ≤ 18 字",
+    "color": "底色取 surface，标记取 accent"
+  },
+  "fontRole": "display",
+  "sample": "这三条医嘱必须记住",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

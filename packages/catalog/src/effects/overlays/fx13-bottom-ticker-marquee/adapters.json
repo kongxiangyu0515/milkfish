@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Run a slim bottom bar whose messages keep scrolling sideways on a seamless loop.",
+    "steps": [
+      "Group the shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 底部条带自下推入，标签块先固定。",
+      "485 ms (linear) — 信息条按等速向左滚动，首尾循环接续。",
+      "4414 ms (easeInQuad) — 条带向下退出画面。",
+      "Loop the ticker cycle inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 4000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "translate a duplicated message list left by one full cycle per loop with linear easing and mask the bar with a clipPath rounded rect."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Run a slim bottom bar whose messages keep scrolling sideways on a seamless loop.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 底部条带自下推入，标签块先固定。",
+      "485 ms (linear) — 信息条按等速向左滚动，首尾循环接续。",
+      "4414 ms (easeInQuad) — 条带向下退出画面。",
+      "Loop the ticker cycle inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 4000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "translate a duplicated message list left by one full cycle per loop with linear easing and mask the bar with a clipPath rounded rect."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Run a slim bottom bar whose messages keep scrolling sideways on a seamless loop.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 底部条带自下推入，标签块先固定。",
+      "485 ms (linear) — 信息条按等速向左滚动，首尾循环接续。",
+      "4414 ms (easeInQuad) — 条带向下退出画面。",
+      "Loop the ticker cycle inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 4000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "translate a duplicated message list left by one full cycle per loop with linear easing and mask the bar with a clipPath rounded rect."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Run a slim bottom bar whose messages keep scrolling sideways on a seamless loop.",
+    "steps": [
+      "Place the overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 底部条带自下推入，标签块先固定。",
+      "485 ms (linear) — 信息条按等速向左滚动，首尾循环接续。",
+      "4414 ms (easeInQuad) — 条带向下退出画面。",
+      "Loop the ticker cycle inside the hold when the clip gets longer."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 4000,
+      "exitMs": 400,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "translate a duplicated message list left by one full cycle per loop with linear easing and mask the bar with a clipPath rounded rect."
+    }
+  }
+}

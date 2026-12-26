@@ -1,0 +1,28 @@
+{
+  "id": "st11-era-postage-stamp",
+  "group": "focus",
+  "nameZh": "年代邮票章",
+  "descriptionZh": "像老邮票一样的年代印章",
+  "tags": [
+    "年代",
+    "邮票",
+    "印章",
+    "历史"
+  ],
+  "family": "navigation",
+  "scenario": "历史年代标注、档案资料盖章",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "压在画面角落，保持端正",
+    "color": "取警示色或强调色"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "accentAlt",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.85
+  }
+}

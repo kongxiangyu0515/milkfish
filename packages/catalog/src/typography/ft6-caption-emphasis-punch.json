@@ -1,0 +1,25 @@
+{
+  "id": "ft6-caption-emphasis-punch",
+  "nameZh": "字幕划重点",
+  "descriptionZh": "口播字幕划线强调重点",
+  "tags": [
+    "字幕",
+    "强调",
+    "划线"
+  ],
+  "group": "headline",
+  "fontRole": "sans",
+  "sample": "这里要划重点",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

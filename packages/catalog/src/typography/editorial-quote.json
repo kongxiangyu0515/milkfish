@@ -1,0 +1,32 @@
+{
+  "id": "editorial-quote",
+  "group": "caption",
+  "nameZh": "留白引语",
+  "descriptionZh": "衬线字与大引号，适合人物原话",
+  "tags": [
+    "引言",
+    "访谈"
+  ],
+  "family": "emotion",
+  "scenario": "人物原话、引言与旁白",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "引语 ≤ 18 字",
+    "color": "accent"
+  },
+  "fontRole": "editorial",
+  "sample": "让事实先开口",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 40,
+    "tracking": 3,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

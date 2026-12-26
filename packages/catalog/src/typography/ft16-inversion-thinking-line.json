@@ -1,0 +1,33 @@
+{
+  "id": "ft16-inversion-thinking-line",
+  "nameZh": "逆向思考反转字",
+  "descriptionZh": "反过来想一遍找出隐藏前提",
+  "tags": [
+    "逆向思考",
+    "反转",
+    "思维模型"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "逆向思考反转提问",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "反转短句，最多十八字",
+    "color": "取 highlight 标出反转点"
+  },
+  "fontRole": "sans",
+  "sample": "反过来想一遍",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "shake",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "strike"
+  }
+}

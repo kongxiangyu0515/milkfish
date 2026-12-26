@@ -1,0 +1,35 @@
+{
+  "id": "ft9-three-step-pitfall-list",
+  "group": "headline",
+  "nameZh": "三步避坑清单编号字",
+  "descriptionZh": "三步避坑清单逐条编号提醒",
+  "tags": [
+    "清单",
+    "步骤",
+    "编号",
+    "避坑"
+  ],
+  "family": "infographic",
+  "scenario": "投保理财三步避坑清单",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "三步短语不超过十八字",
+    "number": "步骤序号一二三",
+    "color": "取强调色标示编号"
+  },
+  "fontRole": "sans",
+  "sample": "一查 二算 三核对",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

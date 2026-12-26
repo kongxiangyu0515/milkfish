@@ -1,0 +1,24 @@
+{
+  "id": "ft5-workplace-quote",
+  "group": "caption",
+  "nameZh": "职场金句",
+  "descriptionZh": "引述职场沟通金句",
+  "tags": [
+    "职场",
+    "引言"
+  ],
+  "fontRole": "editorial",
+  "sample": "把话说清楚再谈对错",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 40,
+    "tracking": 3,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

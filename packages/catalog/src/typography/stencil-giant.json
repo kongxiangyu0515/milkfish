@@ -1,0 +1,35 @@
+{
+  "id": "stencil-giant",
+  "group": "headline",
+  "nameZh": "孔版印刷巨字",
+  "descriptionZh": "孔版感描边巨字压出宏大结论",
+  "tags": [
+    "标题",
+    "巨字",
+    "孔版",
+    "印刷",
+    "震撼"
+  ],
+  "family": "impact",
+  "scenario": "巨字数字、宏大结论、规模震撼",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "2-4 字巨字",
+    "color": "inkPrimary 描边 + accent"
+  },
+  "fontRole": "display",
+  "sample": "千亿规模",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 3,
+    "decoration": "outline",
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp"
+  }
+}

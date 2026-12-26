@@ -1,0 +1,28 @@
+{
+  "id": "st13-business-flywheel",
+  "nameZh": "商业飞轮图标",
+  "descriptionZh": "飞轮图标标示商业循环的增长逻辑",
+  "tags": [
+    "商业",
+    "飞轮",
+    "循环",
+    "结构"
+  ],
+  "group": "focus",
+  "family": "infographic",
+  "scenario": "商业模式飞轮讲解",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "环绕飞轮中心，保持等距",
+    "color": "环线取强调色，节点取互补强调色"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "accentAlt",
+    "thickness": 6,
+    "rotation": 20,
+    "scale": 0.9
+  }
+}

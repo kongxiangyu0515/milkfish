@@ -1,0 +1,74 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Positive and negative bars grow in opposite directions from a central axis.",
+    "steps": [
+      "Lay out the static composition first, then animate the moving parts with keyframes.",
+      "Grow positive bars right and negative bars left from the central spine in order.",
+      "[0 ms] Grow bars away from the central axis in input order with overlapping ease-outs.",
+      "[400 ms] Hold the diverging bars, accent the largest magnitude on each side.",
+      "[3200 ms] Fade the plot while keeping the final bar lengths.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the diverging bars and fade out as one group"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Positive and negative bars grow in opposite directions from a central axis.",
+    "steps": [
+      "Build the composition from shape and text layers, then animate the relevant properties.",
+      "Grow positive bars right and negative bars left from the central spine in order.",
+      "[0 ms] Grow bars away from the central axis in input order with overlapping ease-outs.",
+      "[400 ms] Hold the diverging bars, accent the largest magnitude on each side.",
+      "[3200 ms] Fade the plot while keeping the final bar lengths.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the diverging bars and fade out as one group"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Positive and negative bars grow in opposite directions from a central axis.",
+    "steps": [
+      "Drive the composition from useCurrentFrame() and fps, keeping every value a pure function of time.",
+      "Grow positive bars right and negative bars left from the central spine in order.",
+      "[0 ms] Grow bars away from the central axis in input order with overlapping ease-outs.",
+      "[400 ms] Hold the diverging bars, accent the largest magnitude on each side.",
+      "[3200 ms] Fade the plot while keeping the final bar lengths.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the diverging bars and fade out as one group"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Positive and negative bars grow in opposite directions from a central axis.",
+    "steps": [
+      "Place the elements on the timeline and animate the relevant properties with clips.",
+      "Grow positive bars right and negative bars left from the central spine in order.",
+      "[0 ms] Grow bars away from the central axis in input order with overlapping ease-outs.",
+      "[400 ms] Hold the diverging bars, accent the largest magnitude on each side.",
+      "[3200 ms] Fade the plot while keeping the final bar lengths.",
+      "Keep entrance and exit fixed and allocate the remaining time to the reading hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 2800,
+      "exitMs": 400,
+      "css_gsap": "hold the diverging bars and fade out as one group"
+    }
+  }
+}

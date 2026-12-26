@@ -1,0 +1,91 @@
+{
+  "id": "fx10-phone-top-notification",
+  "version": "1.0.0",
+  "name": "Phone Top Notification",
+  "nameZh": "手机顶部通知横幅",
+  "category": "overlays",
+  "summary": "Slide a phone status bar down and drop an app notification banner into place.",
+  "summaryZh": "手机顶部状态栏下滑，通知横幅弹入并展开应用图标与消息内容。",
+  "useCases": [
+    "手机通知演示",
+    "消息提醒还原",
+    "应用推送讲解"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-explain",
+    "手机",
+    "通知",
+    "横幅",
+    "推送"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "手机听筒与前摄模组淡入，时间与信号图标出现在状态栏。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "通知横幅从顶部滑下并回弹，应用图标、发送人与消息内容依次展开。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "横幅向上收起，状态栏图标随之淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "app",
+      "label": "App",
+      "labelZh": "应用名称",
+      "description": "通知来源应用，最多 8 个字。",
+      "type": "string",
+      "defaultValue": "消息中心"
+    },
+    {
+      "key": "sender",
+      "label": "Sender",
+      "labelZh": "发送人",
+      "description": "通知发送人，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "快递助手"
+    },
+    {
+      "key": "message",
+      "label": "Message",
+      "labelZh": "通知消息",
+      "description": "通知正文，最多 32 个字。",
+      "type": "string",
+      "defaultValue": "您的包裹已到达楼下驿站，请及时取件"
+    }
+  ],
+  "defaultParams": {
+    "app": "消息中心",
+    "sender": "快递助手",
+    "message": "您的包裹已到达楼下驿站，请及时取件"
+  },
+  "aiDescription": "Fade in the phone earpiece, front camera and status bar icons. Slide the notification banner down with an overshoot, then reveal the app icon, sender and message. Retract the banner upward and fade the status bar icons. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Slide the banner down from negative Y with easeOutBack, then stagger the icon, sender and message rows."
+}

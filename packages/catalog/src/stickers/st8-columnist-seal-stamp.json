@@ -1,0 +1,27 @@
+{
+  "id": "st8-columnist-seal-stamp",
+  "nameZh": "特约专栏印章",
+  "descriptionZh": "特约专栏作者的方形署名印章",
+  "tags": [
+    "专栏",
+    "印章",
+    "特约",
+    "署名"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "专栏落款、特约作者署名与系列标识",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "vector": "盖在署名旁或栏目标题一侧"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 7,
+    "rotation": -5,
+    "scale": 0.84
+  }
+}

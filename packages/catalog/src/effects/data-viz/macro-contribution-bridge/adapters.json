@@ -1,0 +1,79 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Anchor floating bars at the preceding total.",
+    "steps": [
+      "0 ms (easeOutCubic) — Draw zero and the starting level on a scale spanning all cumulative levels.",
+      "Align each floating bar to the previous tip and overlay a dashed connector. Keep zero changes as short rules.",
+      "400 ms (linear) — Through 70% connect signed changes with dashed lines and grow each from the previous level. At 70–85% grow the final sum from zero.",
+      "3400 ms (easeInQuad) — Fade bars and connectors together.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween SVG rect position and extent from each prior subtotal, using x and width in portrait. Start the zero-based total at 70% of hold."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Link shape positions and sizes to cumulative levels.",
+    "steps": [
+      "0 ms (easeOutCubic) — Draw zero and the starting level on a scale spanning all cumulative levels.",
+      "Drive rectangle position by the midpoint of the prior and animated levels. Drive size by their absolute difference.",
+      "400 ms (linear) — Through 70% connect signed changes with dashed lines and grow each from the previous level. At 70–85% grow the final sum from zero.",
+      "3400 ms (easeInQuad) — Fade bars and connectors together.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween SVG rect position and extent from each prior subtotal, using x and width in portrait. Start the zero-based total at 70% of hold."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Map prefix sums to bar endpoints, horizontally in portrait.",
+    "steps": [
+      "Use frame × 1000 / 30 for milliseconds.",
+      "Build prefix sums of weighted contributions before mapping zero and all levels to one domain.",
+      "0 ms (easeOutCubic) — Draw zero and the starting level on a scale spanning all cumulative levels.",
+      "400 ms (linear) — Through 70% connect signed changes with dashed lines and grow each from the previous level. At 70–85% grow the final sum from zero.",
+      "3400 ms (easeInQuad) — Fade bars and connectors together.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween SVG rect position and extent from each prior subtotal, using x and width in portrait. Start the zero-based total at 70% of hold."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Read each change and land on the final sum.",
+    "steps": [
+      "0 ms (easeOutCubic) — Draw zero and the starting level on a scale spanning all cumulative levels.",
+      "Use percentage points for the contributions and percent for endpoints. Never add unweighted component rates.",
+      "400 ms (linear) — Through 70% connect signed changes with dashed lines and grow each from the previous level. At 70–85% grow the final sum from zero.",
+      "3400 ms (easeInQuad) — Fade bars and connectors together.",
+      "Keep entrance and exit fixed and resize the hold interval."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3000,
+      "exitMs": 300,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween SVG rect position and extent from each prior subtotal, using x and width in portrait. Start the zero-based total at 70% of hold."
+    }
+  }
+}

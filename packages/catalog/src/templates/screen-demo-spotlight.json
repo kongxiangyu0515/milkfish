@@ -1,0 +1,28 @@
+{
+  "id": "screen-demo-spotlight",
+  "name": "Screen Demo Spotlight",
+  "nameZh": "手机与网页录屏重点包装",
+  "vertical": "screen-demo",
+  "description": "Follow a project from phone to browser, spotlight the controls and magnify the detail that confirms the result.",
+  "descriptionZh": "从手机手势跟到网页上的同一项目，聚焦目标控件，放大能验证操作结果的细节。",
+  "recommendedPaletteId": "mint-console",
+  "recommendedAspectRatio": "16:9",
+  "shots": [
+    {
+      "effectId": "handset-gesture-stage",
+      "note": "手机端点击与滚动手势定位 / Show where the user taps and scrolls on the phone."
+    },
+    {
+      "effectId": "device-anchor-handoff",
+      "note": "同名项目锚点跨端切入网页端 / Match the project name as you cut to the web app."
+    },
+    {
+      "effectId": "browser-focus-window",
+      "note": "保留网址栏并聚光圈出目标操作区 / Keep the address bar visible and spotlight the target controls."
+    },
+    {
+      "effectId": "proof-loupe",
+      "note": "局部放大镜强化关键细节证据 / Magnify the detail that confirms the result."
+    }
+  ]
+}

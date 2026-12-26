@@ -1,0 +1,92 @@
+{
+  "id": "fx11-geo-ripple-pin",
+  "version": "1.0.0",
+  "name": "Geo Ripple Pin",
+  "nameZh": "地理坐标定位波纹标",
+  "category": "overlays",
+  "summary": "A coordinate pin drops onto a map plate and sends out ripple rings.",
+  "summaryZh": "坐标钉落在地图底板上，波纹一圈圈扩散并带出地名标牌。",
+  "useCases": [
+    "标注事件发生地或考察坐标。"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-focus",
+    "slot-upper-right",
+    "地理定位",
+    "坐标",
+    "波纹",
+    "geo",
+    "pin",
+    "ripple"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "地图底板、经纬网格与标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "坐标钉落下，波纹扩散，地名与坐标标牌弹出。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "波纹收敛，整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "事件的起点"
+    },
+    {
+      "key": "place",
+      "label": "Place",
+      "labelZh": "地名",
+      "description": "最多 12 个字。",
+      "type": "string",
+      "defaultValue": "江南码头"
+    },
+    {
+      "key": "coords",
+      "label": "Coordinates",
+      "labelZh": "坐标",
+      "description": "最多 16 个字。",
+      "type": "string",
+      "defaultValue": "北纬三十度 东经一二零度"
+    }
+  ],
+  "defaultParams": {
+    "title": "事件的起点",
+    "place": "江南码头",
+    "coords": "北纬三十度 东经一二零度"
+  },
+  "aiDescription": "A coordinate pin drops onto a map plate and sends out ripple rings. CSS/GSAP: Drop the pin with a falling ease, then expand three ripple rings with staggered delays and clip them to the map plate."
+}

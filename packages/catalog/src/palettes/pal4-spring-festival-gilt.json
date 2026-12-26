@@ -1,0 +1,28 @@
+{
+  "id": "pal4-spring-festival-gilt",
+  "name": "Spring Festival Gilt",
+  "nameZh": "春节喜庆鎏金",
+  "description": "Festive red lanterns with gilt trim on a warm festive backdrop.",
+  "descriptionZh": "灯笼红与鎏金描边铺在暖底上，年味浓而不俗。",
+  "mode": "light",
+  "tags": [
+    "festival",
+    "red",
+    "gilt"
+  ],
+  "tokens": {
+    "bg": "#FDEEE8",
+    "surface": "#FFFAF6",
+    "surfaceAlt": "#F8D5C6",
+    "inkPrimary": "#2C1512",
+    "inkSecondary": "#4C2A22",
+    "inkMuted": "#70463A",
+    "accent": "#C0271D",
+    "accentAlt": "#D4A017",
+    "accentSoft": "#FADBD2",
+    "stroke": "#C08C74",
+    "highlight": "#F0C149",
+    "danger": "#8F1A12",
+    "success": "#2F7A46"
+  }
+}

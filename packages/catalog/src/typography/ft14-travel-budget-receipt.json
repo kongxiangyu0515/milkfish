@@ -1,0 +1,34 @@
+{
+  "id": "ft14-travel-budget-receipt",
+  "group": "caption",
+  "nameZh": "旅行预算票根字",
+  "descriptionZh": "用小票样式列出旅行花费与预算",
+  "tags": [
+    "预算",
+    "花费",
+    "小票",
+    "攻略"
+  ],
+  "family": "numeric",
+  "scenario": "旅行花费拆解、预算分配与账单复盘",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "行程与总价，不超过十六字",
+    "color": "主字取 inkPrimary，票根边取 accentAlt"
+  },
+  "fontRole": "sans",
+  "sample": "三天两晚 共一千二",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 36,
+    "tracking": 0,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "torn"
+  }
+}

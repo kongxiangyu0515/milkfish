@@ -1,0 +1,69 @@
+{
+  "id": "evidence-first",
+  "group": "explain",
+  "nameZh": "观点与证据",
+  "descriptionZh": "开场、讲解、圈画证据、总结四段式",
+  "tags": [
+    "文稿",
+    "观点与证据"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "step-flow-cards"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "bar-compare-chart",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card"
+      }
+    },
+    {
+      "intent": "list",
+      "binding": {
+        "effectId": "checklist-reveal"
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "iris-focus-wipe"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "bar-compare-chart"
+      }
+    }
+  ]
+}

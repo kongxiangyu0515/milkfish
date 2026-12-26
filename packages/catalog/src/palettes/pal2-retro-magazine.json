@@ -1,0 +1,28 @@
+{
+  "id": "pal2-retro-magazine",
+  "name": "Retro Magazine",
+  "nameZh": "复古杂志报刊",
+  "description": "Aged newsprint with press red and a muted retro blue.",
+  "descriptionZh": "做旧报纸底色配报头红与复古蓝，还原纸质报刊质感。",
+  "mode": "light",
+  "tags": [
+    "paper",
+    "retro",
+    "editorial"
+  ],
+  "tokens": {
+    "bg": "#F3EDDD",
+    "surface": "#FCF9EE",
+    "surfaceAlt": "#E4DBC2",
+    "inkPrimary": "#1F1B16",
+    "inkSecondary": "#4A4238",
+    "inkMuted": "#6E6255",
+    "accent": "#B5211E",
+    "accentAlt": "#2F5D7A",
+    "accentSoft": "#F0CFC4",
+    "stroke": "#8C7B66",
+    "highlight": "#E8C24A",
+    "danger": "#A0181B",
+    "success": "#2F6B3A"
+  }
+}

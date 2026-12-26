@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Thinking steps type in one by one, then fold upward and leave only the conclusion in front.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 卡片与标题淡入。",
+      "309 ms (easeOutCubic) — 思考步骤逐条向上堆叠。",
+      "2239 ms (easeInOutCubic) — 步骤依次向上折叠收拢，透明度递减。",
+      "2934 ms (easeOutBack) — 结论行滑到最前并加粗强调。",
+      "3628 ms (easeInQuad) — 整卡淡出。",
+      "Keep 340 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger row reveals, then tween each row's translateY and scaleY toward the folded stack."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Thinking steps type in one by one, then fold upward and leave only the conclusion in front.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 卡片与标题淡入。",
+      "309 ms (easeOutCubic) — 思考步骤逐条向上堆叠。",
+      "2239 ms (easeInOutCubic) — 步骤依次向上折叠收拢，透明度递减。",
+      "2934 ms (easeOutBack) — 结论行滑到最前并加粗强调。",
+      "3628 ms (easeInQuad) — 整卡淡出。",
+      "Keep 340 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger row reveals, then tween each row's translateY and scaleY toward the folded stack."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Thinking steps type in one by one, then fold upward and leave only the conclusion in front.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 卡片与标题淡入。",
+      "309 ms (easeOutCubic) — 思考步骤逐条向上堆叠。",
+      "2239 ms (easeInOutCubic) — 步骤依次向上折叠收拢，透明度递减。",
+      "2934 ms (easeOutBack) — 结论行滑到最前并加粗强调。",
+      "3628 ms (easeInQuad) — 整卡淡出。",
+      "Keep 340 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger row reveals, then tween each row's translateY and scaleY toward the folded stack."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Thinking steps type in one by one, then fold upward and leave only the conclusion in front.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 卡片与标题淡入。",
+      "309 ms (easeOutCubic) — 思考步骤逐条向上堆叠。",
+      "2239 ms (easeInOutCubic) — 步骤依次向上折叠收拢，透明度递减。",
+      "2934 ms (easeOutBack) — 结论行滑到最前并加粗强调。",
+      "3628 ms (easeInQuad) — 整卡淡出。",
+      "Keep 340 ms in and 320 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3200,
+      "exitMs": 320,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger row reveals, then tween each row's translateY and scaleY toward the folded stack."
+    }
+  }
+}

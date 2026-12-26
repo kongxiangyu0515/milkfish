@@ -1,0 +1,27 @@
+{
+  "id": "st8-masthead-editorial-badge",
+  "nameZh": "大刊编辑部徽章",
+  "descriptionZh": "大刊编辑部风格的双圈推荐徽章",
+  "tags": [
+    "徽章",
+    "大刊",
+    "编辑部",
+    "推荐"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "编辑部推荐、年度榜单与专题认证",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "贴近标题或角标位置，可轻微旋转"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "inkPrimary",
+    "highlight": "accent",
+    "thickness": 7,
+    "rotation": 0,
+    "scale": 0.88
+  }
+}

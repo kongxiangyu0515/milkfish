@@ -1,0 +1,29 @@
+{
+  "id": "editorial-mark-studio",
+  "name": "Editorial Mark Studio",
+  "nameZh": "社论标记工坊",
+  "description": "Warm paper gallery with deep ink, Klein blue and amber highlighter accents for 3D evidence windows and macro explainers.",
+  "descriptionZh": "暖宣纸证据画廊，纸白底配深墨、克莱因蓝与暖琥珀荧光高亮，适合三维证据窗与宏观解读。",
+  "mode": "light",
+  "tags": [
+    "editorial",
+    "paper",
+    "evidence",
+    "v6"
+  ],
+  "tokens": {
+    "bg": "#F7F4EC",
+    "surface": "#FFFDF7",
+    "surfaceAlt": "#EDE6D8",
+    "inkPrimary": "#1B1A17",
+    "inkSecondary": "#3F3A33",
+    "inkMuted": "#615B51",
+    "accent": "#002FA7",
+    "accentAlt": "#B26A12",
+    "accentSoft": "#FCE7A2",
+    "stroke": "#8E8474",
+    "highlight": "#F7C948",
+    "danger": "#B3261E",
+    "success": "#226B47"
+  }
+}

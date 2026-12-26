@@ -1,0 +1,92 @@
+{
+  "id": "payback-milestones",
+  "nameZh": "回本时间轴",
+  "name": "Payback Milestones",
+  "category": "data-viz",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3930,
+    "minDurationMs": 2000,
+    "maxDurationMs": 30000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "曲线连接缴费期、回本年与累计值，节点气泡依次脉冲。",
+  "version": "1.0.0",
+  "summary": "Trace payment, payback and cumulative milestones in order.",
+  "tags": [
+    "scene-insurance",
+    "role-overview",
+    "保险与收益",
+    "回本",
+    "年份",
+    "缴费期",
+    "累计",
+    "growth-milestones", "节点脉冲"
+  ],
+  "useCases": [
+    "曲线连接缴费期、回本年与累计值，节点气泡依次脉冲。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Single line, up to 24 Unicode code points.",
+      "defaultValue": "保单年度 · 现金价值"
+    },
+    {
+      "key": "metrics",
+      "label": "metrics",
+      "labelZh": "节点=数值",
+      "description": "2–4 项，节点=含单位数值，每段 1–12 字，第二项为回本。",
+      "type": "string-list",
+      "defaultValue": [
+        "缴费期=5 年",
+        "回本时间=第 9 年",
+        "第 20 年累计=12 万元",
+        "第 30 年累计=18 万元"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "heading": "保单年度 · 现金价值",
+    "metrics": [
+      "缴费期=5 年",
+      "回本时间=第 9 年",
+      "第 20 年累计=12 万元",
+      "第 30 年累计=18 万元"
+    ]
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片淡入",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.67,
+      "description": "曲线连接缴费期、回本年与累计值，节点气泡依次脉冲。 停留前 60% 均分启动间隔，每项用 15% 淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.09,
+      "description": "卡片整体淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Trace payment, payback and cumulative milestones in order. 卡片淡入 曲线连接缴费期、回本年与累计值，节点气泡依次脉冲。 停留前 60% 均分启动间隔，每项用 15% 淡入。 卡片整体淡出 Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: stagger by 60% of hold divided by item count. Preserve card surfaces over transparent video."
+}

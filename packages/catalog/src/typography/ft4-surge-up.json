@@ -1,0 +1,25 @@
+{
+  "id": "ft4-surge-up",
+  "group": "headline",
+  "nameZh": "涨幅冲击",
+  "descriptionZh": "大涨数字冲击花字，强化上涨幅度",
+  "tags": [
+    "涨跌",
+    "数字",
+    "冲击"
+  ],
+  "fontRole": "display",
+  "sample": "暴涨",
+  "textStyle": {
+    "fill": "success",
+    "background": "surface",
+    "accent": "success",
+    "weight": 900,
+    "fontSize": 58,
+    "tracking": -1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

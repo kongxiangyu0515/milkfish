@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Tools land on a capability grid, group into rows, and light up tile by tile.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 矩阵网格与坐标标签淡入。",
+      "390 ms (easeOutBack) — 工具卡片逐个落位。",
+      "2184 ms (easeOutCubic) — 同组卡片之间连线成组。",
+      "3042 ms (easeOutCubic) — 整组卡片亮起强调色描边。",
+      "3588 ms (easeInQuad) — 整卡淡出。",
+      "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger tile scale, draw connector lines with stroke-dashoffset, and pop the group frame."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Tools land on a capability grid, group into rows, and light up tile by tile.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 矩阵网格与坐标标签淡入。",
+      "390 ms (easeOutBack) — 工具卡片逐个落位。",
+      "2184 ms (easeOutCubic) — 同组卡片之间连线成组。",
+      "3042 ms (easeOutCubic) — 整组卡片亮起强调色描边。",
+      "3588 ms (easeInQuad) — 整卡淡出。",
+      "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger tile scale, draw connector lines with stroke-dashoffset, and pop the group frame."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Tools land on a capability grid, group into rows, and light up tile by tile.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 矩阵网格与坐标标签淡入。",
+      "390 ms (easeOutBack) — 工具卡片逐个落位。",
+      "2184 ms (easeOutCubic) — 同组卡片之间连线成组。",
+      "3042 ms (easeOutCubic) — 整组卡片亮起强调色描边。",
+      "3588 ms (easeInQuad) — 整卡淡出。",
+      "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger tile scale, draw connector lines with stroke-dashoffset, and pop the group frame."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Tools land on a capability grid, group into rows, and light up tile by tile.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 矩阵网格与坐标标签淡入。",
+      "390 ms (easeOutBack) — 工具卡片逐个落位。",
+      "2184 ms (easeOutCubic) — 同组卡片之间连线成组。",
+      "3042 ms (easeOutCubic) — 整组卡片亮起强调色描边。",
+      "3588 ms (easeInQuad) — 整卡淡出。",
+      "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "stagger tile scale, draw connector lines with stroke-dashoffset, and pop the group frame."
+    }
+  }
+}

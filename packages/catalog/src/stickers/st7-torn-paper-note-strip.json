@@ -1,0 +1,26 @@
+{
+  "id": "st7-torn-paper-note-strip",
+  "nameZh": "撕纸便签条",
+  "descriptionZh": "撕纸便签条贴出随手记下的情绪金句",
+  "tags": [
+    "撕纸",
+    "便签",
+    "金句"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "情绪金句撕纸便签",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "横贴在留白处，保持手写便签的松弛感"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "stroke",
+    "highlight": "accent",
+    "thickness": 3,
+    "rotation": -3,
+    "scale": 0.9
+  }
+}

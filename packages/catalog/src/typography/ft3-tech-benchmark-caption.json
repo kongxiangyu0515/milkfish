@@ -1,0 +1,25 @@
+{
+  "id": "ft3-tech-benchmark-caption",
+  "group": "caption",
+  "nameZh": "基准对照旁白",
+  "descriptionZh": "与上一代逐项对照的说明文字",
+  "tags": [
+    "评测",
+    "对照",
+    "旁白"
+  ],
+  "fontRole": "sans",
+  "sample": "与上一代逐项对照",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 30,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

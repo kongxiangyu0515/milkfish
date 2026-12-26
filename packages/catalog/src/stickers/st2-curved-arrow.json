@@ -1,0 +1,15 @@
+{
+  "id": "st2-curved-arrow",
+  "group": "pointer",
+  "nameZh": "弧形箭头",
+  "descriptionZh": "弯曲箭头指向关键证据",
+  "tags": ["箭头", "指向", "引导"],
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 10,
+    "rotation": -18,
+    "scale": 1
+  }
+}

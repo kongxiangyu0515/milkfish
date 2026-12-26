@@ -1,0 +1,101 @@
+{
+  "id": "model-benchmark-card",
+  "nameZh": "模型跑分与价格对比卡",
+  "name": "Model Benchmark Card",
+  "category": "data-viz",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3930,
+    "minDurationMs": 2000,
+    "maxDurationMs": 30000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "按同列最大值绘制速度、价格、准确率条形图，标记指定胜出模型。",
+  "version": "1.0.0",
+  "summary": "Compare throughput, token cost and accuracy with a declared winner.",
+  "tags": [
+    "scene-ai",
+    "role-compare",
+    "AI与代码",
+    "模型",
+    "跑分",
+    "成本",
+    "准确率"
+  ],
+  "useCases": [
+    "按同列最大值绘制速度、价格、准确率条形图，标记指定胜出模型。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Single line, up to 24 Unicode code points.",
+      "defaultValue": "模型横评 · 模拟数据"
+    },
+    {
+      "key": "models",
+      "label": "models",
+      "labelZh": "模型实测值",
+      "description": "2–4 行，名称=速度(tok/s)=价格(元/百万 token)=准确率(%)。名称最多 12 字，数值不带单位，最多两位小数。",
+      "type": "string-list",
+      "defaultValue": [
+        "Atlas=85=3.5=92",
+        "Nova=120=2.4=95",
+        "Echo=102=1.8=88"
+      ]
+    },
+    {
+      "key": "winner",
+      "label": "winner",
+      "labelZh": "胜出行",
+      "description": "从 1 起算的行号，不超过实际行数。",
+      "type": "number",
+      "min": 1,
+      "max": 4,
+      "step": 1,
+      "defaultValue": 2
+    }
+  ],
+  "defaultParams": {
+    "heading": "模型横评 · 模拟数据",
+    "models": [
+      "Atlas=85=3.5=92",
+      "Nova=120=2.4=95",
+      "Echo=102=1.8=88"
+    ],
+    "winner": 2
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片淡入",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.67,
+      "description": "按同列最大值绘制速度、价格、准确率条形图，标记指定胜出模型。 停留前 60% 均分启动间隔，每项用 15% 淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.09,
+      "description": "卡片整体淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Compare throughput, token cost and accuracy with a declared winner. 卡片淡入 按同列最大值绘制速度、价格、准确率条形图，标记指定胜出模型。 停留前 60% 均分启动间隔，每项用 15% 淡入。 卡片整体淡出 Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: stagger by 60% of hold divided by item count. Preserve card surfaces over transparent video."
+}

@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A macro cycle wave rolls across four phases while a marker reads the current stage.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题、坐标轴与四条阶段分隔带淡入。",
+      "471 ms (easeInOutCubic) — 波浪线自左向右延展，阶段标签逐个点亮并显示当前读数。",
+      "3895 ms (easeInQuad) — 整组元素随标记离场淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Draw the wave with a pathLength dash offset, then move the reader dot on a steeper easing and light each phase label when the dot passes it."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A macro cycle wave rolls across four phases while a marker reads the current stage.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题、坐标轴与四条阶段分隔带淡入。",
+      "471 ms (easeInOutCubic) — 波浪线自左向右延展，阶段标签逐个点亮并显示当前读数。",
+      "3895 ms (easeInQuad) — 整组元素随标记离场淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Draw the wave with a pathLength dash offset, then move the reader dot on a steeper easing and light each phase label when the dot passes it."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A macro cycle wave rolls across four phases while a marker reads the current stage.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题、坐标轴与四条阶段分隔带淡入。",
+      "471 ms (easeInOutCubic) — 波浪线自左向右延展，阶段标签逐个点亮并显示当前读数。",
+      "3895 ms (easeInQuad) — 整组元素随标记离场淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Draw the wave with a pathLength dash offset, then move the reader dot on a steeper easing and light each phase label when the dot passes it."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A macro cycle wave rolls across four phases while a marker reads the current stage.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题、坐标轴与四条阶段分隔带淡入。",
+      "471 ms (easeInOutCubic) — 波浪线自左向右延展，阶段标签逐个点亮并显示当前读数。",
+      "3895 ms (easeInQuad) — 整组元素随标记离场淡出。",
+      "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Draw the wave with a pathLength dash offset, then move the reader dot on a steeper easing and light each phase label when the dot passes it."
+    }
+  }
+}

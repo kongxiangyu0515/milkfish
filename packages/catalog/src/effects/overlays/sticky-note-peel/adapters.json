@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A sticky note drops in, sticks, then peels away from one corner.",
+    "steps": [
+      "将便签纸面、折角、标签与正文分层，设置整体位置、旋转与透明度关键帧",
+      "enter 420 ms (easeOutBack) · 便利贴从上方带旋转落下并回弹贴稳",
+      "hold 2600 ms (linear) · 便利贴保持贴稳，标签与正文完全显示",
+      "exit 420 ms (easeInCubic) · 便利贴掀起一角并旋离淡出",
+      "Keep 420 ms in and 420 ms out. Map the stick and peel to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 420, "holdMs": 2600, "exitMs": 420, "css_gsap": "Rotate and drop the note with easeOutBack, then lift with easeInCubic." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A sticky note drops in, sticks, then peels away from one corner.",
+    "steps": [
+      "为便签图层设置 Position、Rotation 与 Opacity 关键帧，锚点置于纸面中心",
+      "enter 420 ms (easeOutBack) · 便利贴从上方带旋转落下并回弹贴稳",
+      "hold 2600 ms (linear) · 便利贴保持贴稳，标签与正文完全显示",
+      "exit 420 ms (easeInCubic) · 便利贴掀起一角并旋离淡出",
+      "Keep 420 ms in and 420 ms out. Map the stick and peel to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 420, "holdMs": 2600, "exitMs": 420, "css_gsap": "Rotate and drop the note with easeOutBack, then lift with easeInCubic." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A sticky note drops in, sticks, then peels away from one corner.",
+    "steps": [
+      "Interpolate translate, rotate and opacity from frame time and apply to the note group",
+      "enter 420 ms (easeOutBack) · 便利贴从上方带旋转落下并回弹贴稳",
+      "hold 2600 ms (linear) · 便利贴保持贴稳，标签与正文完全显示",
+      "exit 420 ms (easeInCubic) · 便利贴掀起一角并旋离淡出",
+      "Keep 420 ms in and 420 ms out. Map the stick and peel to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 420, "holdMs": 2600, "exitMs": 420, "css_gsap": "Rotate and drop the note with easeOutBack, then lift with easeInCubic." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A sticky note drops in, sticks, then peels away from one corner.",
+    "steps": [
+      "对齐便签出现与旁白提示时机，设置位移、旋转和透明度轨道",
+      "enter 420 ms (easeOutBack) · 便利贴从上方带旋转落下并回弹贴稳",
+      "hold 2600 ms (linear) · 便利贴保持贴稳，标签与正文完全显示",
+      "exit 420 ms (easeInCubic) · 便利贴掀起一角并旋离淡出",
+      "Keep 420 ms in and 420 ms out. Map the stick and peel to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 420, "holdMs": 2600, "exitMs": 420, "css_gsap": "Rotate and drop the note with easeOutBack, then lift with easeInCubic." }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "pal3-warm-study-coffee-brown",
+  "name": "Warm Study Coffee Brown",
+  "nameZh": "暖阳书房咖啡棕",
+  "description": "Sunlit cream pages, roasted coffee brown ink, and caramel accents for slow reading.",
+  "descriptionZh": "暖阳米白书页配烘焙咖啡棕文字与焦糖点缀，适合阅读分享与书房慢谈。",
+  "mode": "light",
+  "tags": [
+    "study",
+    "coffee",
+    "warm"
+  ],
+  "tokens": {
+    "bg": "#F7EFE3",
+    "surface": "#FFF9F0",
+    "surfaceAlt": "#EBDCC8",
+    "inkPrimary": "#2C1E16",
+    "inkSecondary": "#513A2B",
+    "inkMuted": "#725746",
+    "accent": "#9C4E24",
+    "accentAlt": "#3D6B57",
+    "accentSoft": "#EBD1B5",
+    "stroke": "#A98C72",
+    "highlight": "#E8BE6A",
+    "danger": "#A3312A",
+    "success": "#2C6B48"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ft13-tech-screen-benchmark",
+  "nameZh": "屏幕实测跑分字",
+  "descriptionZh": "标注屏幕亮度与色彩实测数据",
+  "tags": [
+    "数码",
+    "屏幕",
+    "实测",
+    "跑分",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "手机屏幕实测的数据呈现",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "十四字以内实测数据",
+    "color": "跑分数字取荧光色"
+  },
+  "fontRole": "sans",
+  "sample": "峰值亮度一千八百",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

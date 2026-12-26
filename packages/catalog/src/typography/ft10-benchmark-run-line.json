@@ -1,0 +1,34 @@
+{
+  "id": "ft10-benchmark-run-line",
+  "group": "headline",
+  "nameZh": "跑分实测行",
+  "descriptionZh": "同场景跑分实测结果一行给出",
+  "tags": [
+    "跑分",
+    "实测",
+    "数据"
+  ],
+  "family": "numeric",
+  "scenario": "同场景跑分实测镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "跑分结论短句",
+    "number": "实测跑分",
+    "color": "取 accent 或 success 语义色"
+  },
+  "fontRole": "display",
+  "sample": "同场景跑完再比",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

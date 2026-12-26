@@ -1,0 +1,85 @@
+{
+  "id": "fx13-highlighter-streak",
+  "version": "1.0.0",
+  "name": "Highlighter Streak",
+  "nameZh": "荧光笔划过动态重点",
+  "category": "overlays",
+  "summary": "Sweep a translucent marker stroke behind the key phrase one line at a time.",
+  "summaryZh": "半透明荧光带按行划过重点句，笔头轻微起伏，句尾再补一条细下划。",
+  "useCases": [
+    "原文重点标记。",
+    "口播金句强调。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-emphasis",
+    "slot-center",
+    "荧光笔",
+    "划重点",
+    "标记",
+    "强调",
+    "highlighter",
+    "marker",
+    "streak"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 650,
+    "holdMs": 3000,
+    "exitMs": 400,
+    "defaultDurationMs": 4050,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "荧光带自行首划到行尾，笔头带轻微起伏。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 16,
+      "description": "第二行再接一笔，句尾补一条细下划。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "荧光带与文字同时淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "text",
+      "label": "Text",
+      "labelZh": "重点句",
+      "description": "最多二十二个字的重点句。",
+      "type": "string",
+      "defaultValue": "真正难的是把简单说明白"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "labelZh": "旁注",
+      "description": "最多十二个字的旁注。",
+      "type": "string",
+      "defaultValue": "划重点"
+    }
+  ],
+  "defaultParams": {
+    "text": "真正难的是把简单说明白",
+    "note": "划重点"
+  },
+  "aiDescription": "Sweep a translucent marker stroke behind the key phrase one line at a time. CSS/GSAP: animate a skewed rounded rect width from 0 to full per line with a stagger, keep fillOpacity near 0.35, then draw the underline with scaleX."
+}

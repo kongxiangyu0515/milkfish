@@ -1,0 +1,26 @@
+{
+  "id": "st7-twist-double-arrow",
+  "nameZh": "反转双箭头",
+  "descriptionZh": "双向箭头指示剧情反转前后切换",
+  "tags": [
+    "反转",
+    "箭头",
+    "切换"
+  ],
+  "group": "pointer",
+  "family": "navigation",
+  "scenario": "剧情反转前后切换",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "沿反转方向旋转，避开人物面部"
+  },
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accentAlt",
+    "highlight": "inkPrimary",
+    "thickness": 7,
+    "rotation": 150,
+    "scale": 0.9
+  }
+}

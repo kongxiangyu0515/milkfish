@@ -1,0 +1,25 @@
+{
+  "id": "ft3-macro-verdict",
+  "group": "headline",
+  "nameZh": "观点结论",
+  "descriptionZh": "收敛成一条可引用的结论",
+  "tags": [
+    "财经",
+    "结论",
+    "观点"
+  ],
+  "fontRole": "display",
+  "sample": "结论：拐点可能已现",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

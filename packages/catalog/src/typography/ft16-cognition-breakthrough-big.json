@@ -1,0 +1,33 @@
+{
+  "id": "ft16-cognition-breakthrough-big",
+  "nameZh": "认知升级破局大字",
+  "descriptionZh": "用大字点破旧认知的天花板",
+  "tags": [
+    "认知",
+    "破局",
+    "成长"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "认知升级破局断言",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "破局断言，最多十二字",
+    "color": "取 danger 打穿旧认知"
+  },
+  "fontRole": "display",
+  "sample": "换一个脑子想问题",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp",
+    "decoration": "outline"
+  }
+}

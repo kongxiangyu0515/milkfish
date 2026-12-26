@@ -1,0 +1,34 @@
+{
+  "id": "ft14-craft-color-swatch",
+  "group": "caption",
+  "nameZh": "配色灵感标注字",
+  "descriptionZh": "标注染线与配色灵感的名字",
+  "tags": [
+    "配色",
+    "灵感",
+    "标注",
+    "手作"
+  ],
+  "family": "evidence",
+  "scenario": "手作配色、染线灵感与色卡展示",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "颜色名，不超过十四字",
+    "color": "主字取 inkPrimary，高亮取 accentAlt"
+  },
+  "fontRole": "sans",
+  "sample": "靛蓝 米白 赭石",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

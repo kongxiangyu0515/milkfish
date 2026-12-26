@@ -1,0 +1,25 @@
+{
+  "id": "ft3-macro-thesis",
+  "group": "headline",
+  "nameZh": "宏观论点标题",
+  "descriptionZh": "用一句话点出数据背后的信号",
+  "tags": [
+    "财经",
+    "宏观",
+    "论点"
+  ],
+  "fontRole": "display",
+  "sample": "一个数据背后的信号",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

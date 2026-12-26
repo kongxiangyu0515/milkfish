@@ -1,0 +1,60 @@
+{
+  "id": "browser-address-load",
+  "nameZh": "地址栏加载跳转",
+  "name": "Browser Address Loading",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 2800,
+    "exitMs": 300,
+    "defaultDurationMs": 3400,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 300 ms in and 300 ms out. Map the load progress to the remaining hold."
+  },
+  "summaryZh": "浏览器地址栏敲入网址，加载进度条走完并显示对勾。",
+  "version": "1.0.0",
+  "summary": "Types a URL into a browser address bar and completes the load.",
+  "tags": ["scene-screen", "role-focus", "slot-top", "界面交互", "浏览器", "加载"],
+  "useCases": [
+    "网页跳转、页面加载与站点访问演示画面。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "url",
+      "label": "URL",
+      "labelZh": "网址",
+      "type": "string",
+      "description": "Single line, up to 32 Unicode code points.",
+      "defaultValue": "milkfish.presets/effects"
+    }
+  ],
+  "defaultParams": {
+    "url": "milkfish.presets/effects"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "地址栏从上缘滑入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8.82,
+      "description": "网址逐字敲入，加载进度条走完，末端亮起对勾。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.18,
+      "description": "地址栏滑出上缘。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "Types a URL into a browser address bar and completes the load. 地址栏从上缘滑入。 网址逐字敲入，加载进度条走完，末端亮起对勾。 地址栏滑出上缘 Keep 300 ms in and 300 ms out. Map the load progress to the remaining hold. CSS/GSAP: reveal URL characters with hold progress, fill the load bar, then show a check."
+}

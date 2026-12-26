@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Reveal a myth column then a fact column with cross and check marks.",
+    "steps": [
+      "Place a title above a two-column card.",
+      "Reveal the myth column with a cross mark first.",
+      "Reveal the fact column with a check mark beside it.",
+      "Keep wording neutral and fact-based.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two columns at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate two column reveals with cross and check icons.",
+    "steps": [
+      "Create the myth and fact column shapes.",
+      "Reveal the myth column with a staggered delay.",
+      "Reveal the fact column beside it.",
+      "Add cross and check icons.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two columns at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render two columns with staggered reveal and semantic icons.",
+    "steps": [
+      "Compute column geometry for the aspect ratio.",
+      "Animate the myth column reveal first.",
+      "Animate the fact column reveal after.",
+      "Draw cross and check icons with semantic colors."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two columns at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer two contrasting columns over the card.",
+    "steps": [
+      "Add the title and two columns.",
+      "Reveal the myth column, then the fact column.",
+      "Show the cross and check marks."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two columns at the center"
+    }
+  }
+}

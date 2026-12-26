@@ -1,0 +1,68 @@
+{
+  "id": "rcp2-ai-review",
+  "group": "explain",
+  "nameZh": "智能产品测评",
+  "descriptionZh": "开场结论、规格对照、跑分证据、圈选聚焦、三点总结与来源标注",
+  "tags": [
+    "评测",
+    "科技",
+    "对比"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-tech-verdict"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "spec-row-duel",
+        "overlay": {
+          "stickerId": "swoop-arrow"
+        },
+        "sfxHint": "whoosh"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "kpi-counter-card",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "ink-ring"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-case-takeaway"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-tech-source-cite"
+        }
+      }
+    }
+  ]
+}

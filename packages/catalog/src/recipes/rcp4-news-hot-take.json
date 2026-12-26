@@ -1,0 +1,52 @@
+{
+  "id": "rcp4-news-hot-take",
+  "group": "explain",
+  "nameZh": "新闻热点快评",
+  "descriptionZh": "新闻开场、现场证据、真假辨析、原声引用与立场总结。",
+  "tags": [
+    "新闻",
+    "热点",
+    "快评"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft2-newspaper-masthead"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "news-tear-reveal",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "fx7-myth-vs-fact-card"
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "news-pull-quote",
+        "overlay": {
+          "typographyId": "ft3-source-line"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    }
+  ]
+}

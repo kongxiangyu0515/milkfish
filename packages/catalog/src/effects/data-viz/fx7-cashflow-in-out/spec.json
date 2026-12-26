@@ -1,0 +1,103 @@
+{
+  "id": "fx7-cashflow-in-out",
+  "version": "1.0.0",
+  "name": "Cashflow In Out Streams",
+  "nameZh": "现金流收支双流图",
+  "category": "data-viz",
+  "summary": "Diverging bars chart monthly income above the axis and expenses below it with a running net label.",
+  "summaryZh": "按周期把收入柱画在零轴上方、支出柱画在下方，逐期标注净结余。",
+  "useCases": [
+    "Household budget explainers",
+    "Cash flow planning",
+    "Savings rate lessons"
+  ],
+  "tags": ["scene-finance", "role-analysis", "现金流", "收支", "结余", "现金流", "cashflow", "budget"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3300,
+    "exitMs": 400,
+    "defaultDurationMs": 4150,
+    "minDurationMs": 1800,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Stagger columns across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the axis.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Grow each income and expense column in order around the zero axis.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the chart",
+      "defaultValue": "月度现金流演示"
+    },
+    {
+      "key": "incomeLabel",
+      "label": "Income label",
+      "labelZh": "收入标签",
+      "type": "string",
+      "description": "Legend label for the inflow side",
+      "defaultValue": "收入"
+    },
+    {
+      "key": "expenseLabel",
+      "label": "Expense label",
+      "labelZh": "支出标签",
+      "type": "string",
+      "description": "Legend label for the outflow side",
+      "defaultValue": "支出"
+    },
+    {
+      "key": "periods",
+      "label": "Periods",
+      "labelZh": "各期收支",
+      "type": "string-list",
+      "description": "One income,expense pair per period, comma separated without units",
+      "defaultValue": [
+        "12000,9000",
+        "13000,9500",
+        "11000,8800",
+        "14000,10200",
+        "13500,9900",
+        "15000,10500"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "月度现金流演示",
+    "incomeLabel": "收入",
+    "expenseLabel": "支出",
+    "periods": [
+      "12000,9000",
+      "13000,9500",
+      "11000,8800",
+      "14000,10200",
+      "13500,9900",
+      "15000,10500"
+    ]
+  },
+  "aiDescription": "Draw income columns above a zero axis and expense columns below it, growing in order. Label each period with its net remainder and caption the figure as a demonstration."
+}

@@ -1,0 +1,107 @@
+{
+  "id": "ledger-row-scan",
+  "version": "1.0.0",
+  "name": "Ledger Row Scan",
+  "nameZh": "财报表格逐行扫描",
+  "category": "overlays",
+  "summary": "A financial table reveals rows one at a time while a focus bar scans downward.",
+  "summaryZh": "财报表格自上而下逐行显现，高亮条扫描到目标行并放大其数值。",
+  "useCases": [
+    "Financial table",
+    "Ledger review"
+  ],
+  "tags": [
+    "scene-finance",
+    "role-evidence",
+    "数字与占比",
+    "财报",
+    "表格",
+    "逐行高亮",
+    "ledger",
+    "scan"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed at 400 ms each. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Reveal table rows from top to bottom with a staggered fade.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Slide the highlight bar to the selected row and enlarge its cells.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the table while keeping the highlight bar position.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "表格标题",
+      "type": "string",
+      "description": "Heading above the table",
+      "defaultValue": "Income statement"
+    },
+    {
+      "key": "rows",
+      "label": "Rows",
+      "labelZh": "数据行",
+      "type": "data-series",
+      "description": "Two to six rows with a name, value and change",
+      "defaultValue": [
+        { "label": "Revenue", "value": "128k", "delta": "+12%" },
+        { "label": "COGS", "value": "64k", "delta": "+5%" },
+        { "label": "Gross", "value": "64k", "delta": "+20%" },
+        { "label": "Opex", "value": "31k", "delta": "-2%" },
+        { "label": "Net", "value": "33k", "delta": "+46%" }
+      ]
+    },
+    {
+      "key": "highlight",
+      "label": "Highlight",
+      "labelZh": "停留行",
+      "type": "number",
+      "description": "Row index to focus, starting at 1",
+      "min": 1,
+      "max": 6,
+      "step": 1,
+      "defaultValue": 5
+    }
+  ],
+  "defaultParams": {
+    "heading": "Income statement",
+    "rows": [
+      { "label": "Revenue", "value": "128k", "delta": "+12%" },
+      { "label": "COGS", "value": "64k", "delta": "+5%" },
+      { "label": "Gross", "value": "64k", "delta": "+20%" },
+      { "label": "Opex", "value": "31k", "delta": "-2%" },
+      { "label": "Net", "value": "33k", "delta": "+46%" }
+    ],
+    "highlight": 5
+  },
+  "aiDescription": "Draw a financial table with a heading and a column per row for the name, value and change. Reveal rows from top to bottom, then slide a focus bar to the selected row and enlarge its value and change cells. Keep entrance and exit fixed and adjust the reading hold."
+}

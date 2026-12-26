@@ -1,0 +1,28 @@
+{
+  "id": "pal3-polar-night-black-gold",
+  "name": "Polar Night Black Gold",
+  "nameZh": "苹果极夜黑金",
+  "description": "Pitch black glass, moonlight silver type, and champagne gold highlights for premium keynotes.",
+  "descriptionZh": "漆黑玻璃质感配月光银文字与香槟金高光，适合高端发布与旗舰展示。",
+  "mode": "dark",
+  "tags": [
+    "blackgold",
+    "premium",
+    "keynote"
+  ],
+  "tokens": {
+    "bg": "#07080A",
+    "surface": "#101216",
+    "surfaceAlt": "#1A1D23",
+    "inkPrimary": "#F5F5F2",
+    "inkSecondary": "#CFD2D6",
+    "inkMuted": "#A3A8B0",
+    "accent": "#D8B46A",
+    "accentAlt": "#8AB4F8",
+    "accentSoft": "#2E2A1F",
+    "stroke": "#676C75",
+    "highlight": "#F2D48A",
+    "danger": "#FF8A80",
+    "success": "#7AD9A5"
+  }
+}

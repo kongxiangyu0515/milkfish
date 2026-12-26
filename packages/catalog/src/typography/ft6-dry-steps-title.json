@@ -1,0 +1,25 @@
+{
+  "id": "ft6-dry-steps-title",
+  "nameZh": "步骤标题",
+  "descriptionZh": "步骤标题提示跟做顺序",
+  "tags": [
+    "干货",
+    "步骤",
+    "标题"
+  ],
+  "group": "headline",
+  "fontRole": "sans",
+  "sample": "四步照做就行",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

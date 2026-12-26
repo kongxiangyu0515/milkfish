@@ -1,0 +1,27 @@
+{
+  "id": "creator-pop",
+  "name": "Creator Pop",
+  "nameZh": "活力紫黄",
+  "description": "Royal violet titles and canary marker on bright cream.",
+  "descriptionZh": "明亮奶油底色配皇家紫标题与金丝雀黄标记。",
+  "mode": "light",
+  "tags": [
+    "creator",
+    "playful"
+  ],
+  "tokens": {
+    "bg": "#FFFAEF",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#F0E9FB",
+    "inkPrimary": "#1D1235",
+    "inkSecondary": "#43315E",
+    "inkMuted": "#66537C",
+    "accent": "#6121CF",
+    "accentAlt": "#B32656",
+    "accentSoft": "#E4D4FF",
+    "stroke": "#8F76B3",
+    "highlight": "#FFDE17",
+    "danger": "#B41C38",
+    "success": "#00634D"
+  }
+}

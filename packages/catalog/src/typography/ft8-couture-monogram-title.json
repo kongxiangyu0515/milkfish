@@ -1,0 +1,34 @@
+{
+  "id": "ft8-couture-monogram-title",
+  "nameZh": "高定纹章首字母",
+  "descriptionZh": "花押式首字母徽记标题",
+  "tags": [
+    "高定",
+    "纹章",
+    "首字母",
+    "奢华"
+  ],
+  "group": "headline",
+  "family": "impact",
+  "scenario": "高定品牌片头、联名标识与开箱标题",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "徽记短词不超过四字",
+    "color": "取高亮色作描边"
+  },
+  "fontRole": "display",
+  "sample": "锦",
+  "textStyle": {
+    "fill": "highlight",
+    "background": "inkPrimary",
+    "accent": "accentSoft",
+    "weight": 800,
+    "fontSize": 58,
+    "tracking": 4,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "outline"
+  }
+}

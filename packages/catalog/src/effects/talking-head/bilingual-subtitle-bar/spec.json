@@ -1,0 +1,98 @@
+{
+  "id": "bilingual-subtitle-bar",
+  "nameZh": "双语跟读字幕",
+  "name": "Bilingual Subtitle Bar",
+  "category": "talking-head",
+  "timing": {
+    "fps": 30,
+    "enterMs": 260,
+    "holdMs": 3200,
+    "exitMs": 260,
+    "defaultDurationMs": 3720,
+    "minDurationMs": 1500,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 260 ms in and out. Divide the remaining hold evenly between successive phrase centers."
+  },
+  "summaryZh": "双语讲解中逐词点亮中文原文，英文译文与可选发言人标签保持固定。",
+  "version": "1.0.0",
+  "summary": "Follow Chinese phrases with a moving highlight above a fixed English translation and optional speaker badge.",
+  "tags": ["scene-titles", "role-subtitle", "slot-lower-third", "标题与字幕", "字幕", "开场",
+    "bilingual",
+    "subtitles",
+    "translation"
+  ],
+  "useCases": [
+    "双语讲解中逐词点亮中文原文，英文译文与可选发言人标签保持固定。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "9:16",
+  "paramFields": [
+    {
+      "key": "words",
+      "label": "Chinese phrases",
+      "labelZh": "中文分词",
+      "type": "string-list",
+      "description": "Enter 2–8 phrases, one per line, up to 24 Unicode code points in total.",
+      "defaultValue": [
+        "先听懂",
+        "节奏，",
+        "再决定",
+        "在哪里",
+        "切镜。"
+      ]
+    },
+    {
+      "key": "translation",
+      "label": "English translation",
+      "labelZh": "英文译文",
+      "type": "string",
+      "description": "One line, up to 72 Unicode code points. Wraps to two rows when needed.",
+      "defaultValue": "Listen for the rhythm before choosing where to cut."
+    },
+    {
+      "key": "speaker",
+      "label": "Speaker",
+      "labelZh": "发言人",
+      "type": "string",
+      "description": "Up to 16 Unicode code points. Leave blank to hide the badge.",
+      "defaultValue": "林舟"
+    }
+  ],
+  "defaultParams": {
+    "words": [
+      "先听懂",
+      "节奏，",
+      "再决定",
+      "在哪里",
+      "切镜。"
+    ],
+    "translation": "Listen for the rhythm before choosing where to cut.",
+    "speaker": "林舟"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "双语字幕上浮淡入，高亮首词。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 6.99,
+      "description": "将停留阶段均分为词数减一段，每段用 smoothstep 同步插值高亮胶囊的中心与宽度，文字不动。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93.01,
+      "description": "高亮停在末词，字幕下沉淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Follow Chinese phrases with a moving highlight above a fixed English translation and optional speaker badge. 底部保留 6% 安全边距。中文单行居中，英文置于下方，最多两行。发言人标签独立置于字幕框左上方，留空则隐藏。 双语字幕上浮淡入，高亮首词。 将停留阶段均分为词数减一段，每段用 smoothstep 同步插值高亮胶囊的中心与宽度，文字不动。 高亮停在末词，字幕下沉淡出。 Keep 260 ms in and out. Divide the remaining hold evenly between successive phrase centers. CSS/GSAP: Interpolate the pill center and width with smoothstep between adjacent words. Keep both text tracks stationary."
+}

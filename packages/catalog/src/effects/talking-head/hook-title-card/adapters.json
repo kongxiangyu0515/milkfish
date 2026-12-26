@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Build Hook Title Card with two independent text windows and a thin rule.",
+    "steps": [
+      "Create a 30 fps sequence and stack the graphics on overlay tracks.",
+      "Frame the safe area with four crop marks. Pop the accentSoft kicker above two bold inkPrimary lines. Lift each line one line height through a fixed window, offset the second by 18% of entrance.",
+      "Mask each text track separately and offset the second start by three frames.",
+      "Sweep the accent rule from left to right from 55% of entrance, fade in the subheadline and lock all baselines.",
+      "Raise the type group 36 units and fade it while contracting the rule to its origin.",
+      "Keep the first 550 ms and final 450 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 550,
+      "holdMs": 2100,
+      "exitMs": 450,
+      "stretchMode": "hold",
+      "lineDelayMs": 99,
+      "ruleStart": 0.55
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Build Hook Title Card with two independent text windows and a thin rule.",
+    "steps": [
+      "Create a 30 fps composition with shape and text layers linked to palette controls.",
+      "Frame the safe area with four crop marks. Pop the accentSoft kicker above two bold inkPrimary lines. Lift each line one line height through a fixed window, offset the second by 18% of entrance.",
+      "Parent each line to a separate alpha matte pair and animate rule Scale X from the left edge.",
+      "Sweep the accent rule from left to right from 55% of entrance, fade in the subheadline and lock all baselines.",
+      "Raise the type group 36 units and fade it while contracting the rule to its origin.",
+      "Keep the first 550 ms and final 450 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 550,
+      "holdMs": 2100,
+      "exitMs": 450,
+      "stretchMode": "hold",
+      "lineDelayMs": 99,
+      "ruleStart": 0.55
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Build Hook Title Card with two independent text windows and a thin rule.",
+    "steps": [
+      "Read useCurrentFrame and fps, convert local frames to milliseconds and resolve phase progress.",
+      "Frame the safe area with four crop marks. Pop the accentSoft kicker above two bold inkPrimary lines. Lift each line one line height through a fixed window, offset the second by 18% of entrance.",
+      "Use nested SVG viewports with overflow hidden and translate their text nodes.",
+      "Sweep the accent rule from left to right from 55% of entrance, fade in the subheadline and lock all baselines.",
+      "Raise the type group 36 units and fade it while contracting the rule to its origin.",
+      "Keep the first 550 ms and final 450 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 550,
+      "holdMs": 2100,
+      "exitMs": 450,
+      "stretchMode": "hold",
+      "lineDelayMs": 99,
+      "ruleStart": 0.55
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Build Hook Title Card with two independent text windows and a thin rule.",
+    "steps": [
+      "Create a timed overlay group at shot start with separate graphic and caption layers.",
+      "Frame the safe area with four crop marks. Pop the accentSoft kicker above two bold inkPrimary lines. Lift each line one line height through a fixed window, offset the second by 18% of entrance.",
+      "Split headline at the line break and stagger two masked rise cues above a left-origin underline.",
+      "Sweep the accent rule from left to right from 55% of entrance, fade in the subheadline and lock all baselines.",
+      "Raise the type group 36 units and fade it while contracting the rule to its origin.",
+      "Keep the first 550 ms and final 450 ms fixed. Allocate remaining time to the hold."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 550,
+      "holdMs": 2100,
+      "exitMs": 450,
+      "stretchMode": "hold",
+      "lineDelayMs": 99,
+      "ruleStart": 0.55
+    }
+  }
+}

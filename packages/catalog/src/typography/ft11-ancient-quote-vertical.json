@@ -1,0 +1,35 @@
+{
+  "id": "ft11-ancient-quote-vertical",
+  "group": "caption",
+  "nameZh": "古人语录竖排字",
+  "descriptionZh": "竖排呈现的先贤语录与古人名言",
+  "tags": [
+    "古人",
+    "语录",
+    "名言",
+    "竖排"
+  ],
+  "family": "impact",
+  "scenario": "历史故事引用先贤语录、古风名言旁白",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 3200,
+  "slots": {
+    "text": "语录原文，最多十四字",
+    "source": "出处与作者，最多十字",
+    "color": "取主文字色与强调色"
+  },
+  "fontRole": "editorial",
+  "sample": "敏而好学 不耻下问",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 40,
+    "tracking": 4,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

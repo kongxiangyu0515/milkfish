@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Slide the callout card up, then draw the rough red circle around the phrase while the pen nib tracks the stroke tip.",
+      "360 ms (linear) — Hold the finished circle with a gentle wobble and accent tick marks around the phrase.",
+      "2760 ms (easeInCubic) — Unwind the circle stroke back toward its start and lower the card.",
+      "Keep the 360 ms entrance and 300 ms exit. Stretch only the held circled result."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "keyword": "KEY FIGURE",
+      "thickness": 7,
+      "css_gsap": "Use an SVG path with pathLength one, animate strokeDashoffset from one to zero and place a pen nib at the parametrized ellipse tip."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Slide the callout card up, then draw the rough red circle around the phrase while the pen nib tracks the stroke tip.",
+      "360 ms (linear) — Hold the finished circle with a gentle wobble and accent tick marks around the phrase.",
+      "2760 ms (easeInCubic) — Unwind the circle stroke back toward its start and lower the card.",
+      "Keep the 360 ms entrance and 300 ms exit. Stretch only the held circled result."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "keyword": "KEY FIGURE",
+      "thickness": 7,
+      "css_gsap": "Use an SVG path with pathLength one, animate strokeDashoffset from one to zero and place a pen nib at the parametrized ellipse tip."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Slide the callout card up, then draw the rough red circle around the phrase while the pen nib tracks the stroke tip.",
+      "360 ms (linear) — Hold the finished circle with a gentle wobble and accent tick marks around the phrase.",
+      "2760 ms (easeInCubic) — Unwind the circle stroke back toward its start and lower the card.",
+      "Keep the 360 ms entrance and 300 ms exit. Stretch only the held circled result."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "keyword": "KEY FIGURE",
+      "thickness": 7,
+      "css_gsap": "Use an SVG path with pathLength one, animate strokeDashoffset from one to zero and place a pen nib at the parametrized ellipse tip."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Slide the callout card up, then draw the rough red circle around the phrase while the pen nib tracks the stroke tip.",
+      "360 ms (linear) — Hold the finished circle with a gentle wobble and accent tick marks around the phrase.",
+      "2760 ms (easeInCubic) — Unwind the circle stroke back toward its start and lower the card.",
+      "Keep the 360 ms entrance and 300 ms exit. Stretch only the held circled result."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2400,
+      "exitMs": 300,
+      "stretchMode": "hold",
+      "keyword": "KEY FIGURE",
+      "thickness": 7,
+      "css_gsap": "Use an SVG path with pathLength one, animate strokeDashoffset from one to zero and place a pen nib at the parametrized ellipse tip."
+    }
+  }
+}

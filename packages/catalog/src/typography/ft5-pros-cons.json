@@ -1,0 +1,25 @@
+{
+  "id": "ft5-pros-cons",
+  "group": "headline",
+  "nameZh": "优缺点",
+  "descriptionZh": "优缺点一目了然",
+  "tags": [
+    "消费",
+    "优缺点",
+    "对比"
+  ],
+  "fontRole": "sans",
+  "sample": "优点缺点一起看",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 2,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

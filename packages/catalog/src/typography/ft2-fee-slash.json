@@ -1,0 +1,21 @@
+{
+  "id": "ft2-fee-slash",
+  "group": "headline",
+  "nameZh": "费率腰斩",
+  "descriptionZh": "划掉旧费率突出降幅",
+  "tags": ["数字", "费率", "对比"],
+  "fontRole": "display",
+  "sample": "费率直接砍半",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

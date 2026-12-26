@@ -1,0 +1,35 @@
+{
+  "id": "ft11-interview-answer-key",
+  "group": "caption",
+  "nameZh": "访谈回答重点字",
+  "descriptionZh": "访谈回答里被点出的重点花字",
+  "tags": [
+    "访谈",
+    "回答",
+    "重点",
+    "强调"
+  ],
+  "family": "evidence",
+  "scenario": "访谈金句回答提炼、受访者观点重点",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "回答重点，最多十六字",
+    "speaker": "受访者称谓，最多八字",
+    "color": "取强调色或高亮色"
+  },
+  "fontRole": "sans",
+  "sample": "真正的成长来自选择",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "money-count",
+  "group": "headline",
+  "nameZh": "金额计数章",
+  "descriptionZh": "盖章强调一笔醒目金额",
+  "tags": [
+    "数字",
+    "金额",
+    "收益",
+    "到账"
+  ],
+  "family": "numeric",
+  "scenario": "到账金额盖章",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "金额短句",
+    "number": "金额数字",
+    "color": "success"
+  },
+  "fontRole": "display",
+  "sample": "到账 ¥6800",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "stamp",
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

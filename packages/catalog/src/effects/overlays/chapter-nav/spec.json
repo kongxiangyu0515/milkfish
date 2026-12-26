@@ -1,0 +1,91 @@
+{
+  "id": "chapter-nav",
+  "version": "1.0.0",
+  "name": "Chapter Nav",
+  "nameZh": "章节导航",
+  "category": "overlays",
+  "summary": "Section tabs settle in a row, then a sliding underline marks the active chapter.",
+  "summaryZh": "章节标签依次落位，滑动底线标记当前章节。",
+  "useCases": [
+    "Video chapter menu",
+    "Section navigation"
+  ],
+  "tags": ["scene-structure", "role-progress", "章节与转场", "导航", "章节",
+    "chapter",
+    "nav",
+    "navigation"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 600,
+    "holdMs": 2600,
+    "exitMs": 500,
+    "defaultDurationMs": 3700,
+    "minDurationMs": 1500,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entry and exit fixed. Allocate the remainder to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Rise the section tabs into a row with staggered starts.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 16,
+      "description": "Slide a marker underline to the active chapter and tint its label.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 86,
+      "description": "Slide the nav bar down 30 units and fade.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "sections",
+      "label": "Sections",
+      "labelZh": "章节",
+      "type": "string-list",
+      "description": "Two to six section labels.",
+      "defaultValue": [
+        "开场",
+        "痛点",
+        "方案",
+        "结尾"
+      ]
+    },
+    {
+      "key": "activeIndex",
+      "label": "Active index",
+      "labelZh": "当前章节",
+      "type": "number",
+      "description": "Zero-based active section.",
+      "defaultValue": 2,
+      "min": 0,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "sections": [
+      "开场",
+      "痛点",
+      "方案",
+      "结尾"
+    ],
+    "activeIndex": 2
+  },
+  "aiDescription": "Use a surface bar on the palette bg with inkPrimary section labels. Rise the section tabs into a row with staggered starts. Slide a marker underline to the active chapter and tint its label. Slide the nav bar down 30 units and fade. Keep entry and exit fixed and allocate the remainder to the reading hold."
+}

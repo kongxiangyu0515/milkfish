@@ -1,0 +1,33 @@
+{
+  "id": "ft7-pinned-comment-golden-line",
+  "nameZh": "评论区置顶金句",
+  "descriptionZh": "模拟评论区置顶金句引发观众共鸣",
+  "tags": [
+    "金句",
+    "共鸣",
+    "评论"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "评论区置顶金句共鸣",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "置顶金句，最多十六字",
+    "color": "选用柔和辅助色令牌"
+  },
+  "fontRole": "sans",
+  "sample": "这条评论说出了心声",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 600,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "bubble"
+  }
+}

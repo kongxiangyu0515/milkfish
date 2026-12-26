@@ -1,0 +1,35 @@
+{
+  "id": "ft9-formula-result-box",
+  "group": "headline",
+  "nameZh": "公式结果定框字",
+  "descriptionZh": "框出公式代入后的最终结果",
+  "tags": [
+    "公式",
+    "结果",
+    "数字",
+    "等式"
+  ],
+  "family": "numeric",
+  "scenario": "公式代入后结果盖章强调",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "结果短句不超过十二字",
+    "number": "计算所得结果数值",
+    "color": "取高亮色或强调色"
+  },
+  "fontRole": "display",
+  "sample": "代入得 12600 元",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 0,
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stamp"
+  }
+}

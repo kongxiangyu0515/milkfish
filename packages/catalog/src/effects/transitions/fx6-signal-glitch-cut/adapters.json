@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeInOutCubic) — Offset horizontal slices of the outgoing frame in alternating directions while colored noise blocks and scan lines streak in.",
+      "200 ms (linear) — Hold the torn signal at the midpoint cut with a flicker overlay and scattered palette blocks jumping across the slices.",
+      "360 ms (easeInOutCubic) — Settle the slice offsets to zero as the incoming frame snaps back into signal lock.",
+      "Scale all three phases proportionally. Keep the glitch pulse centered on the midpoint cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 200,
+      "holdMs": 160,
+      "exitMs": 200,
+      "stretchMode": "scale",
+      "slices": 10,
+      "intensity": 0.8,
+      "css_gsap": "Duplicate the scene into clipped horizontal bands, translate each band by a sine offset with opacity noise blocks and a flicker overlay."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeInOutCubic) — Offset horizontal slices of the outgoing frame in alternating directions while colored noise blocks and scan lines streak in.",
+      "200 ms (linear) — Hold the torn signal at the midpoint cut with a flicker overlay and scattered palette blocks jumping across the slices.",
+      "360 ms (easeInOutCubic) — Settle the slice offsets to zero as the incoming frame snaps back into signal lock.",
+      "Scale all three phases proportionally. Keep the glitch pulse centered on the midpoint cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 200,
+      "holdMs": 160,
+      "exitMs": 200,
+      "stretchMode": "scale",
+      "slices": 10,
+      "intensity": 0.8,
+      "css_gsap": "Duplicate the scene into clipped horizontal bands, translate each band by a sine offset with opacity noise blocks and a flicker overlay."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeInOutCubic) — Offset horizontal slices of the outgoing frame in alternating directions while colored noise blocks and scan lines streak in.",
+      "200 ms (linear) — Hold the torn signal at the midpoint cut with a flicker overlay and scattered palette blocks jumping across the slices.",
+      "360 ms (easeInOutCubic) — Settle the slice offsets to zero as the incoming frame snaps back into signal lock.",
+      "Scale all three phases proportionally. Keep the glitch pulse centered on the midpoint cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 200,
+      "holdMs": 160,
+      "exitMs": 200,
+      "stretchMode": "scale",
+      "slices": 10,
+      "intensity": 0.8,
+      "css_gsap": "Duplicate the scene into clipped horizontal bands, translate each band by a sine offset with opacity noise blocks and a flicker overlay."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeInOutCubic) — Offset horizontal slices of the outgoing frame in alternating directions while colored noise blocks and scan lines streak in.",
+      "200 ms (linear) — Hold the torn signal at the midpoint cut with a flicker overlay and scattered palette blocks jumping across the slices.",
+      "360 ms (easeInOutCubic) — Settle the slice offsets to zero as the incoming frame snaps back into signal lock.",
+      "Scale all three phases proportionally. Keep the glitch pulse centered on the midpoint cut."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 200,
+      "holdMs": 160,
+      "exitMs": 200,
+      "stretchMode": "scale",
+      "slices": 10,
+      "intensity": 0.8,
+      "css_gsap": "Duplicate the scene into clipped horizontal bands, translate each band by a sine offset with opacity noise blocks and a flicker overlay."
+    }
+  }
+}

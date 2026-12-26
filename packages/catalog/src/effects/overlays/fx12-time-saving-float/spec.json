@@ -1,0 +1,117 @@
+{
+  "id": "fx12-time-saving-float",
+  "version": "1.0.0",
+  "name": "Time Saving Float",
+  "nameZh": "时间节约对比浮标",
+  "category": "overlays",
+  "summary": "Two floating bars compare hands-on time with automated time and float the saved hours between them.",
+  "summaryZh": "手动耗时与自动耗时两根浮标并排，差额以高亮标签浮出。",
+  "useCases": [
+    "效率对比、流程优化等讲解。"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-compare",
+    "效率",
+    "对比",
+    "saving",
+    "time",
+    "compare"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 340,
+    "holdMs": 3000,
+    "exitMs": 340,
+    "defaultDurationMs": 3680,
+    "minDurationMs": 1800,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "基线与时标先淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8,
+      "description": "手动浮标升到满高。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 36,
+      "description": "自动浮标升到较低位置。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 62,
+      "description": "差额标签浮出并高亮。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整组淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "beforeLabel",
+      "label": "Before label",
+      "labelZh": "手动标签",
+      "description": "单行，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "手动"
+    },
+    {
+      "key": "afterLabel",
+      "label": "After label",
+      "labelZh": "自动标签",
+      "description": "单行，最多 10 个字。",
+      "type": "string",
+      "defaultValue": "自动"
+    },
+    {
+      "key": "beforeHours",
+      "label": "Before hours",
+      "labelZh": "手动耗时",
+      "description": "手动流程耗时，单位小时。",
+      "type": "number",
+      "defaultValue": 6,
+      "min": 0.5,
+      "max": 40,
+      "step": 0.5
+    },
+    {
+      "key": "afterHours",
+      "label": "After hours",
+      "labelZh": "自动耗时",
+      "description": "自动流程耗时，单位小时。",
+      "type": "number",
+      "defaultValue": 1.5,
+      "min": 0,
+      "max": 40,
+      "step": 0.5
+    }
+  ],
+  "defaultParams": {
+    "beforeLabel": "手动",
+    "afterLabel": "自动",
+    "beforeHours": 6,
+    "afterHours": 1.5
+  },
+  "aiDescription": "Stand two bars on a baseline, scale them by the two durations, and float a saved-hours badge between their tops. CSS/GSAP: tween each bar's scaleY with easeOutCubic, then pop the delta badge and count the saved hours."
+}

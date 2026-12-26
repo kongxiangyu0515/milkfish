@@ -1,0 +1,28 @@
+{
+  "id": "st11-bulb-inspiration",
+  "group": "focus",
+  "nameZh": "灵感灯泡贴纸",
+  "descriptionZh": "灵感闪现时亮起的灯泡贴纸",
+  "tags": [
+    "灵感",
+    "灯泡",
+    "闪现",
+    "创意"
+  ],
+  "family": "emotion",
+  "scenario": "灵感闪现提示、创意亮点标注",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "对准灵感出现的位置，避开人物面部",
+    "color": "取高亮色或强调色"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "highlight",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": -4,
+    "scale": 0.9
+  }
+}

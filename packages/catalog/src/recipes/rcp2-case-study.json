@@ -1,0 +1,63 @@
+{
+  "id": "rcp2-case-study",
+  "group": "explain",
+  "nameZh": "商业案例拆解",
+  "descriptionZh": "钩子开场、流程讲解、里程碑证据、板块聚焦、结论与人物引语",
+  "tags": [
+    "案例",
+    "商业",
+    "拆解"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-case-hook"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "workflow-pipeline-card"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "timeline-milestone-track"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "sector-pullout",
+        "overlay": {
+          "stickerId": "focus-brackets"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-case-takeaway"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "speaker-split-quote",
+        "overlay": {
+          "typographyId": "ft3-case-quote"
+        }
+      }
+    }
+  ]
+}

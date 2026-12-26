@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Build Chapter Progress Bar with equal track segments, one movable pill and a counter.",
+    "steps": [
+      "Create a 30 fps sequence and stack the graphics on overlay tracks.",
+      "Slide a rounded surface strip 32 units inward from the selected edge and fade up. Divide its width evenly among three to five labels.",
+      "Apply linear wipes in consecutive equal time slots. Split the label backing at each boundary and keyframe the HUD as a compound.",
+      "Use total elapsed fraction including fades. Fill each accent track by clamp(progress × count − index). Move the accentSoft pill at each boundary and update elapsed seconds and percent.",
+      "Continue the fill to completion while fading and sliding back to the edge.",
+      "Scale the entrance, fill timeline and exit together in the ratio 8:84:8."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 4200,
+      "exitMs": 400,
+      "stretchMode": "scale",
+      "edgeTravel": 32,
+      "autoOverride": -1
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Build Chapter Progress Bar with equal track segments, one movable pill and a counter.",
+    "steps": [
+      "Create a 30 fps composition with shape and text layers linked to palette controls.",
+      "Slide a rounded surface strip 32 units inward from the selected edge and fade up. Divide its width evenly among three to five labels.",
+      "Drive each shape width with clamped normalized comp time minus its segment index. Link Source Text to elapsed time.",
+      "Use total elapsed fraction including fades. Fill each accent track by clamp(progress × count − index). Move the accentSoft pill at each boundary and update elapsed seconds and percent.",
+      "Continue the fill to completion while fading and sliding back to the edge.",
+      "Scale the entrance, fill timeline and exit together in the ratio 8:84:8."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 4200,
+      "exitMs": 400,
+      "stretchMode": "scale",
+      "edgeTravel": 32,
+      "autoOverride": -1
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Build Chapter Progress Bar with equal track segments, one movable pill and a counter.",
+    "steps": [
+      "Read useCurrentFrame and fps, convert local frames to milliseconds and resolve phase progress.",
+      "Slide a rounded surface strip 32 units inward from the selected edge and fade up. Divide its width evenly among three to five labels.",
+      "Compute active index with floor capped at count minus one. Map fractional remainder to segment width.",
+      "Use total elapsed fraction including fades. Fill each accent track by clamp(progress × count − index). Move the accentSoft pill at each boundary and update elapsed seconds and percent.",
+      "Continue the fill to completion while fading and sliding back to the edge.",
+      "Scale the entrance, fill timeline and exit together in the ratio 8:84:8."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 4200,
+      "exitMs": 400,
+      "stretchMode": "scale",
+      "edgeTravel": 32,
+      "autoOverride": -1
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Build Chapter Progress Bar with equal track segments, one movable pill and a counter.",
+    "steps": [
+      "Create a timed overlay group at shot start with separate graphic and caption layers.",
+      "Slide a rounded surface strip 32 units inward from the selected edge and fade up. Divide its width evenly among three to five labels.",
+      "Partition the shot evenly, animate one bar per interval and switch the highlighted label on each cut.",
+      "Use total elapsed fraction including fades. Fill each accent track by clamp(progress × count − index). Move the accentSoft pill at each boundary and update elapsed seconds and percent.",
+      "Continue the fill to completion while fading and sliding back to the edge.",
+      "Scale the entrance, fill timeline and exit together in the ratio 8:84:8."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 4200,
+      "exitMs": 400,
+      "stretchMode": "scale",
+      "edgeTravel": 32,
+      "autoOverride": -1
+    }
+  }
+}

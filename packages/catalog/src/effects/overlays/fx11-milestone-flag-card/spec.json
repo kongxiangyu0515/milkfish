@@ -1,0 +1,91 @@
+{
+  "id": "fx11-milestone-flag-card",
+  "version": "1.0.0",
+  "name": "Milestone Flag Card",
+  "nameZh": "阶段里程碑插旗卡",
+  "category": "overlays",
+  "summary": "Ascending steps carry flags for each milestone and its note.",
+  "summaryZh": "阶梯状路径逐级抬升，每个里程碑插上一面小旗并弹出说明卡。",
+  "useCases": [
+    "复盘项目阶段或成长里程碑。"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-explain",
+    "slot-center",
+    "里程碑",
+    "插旗",
+    "阶段",
+    "milestone",
+    "flag",
+    "steps"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 380,
+    "defaultDurationMs": 3980,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "阶梯路径与标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "每一步抬升，旗帜展开并弹出阶段说明。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "旗帜与阶梯依次淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "三个里程碑"
+    },
+    {
+      "key": "milestones",
+      "label": "Milestones",
+      "labelZh": "里程碑",
+      "description": "3 行，每行「阶段,说明」，说明最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "立项,完成调研",
+        "内测,邀请体验",
+        "发布,正式上线"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "三个里程碑",
+    "milestones": [
+      "立项,完成调研",
+      "内测,邀请体验",
+      "发布,正式上线"
+    ]
+  },
+  "aiDescription": "Ascending steps carry flags for each milestone and its note. CSS/GSAP: Raise the step blocks in order, then unfurl each flag with a horizontal scale and fade its note card in."
+}

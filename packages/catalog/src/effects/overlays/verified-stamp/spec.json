@@ -1,0 +1,60 @@
+{
+  "id": "verified-stamp",
+  "nameZh": "已核实盖章",
+  "name": "Verified Stamp",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 280,
+    "holdMs": 2600,
+    "exitMs": 280,
+    "defaultDurationMs": 3160,
+    "minDurationMs": 1400,
+    "maxDurationMs": 8000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 280 ms in and 280 ms out. Map the stamp to the remaining hold."
+  },
+  "summaryZh": "绿色「已核实」印章盖下，对勾随后画入定格。",
+  "version": "1.0.0",
+  "summary": "A green verified stamp lands and a checkmark draws in.",
+  "tags": ["scene-screen", "role-emphasis", "slot-center", "贴纸", "印章", "通过"],
+  "useCases": [
+    "核实通过、认证完成与结论确认画面。"
+  ],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "label",
+      "label": "Label",
+      "labelZh": "印章文字",
+      "type": "string",
+      "description": "Single line, up to 10 Unicode code points.",
+      "defaultValue": "已核实"
+    }
+  ],
+  "defaultParams": {
+    "label": "已核实"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "绿色印章盖下，轻微回弹定格。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 8.86,
+      "description": "对勾按笔画顺序画入。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.14,
+      "description": "印章淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "aiDescription": "A green verified stamp lands and a checkmark draws in. 绿色印章盖下，轻微回弹定格。 对勾按笔画顺序画入。 印章淡出 Keep 280 ms in and 280 ms out. Map the stamp to the remaining hold. CSS/GSAP: scale the stamp with easeOutBack and stroke-dashoffset the checkmark."
+}

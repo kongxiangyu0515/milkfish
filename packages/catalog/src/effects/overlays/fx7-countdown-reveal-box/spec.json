@@ -1,0 +1,83 @@
+{
+  "id": "fx7-countdown-reveal-box",
+  "version": "1.0.0",
+  "name": "Countdown Reveal Box",
+  "nameZh": "倒计时悬念揭晓框",
+  "category": "overlays",
+  "summary": "A suspense box counts down and then reveals a result.",
+  "summaryZh": "悬念框逐次倒数，最终揭晓结果。",
+  "useCases": [
+    "Suspense reveals",
+    "Answer announcements",
+    "Cliffhanger payoffs"
+  ],
+  "tags": ["scene-structure", "role-hook", "slot-center", "倒计时", "揭晓", "悬念", "countdown", "reveal"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4000,
+    "minDurationMs": 1500,
+    "maxDurationMs": 16000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Count down and reveal across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the box in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Pop each countdown number in sequence, then reveal the result.",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole box out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the box",
+      "defaultValue": "悬念揭晓"
+    },
+    {
+      "key": "from",
+      "label": "Countdown start",
+      "labelZh": "倒计时起始",
+      "type": "number",
+      "description": "Highest number to count down from",
+      "defaultValue": 3,
+      "min": 2,
+      "max": 10,
+      "step": 1
+    },
+    {
+      "key": "result",
+      "label": "Result",
+      "labelZh": "结果内容",
+      "type": "string",
+      "description": "The answer revealed at the end",
+      "defaultValue": "答案在这里"
+    }
+  ],
+  "defaultParams": {
+    "title": "悬念揭晓",
+    "from": 3,
+    "result": "答案在这里"
+  },
+  "aiDescription": "Draw a centered suspense box. Pop each countdown number in sequence from the start value down to one, then reveal the result with an accent highlight. Fade the box in and out with fixed edges."
+}

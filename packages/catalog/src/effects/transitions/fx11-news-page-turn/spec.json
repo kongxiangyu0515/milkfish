@@ -1,0 +1,86 @@
+{
+  "id": "fx11-news-page-turn",
+  "version": "1.0.0",
+  "name": "News Page Turn",
+  "nameZh": "老报纸翻页转场",
+  "category": "transitions",
+  "summary": "A yellowed newspaper page peels over to reveal the next scene.",
+  "summaryZh": "泛黄的旧报纸整版翻起，页角卷曲，露出后面的新画面。",
+  "useCases": [
+    "历史纪年与章节翻页切换。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "slot-canvas",
+    "翻页",
+    "旧报纸",
+    "卷角",
+    "news",
+    "page",
+    "turn"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 260,
+    "holdMs": 220,
+    "exitMs": 280,
+    "defaultDurationMs": 760,
+    "minDurationMs": 500,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally and keep the cut at the hold midpoint."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "旧报纸页面与分栏文字立起。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 38,
+      "description": "页面沿折痕翻卷，背面阴影加深。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 62,
+      "description": "页面翻尽，新场景完全露出。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "direction",
+      "label": "Turn direction",
+      "labelZh": "翻页方向",
+      "description": "页面翻起的方向。",
+      "type": "enum",
+      "defaultValue": "right",
+      "options": [
+        {
+          "value": "right",
+          "label": "To the right",
+          "labelZh": "向右翻"
+        },
+        {
+          "value": "left",
+          "label": "To the left",
+          "labelZh": "向左翻"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "direction": "right"
+  },
+  "aiDescription": "A yellowed newspaper page peels over to reveal the next scene. CSS/GSAP: Skew and scale one page group with a linear-gradient shading layer, then counter-rotate the crease highlight."
+}

@@ -1,0 +1,85 @@
+{
+  "id": "fx13-cinemascope-title-bar",
+  "version": "1.0.0",
+  "name": "Cinematic Letterbox Title",
+  "nameZh": "电影遮幅片头大标",
+  "category": "overlays",
+  "summary": "Slide letterbox bars in from above and below and settle a widescreen title between them.",
+  "summaryZh": "上下遮幅从画面外合拢，压出宽银幕画框，大标题随之落定在中线。",
+  "useCases": [
+    "电影感片头开场。",
+    "纪录片章节大标题。"
+  ],
+  "tags": [
+    "scene-titles",
+    "role-hook",
+    "slot-center",
+    "电影",
+    "片头",
+    "遮幅",
+    "大标题",
+    "cinematic",
+    "letterbox",
+    "title"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 600,
+    "holdMs": 3300,
+    "exitMs": 500,
+    "defaultDurationMs": 4400,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the entrance and exit fixed and extend only the hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "遮幅自画面上下边缘合拢，压出宽银幕画框。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 14,
+      "description": "主标题由大到小落定，副标语与强调线随后浮现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "遮幅退回画面外，标题随之淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "主标题",
+      "description": "最多十八个字的主标题。",
+      "type": "string",
+      "defaultValue": "银幕之上，故事开始"
+    },
+    {
+      "key": "tagline",
+      "label": "Tagline",
+      "labelZh": "副标语",
+      "description": "最多十六个字的副标语。",
+      "type": "string",
+      "defaultValue": "宽画幅叙事开场"
+    }
+  ],
+  "defaultParams": {
+    "title": "银幕之上，故事开始",
+    "tagline": "宽画幅叙事开场"
+  },
+  "aiDescription": "Slide letterbox bars in from above and below and settle a widescreen title between them. CSS/GSAP: animate both bars with translateY from outside the frame, scale the title from 1.08 to 1 while fading in, then extend the accent rule with scaleX."
+}

@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A bullet comment pill slides horizontally across a chosen lane.",
+    "steps": [
+      "将弹幕胶囊与文字分层，设置水平位置与透明度关键帧",
+      "enter 240 ms (easeOutCubic) · 弹幕胶囊从右侧淡入并开始横向移动",
+      "hold 3000 ms (linear) · 胶囊匀速从右向左横穿画面",
+      "exit 240 ms (easeInCubic) · 胶囊驶出左侧并淡出",
+      "Keep 240 ms in and 240 ms out. Slide the pill across the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 240, "holdMs": 3000, "exitMs": 240, "css_gsap": "TranslateX the pill from right to left linearly while fading in and out." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A bullet comment pill slides horizontally across a chosen lane.",
+    "steps": [
+      "为胶囊图层设置 Position 与 Opacity 关键帧，沿水平方向匀速移动",
+      "enter 240 ms (easeOutCubic) · 弹幕胶囊从右侧淡入并开始横向移动",
+      "hold 3000 ms (linear) · 胶囊匀速从右向左横穿画面",
+      "exit 240 ms (easeInCubic) · 胶囊驶出左侧并淡出",
+      "Keep 240 ms in and 240 ms out. Slide the pill across the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 240, "holdMs": 3000, "exitMs": 240, "css_gsap": "TranslateX the pill from right to left linearly while fading in and out." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A bullet comment pill slides horizontally across a chosen lane.",
+    "steps": [
+      "Interpolate the pill x-position from frame time and apply opacity ramps at the ends",
+      "enter 240 ms (easeOutCubic) · 弹幕胶囊从右侧淡入并开始横向移动",
+      "hold 3000 ms (linear) · 胶囊匀速从右向左横穿画面",
+      "exit 240 ms (easeInCubic) · 胶囊驶出左侧并淡出",
+      "Keep 240 ms in and 240 ms out. Slide the pill across the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 240, "holdMs": 3000, "exitMs": 240, "css_gsap": "TranslateX the pill from right to left linearly while fading in and out." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A bullet comment pill slides horizontally across a chosen lane.",
+    "steps": [
+      "对齐弹幕出现与旁白时机，设置水平位移和透明度轨道",
+      "enter 240 ms (easeOutCubic) · 弹幕胶囊从右侧淡入并开始横向移动",
+      "hold 3000 ms (linear) · 胶囊匀速从右向左横穿画面",
+      "exit 240 ms (easeInCubic) · 胶囊驶出左侧并淡出",
+      "Keep 240 ms in and 240 ms out. Slide the pill across the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 240, "holdMs": 3000, "exitMs": 240, "css_gsap": "TranslateX the pill from right to left linearly while fading in and out." }
+  }
+}

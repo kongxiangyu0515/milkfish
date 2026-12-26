@@ -1,0 +1,15 @@
+{
+  "id": "st2-pin-badge",
+  "group": "pointer",
+  "nameZh": "图钉角标",
+  "descriptionZh": "图钉式角标钉住位置",
+  "tags": ["图钉", "角标", "定位"],
+  "vector": {
+    "shape": "arrow",
+    "stroke": "accent",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": -35,
+    "scale": 0.7
+  }
+}

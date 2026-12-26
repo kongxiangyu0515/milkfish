@@ -1,0 +1,54 @@
+name: 问题反馈 / Bug report
+description: 反馈可复现的问题 / Report a reproducible problem
+body:
+  - type: markdown
+    attributes:
+      value: 安全漏洞请按 SECURITY.md 私密上报。For vulnerabilities, follow SECURITY.md and keep details private.
+  - type: dropdown
+    id: environment
+    attributes:
+      label: 运行方式 / Environment
+      options:
+        - 本地 / Local
+        - Vercel
+        - MCP 客户端 / MCP client
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本或提交、浏览器或客户端 / Version or commit and browser or client
+  - type: dropdown
+    id: ratio
+    attributes:
+      label: 画幅 / Aspect ratio
+      options:
+        - "16:9"
+        - "9:16"
+        - "1:1"
+        - 不适用 / Not applicable
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: 界面语言 / Interface language
+      options:
+        - zh
+        - en
+        - 不适用 / Not applicable
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Steps to reproduce
+      description: 请使用示例数据，移除密钥和私有素材。Use sample data and omit credentials and private media.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: 预期与实际结果 / Expected and actual behavior
+    validations:
+      required: true

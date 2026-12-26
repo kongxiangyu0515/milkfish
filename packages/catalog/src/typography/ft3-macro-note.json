@@ -1,0 +1,25 @@
+{
+  "id": "ft3-macro-note",
+  "group": "caption",
+  "nameZh": "名词注释",
+  "descriptionZh": "对术语的通俗解释旁白",
+  "tags": [
+    "财经",
+    "科普",
+    "注释"
+  ],
+  "fontRole": "editorial",
+  "sample": "这里指居民消费价格",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 400,
+    "fontSize": 28,
+    "tracking": 1,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

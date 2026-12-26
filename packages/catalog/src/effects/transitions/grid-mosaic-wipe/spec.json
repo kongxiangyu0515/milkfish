@@ -1,0 +1,81 @@
+{
+  "id": "grid-mosaic-wipe",
+  "version": "1.0.0",
+  "name": "Grid Mosaic Wipe",
+  "nameZh": "矩阵拼片转场",
+  "category": "transitions",
+  "summary": "Sweep twelve tiles diagonally across a hidden scene cut.",
+  "summaryZh": "十二块拼片沿对角线依次合拢，换镜后逐块展开。",
+  "useCases": [
+    "Tutorial chapter cuts",
+    "Product reveals"
+  ],
+  "tags": ["scene-wipe", "role-transition", "遮罩转场", "擦除", "遮罩",
+    "mosaic",
+    "grid",
+    "transition"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 150,
+    "exitMs": 350,
+    "defaultDurationMs": 850,
+    "minDurationMs": 500,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Divide the frame into 4 columns by 3 rows (3 by 4 in portrait). Delay each diagonal by 11% of entrance from the chosen corner. Scale tiles and opacity from zero to full over 45%, flashing the leading corner.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 41,
+      "description": "Keep all tiles opaque with overlapping edges and switch A to B at center.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 59,
+      "description": "Repeat the diagonal delays over exit, shrinking and fading each tile to reveal B.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "direction",
+      "label": "Sweep direction",
+      "labelZh": "扫动方向",
+      "description": "First tile in the diagonal sweep",
+      "type": "enum",
+      "defaultValue": "top-left",
+      "options": [
+        {
+          "value": "top-left",
+          "label": "From top left",
+          "labelZh": "从左上"
+        },
+        {
+          "value": "bottom-right",
+          "label": "From bottom right",
+          "labelZh": "从右下"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "direction": "top-left"
+  },
+  "aiDescription": "Divide the frame into 4 columns by 3 rows (3 by 4 in portrait). Delay each diagonal by 11% of entrance from the chosen corner. Scale tiles and opacity from zero to full over 45%, flashing the leading corner. Keep all tiles opaque with overlapping edges and switch A to B at center. Repeat the diagonal delays over exit, shrinking and fading each tile to reveal B. Scale all three phases proportionally."
+}

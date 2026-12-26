@@ -1,0 +1,27 @@
+{
+  "id": "st9-hardcore-certified-seal",
+  "group": "focus",
+  "nameZh": "硬核干货认证章",
+  "descriptionZh": "圆章认证内容为硬核干货",
+  "tags": [
+    "认证",
+    "干货",
+    "印章",
+    "硬核"
+  ],
+  "family": "evidence",
+  "scenario": "干货结尾认证盖章",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "盖在干货卡片右上角或结尾总结处"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "success",
+    "highlight": "accent",
+    "thickness": 8,
+    "rotation": -8,
+    "scale": 0.95
+  }
+}

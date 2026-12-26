@@ -1,0 +1,34 @@
+{
+  "id": "ft14-packing-list-title",
+  "group": "caption",
+  "nameZh": "行前装备清单字",
+  "descriptionZh": "出发前列出一定要带的装备清单",
+  "tags": [
+    "清单",
+    "装备",
+    "行前",
+    "攻略"
+  ],
+  "family": "infographic",
+  "scenario": "出行准备、装备清点与打包过程",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "三到五件装备，不超过十八字",
+    "color": "主字取 inkPrimary，下划线取 success"
+  },
+  "fontRole": "sans",
+  "sample": "证件 充电 防晒",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 600,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

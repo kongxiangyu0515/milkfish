@@ -1,0 +1,94 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Open the blurred backdrop, contract the focus brackets toward the chosen point and pull the sharp clipped copy into focus.",
+      "400 ms (linear) — Hold the sharp frame while focus breathing nudges the lens and depth ticks slide along the range rail.",
+      "3000 ms (easeInCubic) — Blur the backdrop again, release the brackets and fade the focus frame.",
+      "Keep the 400 ms entrance and 360 ms exit. Stretch only the held focus frame."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 2600,
+      "exitMs": 360,
+      "stretchMode": "hold",
+      "focusX": 50,
+      "focusY": 50,
+      "frameWidth": 52,
+      "blur": 12,
+      "css_gsap": "Layer a blurred copy under a clipped sharp copy, animate the SVG feGaussianBlur deviation and expand four corner brackets around the focus center."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Open the blurred backdrop, contract the focus brackets toward the chosen point and pull the sharp clipped copy into focus.",
+      "400 ms (linear) — Hold the sharp frame while focus breathing nudges the lens and depth ticks slide along the range rail.",
+      "3000 ms (easeInCubic) — Blur the backdrop again, release the brackets and fade the focus frame.",
+      "Keep the 400 ms entrance and 360 ms exit. Stretch only the held focus frame."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 2600,
+      "exitMs": 360,
+      "stretchMode": "hold",
+      "focusX": 50,
+      "focusY": 50,
+      "frameWidth": 52,
+      "blur": 12,
+      "css_gsap": "Layer a blurred copy under a clipped sharp copy, animate the SVG feGaussianBlur deviation and expand four corner brackets around the focus center."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Open the blurred backdrop, contract the focus brackets toward the chosen point and pull the sharp clipped copy into focus.",
+      "400 ms (linear) — Hold the sharp frame while focus breathing nudges the lens and depth ticks slide along the range rail.",
+      "3000 ms (easeInCubic) — Blur the backdrop again, release the brackets and fade the focus frame.",
+      "Keep the 400 ms entrance and 360 ms exit. Stretch only the held focus frame."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 2600,
+      "exitMs": 360,
+      "stretchMode": "hold",
+      "focusX": 50,
+      "focusY": 50,
+      "frameWidth": 52,
+      "blur": 12,
+      "css_gsap": "Layer a blurred copy under a clipped sharp copy, animate the SVG feGaussianBlur deviation and expand four corner brackets around the focus center."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Open the blurred backdrop, contract the focus brackets toward the chosen point and pull the sharp clipped copy into focus.",
+      "400 ms (linear) — Hold the sharp frame while focus breathing nudges the lens and depth ticks slide along the range rail.",
+      "3000 ms (easeInCubic) — Blur the backdrop again, release the brackets and fade the focus frame.",
+      "Keep the 400 ms entrance and 360 ms exit. Stretch only the held focus frame."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 400,
+      "holdMs": 2600,
+      "exitMs": 360,
+      "stretchMode": "hold",
+      "focusX": 50,
+      "focusY": 50,
+      "frameWidth": 52,
+      "blur": 12,
+      "css_gsap": "Layer a blurred copy under a clipped sharp copy, animate the SVG feGaussianBlur deviation and expand four corner brackets around the focus center."
+    }
+  }
+}

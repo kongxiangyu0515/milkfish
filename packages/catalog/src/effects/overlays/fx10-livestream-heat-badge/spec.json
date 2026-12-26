@@ -1,0 +1,111 @@
+{
+  "id": "fx10-livestream-heat-badge",
+  "version": "1.0.0",
+  "name": "Livestream Heat Badge",
+  "nameZh": "直播间热度标",
+  "category": "overlays",
+  "summary": "Blink a signal ring around the live badge while the heat number climbs with flame bars.",
+  "summaryZh": "直播角标闪烁信号圆环，热度数字实时攀升并配上升火焰条。",
+  "useCases": [
+    "直播间人气展示",
+    "活动热度播报",
+    "带货氛围铺垫"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-metric",
+    "直播",
+    "热度",
+    "人气",
+    "角标"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "直播角标带着信号圆环弹出，房间名称淡入。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "热度数字滚动攀升，火焰条左右摆动，信号圆环持续扩散。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "角标缩小淡出，圆环收拢消失。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "room",
+      "label": "Room",
+      "labelZh": "直播间名称",
+      "description": "直播间名称，最多 12 个字。",
+      "type": "string",
+      "defaultValue": "晚间好物专场"
+    },
+    {
+      "key": "heat",
+      "label": "Heat",
+      "labelZh": "热度值",
+      "description": "热度数字，上限 999999。",
+      "type": "number",
+      "defaultValue": 128600,
+      "min": 0,
+      "max": 999999,
+      "step": 1
+    },
+    {
+      "key": "trend",
+      "label": "Trend",
+      "labelZh": "热度趋势",
+      "description": "热度走势标签，影响火焰条与箭头方向。",
+      "type": "enum",
+      "defaultValue": "hot",
+      "options": [
+        {
+          "value": "hot",
+          "label": "Hot",
+          "labelZh": "爆棚"
+        },
+        {
+          "value": "rising",
+          "label": "Rising",
+          "labelZh": "升温"
+        },
+        {
+          "value": "steady",
+          "label": "Steady",
+          "labelZh": "平稳"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "room": "晚间好物专场",
+    "heat": 128600,
+    "trend": "hot"
+  },
+  "aiDescription": "Pop in the live badge with its signal ring and fade up the room name. Count the heat number up, wobble the flame bars and keep the signal ring expanding. Shrink the badge away and collapse the ring. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Expand the signal ring on a repeating time loop, count the heat number up and wobble the flame bars."
+}

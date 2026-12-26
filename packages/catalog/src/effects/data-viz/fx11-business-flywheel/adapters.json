@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Four linked stages spin a flywheel with a traveling highlight.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题、环形轨道与中心图标淡入。",
+      "471 ms (easeInOutCubic) — 四个环节节点依次亮起，箭头连成闭环，高亮弧段持续绕环。",
+      "3895 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 380 ms out. Loop the highlight sweep across the hold phase."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "Draw the ring in four arc segments, pop node chips at the cardinal points, then rotate a short highlight stroke with the loop progress."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Four linked stages spin a flywheel with a traveling highlight.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题、环形轨道与中心图标淡入。",
+      "471 ms (easeInOutCubic) — 四个环节节点依次亮起，箭头连成闭环，高亮弧段持续绕环。",
+      "3895 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 380 ms out. Loop the highlight sweep across the hold phase."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "Draw the ring in four arc segments, pop node chips at the cardinal points, then rotate a short highlight stroke with the loop progress."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Four linked stages spin a flywheel with a traveling highlight.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题、环形轨道与中心图标淡入。",
+      "471 ms (easeInOutCubic) — 四个环节节点依次亮起，箭头连成闭环，高亮弧段持续绕环。",
+      "3895 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 380 ms out. Loop the highlight sweep across the hold phase."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "Draw the ring in four arc segments, pop node chips at the cardinal points, then rotate a short highlight stroke with the loop progress."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Four linked stages spin a flywheel with a traveling highlight.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题、环形轨道与中心图标淡入。",
+      "471 ms (easeInOutCubic) — 四个环节节点依次亮起，箭头连成闭环，高亮弧段持续绕环。",
+      "3895 ms (easeInQuad) — 整组淡出。",
+      "Keep 420 ms in and 380 ms out. Loop the highlight sweep across the hold phase."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3480,
+      "exitMs": 380,
+      "fps": 30,
+      "stretchMode": "loop",
+      "css_gsap": "Draw the ring in four arc segments, pop node chips at the cardinal points, then rotate a short highlight stroke with the loop progress."
+    }
+  }
+}

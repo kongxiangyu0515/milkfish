@@ -1,0 +1,34 @@
+{
+  "id": "ft8-academic-footnote",
+  "nameZh": "学术论文注脚字",
+  "descriptionZh": "小字号注脚标注文献出处与页码",
+  "tags": [
+    "学术",
+    "论文",
+    "注脚",
+    "文献"
+  ],
+  "group": "caption",
+  "family": "evidence",
+  "scenario": "论文解读、研究引用与文献出处",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "注脚不超过十八字",
+    "reference": "文献出处与页码"
+  },
+  "fontRole": "editorial",
+  "sample": "参见第一卷第三章",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 400,
+    "fontSize": 24,
+    "tracking": 1,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

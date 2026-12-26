@@ -1,0 +1,34 @@
+{
+  "id": "ft8-foreword-quote-pair",
+  "nameZh": "卷首语双引号引文",
+  "descriptionZh": "双引号衬线排版呈现卷首语金句",
+  "tags": [
+    "卷首语",
+    "引文",
+    "双引号",
+    "金句"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "卷首语、访谈引语与观点摘录",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 3000,
+  "slots": {
+    "text": "引文不超过十六字",
+    "color": "取强调色作引号"
+  },
+  "fontRole": "editorial",
+  "sample": "慢下来，才能看见",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 500,
+    "fontSize": 38,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "quote"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "ft6-hook-suspense-big",
+  "nameZh": "片头悬念大字",
+  "descriptionZh": "片头悬念大字留住观众",
+  "tags": [
+    "片头",
+    "悬念",
+    "开场"
+  ],
+  "group": "headline",
+  "fontRole": "display",
+  "sample": "答案在最后一秒",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 54,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "stripe"
+  }
+}

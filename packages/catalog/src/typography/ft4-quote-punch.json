@@ -1,0 +1,25 @@
+{
+  "id": "ft4-quote-punch",
+  "group": "caption",
+  "nameZh": "金句强调",
+  "descriptionZh": "金句衬线花字，强调值得记住的一句话",
+  "tags": [
+    "金句",
+    "引言",
+    "重点"
+  ],
+  "fontRole": "editorial",
+  "sample": "记住这句话",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 40,
+    "tracking": 2,
+    "decoration": "quote",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

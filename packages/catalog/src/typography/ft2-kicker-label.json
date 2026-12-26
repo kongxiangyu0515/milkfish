@@ -1,0 +1,21 @@
+{
+  "id": "ft2-kicker-label",
+  "group": "headline",
+  "nameZh": "眉题小标",
+  "descriptionZh": "标题上方的小字眉题",
+  "tags": ["眉题", "小标", "标题"],
+  "fontRole": "sans",
+  "sample": "一分钟看懂",
+  "textStyle": {
+    "fill": "accent",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 3,
+    "decoration": "stripe",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Reveal both panels and tint each line by its prefix.",
+    "steps": [
+      "两个面板分别做成文本层，按行设置不透明度关键帧。",
+      "0 ms (easeOutCubic) — 双栏卡片淡入，标题先行。",
+      "350 ms (easeOutCubic) — 改前删除行染红，改后新增行染绿，逐行点亮。",
+      "3550 ms (easeInQuad) — 整卡下沉淡出。",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "stretchMode": "hold",
+      "css_gsap": "Reveal lines in column order and tint each row by its prefix."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Stagger line precomps inside two panels.",
+    "steps": [
+      "把每行做成形状层，颜色由前缀符号决定。",
+      "0 ms (easeOutCubic) — 双栏卡片淡入，标题先行。",
+      "350 ms (easeOutCubic) — 改前删除行染红，改后新增行染绿，逐行点亮。",
+      "3550 ms (easeInQuad) — 整卡下沉淡出。",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "stretchMode": "hold",
+      "css_gsap": "Reveal lines in column order and tint each row by its prefix."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute line reveal and tone from the frame.",
+    "steps": [
+      "用 frame × 1000 / 30 换算毫秒，逐行计算本地进度。",
+      "0 ms (easeOutCubic) — 双栏卡片淡入，标题先行。",
+      "350 ms (easeOutCubic) — 改前删除行染红，改后新增行染绿，逐行点亮。",
+      "3550 ms (easeInQuad) — 整卡下沉淡出。",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "stretchMode": "hold",
+      "css_gsap": "Reveal lines in column order and tint each row by its prefix."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Sync each line to the spoken change.",
+    "steps": [
+      "读到改前就亮红行，读到改后就亮绿行。",
+      "0 ms (easeOutCubic) — 双栏卡片淡入，标题先行。",
+      "350 ms (easeOutCubic) — 改前删除行染红，改后新增行染绿，逐行点亮。",
+      "3550 ms (easeInQuad) — 整卡下沉淡出。",
+      "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 350,
+      "holdMs": 3200,
+      "exitMs": 350,
+      "stretchMode": "hold",
+      "css_gsap": "Reveal lines in column order and tint each row by its prefix."
+    }
+  }
+}

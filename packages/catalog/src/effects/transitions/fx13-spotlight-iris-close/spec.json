@@ -1,0 +1,90 @@
+{
+  "id": "fx13-spotlight-iris-close",
+  "version": "1.0.0",
+  "name": "Spotlight Iris Pull",
+  "nameZh": "聚光灯圆形虹膜收放",
+  "category": "transitions",
+  "summary": "Pull a spotlight iris open from one point and let its beam hand off to the next shot.",
+  "summaryZh": "聚光灯先收成一点，再张开成圆形虹膜，光束顺势把画面交给下一镜。",
+  "useCases": [
+    "舞台聚光转场。",
+    "悬疑段落切换。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "聚光",
+    "虹膜",
+    "光斑",
+    "收放",
+    "spotlight",
+    "iris",
+    "beam"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 160,
+    "exitMs": 420,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 600,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "光斑收成一点，聚光边缘压暗四周。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 42,
+      "description": "虹膜张开，后一镜从光心里透出。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58,
+      "description": "虹膜继续放大到满屏，聚光边缘退出。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "anchorX",
+      "label": "Anchor X",
+      "labelZh": "光心横向位置",
+      "description": "光心在画面宽度上的百分比位置。",
+      "type": "number",
+      "defaultValue": 62,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "anchorY",
+      "label": "Anchor Y",
+      "labelZh": "光心纵向位置",
+      "description": "光心在画面高度上的百分比位置。",
+      "type": "number",
+      "defaultValue": 44,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "anchorX": 62,
+    "anchorY": 44
+  },
+  "aiDescription": "Pull a spotlight iris open from one point and let its beam hand off to the next shot. CSS/GSAP: shrink a circular clipPath radius on entry and grow it on exit from the anchor point, and fade a radial gradient glow with the same radius."
+}

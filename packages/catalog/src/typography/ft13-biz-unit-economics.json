@@ -1,0 +1,35 @@
+{
+  "id": "ft13-biz-unit-economics",
+  "nameZh": "单店模型测算字",
+  "descriptionZh": "列出单店模型的投入与回本周期",
+  "tags": [
+    "商业",
+    "单店",
+    "模型",
+    "测算",
+    "数字"
+  ],
+  "group": "headline",
+  "family": "numeric",
+  "scenario": "连锁生意的单店模型测算",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "十二字以内测算结论",
+    "color": "数字取强调色"
+  },
+  "fontRole": "sans",
+  "sample": "单店月回本测算",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "underline"
+  }
+}

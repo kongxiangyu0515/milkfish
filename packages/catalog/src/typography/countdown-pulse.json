@@ -1,0 +1,36 @@
+{
+  "id": "countdown-pulse",
+  "group": "headline",
+  "nameZh": "倒计时脉冲",
+  "descriptionZh": "盖章脉冲强调倒计时与年限",
+  "tags": [
+    "数字",
+    "倒计时",
+    "脉冲",
+    "年限",
+    "时间"
+  ],
+  "family": "numeric",
+  "scenario": "倒计时、年限、截止时间脉冲",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "倒计时或年限短语",
+    "number": "天数或年限数字",
+    "color": "accent 或 danger"
+  },
+  "fontRole": "display",
+  "sample": "倒计时 3 天",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "decoration": "stamp",
+    "enter": "bounce",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

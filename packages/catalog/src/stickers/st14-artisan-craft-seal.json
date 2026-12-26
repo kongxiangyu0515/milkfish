@@ -1,0 +1,27 @@
+{
+  "id": "st14-artisan-craft-seal",
+  "group": "focus",
+  "nameZh": "匠心手作印章",
+  "descriptionZh": "方章盖住手作成品的匠心落款",
+  "tags": [
+    "匠心",
+    "手作",
+    "印章",
+    "非遗"
+  ],
+  "family": "evidence",
+  "scenario": "手作成品落款、工序收尾与匠人认证",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "方章压在成品角落，避开主纹样"
+  },
+  "vector": {
+    "shape": "frame",
+    "stroke": "danger",
+    "highlight": "inkPrimary",
+    "thickness": 8,
+    "rotation": -8,
+    "scale": 0.95
+  }
+}

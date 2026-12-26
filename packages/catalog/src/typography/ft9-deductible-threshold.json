@@ -1,0 +1,35 @@
+{
+  "id": "ft9-deductible-threshold",
+  "group": "headline",
+  "nameZh": "免赔额门槛标识字",
+  "descriptionZh": "标明免赔额门槛提醒理赔条件",
+  "tags": [
+    "数字",
+    "免赔额",
+    "门槛",
+    "条款"
+  ],
+  "family": "numeric",
+  "scenario": "医疗险免赔额门槛提示",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "门槛短语不超过十二字",
+    "number": "免赔额具体金额",
+    "color": "取警示色标注门槛"
+  },
+  "fontRole": "sans",
+  "sample": "免赔额 一万元起",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "tag"
+  }
+}

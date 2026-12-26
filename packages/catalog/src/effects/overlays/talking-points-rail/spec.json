@@ -1,0 +1,89 @@
+{
+  "id": "talking-points-rail",
+  "nameZh": "口播伴随要点条",
+  "name": "Talking Points Rail",
+  "category": "overlays",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3930,
+    "minDurationMs": 2000,
+    "maxDurationMs": 30000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "横屏左侧、竖屏和方形顶部逐项浮现并勾选口播要点。",
+  "version": "1.0.0",
+  "summary": "Check off speaking points along the side or top of the frame.",
+  "tags": [
+    "scene-structure",
+    "role-list",
+    "slot-top",
+    "章节与总结",
+    "口播",
+    "勾选",
+    "要点"
+  ],
+  "useCases": [
+    "横屏左侧、竖屏和方形顶部逐项浮现并勾选口播要点。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Single line, up to 24 Unicode code points.",
+      "defaultValue": "发布前检查"
+    },
+    {
+      "key": "points",
+      "label": "points",
+      "labelZh": "口播要点",
+      "description": "2–4 条短句，每项 1–12 字，按口播顺序填写。",
+      "type": "string-list",
+      "defaultValue": [
+        "明确目标",
+        "核对来源",
+        "复查结果"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "heading": "发布前检查",
+    "points": [
+      "明确目标",
+      "核对来源",
+      "复查结果"
+    ]
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片淡入",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.67,
+      "description": "横屏左侧、竖屏和方形顶部逐项浮现并勾选口播要点。 停留前 60% 均分启动间隔，每项用 15% 淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.09,
+      "description": "卡片整体淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Check off speaking points along the side or top of the frame. 卡片淡入 横屏左侧、竖屏和方形顶部逐项浮现并勾选口播要点。 停留前 60% 均分启动间隔，每项用 15% 淡入。 卡片整体淡出 Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: stagger by 60% of hold divided by item count. Preserve card surfaces over transparent video."
+}

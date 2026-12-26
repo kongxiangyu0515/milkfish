@@ -1,0 +1,87 @@
+{
+  "id": "fx12-card-shuffle-flip",
+  "version": "1.0.0",
+  "name": "Card Shuffle Flip",
+  "nameZh": "卡片洗牌翻面转场",
+  "category": "transitions",
+  "summary": "Stacked cards flip and shuffle in sequence, and the last flip reveals the next shot.",
+  "summaryZh": "三张卡片交错翻面洗牌，最后一翻露出下一镜。",
+  "useCases": [
+    "章节切换、卡片式转场等过场。"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "遮罩转场",
+    "翻面",
+    "card",
+    "shuffle",
+    "flip"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 160,
+    "exitMs": 420,
+    "defaultDurationMs": 1000,
+    "minDurationMs": 600,
+    "maxDurationMs": 2400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片堆从上一镜上方浮出。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "卡片依次翻面错位。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 48,
+      "description": "洗牌完成，最后一张翻面。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 70,
+      "description": "下一镜在卡片内完全露出。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "卡片向两侧抽离淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "cards",
+      "label": "Cards",
+      "labelZh": "卡片数量",
+      "description": "3 至 5 张。",
+      "type": "number",
+      "defaultValue": 3,
+      "min": 3,
+      "max": 5,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "cards": 3
+  },
+  "aiDescription": "Stack card shapes over the outgoing shot, flip them one by one with a scaleX collapse, and reveal the incoming shot inside the final card. CSS/GSAP: animate scaleX with the cosine of the flip angle, offset each card's phase, then slide the stack away."
+}

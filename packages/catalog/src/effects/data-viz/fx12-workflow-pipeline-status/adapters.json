@@ -1,0 +1,82 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Pipeline stages color-code their status while a progress rail advances to the active step.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 标题与管道底色淡入。",
+      "468 ms (easeOutCubic) — 推进条沿管道前进，已完成节点转为成功色并打勾。",
+      "2262 ms (linear) — 当前节点闪动提醒，后续节点保持灰色。",
+      "3627 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the rail width, swap node states at each cue, and loop a soft pulse on the active node."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Pipeline stages color-code their status while a progress rail advances to the active step.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 标题与管道底色淡入。",
+      "468 ms (easeOutCubic) — 推进条沿管道前进，已完成节点转为成功色并打勾。",
+      "2262 ms (linear) — 当前节点闪动提醒，后续节点保持灰色。",
+      "3627 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the rail width, swap node states at each cue, and loop a soft pulse on the active node."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Pipeline stages color-code their status while a progress rail advances to the active step.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 标题与管道底色淡入。",
+      "468 ms (easeOutCubic) — 推进条沿管道前进，已完成节点转为成功色并打勾。",
+      "2262 ms (linear) — 当前节点闪动提醒，后续节点保持灰色。",
+      "3627 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the rail width, swap node states at each cue, and loop a soft pulse on the active node."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Pipeline stages color-code their status while a progress rail advances to the active step.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 标题与管道底色淡入。",
+      "468 ms (easeOutCubic) — 推进条沿管道前进，已完成节点转为成功色并打勾。",
+      "2262 ms (linear) — 当前节点闪动提醒，后续节点保持灰色。",
+      "3627 ms (easeInQuad) — 整组淡出。",
+      "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 360,
+      "holdMs": 3200,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the rail width, swap node states at each cue, and loop a soft pulse on the active node."
+    }
+  }
+}

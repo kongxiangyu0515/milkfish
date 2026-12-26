@@ -1,0 +1,19 @@
+{
+  "id": "st4-dir-up",
+  "group": "pointer",
+  "nameZh": "上指箭头",
+  "descriptionZh": "向上箭头标示上涨或上位",
+  "tags": [
+    "方向",
+    "箭头",
+    "上涨"
+  ],
+  "vector": {
+    "shape": "arrow",
+    "stroke": "success",
+    "highlight": "accent",
+    "thickness": 10,
+    "rotation": -90,
+    "scale": 0.95
+  }
+}

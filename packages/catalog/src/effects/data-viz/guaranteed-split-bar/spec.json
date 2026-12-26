@@ -1,0 +1,89 @@
+{
+  "id": "guaranteed-split-bar",
+  "nameZh": "保证与非保证收益堆叠对比",
+  "name": "Guaranteed Split Bar",
+  "category": "data-viz",
+  "timing": {
+    "fps": 30,
+    "enterMs": 380,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3930,
+    "minDurationMs": 2000,
+    "maxDurationMs": 30000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "按占比绘制三段堆叠条，逐段标出保证收益和两类非保证红利。",
+  "version": "1.0.0",
+  "summary": "Stack guaranteed benefits, reversionary and terminal bonuses with a risk label.",
+  "tags": [
+    "scene-insurance",
+    "role-analysis",
+    "保险与收益",
+    "保证收益",
+    "归原红利",
+    "终期红利",
+    "占比"
+  ],
+  "useCases": [
+    "按占比绘制三段堆叠条，逐段标出保证收益和两类非保证红利。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "heading",
+      "label": "Heading",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Single line, up to 24 Unicode code points.",
+      "defaultValue": "保单利益构成"
+    },
+    {
+      "key": "shares",
+      "label": "shares",
+      "labelZh": "三段占比",
+      "description": "依次为保证收益、归原红利、终期红利。填 3 个非负百分数，不含 %，合计 100，最多两位小数。",
+      "type": "string-list",
+      "defaultValue": [
+        "55",
+        "30",
+        "15"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "heading": "保单利益构成",
+    "shares": [
+      "55",
+      "30",
+      "15"
+    ]
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片淡入",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.67,
+      "description": "按占比绘制三段堆叠条，逐段标出保证收益和两类非保证红利。 停留前 60% 均分启动间隔，每项用 15% 淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.09,
+      "description": "卡片整体淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Stack guaranteed benefits, reversionary and terminal bonuses with a risk label. 卡片淡入 按占比绘制三段堆叠条，逐段标出保证收益和两类非保证红利。 停留前 60% 均分启动间隔，每项用 15% 淡入。 卡片整体淡出 Keep 380 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: stagger by 60% of hold divided by item count. Preserve card surfaces over transparent video."
+}

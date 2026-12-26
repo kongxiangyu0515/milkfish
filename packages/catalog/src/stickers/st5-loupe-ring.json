@@ -1,0 +1,19 @@
+{
+  "id": "st5-loupe-ring",
+  "group": "focus",
+  "nameZh": "放大镜圈注",
+  "descriptionZh": "圆环圈出待核对的细节证据",
+  "tags": [
+    "核查",
+    "圈注",
+    "细节"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "highlight",
+    "thickness": 6,
+    "rotation": 15,
+    "scale": 0.9
+  }
+}

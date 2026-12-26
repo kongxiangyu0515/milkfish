@@ -1,0 +1,34 @@
+{
+  "id": "impact-burst",
+  "group": "headline",
+  "nameZh": "爆裂震撼章",
+  "descriptionZh": "斜角双重印章盖出重磅结论",
+  "tags": [
+    "标题",
+    "震撼",
+    "金句",
+    "开场"
+  ],
+  "family": "impact",
+  "scenario": "开场重磅结论、章印震撼",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "结论短句 ≤ 18 字",
+    "color": "accent 或 danger"
+  },
+  "fontRole": "display",
+  "sample": "重磅独家发布",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 46,
+    "tracking": 2,
+    "decoration": "stamp",
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "stamp"
+  }
+}

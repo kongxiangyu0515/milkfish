@@ -1,0 +1,25 @@
+{
+  "id": "ft6-inner-whisper-notes",
+  "nameZh": "心里话小字",
+  "descriptionZh": "压低语气的旁白小字",
+  "tags": [
+    "独白",
+    "旁白",
+    "小字"
+  ],
+  "group": "caption",
+  "fontRole": "sans",
+  "sample": "这话我没敢说出口",
+  "textStyle": {
+    "fill": "inkSecondary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 24,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

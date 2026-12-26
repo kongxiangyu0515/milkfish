@@ -1,0 +1,25 @@
+{
+  "id": "ft5-interview-hook",
+  "group": "caption",
+  "nameZh": "面试钩子",
+  "descriptionZh": "面试自我介绍钩子句",
+  "tags": [
+    "职场",
+    "面试",
+    "开场"
+  ],
+  "fontRole": "sans",
+  "sample": "我用一个数字介绍自己",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 40,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

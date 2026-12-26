@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "The scene shrinks into a rounded picture-in-picture card and the next zooms out from it.",
+    "steps": [
+      "将前后两幕分层，设置缩放与位置关键帧，前幕缩小到角落、后幕从中放大到全屏",
+      "[0 ms] 当前画面缩小成圆角画中画卡片，滑向指定角落",
+      "[400 ms] 画中画卡片完全覆盖切场瞬间",
+      "[460 ms] 下一幕从画中画卡片平滑放大到全屏",
+      "Scale all three stages proportionally, preserving the covered zoom interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 60, "exitMs": 400, "css_gsap": "Scale and translate the scene toward a corner with easeInOutCubic, fading the rounded border as it fills." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "The scene shrinks into a rounded picture-in-picture card and the next zooms out from it.",
+    "steps": [
+      "为两个预合成设置 Scale 与 Position 关键帧，用圆角遮罩表现画中画卡片",
+      "[0 ms] 当前画面缩小成圆角画中画卡片，滑向指定角落",
+      "[400 ms] 画中画卡片完全覆盖切场瞬间",
+      "[460 ms] 下一幕从画中画卡片平滑放大到全屏",
+      "Scale all three stages proportionally, preserving the covered zoom interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 60, "exitMs": 400, "css_gsap": "Scale and translate the scene toward a corner with easeInOutCubic, fading the rounded border as it fills." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "The scene shrinks into a rounded picture-in-picture card and the next zooms out from it.",
+    "steps": [
+      "Interpolate scale and position from frame time and swap the scene while fully shrunk",
+      "[0 ms] 当前画面缩小成圆角画中画卡片，滑向指定角落",
+      "[400 ms] 画中画卡片完全覆盖切场瞬间",
+      "[460 ms] 下一幕从画中画卡片平滑放大到全屏",
+      "Scale all three stages proportionally, preserving the covered zoom interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 60, "exitMs": 400, "css_gsap": "Scale and translate the scene toward a corner with easeInOutCubic, fading the rounded border as it fills." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "The scene shrinks into a rounded picture-in-picture card and the next zooms out from it.",
+    "steps": [
+      "对齐缩放切换与旁白节奏，设置前后两幕的缩放和位置轨道",
+      "[0 ms] 当前画面缩小成圆角画中画卡片，滑向指定角落",
+      "[400 ms] 画中画卡片完全覆盖切场瞬间",
+      "[460 ms] 下一幕从画中画卡片平滑放大到全屏",
+      "Scale all three stages proportionally, preserving the covered zoom interval."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 400, "holdMs": 60, "exitMs": 400, "css_gsap": "Scale and translate the scene toward a corner with easeInOutCubic, fading the rounded border as it fills." }
+  }
+}

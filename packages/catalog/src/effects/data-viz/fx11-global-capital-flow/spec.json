@@ -1,0 +1,90 @@
+{
+  "id": "fx11-global-capital-flow",
+  "version": "1.0.0",
+  "name": "Global Capital Flow Map",
+  "nameZh": "全球资金流向流图",
+  "category": "data-viz",
+  "summary": "Capital ribbons arc between region nodes with traveling pulses.",
+  "summaryZh": "资金从区域节点沿弧线流向目的地，带状粗细代表规模，脉冲持续流动。",
+  "useCases": [
+    "说明跨境资金流向与规模。"
+  ],
+  "tags": [
+    "scene-finance",
+    "role-explain",
+    "资金流向",
+    "全球",
+    "带状弧线",
+    "capital",
+    "flow",
+    "ribbon"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3480,
+    "exitMs": 380,
+    "defaultDurationMs": 4280,
+    "minDurationMs": 2200,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 420 ms in and 380 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "标题、左右两列区域节点与底纹淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "弧线自来源节点生长到目的节点，脉冲沿线流动并按规模加粗。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "弧线与节点依次淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "资金流向哪里"
+    },
+    {
+      "key": "flows",
+      "label": "Flows",
+      "labelZh": "流向",
+      "description": "3 至 4 行，每行「来源,去向,规模」，规模为两位以内整数。",
+      "type": "string-list",
+      "defaultValue": [
+        "北美,欧洲,38",
+        "中东,亚洲,29",
+        "欧洲,新兴市场,18"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "资金流向哪里",
+    "flows": [
+      "北美,欧洲,38",
+      "中东,亚洲,29",
+      "欧洲,新兴市场,18"
+    ]
+  },
+  "aiDescription": "Capital ribbons arc between region nodes with traveling pulses. CSS/GSAP: Draw each ribbon as a cubic path with a dash offset, then run a small pulse along the same path using a mask-free offset trick."
+}

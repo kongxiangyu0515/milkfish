@@ -1,0 +1,25 @@
+{
+  "id": "ft4-dont-buy",
+  "group": "headline",
+  "nameZh": "劝阻警告",
+  "descriptionZh": "劝阻式花字，劝观众不要冲动决策",
+  "tags": [
+    "劝阻",
+    "警告",
+    "避坑"
+  ],
+  "fontRole": "display",
+  "sample": "别急着买",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

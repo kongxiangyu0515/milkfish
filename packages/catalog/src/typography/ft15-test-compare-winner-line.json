@@ -1,0 +1,35 @@
+{
+  "id": "ft15-test-compare-winner-line",
+  "nameZh": "实测对比胜出字",
+  "descriptionZh": "多款横评之后直接标出胜出项，给观众一个明确结论",
+  "tags": [
+    "实测",
+    "对比",
+    "胜出",
+    "结论"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "多款横评后的结论镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "胜出项不超过十二字",
+    "versus": "对照项名称可并列一行",
+    "color": "胜出色取成功色"
+  },
+  "fontRole": "display",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 0,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  },
+  "sample": "实测续航胜出"
+}

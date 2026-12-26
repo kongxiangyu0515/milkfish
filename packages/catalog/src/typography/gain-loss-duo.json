@@ -1,0 +1,36 @@
+{
+  "id": "gain-loss-duo",
+  "group": "headline",
+  "nameZh": "涨跌双色对比",
+  "descriptionZh": "撞色双色块标注涨跌幅度",
+  "tags": [
+    "数字",
+    "涨跌",
+    "双色",
+    "百分比",
+    "收益"
+  ],
+  "family": "numeric",
+  "scenario": "涨跌幅、盈亏、双色对比数字",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "正负号 + 数字",
+    "number": "涨跌百分比或金额",
+    "color": "涨 success、跌 danger"
+  },
+  "fontRole": "display",
+  "sample": "+12.6%",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 50,
+    "tracking": 1,
+    "decoration": "duotone",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

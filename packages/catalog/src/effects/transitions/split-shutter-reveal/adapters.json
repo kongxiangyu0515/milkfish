@@ -1,0 +1,75 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Keyframe opposing solid overlays with a slight overlap at closure.",
+    "steps": [
+      "0 ms (easeInOutCubic) — Slide two opposing blades to center along the travel axis.",
+      "350 ms (linear) — Keep the seam shut. Pulse a short accent bar and cut A to B at center.",
+      "500 ms (easeInOutCubic) — Part both blades to uncover B.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Tween opposing panel offsets and pulse seam width at the center cut."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Mirror the two shape positions around the comp center.",
+    "steps": [
+      "0 ms (easeInOutCubic) — Slide two opposing blades to center along the travel axis.",
+      "350 ms (linear) — Keep the seam shut. Pulse a short accent bar and cut A to B at center.",
+      "500 ms (easeInOutCubic) — Part both blades to uncover B.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Tween opposing panel offsets and pulse seam width at the center cut."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute blade extent from half the selected axis plus one pixel.",
+    "steps": [
+      "Convert frame to milliseconds at 30 fps.",
+      "0 ms (easeInOutCubic) — Slide two opposing blades to center along the travel axis.",
+      "350 ms (linear) — Keep the seam shut. Pulse a short accent bar and cut A to B at center.",
+      "500 ms (easeInOutCubic) — Part both blades to uncover B.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Tween opposing panel offsets and pulse seam width at the center cut."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Place the chapter beat on the seam flash and hide the edit beneath it.",
+    "steps": [
+      "0 ms (easeInOutCubic) — Slide two opposing blades to center along the travel axis.",
+      "350 ms (linear) — Keep the seam shut. Pulse a short accent bar and cut A to B at center.",
+      "500 ms (easeInOutCubic) — Part both blades to uncover B.",
+      "Scale all three phases proportionally."
+    ],
+    "keyParameters": {
+      "enterMs": 350,
+      "holdMs": 150,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Tween opposing panel offsets and pulse seam width at the center cut."
+    }
+  }
+}

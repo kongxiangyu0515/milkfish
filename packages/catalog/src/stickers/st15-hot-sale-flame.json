@@ -1,0 +1,27 @@
+{
+  "id": "st15-hot-sale-flame",
+  "nameZh": "人气热卖火苗",
+  "descriptionZh": "火苗标靠着销量数字，把人气热卖的氛围点起来",
+  "tags": [
+    "人气",
+    "热卖",
+    "火苗",
+    "销量"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "热销榜与销量数据镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "靠销量数字右侧，火苗朝上倾斜"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "danger",
+    "highlight": "accentAlt",
+    "thickness": 6,
+    "rotation": -12,
+    "scale": 0.9
+  }
+}

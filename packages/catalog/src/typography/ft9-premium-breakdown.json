@@ -1,0 +1,35 @@
+{
+  "id": "ft9-premium-breakdown",
+  "group": "headline",
+  "nameZh": "保费构成拆解字",
+  "descriptionZh": "拆解保费的三项核心构成",
+  "tags": [
+    "数字",
+    "保费",
+    "拆解",
+    "构成"
+  ],
+  "family": "numeric",
+  "scenario": "保险保费构成逐项拆解",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "拆解短句不超过十二字",
+    "number": "保费总额与分项金额",
+    "color": "取强调色突出分项"
+  },
+  "fontRole": "sans",
+  "sample": "保费=风险+储蓄+费用",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 0,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

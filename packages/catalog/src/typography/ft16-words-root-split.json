@@ -1,0 +1,33 @@
+{
+  "id": "ft16-words-root-split",
+  "nameZh": "词根词缀拆解字",
+  "descriptionZh": "把长词拆成词根与词缀记忆",
+  "tags": [
+    "语言学习",
+    "词根",
+    "拆解"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "外语单词拆解记忆",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "拆解短句，最多十八字",
+    "color": "取 accent 与 accentAlt 双色分段"
+  },
+  "fontRole": "sans",
+  "sample": "拆开看就懂了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

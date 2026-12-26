@@ -1,0 +1,34 @@
+{
+  "id": "ft10-tested-time-compare",
+  "group": "headline",
+  "nameZh": "实测耗时对比",
+  "descriptionZh": "两组实测耗时并排比出快慢差距",
+  "tags": [
+    "实测",
+    "耗时",
+    "对比"
+  ],
+  "family": "numeric",
+  "scenario": "实测耗时对比镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "耗时结论短句",
+    "number": "两组耗时数值",
+    "color": "取 accentAlt 或 accent 语义色"
+  },
+  "fontRole": "display",
+  "sample": "快了整整一半",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentAlt",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "stripe"
+  }
+}

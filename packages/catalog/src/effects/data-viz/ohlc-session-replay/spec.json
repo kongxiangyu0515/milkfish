@@ -1,0 +1,119 @@
+{
+  "id": "ohlc-session-replay",
+  "version": "1.0.0",
+  "name": "OHLC Session Replay",
+  "nameZh": "行情逐烛回放",
+  "category": "data-viz",
+  "summary": "Replay candlesticks and inspect a selected trading period.",
+  "summaryZh": "逐根绘制蜡烛线，定位选中周期的开高低收。",
+  "useCases": [
+    "Market recap",
+    "Volatility review"
+  ],
+  "tags": ["scene-finance", "role-analysis", "财经与宏观", "金融", "经济",
+    "finance",
+    "candles",
+    "OHLC"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3400,
+    "exitMs": 300,
+    "defaultDurationMs": 4100,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed and resize the hold interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Set a shared low to high axis with 5% padding or ±1 for flat data.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "Draw wicks and bodies from open in sequence over 0–65%. Outline gains, fill losses and dash flats. Reveal the focus guide and OHLC readings over 65–80%.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93,
+      "description": "Retract the guide and fade the chart.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "ticker",
+      "label": "Ticker",
+      "labelZh": "标的",
+      "description": "Ticker (12 characters)",
+      "type": "string",
+      "defaultValue": "样本A"
+    },
+    {
+      "key": "bars",
+      "label": "Bars",
+      "labelZh": "行情",
+      "description": "3–12 open,high,low,close rows with nonnegative decimals",
+      "type": "string-list",
+      "defaultValue": [
+        "10,13,9,12",
+        "12,14,10,11",
+        "11,13,10,11"
+      ]
+    },
+    {
+      "key": "focus",
+      "label": "Focus",
+      "labelZh": "定位序号",
+      "description": "Zero-based candle index",
+      "type": "number",
+      "defaultValue": 1,
+      "min": 0,
+      "max": 11,
+      "step": 1
+    },
+    {
+      "key": "convention",
+      "label": "Convention",
+      "labelZh": "涨跌配色",
+      "description": "CN uses danger for gains, global uses success",
+      "type": "enum",
+      "defaultValue": "cn",
+      "options": [
+        {
+          "value": "cn",
+          "label": "cn",
+          "labelZh": "国内"
+        },
+        {
+          "value": "global",
+          "label": "global",
+          "labelZh": "国际"
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "ticker": "样本A",
+    "bars": [
+      "10,13,9,12",
+      "12,14,10,11",
+      "11,13,10,11"
+    ],
+    "focus": 1,
+    "convention": "cn"
+  },
+  "aiDescription": "Set a shared low to high axis with 5% padding or ±1 for flat data. Draw wicks and bodies from open in sequence over 0–65%. Outline gains, fill losses and dash flats. Reveal the focus guide and OHLC readings over 65–80%. Retract the guide and fade the chart. Keep entrance and exit fixed and resize the hold interval."
+}

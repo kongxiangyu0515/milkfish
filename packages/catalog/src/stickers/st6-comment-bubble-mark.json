@@ -1,0 +1,19 @@
+{
+  "id": "st6-comment-bubble-mark",
+  "nameZh": "弹幕气泡角标",
+  "descriptionZh": "气泡角标模拟弹幕出场",
+  "tags": [
+    "弹幕",
+    "气泡",
+    "角标"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "corners",
+    "stroke": "accent",
+    "highlight": "inkSecondary",
+    "thickness": 5,
+    "rotation": 2,
+    "scale": 0.85
+  }
+}

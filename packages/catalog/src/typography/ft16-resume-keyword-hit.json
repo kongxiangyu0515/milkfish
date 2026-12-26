@@ -1,0 +1,33 @@
+{
+  "id": "ft16-resume-keyword-hit",
+  "nameZh": "简历关键词命中字",
+  "descriptionZh": "圈出岗位要求里的关键词",
+  "tags": [
+    "简历",
+    "关键词",
+    "命中"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "简历对齐岗位关键词",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "关键词短句，最多十二字",
+    "color": "取 highlight 做荧光标记"
+  },
+  "fontRole": "sans",
+  "sample": "把关键词写进首行",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "highlight",
+    "weight": 700,
+    "fontSize": 40,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

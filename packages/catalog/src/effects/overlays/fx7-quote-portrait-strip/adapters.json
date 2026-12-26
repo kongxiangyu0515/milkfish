@@ -1,0 +1,66 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Slide a long quote strip in from the left with quote marks and an author line.",
+    "steps": [
+      "Place a long rounded strip with an accent bar.",
+      "Add large quote marks on the left.",
+      "Type the quoted line in the center.",
+      "Add the author and role on the right.",
+      "Slide the strip in from the left and fade out in place."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the quote strip at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate a quote strip position and opacity.",
+    "steps": [
+      "Create the strip, quote mark and text layers.",
+      "Animate the strip from the left edge to center.",
+      "Hold fully opaque through the reading time.",
+      "Fade the strip out in place."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the quote strip at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Drive strip translateX and opacity from phase progress.",
+    "steps": [
+      "Compute the strip slide from the entrance progress.",
+      "Render the quote mark, quote and author lines.",
+      "Animate the slide with ease-out.",
+      "Fade the strip out at the end."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the quote strip at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer a quote strip over the card and sync its slide.",
+    "steps": [
+      "Add the strip, quote mark and quote text.",
+      "Add the author and role line.",
+      "Slide the strip in from the left."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the quote strip at the center"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A toggle knob slides across and the state color flips.",
+    "steps": [
+      "将轨道背景、拨杆与标签分层，为拨杆设置位移关键帧",
+      "enter 320 ms (easeOutCubic) · 开关与标签一起淡入",
+      "hold 2600 ms (easeOutBack) · 拨杆滑向另一端，背景色随状态切换并轻微回弹",
+      "exit 300 ms (easeInCubic) · 开关与标签淡出",
+      "Keep 320 ms in and 300 ms out. Map the flip to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 320, "holdMs": 2600, "exitMs": 300, "css_gsap": "Translate the knob and crossfade the track fill on the flip." }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A toggle knob slides across and the state color flips.",
+    "steps": [
+      "为拨杆设置 Position 关键帧，为轨道背景设置填充色切换",
+      "enter 320 ms (easeOutCubic) · 开关与标签一起淡入",
+      "hold 2600 ms (easeOutBack) · 拨杆滑向另一端，背景色随状态切换并轻微回弹",
+      "exit 300 ms (easeInCubic) · 开关与标签淡出",
+      "Keep 320 ms in and 300 ms out. Map the flip to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 320, "holdMs": 2600, "exitMs": 300, "css_gsap": "Translate the knob and crossfade the track fill on the flip." }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A toggle knob slides across and the state color flips.",
+    "steps": [
+      "Interpolate the knob x and crossfade the track fill between tokens",
+      "enter 320 ms (easeOutCubic) · 开关与标签一起淡入",
+      "hold 2600 ms (easeOutBack) · 拨杆滑向另一端，背景色随状态切换并轻微回弹",
+      "exit 300 ms (easeInCubic) · 开关与标签淡出",
+      "Keep 320 ms in and 300 ms out. Map the flip to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 320, "holdMs": 2600, "exitMs": 300, "css_gsap": "Translate the knob and crossfade the track fill on the flip." }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A toggle knob slides across and the state color flips.",
+    "steps": [
+      "对齐开关切换与旁白说明，设置拨杆位移与状态色",
+      "enter 320 ms (easeOutCubic) · 开关与标签一起淡入",
+      "hold 2600 ms (easeOutBack) · 拨杆滑向另一端，背景色随状态切换并轻微回弹",
+      "exit 300 ms (easeInCubic) · 开关与标签淡出",
+      "Keep 320 ms in and 300 ms out. Map the flip to the remaining hold."
+    ],
+    "keyParameters": { "fps": 30, "enterMs": 320, "holdMs": 2600, "exitMs": 300, "css_gsap": "Translate the knob and crossfade the track fill on the flip." }
+  }
+}

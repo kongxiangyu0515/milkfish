@@ -1,0 +1,35 @@
+{
+  "id": "ft9-apr-fee-strip",
+  "group": "headline",
+  "nameZh": "年化费率提示字",
+  "descriptionZh": "提示年化费率与持有成本",
+  "tags": [
+    "数字",
+    "费率",
+    "年化",
+    "成本"
+  ],
+  "family": "numeric",
+  "scenario": "基金保险年化费率提醒",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "费率短句不超过十二字",
+    "number": "年化费率百分比",
+    "color": "取警示色或强调色"
+  },
+  "fontRole": "sans",
+  "sample": "年化费率 3.2%",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "id": "fx7-inflation-erosion",
+  "version": "1.0.0",
+  "name": "Inflation Erosion Compare",
+  "nameZh": "通胀购买力缩水对比",
+  "category": "data-viz",
+  "summary": "Two bars contrast a nominal amount against its inflation-shrunk purchasing power after several years.",
+  "summaryZh": "用两根柱对比名义金额与按通胀折损后的实际购买力，标出缩水幅度。",
+  "useCases": [
+    "Inflation explainers",
+    "Purchasing power lessons",
+    "Long-term planning"
+  ],
+  "tags": ["scene-finance", "role-analysis", "通胀", "购买力", "缩水", "对比", "inflation", "purchasing-power"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 450,
+    "holdMs": 3200,
+    "exitMs": 400,
+    "defaultDurationMs": 4050,
+    "minDurationMs": 1700,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed. Grow both bars across the remaining hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade the card in and settle the frame.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Grow the nominal bar to full height and the real bar to its eroded height, then print the erosion percent.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90,
+      "description": "Fade the whole card out in place.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "type": "string",
+      "description": "Heading above the comparison",
+      "defaultValue": "通胀购买力演示"
+    },
+    {
+      "key": "baseAmount",
+      "label": "Base amount",
+      "labelZh": "初始金额",
+      "type": "number",
+      "description": "Nominal amount to hold",
+      "defaultValue": 100,
+      "min": 1,
+      "max": 100000000,
+      "step": 1
+    },
+    {
+      "key": "inflationPct",
+      "label": "Inflation percent",
+      "labelZh": "年通胀率",
+      "type": "number",
+      "description": "Assumed constant annual inflation",
+      "defaultValue": 3,
+      "min": 0,
+      "max": 20,
+      "step": 0.1
+    },
+    {
+      "key": "years",
+      "label": "Years",
+      "labelZh": "年限",
+      "type": "number",
+      "description": "Horizon over which purchasing power erodes",
+      "defaultValue": 20,
+      "min": 1,
+      "max": 60,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "title": "通胀购买力演示",
+    "baseAmount": 100,
+    "inflationPct": 3,
+    "years": 20
+  },
+  "aiDescription": "Draw two bars, one at full height for the nominal amount and one shrunk to the inflation-adjusted real amount. Print the erosion percent and caption the assumed constant inflation as a demonstration."
+}

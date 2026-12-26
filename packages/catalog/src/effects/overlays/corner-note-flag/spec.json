@@ -1,0 +1,83 @@
+{
+  "id": "corner-note-flag",
+  "version": "1.0.0",
+  "name": "Corner Note Flag",
+  "nameZh": "纸张折角批注引线",
+  "category": "overlays",
+  "summary": "A folded corner annotation with a leader line points to a margin note.",
+  "summaryZh": "纸张右上角折起，一条引线从折角指向手写批注框。",
+  "useCases": [
+    "Margin note",
+    "Document callout"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-emphasis",
+    "文档与段落",
+    "折角",
+    "批注",
+    "引线",
+    "note",
+    "flag"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 2800,
+    "exitMs": 400,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 1800,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit fixed at 400 ms each. Allocate the remaining time to the reading hold."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fold the page corner and fade in the note.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "Extend the leader line from the folded corner to the margin note.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 89,
+      "description": "Fade the annotation while keeping the corner fold.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "tag",
+      "label": "Tag",
+      "labelZh": "批注标签",
+      "type": "string",
+      "description": "Small label on the folded corner",
+      "defaultValue": "Note"
+    },
+    {
+      "key": "note",
+      "label": "Note",
+      "labelZh": "批注内容",
+      "type": "string",
+      "description": "The margin note text",
+      "defaultValue": "Confirm this figure before publishing."
+    }
+  ],
+  "defaultParams": {
+    "tag": "Note",
+    "note": "Confirm this figure before publishing."
+  },
+  "aiDescription": "Draw a document page and fold its top-right corner down with a triangular highlight. Extend a leader line from the folded corner to a note box and fade the note in. Keep entrance and exit fixed and adjust the reading hold."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "st6-like-heart-ring",
+  "nameZh": "点赞爱心圈",
+  "descriptionZh": "爱心圈提示点赞与互动",
+  "tags": [
+    "点赞",
+    "互动",
+    "圈选"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "ring",
+    "stroke": "accent",
+    "highlight": "danger",
+    "thickness": 6,
+    "rotation": 10,
+    "scale": 0.95
+  }
+}

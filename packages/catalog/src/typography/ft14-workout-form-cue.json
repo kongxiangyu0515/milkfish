@@ -1,0 +1,34 @@
+{
+  "id": "ft14-workout-form-cue",
+  "group": "caption",
+  "nameZh": "训练动作要点字",
+  "descriptionZh": "跟练时提示动作要点与发力位置",
+  "tags": [
+    "动作",
+    "要点",
+    "训练",
+    "跟练"
+  ],
+  "family": "infographic",
+  "scenario": "健身跟练、动作纠正与发力讲解",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "一句要点，不超过十四字",
+    "color": "主字取 inkPrimary，高亮取 accent"
+  },
+  "fontRole": "sans",
+  "sample": "收紧核心 别塌腰",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

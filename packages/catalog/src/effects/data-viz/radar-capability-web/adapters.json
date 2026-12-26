@@ -1,0 +1,75 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Keyframe two centered polygon overlays and cut between five score captions.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in five guide pentagons at 20-point intervals and expand the dashed baseline clockwise from the top axis.",
+      "420 ms (linear) — Expand candidate vertices over the first 25% of hold with cubic ease-out. Match labels to baseline order and highlight each axis for one fifth of hold, showing both scores.",
+      "3820 ms (easeInQuad) — Fade the chart and score card together.",
+      "Stretch only the hold, preserving the entrance and exit."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween SVG polygon points radially and step the score card every 20% of hold."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Drive shape path vertices by score / 100 at 72-degree intervals.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in five guide pentagons at 20-point intervals and expand the dashed baseline clockwise from the top axis.",
+      "420 ms (linear) — Expand candidate vertices over the first 25% of hold with cubic ease-out. Match labels to baseline order and highlight each axis for one fifth of hold, showing both scores.",
+      "3820 ms (easeInQuad) — Fade the chart and score card together.",
+      "Stretch only the hold, preserving the entrance and exit."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween SVG polygon points radially and step the score card every 20% of hold."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Map paired scores to SVG points and floor hold progress times five, capped at four.",
+    "steps": [
+      "Convert frame to milliseconds at 30 fps.",
+      "0 ms (easeOutCubic) — Fade in five guide pentagons at 20-point intervals and expand the dashed baseline clockwise from the top axis.",
+      "420 ms (linear) — Expand candidate vertices over the first 25% of hold with cubic ease-out. Match labels to baseline order and highlight each axis for one fifth of hold, showing both scores.",
+      "3820 ms (easeInQuad) — Fade the chart and score card together.",
+      "Stretch only the hold, preserving the entrance and exit."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween SVG polygon points radially and step the score card every 20% of hold."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Read the paired scores clockwise, one caption per spoke.",
+    "steps": [
+      "0 ms (easeOutCubic) — Fade in five guide pentagons at 20-point intervals and expand the dashed baseline clockwise from the top axis.",
+      "420 ms (linear) — Expand candidate vertices over the first 25% of hold with cubic ease-out. Match labels to baseline order and highlight each axis for one fifth of hold, showing both scores.",
+      "3820 ms (easeInQuad) — Fade the chart and score card together.",
+      "Stretch only the hold, preserving the entrance and exit."
+    ],
+    "keyParameters": {
+      "enterMs": 420,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Tween SVG polygon points radially and step the score card every 20% of hold."
+    }
+  }
+}

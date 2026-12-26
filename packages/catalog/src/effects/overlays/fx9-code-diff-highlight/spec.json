@@ -1,0 +1,98 @@
+{
+  "id": "fx9-code-diff-highlight",
+  "version": "1.0.0",
+  "name": "Config Diff Highlight",
+  "nameZh": "配置改动高亮卡",
+  "category": "overlays",
+  "summary": "Side-by-side configuration panels mark removed and added lines.",
+  "summaryZh": "改前改后双栏并排，删除行与新增行分别着色高亮。",
+  "useCases": [
+    "软件配置、部署参数等改前改后的对照讲解。"
+  ],
+  "tags": ["scene-screen", "role-explain", "录屏与标注", "教程", "聚焦",
+    "config",
+    "diff",
+    "before-after"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 3200,
+    "exitMs": 350,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "双栏卡片淡入，标题先行。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9,
+      "description": "改前删除行染红，改后新增行染绿，逐行点亮。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整卡下沉淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 20 个字。",
+      "type": "string",
+      "defaultValue": "配置变更"
+    },
+    {
+      "key": "before",
+      "label": "Before",
+      "labelZh": "改前行",
+      "description": "2–4 行，删除内容用减号前缀。",
+      "type": "string-list",
+      "defaultValue": [
+        "- 缓存: 关闭",
+        "- 压缩: 关闭"
+      ]
+    },
+    {
+      "key": "after",
+      "label": "After",
+      "labelZh": "改后行",
+      "description": "2–4 行，新增内容用加号前缀。",
+      "type": "string-list",
+      "defaultValue": [
+        "+ 缓存: 开启",
+        "+ 压缩: 开启"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "配置变更",
+    "before": [
+      "- 缓存: 关闭",
+      "- 压缩: 关闭"
+    ],
+    "after": [
+      "+ 缓存: 开启",
+      "+ 压缩: 开启"
+    ]
+  },
+  "aiDescription": "Side-by-side configuration panels mark removed and added lines. 双栏卡片淡入，标题先行。 改前删除行染红，改后新增行染绿，逐行点亮。 整卡下沉淡出。 Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: reveal lines in column order and tint each row by its prefix."
+}

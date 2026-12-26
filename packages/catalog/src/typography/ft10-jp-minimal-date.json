@@ -1,0 +1,33 @@
+{
+  "id": "ft10-jp-minimal-date",
+  "group": "caption",
+  "nameZh": "日系极简日期",
+  "descriptionZh": "极简日期卡点出生活方式短片的时间",
+  "tags": [
+    "日期",
+    "极简",
+    "生活"
+  ],
+  "family": "navigation",
+  "scenario": "生活方式短片日期卡镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "text": "日期与一句短句",
+    "color": "取 inkSecondary 或 accent 语义色"
+  },
+  "fontRole": "editorial",
+  "sample": "今日宜慢下来",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "inkSecondary",
+    "weight": 400,
+    "fontSize": 28,
+    "tracking": 4,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

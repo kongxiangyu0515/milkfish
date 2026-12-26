@@ -1,0 +1,133 @@
+{
+  "id": "fx10-radar-capability-hex",
+  "version": "1.0.0",
+  "name": "Radar Capability Hex",
+  "nameZh": "多维能力六边形雷达图",
+  "category": "data-viz",
+  "summary": "Plot six capability scores on a hexagonal radar web and expand the filled polygon with vertex callouts.",
+  "summaryZh": "六项能力分数落在六边形雷达网上，填充多边形展开并逐点高亮。",
+  "useCases": [
+    "产品能力横评",
+    "技能维度拆解",
+    "性能对比总览"
+  ],
+  "tags": [
+    "scene-metrics",
+    "role-metric",
+    "role-compare",
+    "雷达图",
+    "六边形",
+    "能力",
+    "多维"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3940,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "六边形网格圈层与六条轴线依次描出，标题淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.66,
+      "description": "能力多边形沿各轴展开，顶点圆点逐个弹出并标出分数。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.88,
+      "description": "多边形向中心收缩，标签淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "雷达图标题，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "六维能力雷达"
+    },
+    {
+      "key": "scores",
+      "label": "Scores",
+      "labelZh": "能力分值",
+      "description": "固定六项互不重复的能力，分值介于 0 与 100。",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "画质",
+          "value": 88
+        },
+        {
+          "label": "续航",
+          "value": 76
+        },
+        {
+          "label": "便携",
+          "value": 92
+        },
+        {
+          "label": "性能",
+          "value": 81
+        },
+        {
+          "label": "价格",
+          "value": 69
+        },
+        {
+          "label": "体验",
+          "value": 85
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "六维能力雷达",
+    "scores": [
+      {
+        "label": "画质",
+        "value": 88
+      },
+      {
+        "label": "续航",
+        "value": 76
+      },
+      {
+        "label": "便携",
+        "value": 92
+      },
+      {
+        "label": "性能",
+        "value": 81
+      },
+      {
+        "label": "价格",
+        "value": 69
+      },
+      {
+        "label": "体验",
+        "value": 85
+      }
+    ]
+  },
+  "aiDescription": "Draw the hexagonal grid rings and six axes, then fade the title in. Expand the capability polygon along every axis, pop each vertex dot and label its score. Shrink the polygon toward the center and fade the labels. Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration. CSS/GSAP: Interpolate each radar vertex radially with easeOutCubic, then pulse the active vertex on a stagger."
+}

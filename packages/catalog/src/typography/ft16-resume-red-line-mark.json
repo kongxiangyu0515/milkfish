@@ -1,0 +1,33 @@
+{
+  "id": "ft16-resume-red-line-mark",
+  "nameZh": "简历避坑红线字",
+  "descriptionZh": "标出简历里不能碰的写法",
+  "tags": [
+    "简历",
+    "避坑",
+    "红线"
+  ],
+  "group": "headline",
+  "family": "evidence",
+  "scenario": "简历修改红线提示",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "简历避坑短句，最多十八字",
+    "color": "取 danger 划出红线"
+  },
+  "fontRole": "sans",
+  "sample": "这条红线千万别写",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 700,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "strike"
+  }
+}

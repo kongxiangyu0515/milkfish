@@ -1,0 +1,33 @@
+{
+  "id": "ft10-code-diff-contrast",
+  "group": "caption",
+  "nameZh": "代码差异对照",
+  "descriptionZh": "改前改后两行代码并排对照差异",
+  "tags": [
+    "代码",
+    "差异",
+    "对照"
+  ],
+  "family": "evidence",
+  "scenario": "代码修改讲解镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "改动说明短句",
+    "color": "取 danger 与 success 双色语义"
+  },
+  "fontRole": "sans",
+  "sample": "改前改后一眼看清",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 600,
+    "fontSize": 30,
+    "tracking": 0,
+    "enter": "type",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

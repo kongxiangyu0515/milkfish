@@ -1,0 +1,34 @@
+{
+  "id": "alert-bar",
+  "group": "headline",
+  "nameZh": "红底白字警报条",
+  "descriptionZh": "全宽红底白字警报条发出警示",
+  "tags": [
+    "警报",
+    "警示",
+    "避坑",
+    "红底白字"
+  ],
+  "family": "impact",
+  "scenario": "风险提示、避坑警告、重要提醒",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "警示短句 ≤ 18 字",
+    "color": "背景 danger、文字 surface"
+  },
+  "fontRole": "display",
+  "sample": "警惕！别急着下单",
+  "textStyle": {
+    "fill": "surface",
+    "background": "danger",
+    "accent": "inkPrimary",
+    "weight": 800,
+    "fontSize": 40,
+    "tracking": 2,
+    "decoration": "alert",
+    "enter": "stamp",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Grow two bars to different heights to contrast nominal and inflation-adjusted value.",
+    "steps": [
+      "Place a rounded card with a title.",
+      "Add a baseline and two vertical bars.",
+      "Grow the nominal bar to full height and the real bar to its eroded height.",
+      "Print the erosion percent in a pill.",
+      "Caption the assumed constant inflation as a demonstration."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two bars at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate two bar scales to express the purchasing power ratio.",
+    "steps": [
+      "Create nominal and real shape layers above a baseline.",
+      "Animate the real bar to the erosion ratio of the nominal bar.",
+      "Add value and year labels.",
+      "Pop in the erosion percent pill.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two bars at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute the inflation ratio and animate two rect heights.",
+    "steps": [
+      "Calculate real value as base divided by the inflation factor.",
+      "Animate the nominal and real bar heights from the hold progress.",
+      "Print the rounded erosion percent.",
+      "Caption the assumed constant inflation."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two bars at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer two scaled bars over a baseline and sync the labels.",
+    "steps": [
+      "Add the card and title.",
+      "Grow the nominal and real bars to their target heights.",
+      "Show the erosion percent and the inflation caption."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3200,
+      "exitMs": 400,
+      "css_gsap": "hold the two bars at the center"
+    }
+  }
+}

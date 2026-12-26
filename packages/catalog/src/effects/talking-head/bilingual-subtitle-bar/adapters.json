@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Follow Chinese phrases with a moving highlight above a fixed English translation and optional speaker badge.",
+    "steps": [
+      "固定双语文字层，在中文下方放圆角形状，逐词设置位置和宽度关键帧。",
+      "底部保留 6% 安全边距。中文单行居中，英文置于下方，最多两行。发言人标签独立置于字幕框左上方，留空则隐藏。",
+      "enter 260 ms (easeOutCubic) · 双语字幕上浮淡入，高亮首词。",
+      "hold 3200 ms (linear) · 将停留阶段均分为词数减一段，每段用 smoothstep 同步插值高亮胶囊的中心与宽度，文字不动。",
+      "exit 260 ms (easeInQuad) · 高亮停在末词，字幕下沉淡出。",
+      "Keep 260 ms in and out. Divide the remaining hold evenly between successive phrase centers."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 260,
+      "holdMs": 3200,
+      "exitMs": 260,
+      "css_gsap": "Interpolate the pill center and width with smoothstep between adjacent words. Keep both text tracks stationary."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Follow Chinese phrases with a moving highlight above a fixed English translation and optional speaker badge.",
+    "steps": [
+      "为圆角矩形路径的大小和位置设置表达式，使用词组中心坐标。",
+      "底部保留 6% 安全边距。中文单行居中，英文置于下方，最多两行。发言人标签独立置于字幕框左上方，留空则隐藏。",
+      "enter 260 ms (easeOutCubic) · 双语字幕上浮淡入，高亮首词。",
+      "hold 3200 ms (linear) · 将停留阶段均分为词数减一段，每段用 smoothstep 同步插值高亮胶囊的中心与宽度，文字不动。",
+      "exit 260 ms (easeInQuad) · 高亮停在末词，字幕下沉淡出。",
+      "Keep 260 ms in and out. Divide the remaining hold evenly between successive phrase centers."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 260,
+      "holdMs": 3200,
+      "exitMs": 260,
+      "css_gsap": "Interpolate the pill center and width with smoothstep between adjacent words. Keep both text tracks stationary."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Follow Chinese phrases with a moving highlight above a fixed English translation and optional speaker badge.",
+    "steps": [
+      "Compute the segment from frame time and interpolate the SVG pill behind the primary text.",
+      "底部保留 6% 安全边距。中文单行居中，英文置于下方，最多两行。发言人标签独立置于字幕框左上方，留空则隐藏。",
+      "enter 260 ms (easeOutCubic) · 双语字幕上浮淡入，高亮首词。",
+      "hold 3200 ms (linear) · 将停留阶段均分为词数减一段，每段用 smoothstep 同步插值高亮胶囊的中心与宽度，文字不动。",
+      "exit 260 ms (easeInQuad) · 高亮停在末词，字幕下沉淡出。",
+      "Keep 260 ms in and out. Divide the remaining hold evenly between successive phrase centers."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 260,
+      "holdMs": 3200,
+      "exitMs": 260,
+      "css_gsap": "Interpolate the pill center and width with smoothstep between adjacent words. Keep both text tracks stationary."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Follow Chinese phrases with a moving highlight above a fixed English translation and optional speaker badge.",
+    "steps": [
+      "Align the Chinese phrase sequence to the narration and pin its translation below.",
+      "底部保留 6% 安全边距。中文单行居中，英文置于下方，最多两行。发言人标签独立置于字幕框左上方，留空则隐藏。",
+      "enter 260 ms (easeOutCubic) · 双语字幕上浮淡入，高亮首词。",
+      "hold 3200 ms (linear) · 将停留阶段均分为词数减一段，每段用 smoothstep 同步插值高亮胶囊的中心与宽度，文字不动。",
+      "exit 260 ms (easeInQuad) · 高亮停在末词，字幕下沉淡出。",
+      "Keep 260 ms in and out. Divide the remaining hold evenly between successive phrase centers."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 260,
+      "holdMs": 3200,
+      "exitMs": 260,
+      "css_gsap": "Interpolate the pill center and width with smoothstep between adjacent words. Keep both text tracks stationary."
+    }
+  }
+}

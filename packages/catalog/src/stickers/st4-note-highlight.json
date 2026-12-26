@@ -1,0 +1,19 @@
+{
+  "id": "st4-note-highlight",
+  "group": "focus",
+  "nameZh": "批注高亮",
+  "descriptionZh": "批注式圆圈强调局部细节",
+  "tags": [
+    "批注",
+    "圈选",
+    "强调"
+  ],
+  "vector": {
+    "shape": "ring",
+    "stroke": "highlight",
+    "highlight": "inkPrimary",
+    "thickness": 7,
+    "rotation": 4,
+    "scale": 1.05
+  }
+}

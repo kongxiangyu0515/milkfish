@@ -1,0 +1,35 @@
+{
+  "id": "ft11-duo-dialogue-split",
+  "group": "caption",
+  "nameZh": "左右双人对话字",
+  "descriptionZh": "左右分列的双人访谈对白花字",
+  "tags": [
+    "双人",
+    "对话",
+    "访谈",
+    "对白"
+  ],
+  "family": "emotion",
+  "scenario": "双人访谈一问一答、圆桌对话交锋",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "单句对白，最多十六字",
+    "side": "取左侧或右侧区分双方站位",
+    "color": "双方分别取主色与强调色"
+  },
+  "fontRole": "sans",
+  "sample": "你先说 我补充",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accentAlt",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "duotone"
+  }
+}

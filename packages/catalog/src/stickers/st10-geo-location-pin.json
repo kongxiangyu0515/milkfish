@@ -1,0 +1,27 @@
+{
+  "id": "st10-geo-location-pin",
+  "group": "pointer",
+  "nameZh": "地理定位图钉",
+  "descriptionZh": "图钉标出画面里出现的真实地点",
+  "tags": [
+    "定位",
+    "图钉",
+    "地点"
+  ],
+  "family": "navigation",
+  "scenario": "城市地点定位镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "图钉尖端对准地点，旗面朝画面内侧",
+    "shape": "旗标图钉"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "accent",
+    "highlight": "danger",
+    "thickness": 6,
+    "rotation": -8,
+    "scale": 0.9
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "id": "pip-zoom-transition",
+  "version": "1.0.0",
+  "name": "PiP Zoom Transition",
+  "nameZh": "画中画缩放转场",
+  "category": "transitions",
+  "summary": "The scene shrinks into a rounded picture-in-picture card and the next zooms out from it.",
+  "summaryZh": "画面缩小成圆角画中画卡片，下一幕再从中丝滑放大到全屏。",
+  "useCases": [
+    "画中画缩放、屏幕聚焦与嵌套画面切换。"
+  ],
+  "tags": ["scene-wipe", "role-transition", "镜头接切", "运镜", "切换", "pip", "zoom", "card"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 60,
+    "exitMs": 400,
+    "defaultDurationMs": 860,
+    "minDurationMs": 450,
+    "maxDurationMs": 2400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three stages proportionally, preserving the covered zoom interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "当前画面缩小成圆角画中画卡片，滑向指定角落。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 46.51,
+      "description": "画中画卡片完全覆盖切场瞬间。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 53.49,
+      "description": "下一幕从画中画卡片平滑放大到全屏。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "sceneALabel",
+      "label": "Scene a label",
+      "labelZh": "前一幕",
+      "type": "string",
+      "description": "Outgoing shot caption",
+      "defaultValue": "SCENE A"
+    },
+    {
+      "key": "sceneBLabel",
+      "label": "Scene b label",
+      "labelZh": "后一幕",
+      "type": "string",
+      "description": "Incoming shot caption",
+      "defaultValue": "SCENE B"
+    },
+    {
+      "key": "corner",
+      "label": "Corner",
+      "labelZh": "停靠角",
+      "type": "enum",
+      "description": "Corner the PiP card pins to",
+      "defaultValue": "bottom-right",
+      "options": [
+        { "value": "top-left", "label": "top-left" },
+        { "value": "top-right", "label": "top-right" },
+        { "value": "bottom-left", "label": "bottom-left" },
+        { "value": "bottom-right", "label": "bottom-right" }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "sceneALabel": "SCENE A",
+    "sceneBLabel": "SCENE B",
+    "corner": "bottom-right"
+  },
+  "aiDescription": "The scene shrinks into a rounded picture-in-picture card and the next zooms out from it. 当前画面缩小成圆角画中画卡片，滑向指定角落。 画中画卡片完全覆盖切场瞬间。 下一幕从画中画卡片平滑放大到全屏 Scale all three stages proportionally, preserving the covered zoom interval. CSS/GSAP: scale and translate the scene toward a corner with easeInOutCubic, fading the rounded border as it fills."
+}

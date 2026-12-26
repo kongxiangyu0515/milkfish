@@ -1,0 +1,33 @@
+{
+  "id": "ft7-emotion-break-comment",
+  "nameZh": "情绪破防弹幕字",
+  "descriptionZh": "弹幕式花字放大破防瞬间的情绪",
+  "tags": [
+    "情绪",
+    "弹幕",
+    "破防"
+  ],
+  "group": "caption",
+  "family": "emotion",
+  "scenario": "情感内容破防弹幕",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "破防弹幕短句，最多十六字",
+    "color": "选用柔和警示令牌"
+  },
+  "fontRole": "sans",
+  "sample": "这句话真的破防了",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "danger",
+    "weight": 700,
+    "fontSize": 36,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "bubble"
+  }
+}

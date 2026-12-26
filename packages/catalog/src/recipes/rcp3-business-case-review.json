@@ -1,0 +1,77 @@
+{
+  "id": "rcp3-business-case-review",
+  "group": "explain",
+  "nameZh": "商业案例复盘",
+  "descriptionZh": "案例开场、模式拆解、里程碑证据、数据对比、关键点聚焦、创始人引用、复盘总结与翻页转场",
+  "tags": [
+    "商业",
+    "案例",
+    "复盘"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-case-hook"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "workflow-pipeline-card"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "timeline-milestone-track",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "bar-compare-chart"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "focus-brackets"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "speaker-split-quote",
+        "overlay": {
+          "typographyId": "ft3-case-quote"
+        }
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway",
+        "overlay": {
+          "typographyId": "ft3-case-takeaway"
+        }
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "page-flip-chapter",
+        "sfxHint": "whoosh"
+      }
+    }
+  ]
+}

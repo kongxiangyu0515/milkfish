@@ -1,0 +1,27 @@
+{
+  "id": "st14-cat-paw-cute",
+  "group": "focus",
+  "nameZh": "猫爪萌趣贴纸",
+  "descriptionZh": "圈住猫爪与踩奶瞬间的萌趣标记",
+  "tags": [
+    "猫爪",
+    "萌宠",
+    "萌趣",
+    "标记"
+  ],
+  "family": "emotion",
+  "scenario": "猫咪日常、踩奶特写与萌宠互动",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "圈住猫爪与肉垫，保持轻巧"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "accentAlt",
+    "highlight": "inkPrimary",
+    "thickness": 6,
+    "rotation": 0,
+    "scale": 0.75
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "fx10-value-quadrant-scatter",
+  "version": "1.0.0",
+  "name": "Value Quadrant Scatter",
+  "nameZh": "性价比四象限散点",
+  "category": "data-viz",
+  "summary": "Place product dots across a value quadrant and ring the best pick.",
+  "summaryZh": "多款产品落在四象限性价比图上，最佳选择被光圈重点标记。",
+  "useCases": [
+    "性价比对比",
+    "选购定位演示",
+    "产品分层讲解"
+  ],
+  "tags": [
+    "scene-compare",
+    "role-compare",
+    "性价比",
+    "四象限",
+    "散点",
+    "选购"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 420,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3940,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "四象限坐标轴与轴标签淡入，象限底色分区出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.66,
+      "description": "产品散点逐个落下，最佳选择被光圈圈住并浮出名称。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.88,
+      "description": "散点收缩到轴线交点后淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "图表标题，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "性价比四象限"
+    },
+    {
+      "key": "points",
+      "label": "Points",
+      "labelZh": "产品散点",
+      "description": "两到八款互不重复的产品，横纵坐标介于 0 与 100。",
+      "type": "data-series",
+      "defaultValue": [
+        {
+          "label": "轻享款",
+          "x": 78,
+          "y": 62
+        },
+        {
+          "label": "均衡款",
+          "x": 66,
+          "y": 75
+        },
+        {
+          "label": "旗舰款",
+          "x": 34,
+          "y": 88
+        },
+        {
+          "label": "入门款",
+          "x": 82,
+          "y": 32
+        },
+        {
+          "label": "专业款",
+          "x": 44,
+          "y": 56
+        },
+        {
+          "label": "尝鲜款",
+          "x": 28,
+          "y": 40
+        }
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "性价比四象限",
+    "points": [
+      {
+        "label": "轻享款",
+        "x": 78,
+        "y": 62
+      },
+      {
+        "label": "均衡款",
+        "x": 66,
+        "y": 75
+      },
+      {
+        "label": "旗舰款",
+        "x": 34,
+        "y": 88
+      },
+      {
+        "label": "入门款",
+        "x": 82,
+        "y": 32
+      },
+      {
+        "label": "专业款",
+        "x": 44,
+        "y": 56
+      },
+      {
+        "label": "尝鲜款",
+        "x": 28,
+        "y": 40
+      }
+    ]
+  },
+  "aiDescription": "Fade in the quadrant axes and labels, then tint the four regions. Drop the product dots in one by one and ring the best value pick with its name called out. Shrink the dots into the axis origin and fade out. Keep the 420 ms entrance and 320 ms exit fixed. Map hold cues to the remaining duration. CSS/GSAP: Drop each dot with a small overshoot, then sweep the highlight ring around the best value pick."
+}

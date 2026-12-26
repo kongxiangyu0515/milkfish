@@ -1,0 +1,100 @@
+{
+  "id": "fx9-spec-sheet-table",
+  "version": "1.0.0",
+  "name": "Spec Sheet Table",
+  "nameZh": "参数规格对照表",
+  "category": "data-viz",
+  "summary": "Reveal a tidy spec sheet row by row and scan it with a moving highlight.",
+  "summaryZh": "逐行铺开规格清单，并用移动高亮条扫描每项参数。",
+  "useCases": [
+    "手机、相机等数码产品的参数对照讲解。"
+  ],
+  "tags": ["scene-compare", "role-compare", "评测与对比", "选购", "对照",
+    "products",
+    "specs",
+    "table"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3600,
+    "exitMs": 300,
+    "defaultDurationMs": 4300,
+    "minDurationMs": 2300,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片淡入，标题与列头先行出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9,
+      "description": "各行自上而下依次扫入，停留中段用高亮条逐行扫描。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 93,
+      "description": "整卡下沉淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 20 个字。",
+      "type": "string",
+      "defaultValue": "旗舰机型规格对照"
+    },
+    {
+      "key": "columns",
+      "label": "Columns",
+      "labelZh": "对比列",
+      "description": "两个产品名称。",
+      "type": "string-list",
+      "defaultValue": [
+        "甲型",
+        "乙型"
+      ]
+    },
+    {
+      "key": "rows",
+      "label": "Rows",
+      "labelZh": "参数行",
+      "description": "3–5 行，每行「指标,单位,值甲,值乙」。",
+      "type": "string-list",
+      "defaultValue": [
+        "屏幕,英寸,6.7,6.1",
+        "续航,小时,22,18",
+        "重量,克,205,188"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "旗舰机型规格对照",
+    "columns": [
+      "甲型",
+      "乙型"
+    ],
+    "rows": [
+      "屏幕,英寸,6.7,6.1",
+      "续航,小时,22,18",
+      "重量,克,205,188"
+    ]
+  },
+  "aiDescription": "Reveal a tidy spec sheet row by row and scan it with a moving highlight. 卡片淡入，标题与列头先行出现。 各行自上而下依次扫入，停留中段用高亮条逐行扫描。 整卡下沉淡出。 Keep 400 ms in and 300 ms out. Map hold cues to the remaining duration. CSS/GSAP: stagger row clip reveals over the first 60% of hold and translate the scan bar over the remaining hold."
+}

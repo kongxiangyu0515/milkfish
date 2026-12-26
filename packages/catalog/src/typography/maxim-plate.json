@@ -1,0 +1,33 @@
+{
+  "id": "maxim-plate",
+  "group": "headline",
+  "nameZh": "金句铭牌",
+  "descriptionZh": "双色撞色底牌衬托一句名言",
+  "tags": [
+    "金句",
+    "名言",
+    "座右铭"
+  ],
+  "family": "impact",
+  "scenario": "金句名言铭牌",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "一句金句",
+    "color": "accent 或 accentAlt"
+  },
+  "fontRole": "editorial",
+  "sample": "让事实先开口",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 600,
+    "fontSize": 40,
+    "tracking": 3,
+    "decoration": "duotone",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

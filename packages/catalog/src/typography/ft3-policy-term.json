@@ -1,0 +1,25 @@
+{
+  "id": "ft3-policy-term",
+  "group": "caption",
+  "nameZh": "术语释义",
+  "descriptionZh": "用通俗语言解释保险术语",
+  "tags": [
+    "保险",
+    "术语",
+    "释义"
+  ],
+  "fontRole": "sans",
+  "sample": "现金价值的真正含义",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 500,
+    "fontSize": 30,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade"
+  }
+}

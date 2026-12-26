@@ -1,0 +1,27 @@
+{
+  "id": "terracotta-warm",
+  "name": "Terracotta Warm",
+  "nameZh": "暖陶纸色",
+  "description": "Terracotta and teal accents pair with espresso ink on warm parchment.",
+  "descriptionZh": "暖羊皮纸上以浓咖啡色落墨，搭配陶土红与青绿色点缀。",
+  "mode": "light",
+  "tags": [
+    "warm",
+    "editorial"
+  ],
+  "tokens": {
+    "bg": "#FAF5EE",
+    "surface": "#F0E7DB",
+    "surfaceAlt": "#E4D7C5",
+    "inkPrimary": "#1F1814",
+    "inkSecondary": "#493931",
+    "inkMuted": "#69574B",
+    "accent": "#C2410C",
+    "accentAlt": "#0F766E",
+    "accentSoft": "#F6D4BE",
+    "stroke": "#937C69",
+    "highlight": "#F4C567",
+    "danger": "#A02936",
+    "success": "#28643D"
+  }
+}

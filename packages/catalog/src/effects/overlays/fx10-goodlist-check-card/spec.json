@@ -1,0 +1,92 @@
+{
+  "id": "fx10-goodlist-check-card",
+  "version": "1.0.0",
+  "name": "Good List Check Card",
+  "nameZh": "好物清单勾选卡",
+  "category": "overlays",
+  "summary": "Slide checklist rows in one by one, draw each check mark and fill the completion bar.",
+  "summaryZh": "好物清单逐项滑入，勾选标记描边绘出并同步填满完成进度条。",
+  "useCases": [
+    "好物清单盘点",
+    "开箱清单核对",
+    "购买清单演示"
+  ],
+  "tags": [
+    "scene-structure",
+    "role-list",
+    "清单",
+    "勾选",
+    "好物",
+    "进度"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "清单卡片弹入，标题与进度槽同时出现。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "条目逐行滑入，勾选标记按描边顺序绘出，进度条同步填满。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "卡片整体上移淡出。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "清单标题",
+      "description": "清单标题，最多 14 个字。",
+      "type": "string",
+      "defaultValue": "本周好物清单"
+    },
+    {
+      "key": "items",
+      "label": "Items",
+      "labelZh": "清单条目",
+      "description": "三到五条互不重复的条目，每条最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "便携榨汁杯",
+        "折叠收纳箱",
+        "护眼台灯",
+        "速干毛巾"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "title": "本周好物清单",
+    "items": [
+      "便携榨汁杯",
+      "折叠收纳箱",
+      "护眼台灯",
+      "速干毛巾"
+    ]
+  },
+  "aiDescription": "Pop in the checklist card with its title and progress slot. Slide the rows in one by one, draw each tick and fill the completion bar in step. Lift the card up and fade it out. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Stagger each row with a slide and fade, then draw the tick as a stroke animation and tween the progress bar width."
+}

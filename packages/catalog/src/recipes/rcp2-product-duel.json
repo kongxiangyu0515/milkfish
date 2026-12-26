@@ -1,0 +1,58 @@
+{
+  "id": "rcp2-product-duel",
+  "group": "demo",
+  "nameZh": "产品规格对比",
+  "descriptionZh": "跑分开场、规格对决、价格证据、跑分讲解、总结与聚焦",
+  "tags": [
+    "选购",
+    "对比",
+    "规格"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft3-tech-score-callout"
+        },
+        "sfxHint": "impact-boom",
+        "layoutMode": "overlay"
+      }
+    },
+    {
+      "intent": "compare",
+      "binding": {
+        "effectId": "spec-row-duel"
+      }
+    },
+    {
+      "intent": "evidence",
+      "binding": {
+        "effectId": "tier-pricing-matrix",
+        "sfxHint": "ding"
+      }
+    },
+    {
+      "intent": "explain",
+      "binding": {
+        "effectId": "model-benchmark-card"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "three-point-takeaway"
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "proof-loupe",
+        "overlay": {
+          "stickerId": "focus-brackets"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "st7-viral-flame-mark",
+  "nameZh": "爆款火苗标",
+  "descriptionZh": "火苗标记烘托爆款热度与传播势头",
+  "tags": [
+    "火苗",
+    "爆款",
+    "热度"
+  ],
+  "group": "focus",
+  "family": "impact",
+  "scenario": "爆款内容热度标记",
+  "sfxHint": "impact-boom",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "摆在热度数字旁，留出呼吸空间"
+  },
+  "vector": {
+    "shape": "flag",
+    "stroke": "danger",
+    "highlight": "highlight",
+    "thickness": 8,
+    "rotation": 4,
+    "scale": 0.85
+  }
+}

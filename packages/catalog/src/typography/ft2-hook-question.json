@@ -1,0 +1,21 @@
+{
+  "id": "ft2-hook-question",
+  "group": "headline",
+  "nameZh": "灵魂提问",
+  "descriptionZh": "粗黑问句配高亮底色，开场抛出灵魂拷问",
+  "tags": ["开场", "提问", "钩子"],
+  "fontRole": "display",
+  "sample": "真的是这样吗？",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "highlight",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 52,
+    "tracking": 1,
+    "decoration": "stripe",
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

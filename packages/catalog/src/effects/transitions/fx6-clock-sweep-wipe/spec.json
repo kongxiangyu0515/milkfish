@@ -1,0 +1,112 @@
+{
+  "id": "fx6-clock-sweep-wipe",
+  "version": "1.0.0",
+  "name": "Clock Sweep Wipe",
+  "nameZh": "时钟扇形扫屏过场",
+  "category": "transitions",
+  "summary": "Sweep a clock hand around a radial dial to wipe the scene with a growing wedge.",
+  "summaryZh": "时钟指针绕刻度盘旋转，扇形色块随之扫开新画面。",
+  "useCases": [
+    "Time based stories",
+    "Schedule explainers"
+  ],
+  "tags": [
+    "scene-wipe",
+    "role-transition",
+    "转场",
+    "时钟",
+    "扇形",
+    "扫屏",
+    "圆盘"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 160,
+    "exitMs": 400,
+    "defaultDurationMs": 960,
+    "minDurationMs": 520,
+    "maxDurationMs": 2400,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three phases proportionally. Keep the sweep continuous from start to end."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Fade in the clock dial, sweep the radial wedge halfway around with the clock hand and reveal the first half of the incoming scene.",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 41.67,
+      "description": "Hold the sweep at the half rotation while the dial ticks shimmer and the hand nudges on the beat.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 58.33,
+      "description": "Complete the rotation, carry the wedge around the dial and cover the frame with the incoming scene.",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "centerX",
+      "label": "Dial center X",
+      "labelZh": "圆心横坐标",
+      "description": "Horizontal dial center in percent of the stage width.",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 35,
+      "max": 65,
+      "step": 1
+    },
+    {
+      "key": "centerY",
+      "label": "Dial center Y",
+      "labelZh": "圆心纵坐标",
+      "description": "Vertical dial center in percent of the stage height.",
+      "type": "number",
+      "defaultValue": 50,
+      "min": 35,
+      "max": 65,
+      "step": 1
+    },
+    {
+      "key": "radius",
+      "label": "Dial radius",
+      "labelZh": "表盘半径",
+      "description": "Outer tick ring radius as a share of the short edge.",
+      "type": "number",
+      "defaultValue": 40,
+      "min": 25,
+      "max": 55,
+      "step": 1
+    },
+    {
+      "key": "ticks",
+      "label": "Tick count",
+      "labelZh": "刻度数量",
+      "description": "Number of minute ticks around the dial.",
+      "type": "number",
+      "defaultValue": 24,
+      "min": 12,
+      "max": 60,
+      "step": 4
+    }
+  ],
+  "defaultParams": {
+    "centerX": 50,
+    "centerY": 50,
+    "radius": 40,
+    "ticks": 24
+  },
+  "aiDescription": "Fade in the clock dial, sweep the radial wedge halfway around with the clock hand and reveal the first half of the incoming scene. Hold the sweep at the half rotation while the dial ticks shimmer and the hand nudges on the beat. Complete the rotation, carry the wedge around the dial and cover the frame with the incoming scene. Scale all three phases proportionally. Keep the sweep continuous from start to end. CSS/GSAP: Build a pie wedge path from the dial center using an SVG arc, use it as a clipPath on the incoming scene and rotate the hand with the same angle."
+}

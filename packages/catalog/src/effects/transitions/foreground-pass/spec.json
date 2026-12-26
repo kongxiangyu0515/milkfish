@@ -1,0 +1,93 @@
+{
+  "id": "foreground-pass",
+  "version": "1.0.0",
+  "name": "Foreground Pass",
+  "nameZh": "前景借位",
+  "category": "transitions",
+  "summary": "A tilted foreground panel conceals a source cut over gently drifting scenery.",
+  "summaryZh": "倾斜近景掠过画面，远景缓移，完全遮挡时切换镜头。",
+  "useCases": [
+    "Street occlusion",
+    "Architectural wipes"
+  ],
+  "tags": ["scene-cut", "role-transition", "镜头接切", "运镜", "切换",
+    "parallax",
+    "occlusion",
+    "wipe"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 300,
+    "holdMs": 100,
+    "exitMs": 300,
+    "defaultDurationMs": 700,
+    "minDurationMs": 400,
+    "maxDurationMs": 1600,
+    "stretchMode": "scale",
+    "stretchNote": "Scale every stage together and preserve the midpoint cut."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Ease a textured surfaceAlt panel across the full viewport.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 43,
+      "description": "Keep all four corners under the opaque panel. Swap sources exactly halfway through coverage.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 57,
+      "description": "Continue in the same direction until the incoming scene is clear.",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "direction",
+      "label": "Direction",
+      "labelZh": "移动方向",
+      "description": "Horizontal travel",
+      "type": "enum",
+      "defaultValue": "left-to-right",
+      "options": [
+        {
+          "value": "left-to-right",
+          "label": "Right",
+          "labelZh": "向右"
+        },
+        {
+          "value": "right-to-left",
+          "label": "Left",
+          "labelZh": "向左"
+        }
+      ]
+    },
+    {
+      "key": "edgeTilt",
+      "label": "Edge tilt",
+      "labelZh": "边缘倾角",
+      "description": "Signed shear angle in degrees",
+      "type": "number",
+      "defaultValue": 12,
+      "min": -25,
+      "max": 25,
+      "step": 1
+    }
+  ],
+  "defaultParams": {
+    "direction": "left-to-right",
+    "edgeTilt": 12
+  },
+  "aiDescription": "Add height times absolute tangent of tilt plus an overscan margin to the panel width. Drift the background 3% across the shot. Ease a textured surfaceAlt panel across the full viewport. Keep all four corners under the opaque panel. Swap sources exactly halfway through coverage. Continue in the same direction until the incoming scene is clear. Scale every stage together and preserve the midpoint cut."
+}

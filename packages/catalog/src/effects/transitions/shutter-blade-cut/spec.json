@@ -1,0 +1,81 @@
+{
+  "id": "shutter-blade-cut",
+  "version": "1.0.0",
+  "name": "Shutter Blade Cut",
+  "nameZh": "快门叶片闪切转场",
+  "category": "transitions",
+  "summary": "Camera shutter blades rotate shut over the scene and reopen on the next.",
+  "summaryZh": "相机快门叶片旋转闭合盖住画面，再旋转打开下一幕。",
+  "useCases": [
+    "相机快门、胶片过场与节奏卡点切换。"
+  ],
+  "tags": ["scene-cut", "role-transition", "镜头接切", "运镜", "切换", "shutter", "blade", "iris"],
+  "supportedAspectRatios": ["16:9", "9:16", "1:1"],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 80,
+    "exitMs": 400,
+    "defaultDurationMs": 880,
+    "minDurationMs": 450,
+    "maxDurationMs": 2200,
+    "stretchMode": "scale",
+    "stretchNote": "Scale all three stages proportionally, preserving the covered shutter interval."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "快门叶片旋转闭合，逐步盖住当前画面。",
+      "easing": "easeInOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 45.45,
+      "description": "叶片完全闭合，切场瞬间高光闪过。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 54.55,
+      "description": "叶片反向旋转打开，露出下一幕。",
+      "easing": "easeInOutCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "sceneALabel",
+      "label": "Scene a label",
+      "labelZh": "前一幕",
+      "type": "string",
+      "description": "Outgoing shot caption",
+      "defaultValue": "SCENE A"
+    },
+    {
+      "key": "sceneBLabel",
+      "label": "Scene b label",
+      "labelZh": "后一幕",
+      "type": "string",
+      "description": "Incoming shot caption",
+      "defaultValue": "SCENE B"
+    },
+    {
+      "key": "bladeCount",
+      "label": "Blade count",
+      "labelZh": "叶片数",
+      "type": "number",
+      "description": "Shutter blade count from 4 to 8.",
+      "defaultValue": 6,
+      "min": 4,
+      "max": 8,
+      "step": 2
+    }
+  ],
+  "defaultParams": {
+    "sceneALabel": "SCENE A",
+    "sceneBLabel": "SCENE B",
+    "bladeCount": 6
+  },
+  "aiDescription": "Camera shutter blades rotate shut over the scene and reopen on the next. 快门叶片旋转闭合，逐步盖住当前画面。 叶片完全闭合，切场瞬间高光闪过。 叶片反向旋转打开，露出下一幕 Scale all three stages proportionally, preserving the covered shutter interval. CSS/GSAP: rotate blade wedges around center with easeInOutCubic, closing to a full cover."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "st7-hand-red-circle-note",
+  "nameZh": "手绘红圈批注",
+  "descriptionZh": "手绘红圈圈选截图证据并加批注",
+  "tags": [
+    "手绘",
+    "圈选",
+    "批注"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "截图证据手绘圈选",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 1800,
+  "slots": {
+    "vector": "圈住证据关键词，保持自然手绘角度"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 6,
+    "rotation": -8,
+    "scale": 1
+  }
+}

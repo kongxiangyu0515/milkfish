@@ -1,0 +1,19 @@
+{
+  "id": "st6-timestamp-corner",
+  "nameZh": "时间角标",
+  "descriptionZh": "四角标出时间与进度",
+  "tags": [
+    "时间",
+    "角标",
+    "进度"
+  ],
+  "group": "focus",
+  "vector": {
+    "shape": "corners",
+    "stroke": "stroke",
+    "highlight": "accent",
+    "thickness": 4,
+    "rotation": 0,
+    "scale": 0.8
+  }
+}

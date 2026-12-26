@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Chapter rows stack along a vertical spine while a bookmark slides to the active chapter and its page.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeOutCubic) — 竖轴与目录条目淡入。",
+      "368 ms (easeOutCubic) — 书签从顶部下滑。",
+      "1766 ms (easeOutCubic) — 书签停在当前章节，整行转为强调底色。",
+      "2797 ms (easeOutBack) — 右侧页码同步翻到当前位置。",
+      "3386 ms (easeInQuad) — 整组淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the ribbon translateY, then pop the row fill and count the page number."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Chapter rows stack along a vertical spine while a bookmark slides to the active chapter and its page.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeOutCubic) — 竖轴与目录条目淡入。",
+      "368 ms (easeOutCubic) — 书签从顶部下滑。",
+      "1766 ms (easeOutCubic) — 书签停在当前章节，整行转为强调底色。",
+      "2797 ms (easeOutBack) — 右侧页码同步翻到当前位置。",
+      "3386 ms (easeInQuad) — 整组淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the ribbon translateY, then pop the row fill and count the page number."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Chapter rows stack along a vertical spine while a bookmark slides to the active chapter and its page.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeOutCubic) — 竖轴与目录条目淡入。",
+      "368 ms (easeOutCubic) — 书签从顶部下滑。",
+      "1766 ms (easeOutCubic) — 书签停在当前章节，整行转为强调底色。",
+      "2797 ms (easeOutBack) — 右侧页码同步翻到当前位置。",
+      "3386 ms (easeInQuad) — 整组淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the ribbon translateY, then pop the row fill and count the page number."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Chapter rows stack along a vertical spine while a bookmark slides to the active chapter and its page.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeOutCubic) — 竖轴与目录条目淡入。",
+      "368 ms (easeOutCubic) — 书签从顶部下滑。",
+      "1766 ms (easeOutCubic) — 书签停在当前章节，整行转为强调底色。",
+      "2797 ms (easeOutBack) — 右侧页码同步翻到当前位置。",
+      "3386 ms (easeInQuad) — 整组淡出。",
+      "Keep 340 ms in and 340 ms out. Map hold cues to the remaining duration."
+    ],
+    "keyParameters": {
+      "enterMs": 340,
+      "holdMs": 3000,
+      "exitMs": 340,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "tween the ribbon translateY, then pop the row fill and count the page number."
+    }
+  }
+}

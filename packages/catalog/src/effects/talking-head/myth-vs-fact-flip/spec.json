@@ -1,0 +1,95 @@
+{
+  "id": "myth-vs-fact-flip",
+  "nameZh": "误区翻面",
+  "name": "Myth vs Fact Flip",
+  "category": "talking-head",
+  "timing": {
+    "fps": 30,
+    "enterMs": 350,
+    "holdMs": 2900,
+    "exitMs": 350,
+    "defaultDurationMs": 3600,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "summaryZh": "科普口播划掉误区，再翻面展示核实后的事实。",
+  "version": "1.0.0",
+  "summary": "Strike the misconception and flip the card to a verified correction.",
+  "tags": ["scene-compare", "role-compare", "评测与对比", "选购", "对照",
+    "myth",
+    "fact",
+    "debunk"
+  ],
+  "useCases": [
+    "科普口播划掉误区，再翻面展示核实后的事实。"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "paramFields": [
+    {
+      "key": "mythLabel",
+      "label": "Myth label",
+      "labelZh": "误区标签",
+      "type": "string",
+      "description": "Single line, up to 20 Unicode code points.",
+      "defaultValue": "误区 / MYTH"
+    },
+    {
+      "key": "myth",
+      "label": "Myth",
+      "labelZh": "误区",
+      "type": "string",
+      "description": "Single line, up to 48 Unicode code points.",
+      "defaultValue": "播放量翻倍，转化率也翻倍"
+    },
+    {
+      "key": "factLabel",
+      "label": "Fact label",
+      "labelZh": "事实标签",
+      "type": "string",
+      "description": "Single line, up to 20 Unicode code points.",
+      "defaultValue": "事实 / FACT"
+    },
+    {
+      "key": "fact",
+      "label": "Fact",
+      "labelZh": "事实",
+      "type": "string",
+      "description": "Single line, up to 48 Unicode code points.",
+      "defaultValue": "转化率取决于转化次数与访问量的比值"
+    }
+  ],
+  "defaultParams": {
+    "mythLabel": "误区 / MYTH",
+    "myth": "播放量翻倍，转化率也翻倍",
+    "factLabel": "事实 / FACT",
+    "fact": "转化率取决于转化次数与访问量的比值"
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "带 danger 标签的误区卡上浮",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 9.72,
+      "description": "10–30% 从左到右划掉误区，38–58% 水平压缩再展开，48% 换为 success 事实面",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 90.28,
+      "description": "事实卡下沉淡出",
+      "easing": "easeInQuad"
+    }
+  ],
+  "aiDescription": "Strike the misconception and flip the card to a verified correction. 横屏居右，其余画幅居下，卡片中心为翻转轴 带 danger 标签的误区卡上浮 10–30% 从左到右划掉误区，38–58% 水平压缩再展开，48% 换为 success 事实面 事实卡下沉淡出 Keep 350 ms in and 350 ms out. Map hold cues to the remaining duration. CSS/GSAP: Animate scaleX around center and swap text at the fold."
+}

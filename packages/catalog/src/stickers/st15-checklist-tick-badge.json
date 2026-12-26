@@ -1,0 +1,27 @@
+{
+  "id": "st15-checklist-tick-badge",
+  "nameZh": "清单勾选徽章",
+  "descriptionZh": "徽章贴住清单行首，逐项打勾的节奏整齐利落",
+  "tags": [
+    "清单",
+    "勾选",
+    "徽章",
+    "步骤"
+  ],
+  "group": "focus",
+  "family": "infographic",
+  "scenario": "清单逐项打勾镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 1500,
+  "slots": {
+    "vector": "贴住清单行首，与文字基线对齐"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "success",
+    "highlight": "success",
+    "thickness": 4,
+    "rotation": -2,
+    "scale": 0.7
+  }
+}

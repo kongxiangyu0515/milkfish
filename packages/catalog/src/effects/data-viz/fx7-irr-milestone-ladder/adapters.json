@@ -1,0 +1,67 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Raise ladder rungs in year order and flag the doubling milestone.",
+    "steps": [
+      "Place a rounded card with a title and a baseline.",
+      "Raise each rung from the baseline in ascending year order.",
+      "Color the doubling rung with the accent color.",
+      "Label each rung with its year and accumulated value.",
+      "Caption the projection as a demonstration."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the ladder rungs at the center"
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Animate rung heights with staggered delays and a highlighted doubling rung.",
+    "steps": [
+      "Create a shape layer per milestone year.",
+      "Animate each rung scale from the baseline with staggered timing.",
+      "Recolor the first doubling rung.",
+      "Add year and value labels.",
+      "Fade the card in and out with fixed edges."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the ladder rungs at the center"
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Compute each rung value and animate its height from the hold progress.",
+    "steps": [
+      "Calculate the accumulated value at each key year.",
+      "Normalize rung heights by the maximum value.",
+      "Animate heights with a staggered reveal function.",
+      "Highlight the first doubling rung and print labels."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the ladder rungs at the center"
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Layer ascending rungs over a baseline and sync the value labels.",
+    "steps": [
+      "Add the card, title and baseline.",
+      "Raise the rungs in year order.",
+      "Highlight the doubling rung and print the year and value."
+    ],
+    "keyParameters": {
+      "enterMs": 450,
+      "holdMs": 3300,
+      "exitMs": 400,
+      "css_gsap": "hold the ladder rungs at the center"
+    }
+  }
+}

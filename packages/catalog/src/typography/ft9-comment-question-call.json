@@ -1,0 +1,35 @@
+{
+  "id": "ft9-comment-question-call",
+  "group": "headline",
+  "nameZh": "评论区提问召唤字",
+  "descriptionZh": "召唤观众在评论区留下问题",
+  "tags": [
+    "评论",
+    "提问",
+    "互动",
+    "召唤"
+  ],
+  "family": "navigation",
+  "scenario": "评论区提问互动召唤",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "提问召唤不超过十二字",
+    "number": "问题序号或条数",
+    "color": "取强调色点缀气泡"
+  },
+  "fontRole": "sans",
+  "sample": "评论区留下你的问题",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 800,
+    "fontSize": 42,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "bubble"
+  }
+}

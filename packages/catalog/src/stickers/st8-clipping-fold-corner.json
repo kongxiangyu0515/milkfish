@@ -1,0 +1,27 @@
+{
+  "id": "st8-clipping-fold-corner",
+  "nameZh": "报纸剪报折角",
+  "descriptionZh": "报纸剪报翻折的框角标记",
+  "tags": [
+    "剪报",
+    "折角",
+    "报纸",
+    "框选"
+  ],
+  "group": "focus",
+  "family": "evidence",
+  "scenario": "新闻摘录、报纸引用与观点引用",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2000,
+  "slots": {
+    "vector": "框定剪报文字区域，可略微旋转"
+  },
+  "vector": {
+    "shape": "corners",
+    "stroke": "inkPrimary",
+    "highlight": "stroke",
+    "thickness": 5,
+    "rotation": -3,
+    "scale": 0.9
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "donut-metric-ring",
+  "version": "1.0.0",
+  "name": "Donut Metric Ring",
+  "nameZh": "环形占比仪表图",
+  "category": "data-viz",
+  "summary": "A calibrated ring fills clockwise with a synchronized percentage and two-part legend.",
+  "summaryZh": "刻度环顺时针填充，中心百分比与双项图例同步变化。",
+  "useCases": [
+    "Completion reports",
+    "Audience share"
+  ],
+  "tags": ["scene-metrics", "role-evidence", "数字与占比", "图表", "数据",
+    "donut",
+    "percentage",
+    "gauge"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 850,
+    "holdMs": 2250,
+    "exitMs": 450,
+    "defaultDurationMs": 3550,
+    "minDurationMs": 1400,
+    "maxDurationMs": 12000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "Sweep clockwise from twelve o'clock and count the central percentage using the same cubic ease-out.",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 24,
+      "description": "Lock the arc and show the complementary share against an accentSoft track.",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 87,
+      "description": "Fade the calibrated dial and legend in unison.",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "图表标题",
+      "type": "string",
+      "description": "Heading above the gauge",
+      "defaultValue": "Course progress"
+    },
+    {
+      "key": "percentage",
+      "label": "Percentage",
+      "labelZh": "占比",
+      "type": "number",
+      "description": "Target share in percent",
+      "defaultValue": 72,
+      "min": 0,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "primaryLabel",
+      "label": "Primary label",
+      "labelZh": "主要标签",
+      "type": "string",
+      "description": "Filled arc category",
+      "defaultValue": "Completed"
+    },
+    {
+      "key": "secondaryLabel",
+      "label": "Secondary label",
+      "labelZh": "剩余标签",
+      "type": "string",
+      "description": "Track category",
+      "defaultValue": "Remaining"
+    },
+    {
+      "key": "footnote",
+      "label": "Footnote",
+      "labelZh": "脚注",
+      "type": "string",
+      "description": "Population or measurement note",
+      "defaultValue": "All enrolled learners"
+    }
+  ],
+  "defaultParams": {
+    "title": "Course progress",
+    "percentage": 72,
+    "primaryLabel": "Completed",
+    "secondaryLabel": "Remaining",
+    "footnote": "All enrolled learners"
+  },
+  "aiDescription": "Place the legend on the right in landscape and below otherwise. Surround the ring with 60 ticks, lengthening every fifth. Sweep clockwise from twelve o'clock and count the central percentage using the same cubic ease-out. Lock the arc and show the complementary share against an accentSoft track. Fade the calibrated dial and legend in unison. Keep entrance and exit lengths fixed and adjust the reading hold. Compress both edges proportionally only if necessary."
+}

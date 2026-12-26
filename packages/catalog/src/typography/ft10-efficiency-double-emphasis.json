@@ -1,0 +1,34 @@
+{
+  "id": "ft10-efficiency-double-emphasis",
+  "group": "headline",
+  "nameZh": "效率翻倍强调",
+  "descriptionZh": "翻倍结论用重字压住效率提升",
+  "tags": [
+    "效率",
+    "翻倍",
+    "强调"
+  ],
+  "family": "numeric",
+  "scenario": "效率提升结论镜头",
+  "sfxHint": "ding",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "效率结论短句",
+    "number": "翻倍倍数",
+    "color": "取 accent 或 highlight 语义色"
+  },
+  "fontRole": "display",
+  "sample": "效率直接翻倍",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accent",
+    "weight": 900,
+    "fontSize": 50,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "drop",
+    "decoration": "highlight"
+  }
+}

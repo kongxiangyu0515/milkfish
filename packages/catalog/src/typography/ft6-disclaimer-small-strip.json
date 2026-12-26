@@ -1,0 +1,25 @@
+{
+  "id": "ft6-disclaimer-small-strip",
+  "nameZh": "免责声明小字条",
+  "descriptionZh": "画面底部小字免责声明",
+  "tags": [
+    "免责",
+    "声明",
+    "小字"
+  ],
+  "group": "caption",
+  "fontRole": "sans",
+  "sample": "仅代表个人观点",
+  "textStyle": {
+    "fill": "inkMuted",
+    "background": "surface",
+    "accent": "stroke",
+    "weight": 400,
+    "fontSize": 22,
+    "tracking": 2,
+    "enter": "fade",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "underline"
+  }
+}

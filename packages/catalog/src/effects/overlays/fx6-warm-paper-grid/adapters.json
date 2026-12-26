@@ -1,0 +1,86 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Rebuild the layers in Jianying with keyframed masks and palette token colors.",
+    "steps": [
+      "Set the project to 30 fps and map the palette tokens to shape fills and strokes.",
+      "0 ms (easeOutCubic) — Unfold the warm paper sheet and grow the grid lines outward from the center with fading tick labels.",
+      "360 ms (linear) — Hold the grid while the accent marker travels a gentle diagonal path with crosshair guides.",
+      "3160 ms (easeInCubic) — Fold the sheet back down and fade the grid toward the center.",
+      "Keep the 360 ms entrance and 320 ms exit. Stretch only the held grid."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "stretchMode": "hold",
+      "cell": 64,
+      "markers": true,
+      "css_gsap": "Clip the ruled grid to the paper sheet, scale the line group from the center and animate the marker with a sine path."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Rebuild with shape layers, mattes and matching easing curves.",
+    "steps": [
+      "Create a 30 fps comp at the supported aspect ratio and bind token colors only.",
+      "0 ms (easeOutCubic) — Unfold the warm paper sheet and grow the grid lines outward from the center with fading tick labels.",
+      "360 ms (linear) — Hold the grid while the accent marker travels a gentle diagonal path with crosshair guides.",
+      "3160 ms (easeInCubic) — Fold the sheet back down and fade the grid toward the center.",
+      "Keep the 360 ms entrance and 320 ms exit. Stretch only the held grid."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "stretchMode": "hold",
+      "cell": 64,
+      "markers": true,
+      "css_gsap": "Clip the ruled grid to the paper sheet, scale the line group from the center and animate the marker with a sine path."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Render deterministically from the frame number using palette tokens.",
+    "steps": [
+      "Derive frame time from the current frame divided by fps, then evaluate the same phase math.",
+      "0 ms (easeOutCubic) — Unfold the warm paper sheet and grow the grid lines outward from the center with fading tick labels.",
+      "360 ms (linear) — Hold the grid while the accent marker travels a gentle diagonal path with crosshair guides.",
+      "3160 ms (easeInCubic) — Fold the sheet back down and fade the grid toward the center.",
+      "Keep the 360 ms entrance and 320 ms exit. Stretch only the held grid."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "stretchMode": "hold",
+      "cell": 64,
+      "markers": true,
+      "css_gsap": "Clip the ruled grid to the paper sheet, scale the line group from the center and animate the marker with a sine path."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Recreate with editable layers that follow the same phase timing.",
+    "steps": [
+      "Place the effect on the top track at the shot cut or overlay range and keep palette tokens.",
+      "0 ms (easeOutCubic) — Unfold the warm paper sheet and grow the grid lines outward from the center with fading tick labels.",
+      "360 ms (linear) — Hold the grid while the accent marker travels a gentle diagonal path with crosshair guides.",
+      "3160 ms (easeInCubic) — Fold the sheet back down and fade the grid toward the center.",
+      "Keep the 360 ms entrance and 320 ms exit. Stretch only the held grid."
+    ],
+    "keyParameters": {
+      "fps": 30,
+      "enterMs": 360,
+      "holdMs": 2800,
+      "exitMs": 320,
+      "stretchMode": "hold",
+      "cell": 64,
+      "markers": true,
+      "css_gsap": "Clip the ruled grid to the paper sheet, scale the line group from the center and animate the marker with a sine path."
+    }
+  }
+}

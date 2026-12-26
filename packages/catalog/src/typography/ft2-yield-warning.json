@@ -1,0 +1,21 @@
+{
+  "id": "ft2-yield-warning",
+  "group": "headline",
+  "nameZh": "收益警示",
+  "descriptionZh": "高亮警示收益率与风险",
+  "tags": ["数字", "收益率", "警示"],
+  "fontRole": "display",
+  "sample": "年化收益率",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 48,
+    "tracking": 1,
+    "decoration": "underline",
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "drop"
+  }
+}

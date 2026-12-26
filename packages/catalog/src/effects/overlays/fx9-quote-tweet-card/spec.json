@@ -1,0 +1,86 @@
+{
+  "id": "fx9-quote-tweet-card",
+  "version": "1.0.0",
+  "name": "Quote Source Card",
+  "nameZh": "观点引用与出处卡",
+  "category": "overlays",
+  "summary": "Float a quotation onto a card and sign it with its source and role.",
+  "summaryZh": "引言逐行浮出，落款处标出说话人与身份。",
+  "useCases": [
+    "引用专家观点、访谈金句等出处说明。"
+  ],
+  "tags": ["scene-presenter", "role-quote", "引用", "金句", "出处",
+    "quote",
+    "source",
+    "card"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3400,
+    "exitMs": 350,
+    "defaultDurationMs": 4150,
+    "minDurationMs": 2200,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 400 ms in and 350 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "卡片与引号标记淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 11,
+      "description": "引言按行自下而上浮现，落款处的头像、姓名与身份随后出现。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91,
+      "description": "整卡淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "quote",
+      "label": "Quote",
+      "labelZh": "引言",
+      "description": "最多 44 个字，可含逗号停顿。",
+      "type": "string",
+      "defaultValue": "真正的护城河不是参数，而是别人搬不走的经验。"
+    },
+    {
+      "key": "source",
+      "label": "Source",
+      "labelZh": "说话人",
+      "description": "最多 10 个字。",
+      "type": "string",
+      "defaultValue": "现场嘉宾"
+    },
+    {
+      "key": "role",
+      "label": "Role",
+      "labelZh": "身份",
+      "description": "最多 12 个字。",
+      "type": "string",
+      "defaultValue": "产品负责人"
+    }
+  ],
+  "defaultParams": {
+    "quote": "真正的护城河不是参数，而是别人搬不走的经验。",
+    "source": "现场嘉宾",
+    "role": "产品负责人"
+  },
+  "aiDescription": "Fade the card and quotation mark in, then reveal the quotation line by line with a small upward drift. Sign the quote with an avatar initial, name and role, and grow the accent underline last. CSS/GSAP: stagger line opacity with translateY, then draw the underline with scaleX."
+}

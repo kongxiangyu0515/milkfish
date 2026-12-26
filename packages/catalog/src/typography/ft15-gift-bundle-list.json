@@ -1,0 +1,35 @@
+{
+  "id": "ft15-gift-bundle-list",
+  "nameZh": "赠品清单拆解字",
+  "descriptionZh": "把礼盒里的赠品逐件拆开，福利清单比一句优惠更有说服力",
+  "tags": [
+    "赠品",
+    "清单",
+    "拆解",
+    "福利"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "赠品与套装内容展示镜头",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2400,
+  "slots": {
+    "text": "套装名不超过十字",
+    "items": "赠品最多五项",
+    "color": "福利底色取柔色"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "accentSoft",
+    "weight": 700,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "torn"
+  },
+  "sample": "买一送三件套"
+}

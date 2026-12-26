@@ -1,0 +1,28 @@
+{
+  "id": "pal4-midnight-finance-obsidian",
+  "name": "Midnight Finance Obsidian",
+  "nameZh": "深夜金融黑曜",
+  "description": "Obsidian trading desk with teal indicators and amber counters.",
+  "descriptionZh": "曜石暗底配青绿指标与琥珀计数，深夜盘面也能看清层级。",
+  "mode": "dark",
+  "tags": [
+    "finance",
+    "obsidian",
+    "terminal"
+  ],
+  "tokens": {
+    "bg": "#0A0C0F",
+    "surface": "#12161B",
+    "surfaceAlt": "#1C222A",
+    "inkPrimary": "#F0F2F4",
+    "inkSecondary": "#C9CFD6",
+    "inkMuted": "#9AA3AC",
+    "accent": "#58B7A8",
+    "accentAlt": "#D7A648",
+    "accentSoft": "#1D2A2B",
+    "stroke": "#6E7A85",
+    "highlight": "#8FD7C6",
+    "danger": "#E2705F",
+    "success": "#7FC08A"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "st8-warm-paper-wax-seal",
+  "nameZh": "暖纸火漆印章",
+  "descriptionZh": "暖纸底色上的圆形火漆推荐印章",
+  "tags": [
+    "火漆",
+    "印章",
+    "暖纸",
+    "推荐"
+  ],
+  "group": "focus",
+  "family": "emotion",
+  "scenario": "好物推荐、编辑部精选与片尾落款",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2200,
+  "slots": {
+    "vector": "压在推荐语旁，保持安全边距"
+  },
+  "vector": {
+    "shape": "ring",
+    "stroke": "danger",
+    "highlight": "accent",
+    "thickness": 8,
+    "rotation": -8,
+    "scale": 0.82
+  }
+}

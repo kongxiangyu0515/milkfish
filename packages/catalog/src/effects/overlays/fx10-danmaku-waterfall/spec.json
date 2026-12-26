@@ -1,0 +1,85 @@
+{
+  "id": "fx10-danmaku-waterfall",
+  "version": "1.0.0",
+  "name": "Danmaku Waterfall",
+  "nameZh": "弹幕刷屏瀑布条",
+  "category": "overlays",
+  "summary": "Stream stacked comment pills across staggered lanes in a lively waterfall.",
+  "summaryZh": "多条弹幕分布在错落轨道上，自右向左持续滚动形成瀑布。",
+  "useCases": [
+    "弹幕互动演示",
+    "观众反应合集",
+    "热评刷屏段子"
+  ],
+  "tags": [
+    "scene-screen",
+    "role-hook",
+    "弹幕",
+    "刷屏",
+    "瀑布",
+    "滚动"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 400,
+    "holdMs": 3200,
+    "exitMs": 320,
+    "defaultDurationMs": 3920,
+    "minDurationMs": 2000,
+    "maxDurationMs": 9000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "轨道参考线淡入，首批弹幕从右边缘滑入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10.2,
+      "description": "弹幕分布在错落轨道上以不同速度向左滚动，形成瀑布节奏。",
+      "easing": "linear"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 91.84,
+      "description": "弹幕向左加速滑出并模糊淡出，轨道参考线同时消失。",
+      "easing": "easeInCubic"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "messages",
+      "label": "Messages",
+      "labelZh": "弹幕内容",
+      "description": "四到六条互不重复的弹幕，每条最多 14 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "这也太好用了吧",
+        "已经下单了",
+        "价格真香",
+        "求同款链接",
+        "看完直接种草"
+      ]
+    }
+  ],
+  "defaultParams": {
+    "messages": [
+      "这也太好用了吧",
+      "已经下单了",
+      "价格真香",
+      "求同款链接",
+      "看完直接种草"
+    ]
+  },
+  "aiDescription": "Fade in the lane guides while the first comment pills enter from the right edge. Stream the pills across staggered lanes at different speeds to build the waterfall. Accelerate the pills out to the left with a blur and drop the lane guides. Keep the 400 ms entrance and 320 ms exit fixed. Extend only the held composition. CSS/GSAP: Translate each pill from the right edge to the left with per-lane durations and offsets driven by time."
+}

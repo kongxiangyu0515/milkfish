@@ -1,0 +1,78 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "A technical grid stretches and punches through a focus cell.",
+    "steps": [
+      "Group shape layers on one compound clip and keyframe position, scale and opacity against the cue times.",
+      "0 ms (easeInOutCubic) — 细网格与前一层场景淡入。",
+      "251 ms (linear) — 焦点格被放大框定，网格线向外拉伸。",
+      "409 ms (easeInOutCubic) — 焦点格填满画面，新场景落定。",
+      "Scale all three phases proportionally and keep the cut at the hold midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 220,
+      "holdMs": 200,
+      "exitMs": 240,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale a clipped focus rect from one cell to full frame, and translate the grid lines outward at a slower rate for parallax."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "A technical grid stretches and punches through a focus cell.",
+    "steps": [
+      "Build each element as a shape layer, parent rows to the card, and keyframe transform and opacity.",
+      "0 ms (easeInOutCubic) — 细网格与前一层场景淡入。",
+      "251 ms (linear) — 焦点格被放大框定，网格线向外拉伸。",
+      "409 ms (easeInOutCubic) — 焦点格填满画面，新场景落定。",
+      "Scale all three phases proportionally and keep the cut at the hold midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 220,
+      "holdMs": 200,
+      "exitMs": 240,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale a clipped focus rect from one cell to full frame, and translate the grid lines outward at a slower rate for parallax."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "A technical grid stretches and punches through a focus cell.",
+    "steps": [
+      "Derive every property from useCurrentFrame(), fps and resolvePhaseProgress so any frame renders identically.",
+      "0 ms (easeInOutCubic) — 细网格与前一层场景淡入。",
+      "251 ms (linear) — 焦点格被放大框定，网格线向外拉伸。",
+      "409 ms (easeInOutCubic) — 焦点格填满画面，新场景落定。",
+      "Scale all three phases proportionally and keep the cut at the hold midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 220,
+      "holdMs": 200,
+      "exitMs": 240,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale a clipped focus rect from one cell to full frame, and translate the grid lines outward at a slower rate for parallax."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "A technical grid stretches and punches through a focus cell.",
+    "steps": [
+      "Place the card overlay on its own track and trigger each beat at the matching voice-over phrase.",
+      "0 ms (easeInOutCubic) — 细网格与前一层场景淡入。",
+      "251 ms (linear) — 焦点格被放大框定，网格线向外拉伸。",
+      "409 ms (easeInOutCubic) — 焦点格填满画面，新场景落定。",
+      "Scale all three phases proportionally and keep the cut at the hold midpoint."
+    ],
+    "keyParameters": {
+      "enterMs": 220,
+      "holdMs": 200,
+      "exitMs": 240,
+      "fps": 30,
+      "stretchMode": "scale",
+      "css_gsap": "Scale a clipped focus rect from one cell to full frame, and translate the grid lines outward at a slower rate for parallax."
+    }
+  }
+}

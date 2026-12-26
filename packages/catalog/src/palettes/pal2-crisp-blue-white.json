@@ -1,0 +1,28 @@
+{
+  "id": "pal2-crisp-blue-white",
+  "name": "Crisp Blue White",
+  "nameZh": "清爽对比蓝白",
+  "description": "Clean blue and white with a teal counterpoint and warm highlight.",
+  "descriptionZh": "干净蓝白对比配青绿辅色与暖黄高亮，适合清爽科技讲解。",
+  "mode": "light",
+  "tags": [
+    "clean",
+    "blue",
+    "tech"
+  ],
+  "tokens": {
+    "bg": "#F5F9FE",
+    "surface": "#FFFFFF",
+    "surfaceAlt": "#E3EDF8",
+    "inkPrimary": "#12233F",
+    "inkSecondary": "#33507A",
+    "inkMuted": "#5C7299",
+    "accent": "#1B6FDE",
+    "accentAlt": "#0FB5C4",
+    "accentSoft": "#D2E7FB",
+    "stroke": "#8BA6CB",
+    "highlight": "#FFD166",
+    "danger": "#D43A3A",
+    "success": "#1F9E6A"
+  }
+}

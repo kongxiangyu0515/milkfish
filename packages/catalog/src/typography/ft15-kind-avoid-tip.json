@@ -1,0 +1,35 @@
+{
+  "id": "ft15-kind-avoid-tip",
+  "nameZh": "贴心避雷提示字",
+  "descriptionZh": "把选购里容易踩的坑提前说明，贴心提示反而更让人放心",
+  "tags": [
+    "避雷",
+    "提示",
+    "贴心",
+    "避坑"
+  ],
+  "group": "caption",
+  "family": "impact",
+  "scenario": "选购避雷与注意事项镜头",
+  "sfxHint": "whoosh",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "提示不超过十四字",
+    "risk": "风险点不超过八字",
+    "color": "提示色取警示色"
+  },
+  "fontRole": "sans",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "danger",
+    "weight": 800,
+    "fontSize": 34,
+    "tracking": 1,
+    "enter": "shake",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "alert"
+  },
+  "sample": "这三类先别买"
+}

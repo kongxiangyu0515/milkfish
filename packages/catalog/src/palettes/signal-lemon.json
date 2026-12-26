@@ -1,0 +1,27 @@
+{
+  "id": "signal-lemon",
+  "name": "Signal Lemon",
+  "nameZh": "电光柠黄",
+  "description": "Lemon cues and warm white captions on black with red correction marks.",
+  "descriptionZh": "黑底暖白字幕，柠黄引导跟读，红线标出纠错处。",
+  "mode": "dark",
+  "tags": [
+    "captions",
+    "high-contrast"
+  ],
+  "tokens": {
+    "bg": "#101010",
+    "surface": "#1C1C1C",
+    "surfaceAlt": "#303030",
+    "inkPrimary": "#FFFDF3",
+    "inkSecondary": "#E1DFD3",
+    "inkMuted": "#B7B7AF",
+    "accent": "#FFEA20",
+    "accentAlt": "#FF9E48",
+    "accentSoft": "#494214",
+    "stroke": "#85857B",
+    "highlight": "#FFF591",
+    "danger": "#FF6868",
+    "success": "#66E59E"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "id": "fx12-tool-ecosystem-matrix",
+  "version": "1.0.0",
+  "name": "Tool Ecosystem Matrix",
+  "nameZh": "工具生态矩阵卡",
+  "category": "overlays",
+  "summary": "Tools land on a capability grid, group into rows, and light up tile by tile.",
+  "summaryZh": "工具按能力格矩阵排布，同类工具连线成组并逐个点亮。",
+  "useCases": [
+    "工具选型、生态盘点等讲解。"
+  ],
+  "tags": [
+    "scene-compare",
+    "role-compare",
+    "工具",
+    "矩阵",
+    "tools",
+    "matrix",
+    "ecosystem"
+  ],
+  "supportedAspectRatios": [
+    "16:9",
+    "9:16",
+    "1:1"
+  ],
+  "defaultAspectRatio": "16:9",
+  "timing": {
+    "fps": 30,
+    "enterMs": 360,
+    "holdMs": 3200,
+    "exitMs": 340,
+    "defaultDurationMs": 3900,
+    "minDurationMs": 2000,
+    "maxDurationMs": 10000,
+    "stretchMode": "hold",
+    "stretchNote": "Keep 360 ms in and 340 ms out. Map hold cues to the remaining duration."
+  },
+  "motionBeats": [
+    {
+      "phase": "enter",
+      "atPercent": 0,
+      "description": "矩阵网格与坐标标签淡入。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 10,
+      "description": "工具卡片逐个落位。",
+      "easing": "easeOutBack"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 56,
+      "description": "同组卡片之间连线成组。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "hold",
+      "atPercent": 78,
+      "description": "整组卡片亮起强调色描边。",
+      "easing": "easeOutCubic"
+    },
+    {
+      "phase": "exit",
+      "atPercent": 92,
+      "description": "整卡淡出。",
+      "easing": "easeInQuad"
+    }
+  ],
+  "paramFields": [
+    {
+      "key": "title",
+      "label": "Title",
+      "labelZh": "标题",
+      "description": "单行，最多 18 个字。",
+      "type": "string",
+      "defaultValue": "工具生态矩阵"
+    },
+    {
+      "key": "tools",
+      "label": "Tools",
+      "labelZh": "工具",
+      "description": "3 至 6 个，每个最多 12 个字。",
+      "type": "string-list",
+      "defaultValue": [
+        "采集",
+        "处理",
+        "发布",
+        "复盘",
+        "归档",
+        "校验"
+      ]
+    },
+    {
+      "key": "rowLabel",
+      "label": "Row label",
+      "labelZh": "行标签",
+      "description": "单行，最多 8 个字。",
+      "type": "string",
+      "defaultValue": "能力"
+    },
+    {
+      "key": "colLabel",
+      "label": "Column label",
+      "labelZh": "列标签",
+      "description": "单行，最多 8 个字。",
+      "type": "string",
+      "defaultValue": "阶段"
+    }
+  ],
+  "defaultParams": {
+    "title": "工具生态矩阵",
+    "tools": [
+      "采集",
+      "处理",
+      "发布",
+      "复盘",
+      "归档",
+      "校验"
+    ],
+    "rowLabel": "能力",
+    "colLabel": "阶段"
+  },
+  "aiDescription": "Draw a capability grid with row and column labels, then drop one tile per tool into the cells. Connect tiles in the same row, then tint the group border. CSS/GSAP: stagger tile scale, draw connector lines with stroke-dashoffset, and pop the group frame."
+}

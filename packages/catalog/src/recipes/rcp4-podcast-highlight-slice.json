@@ -1,0 +1,50 @@
+{
+  "id": "rcp4-podcast-highlight-slice",
+  "group": "explain",
+  "nameZh": "播客高光金句切片",
+  "descriptionZh": "金句开场、原声引用、人物聚焦、高频转场与高光三点归纳。",
+  "tags": [
+    "播客",
+    "金句",
+    "切片"
+  ],
+  "rules": [
+    {
+      "intent": "hook",
+      "binding": {
+        "effectId": "hook-title-card",
+        "overlay": {
+          "typographyId": "ft2-golden-quote"
+        }
+      }
+    },
+    {
+      "intent": "quote",
+      "binding": {
+        "effectId": "quote-spotlight-card",
+        "overlay": {
+          "typographyId": "ft3-source-author"
+        }
+      }
+    },
+    {
+      "intent": "focus",
+      "binding": {
+        "effectId": "fx6-pip-speaker-circle"
+      }
+    },
+    {
+      "intent": "transition",
+      "binding": {
+        "effectId": "velocity-match-cut",
+        "sfxHint": "whoosh"
+      }
+    },
+    {
+      "intent": "summary",
+      "binding": {
+        "effectId": "fx7-three-takeaway-stack"
+      }
+    }
+  ]
+}

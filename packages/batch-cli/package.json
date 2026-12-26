@@ -1,0 +1,40 @@
+{
+  "name": "@milkfish/batch-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "One-command environment doctor and multi-video batch production pipeline CLI for Milkfish.",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "default": "./src/index.ts"
+    }
+  },
+  "bin": {
+    "milkfish": "./bin/milkfish.mjs"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run --root ../.. packages/batch-cli",
+    "doctor": "node bin/milkfish.mjs doctor",
+    "batch": "node bin/milkfish.mjs batch"
+  },
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2",
+    "@milkfish/asr-bridge": "0.1.0",
+    "@milkfish/audio-kit": "0.1.0",
+    "@milkfish/director": "0.1.0",
+    "@milkfish/media-memory": "0.1.0",
+    "@milkfish/schema": "0.1.0",
+    "tsx": "^4.19.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

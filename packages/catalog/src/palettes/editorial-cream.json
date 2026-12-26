@@ -1,0 +1,27 @@
+{
+  "id": "editorial-cream",
+  "name": "Editorial Cream",
+  "nameZh": "暖纸朱红",
+  "description": "Warm stock, ink and vermilion with a sage counterpoint.",
+  "descriptionZh": "暖纸墨字搭配朱红与鼠尾草绿。",
+  "mode": "light",
+  "tags": [
+    "paper",
+    "editorial"
+  ],
+  "tokens": {
+    "bg": "#F6F1E7",
+    "surface": "#FFFCF5",
+    "surfaceAlt": "#ECE2D2",
+    "inkPrimary": "#261E18",
+    "inkSecondary": "#4B3C31",
+    "inkMuted": "#645347",
+    "accent": "#B32D13",
+    "accentAlt": "#416047",
+    "accentSoft": "#FAD5BC",
+    "stroke": "#977F6C",
+    "highlight": "#F7C675",
+    "danger": "#A41B32",
+    "success": "#286039"
+  }
+}

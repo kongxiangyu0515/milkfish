@@ -1,0 +1,35 @@
+{
+  "id": "ft9-checklist-tick-number",
+  "group": "headline",
+  "nameZh": "清单核对勾选字",
+  "descriptionZh": "逐项核对清单并标出勾选结果",
+  "tags": [
+    "清单",
+    "核对",
+    "勾选",
+    "步骤"
+  ],
+  "family": "infographic",
+  "scenario": "投保前资料逐项核对",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2600,
+  "slots": {
+    "text": "核对短句不超过十二字",
+    "number": "核对项目数量",
+    "color": "勾选取强调色叉选取警示色"
+  },
+  "fontRole": "sans",
+  "sample": "三项核对 逐条打勾",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surface",
+    "accent": "success",
+    "weight": 800,
+    "fontSize": 44,
+    "tracking": 1,
+    "enter": "rise",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "highlight"
+  }
+}

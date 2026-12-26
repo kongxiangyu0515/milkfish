@@ -1,0 +1,34 @@
+{
+  "id": "ft13-biz-cashflow-loop",
+  "nameZh": "现金流飞轮字",
+  "descriptionZh": "标注现金流飞轮的循环节点",
+  "tags": [
+    "商业",
+    "现金流",
+    "飞轮",
+    "结构"
+  ],
+  "group": "headline",
+  "family": "infographic",
+  "scenario": "商业模式拆解的飞轮示意",
+  "sfxHint": "pop",
+  "recommendedDurationMs": 2800,
+  "slots": {
+    "text": "八到十四字节点说明",
+    "color": "循环箭头取强调色"
+  },
+  "fontRole": "sans",
+  "sample": "现金流转起来",
+  "textStyle": {
+    "fill": "inkPrimary",
+    "background": "surfaceAlt",
+    "accent": "accent",
+    "weight": 700,
+    "fontSize": 38,
+    "tracking": 1,
+    "enter": "pop",
+    "hold": "steady",
+    "exit": "fade",
+    "decoration": "circle"
+  }
+}

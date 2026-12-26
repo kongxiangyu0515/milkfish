@@ -1,0 +1,75 @@
+{
+  "jianying": {
+    "tool": "jianying",
+    "summary": "Group each plan and its feature icons before staggering position and opacity.",
+    "steps": [
+      "0 ms (easeOutCubic) — Lift and fade three cards at 0, 80 and 160 ms over 240 ms each. Stack in portrait and use columns elsewhere.",
+      "400 ms (linear) — Frame the recommended plan with a pill and pulse its price once over the first quarter of hold. Show a check for each included feature and a dash otherwise.",
+      "3800 ms (easeInQuad) — Fade the entire matrix together.",
+      "Keep both edges fixed and stretch only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger opacity and y by 80 ms, then pulse the selected price during hold."
+    }
+  },
+  "after-effects": {
+    "tool": "after-effects",
+    "summary": "Use three precomps and animate the selected price around its center.",
+    "steps": [
+      "0 ms (easeOutCubic) — Lift and fade three cards at 0, 80 and 160 ms over 240 ms each. Stack in portrait and use columns elsewhere.",
+      "400 ms (linear) — Frame the recommended plan with a pill and pulse its price once over the first quarter of hold. Show a check for each included feature and a dash otherwise.",
+      "3800 ms (easeInQuad) — Fade the entire matrix together.",
+      "Keep both edges fixed and stretch only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger opacity and y by 80 ms, then pulse the selected price during hold."
+    }
+  },
+  "remotion": {
+    "tool": "remotion",
+    "summary": "Derive each card progress from elapsed milliseconds minus its index times 80.",
+    "steps": [
+      "Convert frame to milliseconds at 30 fps.",
+      "0 ms (easeOutCubic) — Lift and fade three cards at 0, 80 and 160 ms over 240 ms each. Stack in portrait and use columns elsewhere.",
+      "400 ms (linear) — Frame the recommended plan with a pill and pulse its price once over the first quarter of hold. Show a check for each included feature and a dash otherwise.",
+      "3800 ms (easeInQuad) — Fade the entire matrix together.",
+      "Keep both edges fixed and stretch only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger opacity and y by 80 ms, then pulse the selected price during hold."
+    }
+  },
+  "chatcut": {
+    "tool": "chatcut",
+    "summary": "Read the recommended price on its pulse and leave the feature rows visible.",
+    "steps": [
+      "0 ms (easeOutCubic) — Lift and fade three cards at 0, 80 and 160 ms over 240 ms each. Stack in portrait and use columns elsewhere.",
+      "400 ms (linear) — Frame the recommended plan with a pill and pulse its price once over the first quarter of hold. Show a check for each included feature and a dash otherwise.",
+      "3800 ms (easeInQuad) — Fade the entire matrix together.",
+      "Keep both edges fixed and stretch only the hold."
+    ],
+    "keyParameters": {
+      "enterMs": 400,
+      "holdMs": 3400,
+      "exitMs": 350,
+      "fps": 30,
+      "stretchMode": "hold",
+      "css_gsap": "Stagger opacity and y by 80 ms, then pulse the selected price during hold."
+    }
+  }
+}
