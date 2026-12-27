@@ -1,6 +1,7 @@
 import { REGISTRY } from "@milkfish/catalog/registry";
 import type { AssetDomain } from "@milkfish/schema";
 import { getAssetRef } from "./asset-refs";
+import { STYLE_ELEMENT_MAP, styleElementOf } from "./asset-styles";
 import { featuredFirst, INTENT_LABELS, scenesOf, styleOf, STYLE_TREE, type CatalogItem } from "./asset-taxonomy";
 import { assetDescription, assetName } from "./catalog-i18n";
 import { catalogLabel, tCat } from "./messages-catalog";
@@ -16,6 +17,10 @@ function fields(id: string, nameZh: string, nameEn: string, metadata: string[]) 
 
 function indexAsset<D extends AssetDomain, T extends CatalogItem>(domain: D, item: T) {
   const style = styleOf(item);
+  const styleDna = styleElementOf(item);
+  const visual = STYLE_ELEMENT_MAP[styleDna];
+  // Keep gallery aliases separate from the script matcher's original tag scores.
+  const searchText = [visual.nameZh, visual.nameEn].map(compact).join("\n");
   const family = Object.entries(STYLE_TREE[domain]).find(([, ids]) => ids.includes(style))?.[0] ?? "";
   const scenes = scenesOf(style, item.tags);
   const ref = getAssetRef(domain, item.id);
@@ -34,7 +39,7 @@ function indexAsset<D extends AssetDomain, T extends CatalogItem>(domain: D, ite
   const keywords = [item.nameZh, ...metadata].join(" ");
   if (/风险|警示|预警|警报|避坑/.test(keywords)) metadata.push("警告", "warning");
   if (/金融|理财|利率|保险|亏损|股市|财报/.test(keywords)) metadata.push("财经", "finance");
-  return { domain, item, key: domain + ":" + item.id, style, scenes, ref, code: compact(ref),
+  return { domain, item, key: domain + ":" + item.id, style, styleDna, searchText, scenes, ref, code: compact(ref),
     ...fields(item.id, item.nameZh, assetName(item, "en", domain), metadata) };
 }
 
@@ -91,7 +96,8 @@ export function searchAssets(input: string) {
     if (full && full !== row.code) {
       rank = row.names.includes(full) ? 1 : 0;
       if (!rank) for (const term of terms) {
-        rank = Math.max(rank, assetTermRank(row, term));
+        const aliasRank = "searchText" in row && row.searchText.includes(term) ? 4 : Infinity;
+        rank = Math.max(rank, Math.min(aliasRank, assetTermRank(row, term, aliasRank === Infinity)));
         if (!Number.isFinite(rank)) break;
       }
       if (terms.length > 1 && rank === 1 && !row.names.includes(full)) rank = 2;

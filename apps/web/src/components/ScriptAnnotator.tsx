@@ -2,6 +2,7 @@
 
 import React, { useEffect, useMemo, useState } from "react";
 import type { Asset } from "../lib/asset-search";
+import { formatStyleDirective } from "../lib/asset-styles";
 import { formatScriptAnnotation } from "../lib/asset-refs";
 import { useI18n } from "../lib/i18n";
 import { catalogLabel, tCat } from "../lib/messages-catalog";
@@ -11,10 +12,11 @@ import { beatSfx, buildShotsFromAnnotations, formatAnnotatedScript, planScriptAn
 import { compileForPreview } from "../lib/storyboard";
 import type { AssetExplorerProps } from "./AssetExplorer";
 import { AssetCardActions } from "./AssetCardActions";
+import { StyleBadge, StyleChips, type StyleSelection } from "./AssetShelf";
 import { ActionFeedback, CopyButton } from "./Shared";
 import "../app/script-annotator.css";
 
-type Props = Pick<AssetExplorerProps, "board" | "setBoard" | "add" | "onOpenBasket"> & {
+type Props = Pick<AssetExplorerProps, "board" | "setBoard" | "add" | "onOpenBasket"> & Partial<StyleSelection> & {
   open: boolean;
   locate: (row: Asset) => void;
   initialScript?: string;
@@ -26,7 +28,8 @@ function quantity(n: number, noun: string) {
   return n + " " + noun + (n === 1 ? "" : "s");
 }
 
-export function ScriptAnnotator({ board, setBoard, add, locate, onOpenBasket, open, initialScript = "" }: Props) {
+export function ScriptAnnotator({ board, setBoard, add, locate, onOpenBasket, open, initialScript = "",
+  styleDna = "", onStyleChange }: Props) {
   const { lang, local, tr } = useI18n();
   // Store example indices separately from user text so only presets change language.
   const [source, setSource] = useState<string | number>(initialScript);
@@ -40,8 +43,8 @@ export function ScriptAnnotator({ board, setBoard, add, locate, onOpenBasket, op
   const script = typeof source === "string" ? source :
     source === lineExamples.length ? scriptExample[lang] : tCat(lineExamples[source]!, lang);
   const { aspectRatio, targetTool } = board;
-  const plan = useMemo(() => planScriptAnnotations(script, lang, { aspectRatio, targetTool }),
-    [script, lang, aspectRatio, targetTool]);
+  const plan = useMemo(() => planScriptAnnotations(script, lang, { aspectRatio, targetTool, styleDna }),
+    [script, lang, aspectRatio, targetTool, styleDna]);
   if (!open) return null;
   const beats = plan.beats.filter(beat => !changes[beat.index]?.removed)
     .map(beat => ({ ...beat, ...changes[beat.index] }));
@@ -50,6 +53,7 @@ export function ScriptAnnotator({ board, setBoard, add, locate, onOpenBasket, op
   const single = plan.beats.length === 1 ? beats[0] : undefined;
   const placeholder = local("输入一句口播，或粘贴整篇口播稿", "Type a line or paste your full script");
   const swap = local("换一套", "Swap");
+  const displayName = (row: Asset) => local(row.nameZh.replace(/\bAI\s*/g, "人工智能"), row.nameEn);
 
   function reset(next: string | number) {
     setSource(next);
@@ -86,22 +90,27 @@ export function ScriptAnnotator({ board, setBoard, add, locate, onOpenBasket, op
         {local("整篇口播示例（6 句）", "Full script example (6 lines)")}
       </button>
     </div>
+    {onStyleChange && <StyleChips styleDna={styleDna} onStyleChange={onStyleChange} />}
     {plan.truncated && <p role="status">{local("已截取前 12 句，建议分段编排",
       "Showing the first 12 lines. Split longer scripts into sections.")}</p>}
     {single && single.mode === "matched" ? <>
       <div className="lineSummary">
         <p aria-live="polite">{single.candidates.reason}</p>
-        <ActionFeedback key={script + single.choice}>
+        <ActionFeedback key={script + single.choice + styleDna + lang}>
           <CopyButton label={tCat("一键复制这 3 条标注", lang)} subject={local("标注清单", "Annotations")}
-            value={selectedAssets(single).map(row =>
-              formatScriptAnnotation(row.domain, row.id, local(row.nameZh, row.nameEn), lang)).join("\n")} />
+            value={(styleDna ? formatStyleDirective(styleDna, lang) + "\n" : "") +
+              selectedAssets(single).map(row =>
+                formatScriptAnnotation(row.domain, row.id, local(row.nameZh, row.nameEn), lang)).join("\n")} />
         </ActionFeedback>
         <button onClick={() => edit(single, { choice: single.choice + 1 })}>{swap}</button>
       </div>
       <div className="lineCards">
         {selectedAssets(single).map(row => <div key={row.key} data-match={row.domain}>
           <small>{catalogLabel(row.domain, lang)}</small>
-          <h3>{local(row.nameZh, row.nameEn)}</h3>
+          <div className="row spread cardHead">
+            <h3>{displayName(row)}</h3>
+            <StyleBadge id={row.styleDna} />
+          </div>
           <AssetCardActions asset={row} />
           <div className="row">
             <button onClick={() => locate(row)}>{tCat("查看素材", lang)}</button>
@@ -113,9 +122,9 @@ export function ScriptAnnotator({ board, setBoard, add, locate, onOpenBasket, op
       <div className="lineSummary">
         <p aria-live="polite">{local(`共 ${beats.length} 句 · 配效 ${count} 镜 · 留白 ${clean} 句`,
           [quantity(beats.length, "line"), quantity(count, "visual shot"), quantity(clean, "clean beat")].join(" · "))}</p>
-        <ActionFeedback key={script}>
+        <ActionFeedback key={script + styleDna + lang}>
           <CopyButton label={local("复制带标注口播稿", "Copy Annotated Script")}
-            value={formatAnnotatedScript(beats, lang)} />
+            value={formatAnnotatedScript(beats, lang, styleDna)} />
         </ActionFeedback>
         <button className="tint" disabled={!count} onClick={() => load("append")}>
           {board.shots.length ? local(`追加到末尾（${count} 镜）`, `Append to Storyboard (${quantity(count, "shot")})`)
@@ -126,7 +135,7 @@ export function ScriptAnnotator({ board, setBoard, add, locate, onOpenBasket, op
         </button>}
       </div>
       {loaded !== null && <p role="status">{loaded
-        ? local(`已装入 ${loaded} 镜（可按 Ctrl+Z 撤销）`, `Loaded ${quantity(loaded, "shot")} (Ctrl+Z to undo)`)
+        ? local(`已装入 ${loaded} 镜（可撤销）`, `Loaded ${quantity(loaded, "shot")} (Ctrl+Z to undo)`)
         : local("无法装入，请检查分镜参数和画幅。", "Could not load. Check shot parameters and aspect ratio.")}</p>}
       <ol className="scriptBeats">
         {beats.map(beat => <li key={beat.index} data-mode={beat.mode}>
@@ -146,7 +155,9 @@ export function ScriptAnnotator({ board, setBoard, add, locate, onOpenBasket, op
           </div>
           {beat.mode === "matched" && <div className="beatAssets">
             {selectedAssets(beat).map(row => <button key={row.key} title={tCat("查看素材", lang)}
-              onClick={() => locate(row)}><code>{row.ref}</code> {local(row.nameZh, row.nameEn)}</button>)}
+              onClick={() => locate(row)}><code>{row.ref}</code> {displayName(row)}
+              <StyleBadge id={row.styleDna} />
+            </button>)}
           </div>}
         </li>)}
       </ol>

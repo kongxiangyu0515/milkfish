@@ -59,6 +59,10 @@
   background: var(--bg-subtle);
 }
 .beatAssets code { white-space: nowrap; }
+.lineMatcher .styleChips { margin-top: 6px; color: var(--ink-secondary); }
+.lineMatcher .styleChips button { padding-inline: 6px; }
+.beatAssets button { min-width: 0; max-width: 100%; }
+.beatAssets .styleBadge { margin-left: auto; }
 @media (max-width: 640px) {
   .beatHeader p { flex-basis: 100%; }
   .beatAssets button { width: 100%; }

@@ -9,6 +9,7 @@ import type { AssetDomain, PaletteSpec, StoryboardSpec } from "@milkfish/schema"
 import { assetDescription, assetName } from "../lib/catalog-i18n";
 
 import { galleryResults, type Asset } from "../lib/asset-search";
+import { STYLE_ELEMENTS, STYLE_ELEMENT_MAP, type StyleElementId } from "../lib/asset-styles";
 import { INTENT_LABELS, PAGE_SIZE, STYLE_TREE } from "../lib/asset-taxonomy";
 import { catalogLabel, tCat } from "../lib/messages-catalog";
 import { AssetCardActions } from "./AssetCardActions";
@@ -18,6 +19,37 @@ export interface ShelfContext {
   board: StoryboardSpec;
   setBoard: (next: StoryboardSpec) => void;
   palette: PaletteSpec;
+}
+
+export function StyleBadge({ id }: { id: StyleElementId }) {
+  const { local } = useI18n();
+  const meta = STYLE_ELEMENT_MAP[id];
+  return <span className="styleBadge" data-style-dna={id} title={local(meta.taglineZh, meta.taglineEn)}>
+    <i aria-hidden="true">{meta.glyph}</i>{local(meta.shortZh, meta.shortEn)}
+  </span>;
+}
+
+export type StyleSelection = {
+  styleDna: StyleElementId | "";
+  onStyleChange: (id: StyleElementId | "") => void;
+};
+
+export function StyleChips({ styleDna, onStyleChange, rows }: StyleSelection & { rows?: Asset[] }) {
+  const { lang, local } = useI18n();
+  const counts = new Map<StyleElementId, number>();
+  for (const row of rows ?? []) counts.set(row.styleDna, (counts.get(row.styleDna) ?? 0) + 1);
+  return <div className="styleChips" role="group" aria-label={tCat(rows ? "风格元素" : "整片风格", lang)}>
+    {!rows && <span>{tCat("整片风格", lang)}</span>}
+    <button aria-pressed={!styleDna} onClick={() => onStyleChange("")}>
+      {tCat(rows ? "全部风格" : "不限", lang)}{rows && <code>{rows.length}</code>}
+    </button>
+    {STYLE_ELEMENTS.map(meta => <button key={meta.id} data-style-dna={meta.id}
+      aria-pressed={styleDna === meta.id} title={local(meta.nameZh, meta.nameEn)}
+      onClick={() => onStyleChange(styleDna === meta.id ? "" : meta.id)}>
+      <i aria-hidden="true">{meta.glyph}</i>{local(meta.shortZh, meta.shortEn)}
+      {rows && <code>{counts.get(meta.id) ?? 0}</code>}
+    </button>)}
+  </div>;
 }
 
 export function StyleTree({ domain, rows, selected, choose }: {
@@ -141,8 +173,12 @@ export function CatalogPage({ results, pageKey, domain, renderEffect, board, set
         const { item, domain } = row;
         const kind = "fontRole" in item ? "typographyId" : "stickerId";
         const active = shot?.overlay?.[kind] === item.id;
-        return <article key={row.key} data-asset-id={item.id} className="info">
-          <h3>{assetName(item, lang, domain)}</h3>
+        const name = assetName(item, lang, domain);
+        return <article key={row.key} data-asset-id={item.id} data-style-dna={row.styleDna} className="info">
+          <div className="row spread cardHead">
+            <h3 title={name}>{name}</h3>
+            <StyleBadge id={row.styleDna} />
+          </div>
           <span className="catalogDescription">{assetDescription(item, lang, domain)}</span>
           <AssetCardActions asset={row} timing={"sfxHint" in item ? "♪ " + sfxShortLabel(item.sfxHint, lang) : undefined} />
           {"mode" in item ? <>

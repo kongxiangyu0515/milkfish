@@ -1,6 +1,7 @@
 import { ASSETS, assetTermRank, searchTerms, type Asset } from "./asset-search";
 import type { StoryboardSpec } from "@milkfish/schema";
 import type { Scene } from "./asset-taxonomy";
+import type { StyleElementId } from "./asset-styles";
 import type { Lang } from "./i18n";
 import { tCat } from "./messages-catalog";
 
@@ -57,6 +58,7 @@ const rules = [
 type Intent = typeof rules[number]["intent"];
 type Row<D extends Asset["domain"]> = Extract<Asset, { domain: D }>;
 type Options = Partial<Pick<StoryboardSpec, "aspectRatio" | "targetTool">> & {
+  styleDna?: StyleElementId | "";
   strict?: boolean;
   isLast?: boolean;
 };
@@ -89,11 +91,14 @@ function pool<T extends Asset>(rows: T[], intent: Intent, prefer: RegExp) {
   return [...candidates];
 }
 
+const effects = ASSETS.filter(row => row.domain === "effects");
+const typography = ASSETS.filter(row => row.domain === "typography");
+const stickers = ASSETS.filter(row => row.domain === "stickers");
 const pools = rules.map(rule => ({
   ...rule,
-  effects: pool(ASSETS.filter(row => row.domain === "effects"), rule.intent, rule.prefer[0]),
-  typography: pool(ASSETS.filter(row => row.domain === "typography"), rule.intent, rule.prefer[1]),
-  stickers: pool(ASSETS.filter(row => row.domain === "stickers"), rule.intent, rule.prefer[2]),
+  effects: pool(effects, rule.intent, rule.prefer[0]),
+  typography: pool(typography, rule.intent, rule.prefer[1]),
+  stickers: pool(stickers, rule.intent, rule.prefer[2]),
 }));
 const outroRule = pools.find(rule => rule.intent === "outro")!;
 const fallback = pools.find(rule => rule.intent === "quote")!;
@@ -120,27 +125,52 @@ export function matchScriptLineCandidates(input: string, lang: Lang, options: Op
   const rule = matched ?? fallback;
   const words = Array.from(line.matchAll(/(?=(\p{Script=Han}{2}))|[a-z]{3,}/gu), m => m[1] ?? m[0]);
   const terms = new Set(searchTerms(words.slice(0, 32).join(" ")).filter(term => !/^(the|and|for|are|you|with|this|that)$/.test(term)));
-  function rank<T extends Asset>(rows: T[], prefer: RegExp) {
+  function rank<T extends Asset>(rows: T[], prefer: RegExp, library: T[]) {
+    const { styleDna } = options;
+    const [scene, extra] = alternatives[rule.intent];
+    let limit = rows.length;
+    if (styleDna) {
+      const styled = library.filter(row => row.styleDna === styleDna);
+      // Keep rotation inside the lock. Only borrow generic rows if the compatible pool is short.
+      const candidates = new Set(styled);
+      if (styled.length < 3) {
+        for (const row of rows) candidates.add(row);
+        for (const row of library) {
+          if (candidates.size >= 3) break;
+          candidates.add(row);
+        }
+      }
+      limit = Math.max(3, styled.filter(row => prefer.test(row.nameZh)).length);
+      rows = [...candidates];
+    }
     return rows.map(row => {
-      let weight = 0;
-      // Secondary candidates never displace an original single-line recommendation.
-      if (prefer.test(row.nameZh)) {
-        weight = 1;
+      const preferred = prefer.test(row.nameZh);
+      let weight = preferred ? 1 : 0;
+      if (styleDna) {
+        // The 32-term cap keeps lexical scores below each priority tier.
+        if (row.styleDna === styleDna) weight += 1000;
+        if (preferred) weight += 400;
+        else if (row.scenes.includes(scene)) weight += 200;
+        if (extra.test(row.nameZh)) weight += 10;
+      }
+      // Without a lock, secondary candidates retain their original order and zero score.
+      if (preferred || styleDna) {
         for (const term of terms) weight += Math.max(0, 5 - assetTermRank(row, term, false));
       }
       return { row, weight };
-    }).sort((a, b) => b.weight - a.weight).map(entry => entry.row);
+    }).sort((a, b) => b.weight - a.weight).slice(0, limit).map(entry => entry.row);
   }
   return {
     intent: rule.intent, reason: tCat(rule.reason, lang), matchedByRule: !!matched,
-    effects: rank(rule.effects.filter(row => supportsBoard(row, options)), rule.prefer[0]),
-    typography: rank(rule.typography, rule.prefer[1]),
-    stickers: rank(rule.stickers, rule.prefer[2]),
+    effects: rank(rule.effects.filter(row => supportsBoard(row, options)), rule.prefer[0],
+      options.styleDna ? effects.filter(row => supportsBoard(row, options)) : effects),
+    typography: rank(rule.typography, rule.prefer[1], typography),
+    stickers: rank(rule.stickers, rule.prefer[2], stickers),
   };
 }
 
-export function matchScriptLine(input: string, lang: Lang) {
-  const match = matchScriptLineCandidates(input, lang);
+export function matchScriptLine(input: string, lang: Lang, options: Options = {}) {
+  const match = matchScriptLineCandidates(input, lang, options);
   if (!match) return null;
   const { intent, reason, effects, typography, stickers } = match;
   return { intent, reason, assets: [effects[0]!, typography[0]!, stickers[0]!] };

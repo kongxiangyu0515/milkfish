@@ -1,0 +1,165 @@
+[data-style-dna="editorial-paper"] {
+  --sd-ink: #9f3a22;
+  --sd-soft: #fbf0ec;
+  --sd-border: #ebc9bd;
+  --sd-stripe: var(--sd-ink);
+}
+[data-style-dna="finance-noir"] {
+  --sd-ink: #85580a;
+  --sd-soft: #fbf4e2;
+  --sd-border: #e7d19a;
+  --sd-stripe: linear-gradient(90deg, transparent, #c6932b, transparent);
+}
+[data-style-dna="variety-pop"] {
+  --sd-ink: #c42b3a;
+  --sd-soft: #fdecee;
+  --sd-border: #f2bdc4;
+  --sd-stripe: var(--sd-ink);
+}
+[data-style-dna="marker-sketch"] {
+  --sd-ink: #7a5e00;
+  --sd-soft: #fdf6d8;
+  --sd-border: #e5d283;
+  --sd-stripe: repeating-linear-gradient(90deg, var(--sd-border) 0 10px, transparent 10px 14px);
+}
+[data-style-dna="cyber-hud"] {
+  --sd-ink: #1a54c2;
+  --sd-soft: #ebf2fe;
+  --sd-border: #bfd5fa;
+  --sd-stripe: var(--sd-border);
+}
+[data-style-dna="retro-archive"] {
+  --sd-ink: #6e4223;
+  --sd-soft: #f5ece5;
+  --sd-border: #dec5b1;
+  --sd-stripe: var(--sd-ink);
+}
+[data-style-dna="social-ui"] {
+  --sd-ink: #992b6d;
+  --sd-soft: #fcebf5;
+  --sd-border: #eabdd9;
+  --sd-stripe: var(--sd-border);
+}
+[data-style-dna="minimal-clean"] {
+  --sd-ink: #2b5f58;
+  --sd-soft: #e9f3f1;
+  --sd-border: #bdd9d4;
+  --sd-stripe: var(--sd-border);
+}
+
+.styleDnaBar, .styleChips, .styleTools {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.styleDnaBar { flex-wrap: wrap; row-gap: 6px; margin-bottom: 6px; }
+.styleDnaBar .styleChips { flex: 1 1 100%; }
+.styleChips {
+  min-width: 0;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  padding: 1px;
+}
+.styleChips button, .styleTools button {
+  flex: none;
+  min-height: 36px;
+  padding: 4px 7px;
+  gap: 4px;
+  font-size: inherit;
+  outline-offset: -2px;
+}
+.styleChips button { border-radius: 999px; }
+.styleChips code { font-size: 11px; }
+.styleChips i, .styleBadge i {
+  color: var(--sd-ink);
+  font-family: "Segoe UI Symbol", "Apple Symbols", sans-serif;
+  font-style: normal;
+}
+.styleChips button[data-style-dna]:is(:hover, [aria-pressed="true"]),
+.styleChips button[data-style-dna="finance-noir"], .styleBadge {
+  color: var(--sd-ink);
+  background: var(--sd-soft);
+  border: 1px solid var(--sd-border);
+}
+.styleChips button[data-style-dna][aria-pressed="true"] {
+  box-shadow: inset 0 0 0 1px var(--sd-ink);
+}
+.styleBadge[data-style-dna="finance-noir"],
+.styleChips button[data-style-dna="finance-noir"][aria-pressed="true"] {
+  --sd-ink: #f2c96b;
+  --sd-soft: #1d2433;
+  --sd-border: #c6932b;
+}
+.styleTools { margin-left: 0; color: var(--ink-secondary); }
+.styleTools button:last-child { min-width: 36px; }
+@media (max-width: 780px) {
+  .sceneRow .catalogScenes { margin-bottom: 1px; }
+  .styleDnaBar { margin-bottom: 2px; }
+  .styleTools { width: 100%; justify-content: space-between; font-size: 11px; gap: 2px; }
+  .styleTools button { padding-inline: 4px; }
+}
+
+.catalogExplorer .cardHead { flex-wrap: nowrap; gap: 5px; }
+.cardHead h3 { min-width: 0; overflow-wrap: anywhere; }
+.styleBadge {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 3px;
+  padding: 2px 4px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.styleBadge[data-style-dna="variety-pop"] { box-shadow: 2px 2px 0 #161614; }
+.styleBadge[data-style-dna="cyber-hud"] { font-family: ui-monospace, monospace; }
+.styleBadge[data-style-dna="retro-archive"] {
+  border-radius: 2px;
+  outline: 1px solid var(--sd-ink);
+  outline-offset: 1px;
+}
+.styleBadge[data-style-dna="social-ui"] { border-radius: 999px; }
+
+.gallery article[data-style-dna] { position: relative; overflow: hidden; }
+.gallery article[data-style-dna]::before,
+.gallery article[data-style-dna] .preview::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.gallery article[data-style-dna]::before {
+  z-index: 1;
+  height: 2px;
+  background: var(--sd-stripe);
+}
+.gallery article[data-style-dna="variety-pop"]::before { width: 3px; height: auto; }
+[data-style-dna="editorial-paper"] .preview::after {
+  background: repeating-linear-gradient(#16161405 0 1px, transparent 1px 5px);
+}
+[data-style-dna="marker-sketch"] .preview::after {
+  background: radial-gradient(#6e42231e 1px, transparent 1px) 0 0 / 14px 14px;
+}
+[data-style-dna="retro-archive"] .preview::after {
+  background: repeating-linear-gradient(90deg, #6e42231e 0 5px, transparent 5px 10px)
+    center top 4px / 100% 3px no-repeat;
+}
+.gallery article[data-style-dna="cyber-hud"] .preview::after {
+  inset: 7px;
+  border: 1px solid var(--sd-ink);
+  mask: linear-gradient(90deg, black 7px, transparent 7px calc(100% - 7px), black 0),
+    linear-gradient(black 7px, transparent 7px calc(100% - 7px), black 0);
+  mask-composite: intersect;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .gallery article[data-style-dna] { transition: transform .16s, border-color .16s, box-shadow .16s; }
+  .gallery article[data-style-dna]:hover {
+    transform: translateY(-2px);
+    border-color: var(--sd-border);
+  }
+}

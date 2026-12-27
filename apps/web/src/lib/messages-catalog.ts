@@ -1,6 +1,16 @@
 import type { Lang } from "./i18n";
 
 export const catalogMessages: Record<string, string> = {
+  "风格元素": "Visual Styles",
+  "全部风格": "All Styles",
+  "整片风格": "Video Style",
+  "不限": "Any",
+  "已锁风格": "Style locked",
+  "同步色板": "Sync Palette",
+  "色板已同步": "Palette synced",
+  "复制风格指令": "Copy Style Brief",
+  "风格指令": "Style brief",
+  "解除风格锁定": "Clear style lock",
   "按口播句选效": "Match by Line",
   "输入一句口播，试试这三个搭配": "Enter a line to match three assets",
   "听起来很香，但背后藏着 3 个隐形坑": "The hidden catch in 3 numbers",

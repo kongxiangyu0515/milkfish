@@ -5,7 +5,8 @@ import { getEffectModule } from "@milkfish/catalog";
 import { AssetDomainSchema, type AssetDomain, type EffectRegistryEntry, type PaletteSpec,
   type StoryboardSpec } from "@milkfish/schema";
 import { ScriptAnnotator } from "./ScriptAnnotator";
-import { ASSETS, ASSET_BY_KEY, galleryResults } from "../lib/asset-search";
+import { ASSETS, ASSET_BY_KEY, galleryResults, type Asset } from "../lib/asset-search";
+import { STYLE_ELEMENT_MAP, formatStyleDirective, type StyleElementId } from "../lib/asset-styles";
 import { englishSample } from "../lib/preview-samples";
 import { useAssetPrefs } from "../lib/asset-prefs";
 import { SCENES, type Scene } from "../lib/asset-taxonomy";
@@ -16,8 +17,9 @@ import { appendKit, starterKits } from "../lib/starter-kits";
 import { formatScriptAnnotation } from "../lib/asset-refs";
 import { ActionFeedback, CopyButton } from "./Shared";
 import { AssetCardActions } from "./AssetCardActions";
-import { CatalogPage, StyleTree, type ShelfContext } from "./AssetShelf";
+import { CatalogPage, StyleBadge, StyleChips, StyleTree, type ShelfContext } from "./AssetShelf";
 import "../app/catalog-explorer.css";
+import "../app/style-elements.css";
 
 export interface AssetExplorerProps extends ShelfContext {
   domain?: AssetDomain;
@@ -49,6 +51,9 @@ export function AssetExplorer(props: AssetExplorerProps) {
   const [view, setView] = useState<View>("library");
   const [scene, setScene] = useState<Scene>("featured");
   const [style, setStyle] = useState("");
+  const [styleDna, setStyleDna] = useState<StyleElementId | "">("");
+  const recommended = styleDna && STYLE_ELEMENT_MAP[styleDna].defaultPaletteId;
+  const synced = palette.id === recommended;
   const [stylesOpen, toggleStyles] = useState(false);
   const [matchOpen, toggleMatch] = useState(false);
   const { favorites, recent } = useAssetPrefs();
@@ -69,9 +74,13 @@ export function AssetExplorer(props: AssetExplorerProps) {
   const available = new Set(rows.map(row => row.key));
   const filtered = view === "library" ? rows.filter(row => row.scenes.includes(scene))
     : keys.flatMap(key => available.has(key) ? [ASSET_BY_KEY.get(key)!] : []);
-  const results = aggregate || !style ? filtered : filtered.filter(row => row.style === style);
+  // Each facet counts alternatives before applying its own selection.
+  const alternatives = aggregate || !style ? filtered : filtered.filter(row => row.style === style);
+  const inStyle = (row: Asset) => !styleDna || row.styleDna === styleDna;
+  const results = view === "library" ? alternatives.filter(inStyle) : alternatives;
 
   function search(value: string) {
+    if (/^MF-[A-Z]{2}-\d{3}$/i.test(value.trim())) setStyleDna("");
     setQuery(value);
     props.search?.(value);
     setScene("featured");
@@ -116,6 +125,7 @@ export function AssetExplorer(props: AssetExplorerProps) {
       </div>
     </div>
     <ScriptAnnotator open={matchOpen} board={board} setBoard={props.setBoard} add={props.add}
+      styleDna={styleDna} onStyleChange={setStyleDna}
       onOpenBasket={props.onOpenBasket} locate={row => {
         changeDomain(row.domain);
         search(row.ref);
@@ -129,9 +139,23 @@ export function AssetExplorer(props: AssetExplorerProps) {
       <nav className="catalogStrip catalogScenes" aria-label={tCat("创作场景", lang)}>
         {SCENES.map(id => <button key={id} data-scene={id} aria-pressed={scene === id}
           onClick={() => { setScene(scene === id ? "featured" : id); setStyle(""); }}>
-          {catalogLabel(id, lang)} <code>{rows.filter(row => row.scenes.includes(id)).length}</code>
+          {catalogLabel(id, lang)} <code>{rows.filter(row => inStyle(row) && row.scenes.includes(id)).length}</code>
         </button>)}
       </nav>
+    </div>}
+    {view === "library" && <div className="styleDnaBar">
+      <StyleChips rows={alternatives} styleDna={styleDna} onStyleChange={setStyleDna} />
+      {styleDna && <div className="styleTools">
+        <span>{tCat("已锁风格", lang)}</span>
+        <button aria-pressed={synced} onClick={() => {
+          if (!synced) props.setBoard({ ...board, paletteId: recommended });
+        }}>{tCat(synced ? "色板已同步" : "同步色板", lang)}</button>
+        <ActionFeedback key={styleDna + lang}>
+          <CopyButton label={tCat("复制风格指令", lang)} subject={tCat("风格指令", lang)}
+            value={formatStyleDirective(styleDna, lang)} />
+        </ActionFeedback>
+        <button aria-label={tCat("解除风格锁定", lang)} onClick={() => setStyleDna("")}>✕</button>
+      </div>}
     </div>}
     {annotations && <div className="catalogBatch">
       <ActionFeedback key={view}>
@@ -147,14 +171,15 @@ export function AssetExplorer(props: AssetExplorerProps) {
         }}>{kit[lang]}</button>)}
       </div>}
     <div className={aggregate ? "catalogAggregate" : "catalogLayout"} data-styles-open={stylesOpen}>
-      {!aggregate && <StyleTree domain={domain} rows={filtered} selected={style} choose={id => { setStyle(id); toggleStyles(false); }} />}
-      <CatalogPage pageKey={JSON.stringify([view, domain, query, scene, style, board.aspectRatio, board.targetTool])}
+      {!aggregate && <StyleTree domain={domain} rows={filtered.filter(inStyle)} selected={style} choose={id => { setStyle(id); toggleStyles(false); }} />}
+      <CatalogPage pageKey={JSON.stringify([view, domain, query, scene, style, styleDna, board.aspectRatio, board.targetTool])}
         {...props} domain={aggregate ? undefined : domain} results={results}
         clear={() => {
+          setStyleDna("");
           switchView("library");
           if (!aggregate && domain === "effects" && board.targetTool) props.setBoard({ ...board, targetTool: undefined });
         }}
-        renderEffect={row => <EffectCard key={row.key} entry={row.effect}
+        renderEffect={row => <EffectCard key={row.key} row={row}
           count={board.shots.filter(shot => shot.effectId === row.id).length}
           palette={palette} aspectRatio={board.aspectRatio} playing={!!playing && !entry}
           selected={entry?.spec.id === row.id} inspect={() => props.inspect(row.effect)}
@@ -165,7 +190,7 @@ export function AssetExplorer(props: AssetExplorerProps) {
 }
 
 function EffectCard({
-  entry: { spec: s },
+  row,
   palette,
   aspectRatio,
   playing,
@@ -174,7 +199,7 @@ function EffectCard({
   inspect,
   add,
 }: {
-  entry: EffectRegistryEntry;
+  row: Extract<Asset, { domain: "effects" }>;
   palette: PaletteSpec;
   aspectRatio: StoryboardSpec["aspectRatio"];
   playing: boolean;
@@ -185,6 +210,7 @@ function EffectCard({
 }) {
   const { tr, lang, local } = useI18n();
   const [hover, setHover] = useState(false);
+  const s = row.item;
   const durationMs = s.timing.defaultDurationMs;
   const [time, setTime] = useState(0);
   const active = playing || hover;
@@ -211,7 +237,7 @@ function EffectCard({
   const sample = useMemo(() => lang === "en" ? englishSample(s.defaultParams) : s.defaultParams,
     [lang, s.defaultParams]);
   return (
-    <article data-asset-id={s.id} data-selected={selected}>
+    <article data-asset-id={s.id} data-selected={selected} data-style-dna={row.styleDna}>
       <button
         onPointerEnter={(e) => {
           if (
@@ -245,8 +271,9 @@ function EffectCard({
       <div className="info">
         <div className="row spread cardHead">
           <h3 title={local(s.nameZh, s.name)}>{local(s.nameZh, s.name)}</h3>
+          <StyleBadge id={row.styleDna} />
         </div>
-        <AssetCardActions asset={ASSET_BY_KEY.get("effects:" + s.id)!}
+        <AssetCardActions asset={row}
           timing={durationMs + " ms · " + STRETCH_MODE_LABELS[lang][s.timing.stretchMode]} />
         <div className="row actions">
           <button onClick={inspect}>

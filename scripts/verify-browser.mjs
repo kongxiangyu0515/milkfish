@@ -241,10 +241,13 @@ async function click(css, text = "", fraction = 0.5) {
     const el = [...document.querySelectorAll(${JSON.stringify(css)})].find(el =>
       el.innerText.includes(${JSON.stringify(text)}) && !el.disabled && el.getClientRects().length);
     if (!el) return;
-    el.scrollIntoView({block:"nearest"});
-    const r = el.getBoundingClientRect();
-    const x = r.x + r.width*${fraction}, y = r.y + r.height/2;
-    if (el.contains(document.elementFromPoint(x,y))) return {x,y};
+    // A sticky mobile toolbar may cover controls aligned to a viewport edge.
+    for (const block of ["nearest", "center"]) {
+      el.scrollIntoView({block});
+      const r = el.getBoundingClientRect();
+      const x = r.x + r.width*${fraction}, y = r.y + r.height/2;
+      if (el.contains(document.elementFromPoint(x,y))) return {x,y};
+    }
   })()`);
   for (const type of ["mousePressed", "mouseReleased"])
     await send("Input.dispatchMouseEvent", { type, ...point, button: "left", clickCount: 1 });
@@ -439,11 +442,87 @@ async function assertEnglish(selector) {
   check("English text and labels " + selector, leaks.length === 0, leaks);
 }
 
+async function exerciseStyleLock() {
+  const total = "Number(document.querySelector('.catalogPager [role=status]')?.textContent.split('/').pop())";
+  await click(".styleDnaBar [data-style-dna=finance-noir]");
+  for (const domain of ["effects", "typography", "stickers", "palettes", "recipes"]) {
+    if (domain !== "effects") await click("[data-domain=" + domain + "]");
+    await ready("document.querySelector('[data-domain=" + domain + "]').ariaPressed === 'true' && !!document.querySelector('.styleTools')");
+    const state = await evaluate(`(() => {
+      const chip = document.querySelector('.styleDnaBar [data-style-dna=finance-noir]');
+      const cards = [...document.querySelectorAll('.gallery article')];
+      return { locked: chip.ariaPressed, count: Number(chip.querySelector('code').innerText),
+        total: ${total}, cards: cards.length, consistent: cards.every(card =>
+          card.dataset.styleDna === 'finance-noir' && card.querySelector('.styleBadge')?.dataset.styleDna === 'finance-noir') };
+    })()`);
+    check(domain + " keeps Finance Noir", state.locked === "true" && state.count === state.total &&
+      state.cards > 0 && state.cards === Math.min(state.total, 24) && state.consistent, state);
+  }
+  await click(".styleTools button", "同步色板");
+  await ready("document.querySelector('.styleTools [aria-pressed=true]')?.innerText === '色板已同步'");
+  const palette = await evaluate("document.querySelector('.toolbar .current span:nth-child(2)').innerText");
+  check("Style sync updates global palette", palette === "黑曜石数据大屏", palette);
+  await click(".styleTools button", "复制风格指令");
+  await ready("document.querySelector('.styleTools .actionNotice:not([data-failed=true])')?.innerText.includes('已复制')");
+  check("Style brief copied", await evaluate("document.querySelector('.styleTools .actionNotice').innerText.includes('风格指令')"));
+  await click("[data-testid=history-undo]");
+  await ready("!!document.querySelector('.styleTools [aria-pressed=false]')");
+  await click("[data-domain=effects]");
+  await click(".styleTools button[aria-label]");
+  await ready("!document.querySelector('.styleTools')");
+  check("Unlock restores all effects", await evaluate(total) === 280);
+}
+
+async function exerciseScriptStyles(lang) {
+  let previous;
+  for (const [source, id] of [[".styleDnaBar", "editorial-paper"], [".lineMatcher", "cyber-hud"]]) {
+    const chip = " button[data-style-dna=" + id + "]";
+    await click(source + chip);
+    await ready("document.querySelectorAll('.styleChips" + chip + "[aria-pressed=true]').length === 2");
+    const state = await evaluate(`({
+      refs: [...document.querySelectorAll('.lineCards code')].map(el => el.innerText),
+      styles: [...document.querySelectorAll('.lineCards .styleBadge')].map(el => el.dataset.styleDna),
+      text: document.querySelector('.lineMatcher').innerText,
+      width: document.documentElement.scrollWidth
+    })`);
+    check(lang + " script lock " + id, state.styles.length === 3 && state.styles.every(style => style === id) &&
+      state.refs.length === 3 && state.refs.every((ref, i) => ref !== previous?.[i]) && state.width <= 390 &&
+      (lang === "en" || !/[a-z]/i.test(state.text.replace(/MF-[A-Z]{2}-\d{3}/g, ""))), state);
+    if (lang === "en") await assertEnglish(".lineMatcher");
+    previous = state.refs;
+  }
+  await click(".lineExamples button:last-child");
+  await ready("document.querySelectorAll('.scriptBeats li').length === 6");
+  const badges = await evaluate("[...document.querySelectorAll('.beatAssets .styleBadge')].map(el => el.dataset.styleDna)");
+  check(lang + " full script follows style", badges.length === 15 && badges.every(id => id === "cyber-hud"), badges);
+  if (lang === "en") await assertEnglish(".lineMatcher");
+  else check("Localized full script", !/[a-z]/i.test((await evaluate("document.querySelector('.lineMatcher').innerText")).replace(/MF-[A-Z]{2}-\d{3}/g, "")));
+  await click(".lineMatcher .styleChips button:first-of-type");
+  await ready("!document.querySelector('.styleTools')");
+  await click(".lineExamples button");
+}
+
 async function checkViewport(metrics, lang) {
   await send("Emulation.setDeviceMetricsOverride", metrics);
   await ready("innerWidth === " + metrics.width + " && innerHeight === " + metrics.height);
   const layout = await evaluate("({width:innerWidth, scroll:document.documentElement.scrollWidth})");
   check(lang + " viewport " + metrics.width, layout.scroll <= layout.width + 1, layout);
+  const styles = await evaluate(`(() => {
+    const bar = document.querySelector('.styleDnaBar');
+    const chips = [...bar.querySelectorAll('button[data-style-dna]')];
+    const ids = new Set(chips.map(el => el.dataset.styleDna));
+    const cards = [...document.querySelectorAll('.gallery article')];
+    return { height: bar.offsetHeight, overflow: bar.firstChild.scrollWidth - bar.firstChild.clientWidth,
+      tap: Math.min(...chips.map(el => el.offsetHeight)), ids: [...ids],
+      total: chips.reduce((sum, el) => sum + Number(el.querySelector('code').innerText), 0),
+      cards: cards.length, badges: cards.every(card => {
+        const badge = card.querySelector('.cardHead span.styleBadge');
+        return badge?.checkVisibility() && ids.has(card.dataset.styleDna) && badge.dataset.styleDna === card.dataset.styleDna;
+      }) };
+  })()`);
+  check(lang + " style bar and card badges " + metrics.width, styles.height >= 36 && styles.height <= 40 &&
+    styles.tap >= 36 && styles.ids.length === 8 && styles.total === 280 && styles.cards === 24 && styles.badges &&
+    (metrics.mobile || styles.overflow <= 1), styles);
   if (metrics.width <= 640) {
     await ready("document.querySelector('.workflowRibbon ol')?.hidden");
     // Draft recovery opens the storyboard over the catalog on phones.
@@ -482,6 +561,7 @@ async function checkViewport(metrics, lang) {
     await click(".lineExamples button");
     await ready("document.querySelectorAll('[data-match]').length === 3");
     check(lang + " mobile line matcher fits", await evaluate("document.documentElement.scrollWidth <= 390"));
+    await exerciseScriptStyles(lang);
     await click(".matchToggle");
     await ready("!document.querySelector('.lineMatcher')");
   } else {
@@ -490,6 +570,22 @@ async function checkViewport(metrics, lang) {
       return { label: name.innerText, width: name.clientWidth, content: name.scrollWidth };
     })()`);
     check(lang + " desktop palette label fits", palette.width >= palette.content, palette);
+    for (const id of styles.ids) {
+      const selector = ".styleDnaBar button[data-style-dna=" + id + "]";
+      await click(selector);
+      await ready("document.querySelector('" + selector + "').ariaPressed === 'true'");
+      const locked = await evaluate(`(() => {
+        const chips = document.querySelector('.styleDnaBar .styleChips');
+        const tools = document.querySelector('.styleDnaBar .styleTools');
+        return { scrollWidth: chips.scrollWidth, clientWidth: chips.clientWidth,
+          buttons: [...chips.querySelectorAll('button')].filter(el => el.checkVisibility()).length,
+          gap: tools.getBoundingClientRect().top - chips.getBoundingClientRect().bottom };
+      })()`);
+      check(lang + " desktop locked style fits " + id, locked.scrollWidth <= locked.clientWidth + 1 &&
+        locked.buttons === 9 && locked.gap >= 0, locked);
+    }
+    await click(".styleDnaBar .styleChips button:first-of-type");
+    await ready("!document.querySelector('.styleTools')");
   }
 }
 
@@ -553,9 +649,12 @@ async function exerciseMatcher(lang) {
     await click("[data-testid=history-undo]");
     await ready("!document.querySelector('aside .timeline')");
   }
+  await click(".lineMatcher [data-style-dna=editorial-paper]");
+  await ready("!!document.querySelector('.styleTools')");
   const code = await evaluate("document.querySelector('[data-match=typography] code').innerText");
   await click("[data-match=typography] .row button");
   await ready("!document.querySelector('.lineMatcher') && document.querySelector('.gallery code')?.innerText === " + JSON.stringify(code));
+  check(lang + " exact location clears style", await evaluate("!document.querySelector('.styleTools')"));
   await click("[data-domain=effects]");
   await ready("document.querySelectorAll('.gallery .preview > svg').length === 24");
 }
@@ -627,9 +726,12 @@ async function exerciseCatalog() {
   await ready("!!document.querySelector('[data-scene=data-finance][aria-pressed=true]') && " + total + " > 0 && " + total + " < 280");
   await click("[data-scene=featured]");
   await ready(total + " === 280");
+  await click(".styleDnaBar [data-style-dna=editorial-paper]");
+  await ready("!!document.querySelector('.styleTools')");
   await click(".catalogTools input");
   await send("Input.insertText", { text: "MF-TY-019" });
   await ready("document.querySelector('.catalogActions code')?.innerText === 'MF-TY-019' && " + total + " === 1");
+  check("Exact catalog search clears style", await evaluate("!document.querySelector('.styleTools')"));
   await click(".catalogActions button[aria-pressed=false]");
   await ready("!!document.querySelector('.catalogActions button[aria-pressed=true]')");
   await click(".catalogActions button[aria-live]");
@@ -637,9 +739,13 @@ async function exerciseCatalog() {
   for (const name of ["我的收藏", "最近复制"]) {
     await click(".catalogFilters nav button", name);
     await ready("document.querySelector('.catalogActions code')?.innerText === 'MF-TY-019' && document.querySelector('.catalogFilters [aria-pressed=true]')?.innerText.includes(" + JSON.stringify(name) + ")");
+    check("Style bar hidden in " + name, await evaluate("!document.querySelector('.styleDnaBar')"));
     await click(".catalogBatch button");
     await ready("document.querySelector('.catalogBatch .actionNotice')?.innerText.includes('已复制')");
   }
+  await click("[data-domain=effects]");
+  await click(".styleDnaBar [data-style-dna=cyber-hud]");
+  await ready("!!document.querySelector('.styleTools')");
   for (const ref of ["MF-TY-019", "MF-ST-001", "MF-RC-001", "MF-PA-001"]) {
     await click("[data-testid=open-command-palette]");
     await ready("document.activeElement?.role === 'combobox'");
@@ -649,6 +755,7 @@ async function exerciseCatalog() {
       document.activeElement === document.querySelector('.gallery article button') &&
       document.querySelector('.catalogTools input')?.value === ${JSON.stringify(ref)} &&
       document.querySelector('.catalogActions code')?.innerText === ${JSON.stringify(ref)}`);
+    check("Command locates " + ref + " without style filter", await evaluate("!document.querySelector('.styleTools')"));
   }
   check("Command applies palette", await evaluate("!!document.querySelector('.gallery article > button[aria-pressed=true]')"));
   for (const [domain, card] of [["effects", ".preview"], ["typography", ".assetArt svg"],
@@ -670,6 +777,7 @@ async function exercise() {
   check("Initial SSR budget", response.ok && report.initial.bytes < 250000 && report.initial.svgs < 90 && report.effects === 24, report.initial);
   await checkViewport(mobile, "zh");
   await checkViewport(viewport, "zh");
+  await exerciseStyleLock();
   const zhClean = await evaluate(`(() => {
     const header = document.querySelector('header')?.innerText ?? '';
     const filters = document.querySelector('.filters')?.innerText ?? '';

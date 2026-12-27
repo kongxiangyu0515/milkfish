@@ -1,5 +1,6 @@
 import type { StoryboardShot, StoryboardSpec } from "@milkfish/schema";
 import { formatScriptAnnotation } from "./asset-refs";
+import { formatStyleDirective, type StyleElementId } from "./asset-styles";
 import type { Lang } from "./i18n";
 import { englishCaption, englishSample } from "./preview-samples";
 import { matchScriptLineCandidates, supportsBoard } from "./script-line-matcher";
@@ -64,7 +65,7 @@ export function selectedAssets({ candidates, choice }: ScriptBeat) {
 }
 
 export function planScriptAnnotations(input: string, lang: Lang,
-  options?: Pick<StoryboardSpec, "aspectRatio" | "targetTool">) {
+  options?: Partial<Pick<StoryboardSpec, "aspectRatio" | "targetTool">> & { styleDna?: StyleElementId | "" }) {
   const lines = splitScriptSentences(input, maxSentences + 1);
   const plannedLines = lines.slice(0, maxSentences);
   const beats: ScriptBeat[] = [];
@@ -127,8 +128,8 @@ export function beatSfx(beat: ScriptBeat, lang: Lang) {
   return sfx[lang][selectedAssets(beat)[1].item.sfxHint];
 }
 
-export function formatAnnotatedScript(beats: ScriptBeat[], lang: Lang) {
-  return beats.map((beat, i) => {
+export function formatAnnotatedScript(beats: ScriptBeat[], lang: Lang, styleDna?: StyleElementId | "") {
+  const script = beats.map((beat, i) => {
     const tags = beat.mode === "clean"
       ? lang === "zh" ? "[留白 · 保持真人画面]" : "[Clean · Keep presenter frame]"
       : [...selectedAssets(beat).map(row => formatScriptAnnotation(row.domain, row.id,
@@ -136,6 +137,7 @@ export function formatAnnotatedScript(beats: ScriptBeat[], lang: Lang) {
         "[" + (lang === "zh" ? "音效" : "SFX") + ": " + beatSfx(beat, lang) + "]"].join(" ");
     return (i + 1) + ". " + beat.text + "\n   " + tags;
   }).join("\n");
+  return styleDna ? formatStyleDirective(styleDna, lang) + "\n" + script : script;
 }
 
 // Return the full next timeline so a single setBoard call records one undo step.
